@@ -14598,5 +14598,2773 @@
     "dom": "holder: belæg tilføjet; produktlovens § 2, nr. 42, og § 9, stk. 1 og 3, viser, at Erhvervsstyrelsen er kontrolmyndighed for maskinforordningen. Teksten er uændret."
    }
   ]
+ },
+ "runde2": {
+  "dato": "2026-12-27",
+  "note": "Ejerens svar på de sidste spørgsmål er ført ind i skiftelisten. index er nummeret i den nuværende liste; ingen numre er flyttet i denne runde. fra: P2 er forslag efter ejerens svar, S2 er skrevet af den anden læser. Begrundelser på engelsk er læsernes egne.",
+  "spoergsmaal": [
+   {
+    "emne": "EU-retsakter uden opslag",
+    "beslutning": 11,
+    "afgoerelse": "Ejerens afgørelse den 27/12/2026: alle EU-retsakter, som spørgsmålet nævner, får et opslag og en relation til den danske regel, fordi en offentlig regel, som nogen kan være forpligtet af, hører hjemme i registeret, også uden for de otte hovedområder. De ti opslag og de otte relationer fra den gældende grænseværdibekendtgørelse føres ind nu (i_dag); relationerne fra BEK nr. 1129/2026, årsregnskabsloven, selskabsloven og teleinfrastrukturloven gælder fra 1/1/2027.",
+    "frigiver": [
+     {
+      "index": 163,
+      "element": "bek-graensevaerdier-kemiske-agenser",
+      "felt": "dokumenttyper.kilder"
+     },
+     {
+      "index": 164,
+      "element": "bek-graensevaerdier-kemiske-agenser",
+      "felt": "hjemmel.kilder"
+     },
+     {
+      "index": 165,
+      "element": "bek-graensevaerdier-kemiske-agenser",
+      "felt": "hjemmel.tekst"
+     },
+     {
+      "index": 166,
+      "element": "bek-graensevaerdier-kemiske-agenser",
+      "felt": "identifikatorer.andet"
+     },
+     {
+      "index": 167,
+      "element": "bek-graensevaerdier-kemiske-agenser",
+      "felt": "identifikatorer.eli"
+     },
+     {
+      "index": 168,
+      "element": "bek-graensevaerdier-kemiske-agenser",
+      "felt": "identifikatorer.journalnr"
+     },
+     {
+      "index": 169,
+      "element": "bek-graensevaerdier-kemiske-agenser",
+      "felt": "identifikatorer.kilder"
+     },
+     {
+      "index": 170,
+      "element": "bek-graensevaerdier-kemiske-agenser",
+      "felt": "identifikatorer.lovtidende"
+     },
+     {
+      "index": 171,
+      "element": "bek-graensevaerdier-kemiske-agenser",
+      "felt": "katalog_id"
+     },
+     {
+      "index": 172,
+      "element": "bek-graensevaerdier-kemiske-agenser",
+      "felt": "krydsref_moenstre"
+     },
+     {
+      "index": 173,
+      "element": "bek-graensevaerdier-kemiske-agenser",
+      "felt": "note"
+     },
+     {
+      "index": 174,
+      "element": "bek-graensevaerdier-kemiske-agenser",
+      "felt": "tidligere_navne"
+     },
+     {
+      "index": 175,
+      "element": "bek-graensevaerdier-kemiske-agenser",
+      "felt": "url.kilder"
+     },
+     {
+      "index": 176,
+      "element": "bek-graensevaerdier-kemiske-agenser",
+      "felt": "url.vaerdi"
+     },
+     {
+      "index": 177,
+      "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-1998-24",
+      "felt": "beskrivelse"
+     },
+     {
+      "index": 178,
+      "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-1998-24",
+      "felt": "kilder"
+     },
+     {
+      "index": 179,
+      "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2004-37",
+      "felt": "beskrivelse"
+     },
+     {
+      "index": 180,
+      "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2004-37",
+      "felt": "kilder"
+     },
+     {
+      "index": 181,
+      "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2009-148",
+      "felt": "beskrivelse"
+     },
+     {
+      "index": 182,
+      "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2009-148",
+      "felt": "kilder"
+     },
+     {
+      "index": 302,
+      "element": "hul: Seks retsakter er historiske hos Retsinformation uden en afløser i registeret",
+      "felt": "beskrivelse",
+      "grund": "Teksten siger, at registeret er ført over på bl.a. lov nr. 1274/2026. Den er fri, når teleinfrastrukturloven (post 406) føres ind samme dag."
+     },
+     {
+      "index": 406,
+      "element": "lov-teleinfrastrukturloven",
+      "felt": "node"
+     },
+     {
+      "index": 407,
+      "element": "lov-teleinfrastrukturloven|henviser_til|lov-planloven",
+      "felt": "kant"
+     },
+     {
+      "index": 408,
+      "element": "lov-teleinfrastrukturloven|hjemmel_for|naevn-planklagenaevnet",
+      "felt": "kant"
+     },
+     {
+      "index": 409,
+      "element": "lov-teleinfrastrukturloven|hjemmel_for|naevn-teleklagenaevnet",
+      "felt": "kant"
+     },
+     {
+      "index": 410,
+      "element": "lov-teleinfrastrukturloven|hjemmel_for|sty-digitaliseringsstyrelsen",
+      "felt": "kant"
+     },
+     {
+      "index": 411,
+      "element": "lov-teleinfrastrukturloven|implementerer_EU|eu-dir-2018-1972",
+      "felt": "kant"
+     },
+     {
+      "index": 461,
+      "element": "min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-teleinfrastrukturloven",
+      "felt": "kant"
+     },
+     {
+      "index": 530,
+      "element": "sty-arbejdstilsynet|udsteder|bek-graensevaerdier-kemiske-agenser",
+      "felt": "beskrivelse"
+     },
+     {
+      "index": 773,
+      "element": "sty-digitaliseringsstyrelsen|tilsyn|lov-teleinfrastrukturloven",
+      "felt": "kant"
+     }
+    ],
+    "ikke_bevist_eller_ikke_foreslaaet": [
+     "Om direktiverne om vejledende grænseværdier (91/322/EØF, 2000/39/EF, 2006/15/EF, 2009/161/EU, (EU) 2017/164 og (EU) 2019/1831) stadig gælder i EU, er ikke slået op; de står i titelfodnoten til den gældende bekendtgørelse.",
+     "Ikrafttrædelsesdagen for direktiv (EU) 2025/25 og (EU) 2026/470 fremgår ikke af de danske tekster. For 2025/25 oplyser lovforslaget (https://www.retsinformation.dk/eli/ft/202612L00010) kun frister: vedtagelse senest 31/7/2027 og ikrafttræden 31/7/2028, for koncernoplysninger 1/8/2028 og 1/8/2029.",
+     "CELEX-nummeret 32024L0869 står ikke hos Retsinformation og er dannet af direktivets nummer.",
+     "BEK nr. 1129/2026 har hos Retsinformation nummeret 31999L0322 i oplysningerne om direktivet; BEK nr. 613/2026 har 31991L0322, som passer med titlen og er brugt her.",
+     "Ikke foreslået: direktiv (EU) 2025/794 og (EU) 2023/2864, som også står i fodnoterne til årsregnskabsloven og selskabsloven, fordi spørgsmålet ikke nævner dem."
+    ]
+   },
+   {
+    "emne": "Love uden opslag",
+    "beslutning": 12,
+    "afgoerelse": "Ejerens afgørelse den 27/12/2026: begge love får et opslag. Lov om en Cityring gælder allerede og føres ind nu (i_dag); gødskningsloven føres ind på sin ikrafttrædelsesdag, 1/1/2027.",
+    "frigiver": [
+     {
+      "index": 245,
+      "element": "bek-trafikstyrelsen-opgaver",
+      "felt": "dokumenttyper.kilder"
+     },
+     {
+      "index": 246,
+      "element": "bek-trafikstyrelsen-opgaver",
+      "felt": "hjemmel.kilder"
+     },
+     {
+      "index": 247,
+      "element": "bek-trafikstyrelsen-opgaver",
+      "felt": "identifikatorer.andet"
+     },
+     {
+      "index": 248,
+      "element": "bek-trafikstyrelsen-opgaver",
+      "felt": "identifikatorer.eli"
+     },
+     {
+      "index": 249,
+      "element": "bek-trafikstyrelsen-opgaver",
+      "felt": "identifikatorer.kilder"
+     },
+     {
+      "index": 250,
+      "element": "bek-trafikstyrelsen-opgaver",
+      "felt": "identifikatorer.lovtidende"
+     },
+     {
+      "index": 251,
+      "element": "bek-trafikstyrelsen-opgaver",
+      "felt": "identifikatorer.lovtidende_tidligere"
+     },
+     {
+      "index": 252,
+      "element": "bek-trafikstyrelsen-opgaver",
+      "felt": "identifikatorer.senere_aendringer"
+     },
+     {
+      "index": 253,
+      "element": "bek-trafikstyrelsen-opgaver",
+      "felt": "katalog_id"
+     },
+     {
+      "index": 254,
+      "element": "bek-trafikstyrelsen-opgaver",
+      "felt": "navn"
+     },
+     {
+      "index": 255,
+      "element": "bek-trafikstyrelsen-opgaver",
+      "felt": "note"
+     },
+     {
+      "index": 256,
+      "element": "bek-trafikstyrelsen-opgaver",
+      "felt": "url.kilder"
+     },
+     {
+      "index": 257,
+      "element": "bek-trafikstyrelsen-opgaver",
+      "felt": "url.vaerdi"
+     },
+     {
+      "index": 258,
+      "element": "bek-trafikstyrelsen-opgaver|hjemmel_for|sty-trafikstyrelsen",
+      "felt": "beskrivelse"
+     },
+     {
+      "index": 259,
+      "element": "bek-trafikstyrelsen-opgaver|hjemmel_for|sty-trafikstyrelsen",
+      "felt": "kilder"
+     },
+     {
+      "index": 284,
+      "element": "hul: Ajourføring af Trafikstyrelsens opgavebekendtgørelse pr. 1. januar 2027",
+      "felt": "hul",
+      "grund": "Punktet kan lukkes, når posterne om Trafikstyrelsens opgavebekendtgørelse føres ind samme dag."
+     },
+     {
+      "index": 346,
+      "element": "lov-faerdselsloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+      "felt": "kilder"
+     },
+     {
+      "index": 358,
+      "element": "lov-havneloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+      "felt": "kilder"
+     },
+     {
+      "index": 359,
+      "element": "lov-husdyrbrugloven",
+      "felt": "navn"
+     },
+     {
+      "index": 360,
+      "element": "lov-husdyrbrugloven",
+      "felt": "tidligere_navne"
+     },
+     {
+      "index": 361,
+      "element": "lov-husdyrbrugloven|hjemmel_for|bek-husdyrgodkendelse",
+      "felt": "beskrivelse"
+     },
+     {
+      "index": 362,
+      "element": "lov-husdyrbrugloven|implementerer_EU|eu-dir-2024-1785",
+      "felt": "kant"
+     },
+     {
+      "index": 366,
+      "element": "lov-jernbaneloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+      "felt": "beskrivelse"
+     },
+     {
+      "index": 367,
+      "element": "lov-jernbaneloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+      "felt": "kilder"
+     },
+     {
+      "index": 374,
+      "element": "lov-luftfartsloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+      "felt": "kilder"
+     },
+     {
+      "index": 382,
+      "element": "lov-metroselskabet|hjemmel_for|bek-trafikstyrelsen-opgaver",
+      "felt": "beskrivelse"
+     },
+     {
+      "index": 383,
+      "element": "lov-metroselskabet|hjemmel_for|bek-trafikstyrelsen-opgaver",
+      "felt": "kilder"
+     },
+     {
+      "index": 397,
+      "element": "lov-postloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+      "felt": "kilder"
+     },
+     {
+      "index": 412,
+      "element": "lov-trafikselskabsloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+      "felt": "kilder"
+     },
+     {
+      "index": 435,
+      "element": "lov-vejloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+      "felt": "beskrivelse"
+     },
+     {
+      "index": 436,
+      "element": "lov-vejloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+      "felt": "kilder"
+     }
+    ],
+    "ikke_bevist_eller_ikke_foreslaaet": [
+     "Den dag, lov om en Cityring trådte i kraft, er ikke bevist: bekendtgørelserne nr. 587 og 588 af 2007 har ingen læsbar tekst hos Retsinformation.",
+     "Gødskningsloven gennemfører også nitratdirektivet, 91/676/EØF, efter sin titelfodnote. Direktivet har intet opslag og er ikke nævnt i spørgsmålet, så hverken opslag eller relation er foreslået.",
+     "Retsinformation opregner flere direktiver for gødskningsloven, end titelfodnoten nævner (bl.a. 92/43/EØF og 2000/60/EF). Kun dem, som fodnoten nævner, er foreslået.",
+     "Den ophævede lov om jordbrugets anvendelse af gødning (LBK nr. 1053/2025) er ikke foreslået som opslag."
+    ]
+   },
+   {
+    "emne": "Finanstilsynets nye tilsyn med leasing af motorkøretøjer",
+    "beslutning": 13,
+    "afgoerelse": "Ejerens afgørelse den 27/12/2026: loven får et opslag med relation til Finanstilsynet fra 1/1/2027, og relationerne om klage til Erhvervsankenævnet og om domstolsprøvelse nævner den. Ændringen af hvidvaskloven i § 34 er et særskilt åbent spørgsmål.",
+    "frigiver": [],
+    "ikke_bevist_eller_ikke_foreslaaet": [
+     "Ændringen af hvidvaskloven (§ 34) er ikke foreslået; den venter på ministeren og er et særskilt åbent spørgsmål.",
+     "Relationen fra domstolene er kun udvidet med lovens egne regler om indbringelse. Ingen bestemmelse om en frist for øvrige afgørelser er fundet."
+    ]
+   },
+   {
+    "emne": "Genudstedte bekendtgørelser: samme opslag eller nyt",
+    "beslutning": 10,
+    "afgoerelse": "Ejerens afgørelse den 27/12/2026: opslaget bliver det samme og får det nye nummer, den nye dato og den nye adresse. Et nyt opslag oprettes kun, når en anden retsakt overtager. De 195 poster af slagsen erstattet-af står derfor, som de er."
+   }
+  ],
+  "nye_noder": [
+   {
+    "index": 9,
+    "element": "eu-dir-1991-322",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 10,
+    "element": "eu-dir-2000-39",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 11,
+    "element": "eu-dir-2006-15",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 12,
+    "element": "eu-dir-2009-161",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 13,
+    "element": "eu-dir-2017-164",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 14,
+    "element": "eu-dir-2019-1831",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 15,
+    "element": "eu-dir-2024-869",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 16,
+    "element": "eu-reg-2024-1309",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 17,
+    "element": "eu-dir-2025-25",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 18,
+    "element": "eu-dir-2026-470",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 19,
+    "element": "lov-cityring",
+    "felt": "node",
+    "beslutning": 12
+   },
+   {
+    "index": 20,
+    "element": "lov-goedskningsloven",
+    "felt": "node",
+    "beslutning": 12
+   },
+   {
+    "index": 21,
+    "element": "lov-leasing-af-motorkoeretoejer",
+    "felt": "node",
+    "beslutning": 13
+   }
+  ],
+  "i_dag": [
+   {
+    "index": 59,
+    "element": "eu-dir-1991-322",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 60,
+    "element": "eu-dir-2000-39",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 61,
+    "element": "eu-dir-2006-15",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 62,
+    "element": "eu-dir-2009-161",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 63,
+    "element": "eu-dir-2017-164",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 64,
+    "element": "eu-dir-2019-1831",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 65,
+    "element": "eu-dir-2024-869",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 66,
+    "element": "eu-reg-2024-1309",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 67,
+    "element": "eu-dir-2025-25",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 68,
+    "element": "eu-dir-2026-470",
+    "felt": "node",
+    "beslutning": 11
+   },
+   {
+    "index": 69,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-1991-322",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 70,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2000-39",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 71,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2006-15",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 72,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2009-161",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 73,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2017-164",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 74,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2019-1831",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 75,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2024-869",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 76,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2023-2668",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 77,
+    "element": "lov-cityring",
+    "felt": "node",
+    "beslutning": 12
+   },
+   {
+    "index": 78,
+    "element": "min-by-land-og-transport|ressortansvar|lov-cityring",
+    "felt": "kant",
+    "beslutning": 12
+   },
+   {
+    "index": 79,
+    "element": "lov-cityring|hjemmel_for|bek-trafikstyrelsen-opgaver",
+    "felt": "kant",
+    "beslutning": 12
+   },
+   {
+    "index": 80,
+    "element": "lov-cityring|hjemmel_for|sty-trafikstyrelsen",
+    "felt": "kant",
+    "beslutning": 12
+   },
+   {
+    "index": 81,
+    "element": "lov-cityring|hjemmel_for|org-metroselskabet",
+    "felt": "kant",
+    "beslutning": 12
+   }
+  ],
+  "nye_poster": [
+   {
+    "index": 798,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-1991-322",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 799,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2000-39",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 800,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2006-15",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 801,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2009-161",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 802,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2017-164",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 803,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2019-1831",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 804,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2024-869",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 805,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2023-2668",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 806,
+    "element": "lov-aarsregnskabsloven|implementerer_EU|eu-dir-2026-470",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 807,
+    "element": "lov-selskabsloven|implementerer_EU|eu-dir-2025-25",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 808,
+    "element": "lov-teleinfrastrukturloven|implementerer_EU|eu-reg-2024-1309",
+    "felt": "kant",
+    "beslutning": 11
+   },
+   {
+    "index": 809,
+    "element": "lov-cityring|hjemmel_for|bek-trafikstyrelsen-opgaver",
+    "felt": "kant",
+    "beslutning": 12
+   },
+   {
+    "index": 810,
+    "element": "lov-goedskningsloven",
+    "felt": "node",
+    "beslutning": 12
+   },
+   {
+    "index": 811,
+    "element": "min-natur-og-dyrevelfaerd|ressortansvar|lov-goedskningsloven",
+    "felt": "kant",
+    "beslutning": 12
+   },
+   {
+    "index": 812,
+    "element": "lov-goedskningsloven|henviser_til|lov-husdyrbrugloven",
+    "felt": "kant",
+    "beslutning": 12
+   },
+   {
+    "index": 813,
+    "element": "lov-goedskningsloven|henviser_til|lov-miljoebeskyttelsesloven",
+    "felt": "kant",
+    "beslutning": 12
+   },
+   {
+    "index": 814,
+    "element": "lov-goedskningsloven|hjemmel_for|naevn-miljoe-og-foedevareklagenaevnet",
+    "felt": "kant",
+    "beslutning": 12
+   },
+   {
+    "index": 815,
+    "element": "lov-goedskningsloven|hjemmel_for|kommune-alle",
+    "felt": "kant",
+    "beslutning": 12
+   },
+   {
+    "index": 816,
+    "element": "lov-goedskningsloven|implementerer_EU|eu-dir-2010-75",
+    "felt": "kant",
+    "beslutning": 12
+   },
+   {
+    "index": 817,
+    "element": "lov-goedskningsloven|implementerer_EU|eu-dir-2024-1785",
+    "felt": "kant",
+    "beslutning": 12
+   },
+   {
+    "index": 818,
+    "element": "lov-leasing-af-motorkoeretoejer",
+    "felt": "node",
+    "beslutning": 13
+   },
+   {
+    "index": 819,
+    "element": "min-skat-og-vaekst|ressortansvar|lov-leasing-af-motorkoeretoejer",
+    "felt": "kant",
+    "beslutning": 13
+   },
+   {
+    "index": 820,
+    "element": "lov-leasing-af-motorkoeretoejer|hjemmel_for|sty-finanstilsynet",
+    "felt": "kant",
+    "beslutning": 13
+   },
+   {
+    "index": 821,
+    "element": "naevn-erhvervsankenaevnet|klageinstans|sty-finanstilsynet",
+    "felt": "beskrivelse",
+    "beslutning": 13
+   },
+   {
+    "index": 822,
+    "element": "naevn-erhvervsankenaevnet|klageinstans|sty-finanstilsynet",
+    "felt": "kilder",
+    "beslutning": 13
+   },
+   {
+    "index": 823,
+    "element": "dom-domstolene|domstolsproevelse|sty-finanstilsynet",
+    "felt": "beskrivelse",
+    "beslutning": 13
+   },
+   {
+    "index": 824,
+    "element": "dom-domstolene|domstolsproevelse|sty-finanstilsynet",
+    "felt": "kilder",
+    "beslutning": 13
+   },
+   {
+    "index": 825,
+    "element": "hul: Domstolsprøvelse af Finanstilsynets afgørelser",
+    "felt": "beskrivelse",
+    "beslutning": 13
+   },
+   {
+    "index": 826,
+    "element": "hul: Domstolsprøvelse af Finanstilsynets afgørelser",
+    "felt": "kilder",
+    "beslutning": 13
+   },
+   {
+    "index": 827,
+    "element": "bek-vd-opgaver",
+    "felt": "adgang.note",
+    "beslutning": 7
+   }
+  ],
+  "anden_laesning_af_forslag": [
+   {
+    "beslutning": 11,
+    "del": "nye_noder",
+    "nr": 0,
+    "element": "eu-dir-1991-322",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "Number, date, OJ reference and last amendment stand in the footnote of BEK 613/2026. The proposed name says limit values \"for\" chemical, physical and biological agents; the title says limit values in implementation of directive 80/1107/EØF, which concerns those agents. The name is narrowed to the title. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address.",
+    "rettet": true
+   },
+   {
+    "beslutning": 11,
+    "del": "nye_noder",
+    "nr": 1,
+    "element": "eu-dir-2000-39",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "nye_noder",
+    "nr": 2,
+    "element": "eu-dir-2006-15",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "nye_noder",
+    "nr": 3,
+    "element": "eu-dir-2009-161",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "nye_noder",
+    "nr": 4,
+    "element": "eu-dir-2017-164",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "nye_noder",
+    "nr": 5,
+    "element": "eu-dir-2019-1831",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "nye_noder",
+    "nr": 6,
+    "element": "eu-dir-2024-869",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The footnote of BEK 613/2026 carries it as the last amendment of 98/24/EF and 2004/37/EF. The CELEX number is not on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "nye_noder",
+    "nr": 7,
+    "element": "eu-reg-2024-1309",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "Title, adoption date, legal basis (art. 114), application from 12/11/2025 with other dates in art. 19(3), and direct effect stand in LOV 1274/2026, footnote and annex 1. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "nye_noder",
+    "nr": 8,
+    "element": "eu-dir-2025-25",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "nye_noder",
+    "nr": 9,
+    "element": "eu-dir-2026-470",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 0,
+    "element": "eu-dir-1991-322",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "Number, date, OJ reference and last amendment stand in the footnote of BEK 613/2026. The proposed name says limit values \"for\" chemical, physical and biological agents; the title says limit values in implementation of directive 80/1107/EØF, which concerns those agents. The name is narrowed to the title. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address.",
+    "rettet": true
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 1,
+    "element": "eu-dir-2000-39",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 2,
+    "element": "eu-dir-2006-15",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 3,
+    "element": "eu-dir-2009-161",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 4,
+    "element": "eu-dir-2017-164",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 5,
+    "element": "eu-dir-2019-1831",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 6,
+    "element": "eu-dir-2024-869",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The footnote of BEK 613/2026 carries it as the last amendment of 98/24/EF and 2004/37/EF. The CELEX number is not on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 7,
+    "element": "eu-reg-2024-1309",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "Title, adoption date, legal basis (art. 114), application from 12/11/2025 with other dates in art. 19(3), and direct effect stand in LOV 1274/2026, footnote and annex 1. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 8,
+    "element": "eu-dir-2025-25",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 9,
+    "element": "eu-dir-2026-470",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The title footnote names the directive with this number, date and Official Journal reference; read again on Retsinformation. The EUR-Lex address and any CELEX number are built by pattern and not fetched, so the node may not be marked verificeret on that address."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 10,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-1991-322",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 613/2026 says that the order implements this directive; read again in full. BEK 613/2026 has been in force since 1/7/2026."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 11,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2000-39",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 613/2026 says that the order implements this directive; read again in full. BEK 613/2026 has been in force since 1/7/2026."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 12,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2006-15",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 613/2026 says that the order implements this directive; read again in full. BEK 613/2026 has been in force since 1/7/2026."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 13,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2009-161",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 613/2026 says that the order implements this directive; read again in full. BEK 613/2026 has been in force since 1/7/2026."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 14,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2017-164",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 613/2026 says that the order implements this directive; read again in full. BEK 613/2026 has been in force since 1/7/2026."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 15,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2019-1831",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 613/2026 says that the order implements this directive; read again in full. BEK 613/2026 has been in force since 1/7/2026."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 16,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2024-869",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 613/2026 names this directive as the last amendment of a directive the order implements, and the text says exactly that. BEK 613/2026 has been in force since 1/7/2026."
+   },
+   {
+    "beslutning": 11,
+    "del": "i_dag",
+    "nr": 17,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2023-2668",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 613/2026 names this directive as the last amendment of a directive the order implements, and the text says exactly that. BEK 613/2026 has been in force since 1/7/2026."
+   },
+   {
+    "beslutning": 11,
+    "del": "skift",
+    "nr": 0,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-1991-322",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 1129/2026 says that the order implements this directive; read again in full. BEK 1129/2026 commences 1/1/2027 (§ 5).",
+    "betingelse": "Depends on the correction for today: if the relation is created today, set nu to that value and change only beskrivelse and kilder on 1/1/2027; it must not be created twice."
+   },
+   {
+    "beslutning": 11,
+    "del": "skift",
+    "nr": 1,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2000-39",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 1129/2026 says that the order implements this directive; read again in full. BEK 1129/2026 commences 1/1/2027 (§ 5).",
+    "betingelse": "Depends on the correction for today: if the relation is created today, set nu to that value and change only beskrivelse and kilder on 1/1/2027; it must not be created twice."
+   },
+   {
+    "beslutning": 11,
+    "del": "skift",
+    "nr": 2,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2006-15",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 1129/2026 says that the order implements this directive; read again in full. BEK 1129/2026 commences 1/1/2027 (§ 5).",
+    "betingelse": "Depends on the correction for today: if the relation is created today, set nu to that value and change only beskrivelse and kilder on 1/1/2027; it must not be created twice."
+   },
+   {
+    "beslutning": 11,
+    "del": "skift",
+    "nr": 3,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2009-161",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 1129/2026 says that the order implements this directive; read again in full. BEK 1129/2026 commences 1/1/2027 (§ 5).",
+    "betingelse": "Depends on the correction for today: if the relation is created today, set nu to that value and change only beskrivelse and kilder on 1/1/2027; it must not be created twice."
+   },
+   {
+    "beslutning": 11,
+    "del": "skift",
+    "nr": 4,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2017-164",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 1129/2026 says that the order implements this directive; read again in full. BEK 1129/2026 commences 1/1/2027 (§ 5).",
+    "betingelse": "Depends on the correction for today: if the relation is created today, set nu to that value and change only beskrivelse and kilder on 1/1/2027; it must not be created twice."
+   },
+   {
+    "beslutning": 11,
+    "del": "skift",
+    "nr": 5,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2019-1831",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 1129/2026 says that the order implements this directive; read again in full. BEK 1129/2026 commences 1/1/2027 (§ 5).",
+    "betingelse": "Depends on the correction for today: if the relation is created today, set nu to that value and change only beskrivelse and kilder on 1/1/2027; it must not be created twice."
+   },
+   {
+    "beslutning": 11,
+    "del": "skift",
+    "nr": 6,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2024-869",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 1129/2026 names this directive as the last amendment of a directive the order implements, and the text says exactly that. BEK 1129/2026 commences 1/1/2027 (§ 5).",
+    "betingelse": "Depends on the correction for today: if the relation is created today, set nu to that value and change only beskrivelse and kilder on 1/1/2027; it must not be created twice."
+   },
+   {
+    "beslutning": 11,
+    "del": "skift",
+    "nr": 7,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2023-2668",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The title footnote of BEK 1129/2026 names this directive as the last amendment of a directive the order implements, and the text says exactly that. BEK 1129/2026 commences 1/1/2027 (§ 5).",
+    "betingelse": "Depends on the correction for today: if the relation is created today, set nu to that value and change only beskrivelse and kilder on 1/1/2027; it must not be created twice."
+   },
+   {
+    "beslutning": 11,
+    "del": "skift",
+    "nr": 8,
+    "element": "lov-aarsregnskabsloven|implementerer_EU|eu-dir-2026-470",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "LOV 1287/2026 § 1, nr. 1, writes \"dele af\" the directive into the act's own footnote; § 5, stk. 1-5, carries the commencement and the exceptions.",
+    "betingelse": "The node of the EU act is a correction for today and must be in the registry before the relation is made."
+   },
+   {
+    "beslutning": 11,
+    "del": "skift",
+    "nr": 9,
+    "element": "lov-selskabsloven|implementerer_EU|eu-dir-2025-25",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "LOV 1289/2026 § 1, nr. 1, writes the directive into the act's own footnote, in force 1/1/2027. The proposed text names only nr. 2 and 3 as postponed; § 8, stk. 2, also postpones § 1, nr. 5, 8 and 22, so the text is corrected.",
+    "betingelse": "The node of the EU act is a correction for today and must be in the registry before the relation is made.",
+    "rettet": true
+   },
+   {
+    "beslutning": 11,
+    "del": "skift",
+    "nr": 10,
+    "element": "lov-teleinfrastrukturloven|implementerer_EU|eu-reg-2024-1309",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "§ 1, stk. 1, says that the law supplements the regulation, and the footnote says that annex 1 is there for practical reasons only. The registry uses this relation type for Danish acts that supplement a regulation.",
+    "betingelse": "The node of the EU act is a correction for today and must be in the registry before the relation is made."
+   },
+   {
+    "beslutning": 12,
+    "del": "nye_noder",
+    "nr": 0,
+    "element": "lov-cityring",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "LBK 1939/2021 is marked valid, belongs to By-, Land- og Transportministeriet, and LOV 560/2025 § 14 is the only later amendment Retsinformation lists. §§ 1 and 2 carry the note. The original commencement day is not proved, and the node does not claim one."
+   },
+   {
+    "beslutning": 12,
+    "del": "nye_noder",
+    "nr": 1,
+    "element": "lov-goedskningsloven",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "Title, ministry, commencement 1/1/2027, repeal of LBK 1053/2025, the transitional rules in § 57, stk. 3 and 4, and the amendment by LOV 1304/2026 § 2 are read in the two laws. Retsinformation lists no other later amendment."
+   },
+   {
+    "beslutning": 12,
+    "del": "i_dag",
+    "nr": 0,
+    "element": "lov-cityring",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "LBK 1939/2021 is marked valid, belongs to By-, Land- og Transportministeriet, and LOV 560/2025 § 14 is the only later amendment Retsinformation lists. §§ 1 and 2 carry the note. The original commencement day is not proved, and the node does not claim one."
+   },
+   {
+    "beslutning": 12,
+    "del": "i_dag",
+    "nr": 1,
+    "element": "min-by-land-og-transport|ressortansvar|lov-cityring",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "Retsinformation's ministry field for LBK 1939/2021 is By-, Land- og Transportministeriet."
+   },
+   {
+    "beslutning": 12,
+    "del": "i_dag",
+    "nr": 2,
+    "element": "lov-cityring|hjemmel_for|bek-trafikstyrelsen-opgaver",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The preamble names § 17, stk. 1 and 5, and BEK 169/2026 §§ 5 and 21 carry the rest; the order applies until 31/12/2026."
+   },
+   {
+    "beslutning": 12,
+    "del": "i_dag",
+    "nr": 3,
+    "element": "lov-cityring|hjemmel_for|sty-trafikstyrelsen",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "§ 15, stk. 1, nr. 1 and 2, give Trafikstyrelsen the approvals named."
+   },
+   {
+    "beslutning": 12,
+    "del": "i_dag",
+    "nr": 4,
+    "element": "lov-cityring|hjemmel_for|org-metroselskabet",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "§ 2 says so word for word."
+   },
+   {
+    "beslutning": 12,
+    "del": "skift",
+    "nr": 0,
+    "element": "lov-cityring|hjemmel_for|bek-trafikstyrelsen-opgaver",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "The preamble names § 17, stk. 1 and 5, and BEK 1182/2026 §§ 5, 22 and 30 carry the rest.",
+    "betingelse": "Depends on the correction for today: if the relation is created today, set nu to that value and change only beskrivelse and kilder on 1/1/2027; it must not be created twice."
+   },
+   {
+    "beslutning": 12,
+    "del": "skift",
+    "nr": 1,
+    "element": "lov-goedskningsloven",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "Title, ministry, commencement 1/1/2027, repeal of LBK 1053/2025, the transitional rules in § 57, stk. 3 and 4, and the amendment by LOV 1304/2026 § 2 are read in the two laws. Retsinformation lists no other later amendment."
+   },
+   {
+    "beslutning": 12,
+    "del": "skift",
+    "nr": 2,
+    "element": "min-natur-og-dyrevelfaerd|ressortansvar|lov-goedskningsloven",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "§ 34 and Retsinformation's ministry field name the minister and the ministry."
+   },
+   {
+    "beslutning": 12,
+    "del": "skift",
+    "nr": 3,
+    "element": "lov-goedskningsloven|henviser_til|lov-husdyrbrugloven",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "§ 2, stk. 3, and § 58, nr. 1, are read; both carry the text."
+   },
+   {
+    "beslutning": 12,
+    "del": "skift",
+    "nr": 4,
+    "element": "lov-goedskningsloven|henviser_til|lov-miljoebeskyttelsesloven",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "§ 2, stk. 3, names lov om miljøbeskyttelse."
+   },
+   {
+    "beslutning": 12,
+    "del": "skift",
+    "nr": 5,
+    "element": "lov-goedskningsloven|hjemmel_for|naevn-miljoe-og-foedevareklagenaevnet",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "§ 45, stk. 1, is read with its reservation for §§ 46 and 47; the text keeps the reservation."
+   },
+   {
+    "beslutning": 12,
+    "del": "skift",
+    "nr": 6,
+    "element": "lov-goedskningsloven|hjemmel_for|kommune-alle",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "§ 34, stk. 2, is read in full. The second exception (spreading on areas under § 69 of vandløbsloven) is covered by \"bl.a.\"."
+   },
+   {
+    "beslutning": 12,
+    "del": "skift",
+    "nr": 7,
+    "element": "lov-goedskningsloven|implementerer_EU|eu-dir-2010-75",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "LOV 1304/2026 § 2, nr. 1, writes \"dele af\" the directive into the act's own footnote from 1/1/2027."
+   },
+   {
+    "beslutning": 12,
+    "del": "skift",
+    "nr": 8,
+    "element": "lov-goedskningsloven|implementerer_EU|eu-dir-2024-1785",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "LOV 1304/2026 § 2, nr. 1, names the amending directive, and § 3, stk. 2-4, carry the three dates by capacity. Same form as the approved relation from husdyrbrugloven."
+   },
+   {
+    "beslutning": 13,
+    "del": "nye_noder",
+    "nr": 0,
+    "element": "lov-leasing-af-motorkoeretoejer",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The law, ministry, number and commencement hold. The note says more than the law: § 1, stk. 2, exempts banks and foreign credit institutions, and § 30, stk. 4, gives firms that already hold a consumer-loan licence a notice duty and a licence from Finanstilsynet. The note is corrected.",
+    "rettet": true
+   },
+   {
+    "beslutning": 13,
+    "del": "skift",
+    "nr": 0,
+    "element": "lov-leasing-af-motorkoeretoejer",
+    "felt": "node",
+    "dom": "staar",
+    "grund": "The law, ministry, number and commencement hold. The note says more than the law: § 1, stk. 2, exempts banks and foreign credit institutions, and § 30, stk. 4, gives firms that already hold a consumer-loan licence a notice duty and a licence from Finanstilsynet. The note is corrected.",
+    "rettet": true
+   },
+   {
+    "beslutning": 13,
+    "del": "skift",
+    "nr": 1,
+    "element": "min-skat-og-vaekst|ressortansvar|lov-leasing-af-motorkoeretoejer",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "Retsinformation's ministry field and the powers in the act name skatte- og vækstministeren."
+   },
+   {
+    "beslutning": 13,
+    "del": "skift",
+    "nr": 2,
+    "element": "lov-leasing-af-motorkoeretoejer|hjemmel_for|sty-finanstilsynet",
+    "felt": "kant",
+    "dom": "staar",
+    "grund": "§§ 3, 6 and 23 are read; all three carry the text."
+   },
+   {
+    "beslutning": 13,
+    "del": "skift",
+    "nr": 3,
+    "element": "naevn-erhvervsankenaevnet|klageinstans|sty-finanstilsynet",
+    "felt": "beskrivelse",
+    "dom": "staar",
+    "grund": "§ 23 gives the appeal and the 4 weeks. nu matches the registry, and nothing else is changed."
+   },
+   {
+    "beslutning": 13,
+    "del": "skift",
+    "nr": 4,
+    "element": "naevn-erhvervsankenaevnet|klageinstans|sty-finanstilsynet",
+    "felt": "kilder",
+    "dom": "staar",
+    "grund": "Adds only LOV 1276/2026 to the registry's value today; nu matches the registry, and the law carries the new text."
+   },
+   {
+    "beslutning": 13,
+    "del": "skift",
+    "nr": 5,
+    "element": "dom-domstolene|domstolsproevelse|sty-finanstilsynet",
+    "felt": "beskrivelse",
+    "dom": "staar",
+    "grund": "§ 9, stk. 3, 4, 8 and 9, and § 10, stk. 5, are read and carry the content. \"Samme krav\" stands right after the 8-week rule of kapitalmarkedsloven and reads as a reference to it; the corrected text names the law and the two 4-week deadlines.",
+    "rettet": true
+   },
+   {
+    "beslutning": 13,
+    "del": "skift",
+    "nr": 6,
+    "element": "dom-domstolene|domstolsproevelse|sty-finanstilsynet",
+    "felt": "kilder",
+    "dom": "staar",
+    "grund": "Adds only LOV 1276/2026 to the registry's value today; nu matches the registry, and the law carries the new text."
+   },
+   {
+    "beslutning": 13,
+    "del": "skift",
+    "nr": 7,
+    "element": "hul: Domstolsprøvelse af Finanstilsynets afgørelser",
+    "felt": "beskrivelse",
+    "dom": "staar",
+    "grund": "nu matches the registry. § 9, stk. 3, 4, 8 and 9, and § 10, stk. 5, give the law its own rules on court review, so six laws is right once the court relation is changed the same day."
+   },
+   {
+    "beslutning": 13,
+    "del": "skift",
+    "nr": 8,
+    "element": "hul: Domstolsprøvelse af Finanstilsynets afgørelser",
+    "felt": "kilder",
+    "dom": "staar",
+    "grund": "Adds only LOV 1276/2026 to the registry's value today; nu matches the registry, and the law carries the new text."
+   }
+  ],
+  "lovguiden": [
+   {
+    "index": 26,
+    "element": "bek-affaldsvarmeprisloft",
+    "felt": "identifikatorer.kilder",
+    "gammel": "https://www.lovguiden.dk/loven/affaldsvarmeprisloftbekendtgørelsen/14",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page belongs to the waste-heat price-cap order (1479/2025, replaced by 1131/2026). 1131/2026 is already in ret_til and carries the claim. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1131/2026 is in ret_til and is the only document the identifiers of the entry need.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "https://forsyningstilsynet.dk/Media/639015831518825683/Bilag%201%20-%20Retsgrundlag.pdf",
+     "https://www.lovguiden.dk/loven/affaldsvarmeprisloftbekendtgørelsen/14"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "https://forsyningstilsynet.dk/Media/639015831518825683/Bilag%201%20-%20Retsgrundlag.pdf"
+    ]
+   },
+   {
+    "index": 43,
+    "element": "bek-asbest",
+    "felt": "identifikatorer.kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-asbest-i-arbejdsmiljøet/1",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page mirrors the asbestos order; BEK 1002/2026 is already in ret_til and BEK 1328/2025 is repealed on the day. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1002/2026 is in ret_til and carries the new identifiers.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2026/1002",
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-asbest-i-arbejdsmiljøet/1",
+     "https://www.danskindustri.dk/vi-radgiver-dig/personale/nyhedsarkiver---personaleforhold/nyheder-om-arbejdsmiljo/2025/12/nye-krav-ved-asbestbekendtgorelsen/"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/1002",
+     "https://www.danskindustri.dk/vi-radgiver-dig/personale/nyhedsarkiver---personaleforhold/nyheder-om-arbejdsmiljo/2025/12/nye-krav-ved-asbestbekendtgorelsen/"
+    ]
+   },
+   {
+    "index": 52,
+    "element": "bek-asbest|implementerer_EU|eu-dir-2009-148",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-asbest-i-arbejdsmiljøet/1",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page mirrors the asbestos order; BEK 1002/2026 is already in ret_til and BEK 1328/2025 is repealed on the day. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "The footnote of BEK 1002/2026 names 2009/148/EF, and the order is in ret_til.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2026/1002",
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-asbest-i-arbejdsmiljøet/1"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/1002"
+    ]
+   },
+   {
+    "index": 64,
+    "element": "bek-byggesagsgebyr",
+    "felt": "note",
+    "gammel": "https://www.lovguiden.dk/dokument/byggeklageenheden/07-10-2025-byggesagsgebyr-paa-15-167-6-kr-for-ombygning-til-to-boliger-ejerforening-var-rette-adressat-og-kommunens-tidsregistrering-var-tilstraekkeligt-specificeret.",
+    "ny": null,
+    "handling": "fjernet med teksten om den",
+    "grund": "The address is a Byggeklageenheden decision, not a Retsinformation document, and it is the only source in the note for the example of 7/10/2025. No official address is in the data; removing it would leave that sentence without a source, so no change is proposed (decision 7 is not met for this entry).",
+    "dom2": "afvist",
+    "dom2_grund": "Leaving the address breaks decision 7, which is binding. The example can go without loss: the general sentence that Byggeklageenheden handles fee cases follows from byggelovens § 23 on complaints over municipal decisions and is in the registry today. Use the value in ret_til; the rest of the entry is not affected.",
+    "ret_til_foer": "BEK nr. 1164 af 01/12/2026 gælder fra 1/1/2027. Byggeklageenheden behandler gebyrsager (fx 7/10/2025): https://www.lovguiden.dk/dokument/byggeklageenheden/07-10-2025-byggesagsgebyr-paa-15-167-6-kr-for-ombygning-til-to-boliger-ejerforening-var-rette-adressat-og-kommunens-tidsregistrering-var-tilstraekkeligt-specificeret. LOV nr. 1284 af 15/12/2026 har fra 1/1/2027 ophævet byggelovens kapitel 4 A og dermed § 25 F, men de hidtidige regler gælder for ansøgninger om byggetilladelse indgivet før den dag. Bekendtgørelsen har stadig gebyret for oplysninger efter § 25 F, stk. 3 (§ 2).",
+    "ret_til": "BEK nr. 1164 af 01/12/2026 gælder fra 1/1/2027. Byggeklageenheden behandler gebyrsager. LOV nr. 1284 af 15/12/2026 har fra 1/1/2027 ophævet byggelovens kapitel 4 A og dermed § 25 F, men de hidtidige regler gælder for ansøgninger om byggetilladelse indgivet før den dag. Bekendtgørelsen har stadig gebyret for oplysninger efter § 25 F, stk. 3 (§ 2)."
+   },
+   {
+    "index": 82,
+    "element": "bek-bygherrens-pligter",
+    "felt": "tidligere_navne",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-bygherrens-pligter",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The name entry for BEK 1416/2008 keeps https://www.retsinformation.dk/eli/lta/2013/117 (the order that replaced it) and two further Retsinformation addresses. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 117/2013 § 26, stk. 2, repeals BEK 1416/2008 and is in ret_til, so the name entry keeps its proof.",
+    "ret_til_foer": [
+     {
+      "navn": "BEK nr. 1416 af 27/12/2008 om bygherrens pligter (historisk)",
+      "periode": "2009-01-01 – 2013-02-15",
+      "efterfoelger": "bek-bygherrens-pligter",
+      "kilder": [
+       "https://www.retsinformation.dk/api/pdf/122592",
+       "https://www.retsinformation.dk/eli/lta/2013/117",
+       "https://www.retsinformation.dk/eli/lta/2013/117/pdf",
+       "https://www.lovguiden.dk/loven/bekendtgørelse-om-bygherrens-pligter"
+      ],
+      "sikkerhed": "verificeret"
+     },
+     {
+      "navn": "BEK nr. 117 af 05/02/2013 om bygherrens pligter",
+      "periode": "2013-02-15 – 2026-12-31 (ophævet af BEK nr. 1003 af 12/11/2026)",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2026/1003"
+      ]
+     }
+    ],
+    "ret_til": [
+     {
+      "navn": "BEK nr. 1416 af 27/12/2008 om bygherrens pligter (historisk)",
+      "periode": "2009-01-01 – 2013-02-15",
+      "efterfoelger": "bek-bygherrens-pligter",
+      "kilder": [
+       "https://www.retsinformation.dk/api/pdf/122592",
+       "https://www.retsinformation.dk/eli/lta/2013/117",
+       "https://www.retsinformation.dk/eli/lta/2013/117/pdf"
+      ],
+      "sikkerhed": "verificeret"
+     },
+     {
+      "navn": "BEK nr. 117 af 05/02/2013 om bygherrens pligter",
+      "periode": "2013-02-15 – 2026-12-31 (ophævet af BEK nr. 1003 af 12/11/2026)",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2026/1003"
+      ]
+     }
+    ]
+   },
+   {
+    "index": 174,
+    "element": "bek-graensevaerdier-kemiske-agenser",
+    "felt": "tidligere_navne",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-grænseværdier-for-stoffer-og-materialer-kemiske-agenser-i-arbejdsmiljøet/5",
+    "ny": "https://www.retsinformation.dk/eli/lta/2026/583",
+    "handling": "erstat",
+    "grund": "This is the only source of the name entry for BEK 583/2026. Retsinformation has that order; BEK 613/2026 repeals it. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 583/2026 is on Retsinformation as a historic document, and BEK 613/2026 repeals it by number and date.",
+    "ret_til_foer": [
+     {
+      "navn": "BEK nr. 583 af 25/06/2026 om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet (ophævet efter få dage)",
+      "periode": "2026-06-25 – 2026-06-30",
+      "efterfoelger": "bek-graensevaerdier-kemiske-agenser",
+      "kilder": [
+       "https://www.lovguiden.dk/loven/bekendtgørelse-om-grænseværdier-for-stoffer-og-materialer-kemiske-agenser-i-arbejdsmiljøet/5"
+      ],
+      "sikkerhed": "sandsynlig"
+     },
+     {
+      "navn": "BEK nr. 291 af 19/03/2024 om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet",
+      "periode": "2024 (i kraft 5/4/2024) – 2026-06",
+      "kilder": [
+       "https://www.lovtidende.dk/api/pdf/242445",
+       "https://lovtidende.dk/api/pdf/243767"
+      ],
+      "sikkerhed": "sandsynlig"
+     },
+     {
+      "navn": "BEK nr. 613 af 29/06/2026 om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet",
+      "periode": "2026-07 – 2026-12-31 (ophævet af BEK nr. 1129 af 01/12/2026)",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2026/1129"
+      ]
+     }
+    ],
+    "ret_til": [
+     {
+      "navn": "BEK nr. 583 af 25/06/2026 om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet (ophævet efter få dage)",
+      "periode": "2026-06-25 – 2026-06-30",
+      "efterfoelger": "bek-graensevaerdier-kemiske-agenser",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2026/583"
+      ],
+      "sikkerhed": "sandsynlig"
+     },
+     {
+      "navn": "BEK nr. 291 af 19/03/2024 om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet",
+      "periode": "2024 (i kraft 5/4/2024) – 2026-06",
+      "kilder": [
+       "https://www.lovtidende.dk/api/pdf/242445",
+       "https://lovtidende.dk/api/pdf/243767"
+      ],
+      "sikkerhed": "sandsynlig"
+     },
+     {
+      "navn": "BEK nr. 613 af 29/06/2026 om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet",
+      "periode": "2026-07 – 2026-12-31 (ophævet af BEK nr. 1129 af 01/12/2026)",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2026/1129"
+      ]
+     }
+    ]
+   },
+   {
+    "index": 178,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-1998-24",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-grænseværdier-for-stoffer-og-materialer-kemiske-agenser-i-arbejdsmiljøet/1",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page mirrors the limit-value order; BEK 1129/2026 is already in ret_til and BEK 613/2026 is repealed on the day. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "The footnote of BEK 1129/2026 names 98/24/EF, and the order is in ret_til.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-grænseværdier-for-stoffer-og-materialer-kemiske-agenser-i-arbejdsmiljøet/1"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/1129"
+    ]
+   },
+   {
+    "index": 180,
+    "element": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2004-37",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-grænseværdier-for-stoffer-og-materialer-kemiske-agenser-i-arbejdsmiljøet/1",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page mirrors the limit-value order; BEK 1129/2026 is already in ret_til and BEK 613/2026 is repealed on the day. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "The footnote of BEK 1129/2026 names 2004/37/EF, and the order is in ret_til.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-grænseværdier-for-stoffer-og-materialer-kemiske-agenser-i-arbejdsmiljøet/1"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/1129"
+    ]
+   },
+   {
+    "index": 211,
+    "element": "bek-jordflytning",
+    "felt": "tidligere_navne",
+    "gammel": "https://www.lovguiden.dk/loven/jordflytningsbekendtgørelsen/20",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "BEK 1452/2015 is already among the name entry's sources under its Retsinformation address, and its § 20 carries the claim. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1452/2015 § 20 is read; it repeals BEK 1479/2007 and is in ret_til.",
+    "ret_til_foer": [
+     {
+      "navn": "BEK nr. 1479 af 2007 (tidligere version)",
+      "periode": "1/1/2008 – 30/12/2015 (afløst af BEK nr. 1452 af 07/12/2015, i kraft 31/12/2015)",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2007/1479",
+       "https://www.retsinformation.dk/eli/lta/2015/1452",
+       "https://retsinformation.dk/api/pdf/139524",
+       "https://www.ecolex.org/details/legislation/order-no-1479-on-notification-and-documentation-of-removal-of-landsoil-lex-faoc101266/",
+       "https://www.lovguiden.dk/loven/jordflytningsbekendtgørelsen/20",
+       "https://www.retsinformation.dk/eli/lta/2007/1479/pdf"
+      ],
+      "sikkerhed": "verificeret"
+     },
+     {
+      "navn": "BEK nr. 1452 af 07/12/2015 (tidligere version)",
+      "periode": "31/12/2015 – 31/12/2026 (ophævet af BEK nr. 1040 af 24/11/2026)",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2026/1040"
+      ]
+     }
+    ],
+    "ret_til": [
+     {
+      "navn": "BEK nr. 1479 af 2007 (tidligere version)",
+      "periode": "1/1/2008 – 30/12/2015 (afløst af BEK nr. 1452 af 07/12/2015, i kraft 31/12/2015)",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2007/1479",
+       "https://www.retsinformation.dk/eli/lta/2015/1452",
+       "https://retsinformation.dk/api/pdf/139524",
+       "https://www.ecolex.org/details/legislation/order-no-1479-on-notification-and-documentation-of-removal-of-landsoil-lex-faoc101266/",
+       "https://www.retsinformation.dk/eli/lta/2007/1479/pdf"
+      ],
+      "sikkerhed": "verificeret"
+     },
+     {
+      "navn": "BEK nr. 1452 af 07/12/2015 (tidligere version)",
+      "periode": "31/12/2015 – 31/12/2026 (ophævet af BEK nr. 1040 af 24/11/2026)",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2026/1040"
+      ]
+     }
+    ]
+   },
+   {
+    "index": 260,
+    "element": "bek-vd-opgaver",
+    "felt": "adgang.kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page mirrors BEK 845/2025, which the entry drops as repealed; BEK 1181/2026 is already in ret_til, so replacing would either duplicate it or bring the repealed order back. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1181/2026 is in ret_til. The registry's note on the same field says that Lovguiden has the text by chapter; without the address that sentence has no source and breaks decision 7, so a further entry must remove it.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/1181"
+    ]
+   },
+   {
+    "index": 261,
+    "element": "bek-vd-opgaver",
+    "felt": "dokumenttyper.kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser/3",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page mirrors BEK 845/2025, which the entry drops as repealed; BEK 1181/2026 is already in ret_til, so replacing would either duplicate it or bring the repealed order back. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1181/2026 is itself the executive order; nothing else is needed.",
+    "ret_til_foer": [
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser/3",
+     "https://www.retsinformation.dk/eli/lta/2026/1181"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/1181"
+    ]
+   },
+   {
+    "index": 262,
+    "element": "bek-vd-opgaver",
+    "felt": "hjemmel.kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page mirrors BEK 845/2025, which the entry drops as repealed; BEK 1181/2026 is already in ret_til, so replacing would either duplicate it or bring the repealed order back. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1181/2026 carries the legal basis in its own preamble and is in ret_til.",
+    "ret_til_foer": [
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser",
+     "https://www.retsinformation.dk/eli/lta/2024/1541/pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/1181"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2024/1541/pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/1181"
+    ]
+   },
+   {
+    "index": 273,
+    "element": "bek-vd-opgaver",
+    "felt": "tidligere_navne",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser/kapitel-13",
+    "ny": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "handling": "erstat",
+    "grund": "The page is the last chapter (13) of the Vejdirektoratet order; BEK 845/2025 has a chapter 13 that repeals BEK 1541/2024, which is what dates the end of this name entry. Its Retsinformation address is not yet in this name entry. That the lovguiden page showed 845 and not an earlier order is inferred from the slug. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 845/2025 § 37 commences on 1/7/2025 and repeals BEK 1541/2024, which proves the end date in the name entry whatever the old page showed.",
+    "ret_til_foer": [
+     {
+      "navn": "BEK nr. 1541 af 09/12/2024 om Vejdirektoratets opgaver og beføjelser (tidligere version; ændret ved BEK nr. 288 af 19/03/2025)",
+      "periode": "december 2024 – 30/06/2025",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2024/1541/pdf",
+       "https://www.retsinformation.dk/eli/lta/2025/288/pdf",
+       "https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser/kapitel-13"
+      ],
+      "sikkerhed": "verificeret"
+     },
+     {
+      "navn": "BEK nr. 845 af 25/06/2025 om Vejdirektoratets opgaver og beføjelser",
+      "periode": "1/7/2025 – 31/12/2026",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2026/1181"
+      ]
+     }
+    ],
+    "ret_til": [
+     {
+      "navn": "BEK nr. 1541 af 09/12/2024 om Vejdirektoratets opgaver og beføjelser (tidligere version; ændret ved BEK nr. 288 af 19/03/2025)",
+      "periode": "december 2024 – 30/06/2025",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2024/1541/pdf",
+       "https://www.retsinformation.dk/eli/lta/2025/288/pdf",
+       "https://www.retsinformation.dk/eli/lta/2025/845"
+      ],
+      "sikkerhed": "verificeret"
+     },
+     {
+      "navn": "BEK nr. 845 af 25/06/2025 om Vejdirektoratets opgaver og beføjelser",
+      "periode": "1/7/2025 – 31/12/2026",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2026/1181"
+      ]
+     }
+    ]
+   },
+   {
+    "index": 301,
+    "element": "hul: Retsinformation: høst-API, bulk og genbrugsvilkår",
+    "felt": "kilder",
+    "gammel": "https://lovguiden.dk/det-offentlige/civilstyrelsen/2022-07-04-retsinformation-nedlaegger-webservice-baseret-paa-soap-api",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "A news item about the SOAP web service; no Retsinformation document. The gap text does not mention SOAP, and 14 other sources remain (official ones among them). Those were not re-read. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "The gap text does not mention the SOAP service, so the news item supports nothing in it.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/api/pdf/256544",
+     "https://www.retsinformation.dk/api/pdf/241435",
+     "https://www.retsinformation.dk/eli/ft/202412L00116/dan/xml",
+     "https://www.retsinformation.dk/eli/lta/2026/1002",
+     "https://www.retsinformation.dk/eli/ft/20252XX00039",
+     "https://www.retsinformation.dk/eli/accn/B20260064005",
+     "https://www.retsinformation.dk/offentlig/vejledning/Retsinformation%20REST%20API%20vejledning%20v1.pdf",
+     "https://lovguiden.dk/det-offentlige/civilstyrelsen/2022-07-04-retsinformation-nedlaegger-webservice-baseret-paa-soap-api",
+     "https://sprogressource.digst.govcloud.dk/dataset/retsinformation",
+     "https://www.retsinformation.dk/static/api.html",
+     "https://api.retsinformation.dk/swagger/v1/swagger.json",
+     "https://www.retsinformation.dk/sitemap.xml",
+     "https://www.retsinformation.dk/robots.txt",
+     "https://at.dk/robots.txt",
+     "https://regler.at.dk/robots.txt"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/api/pdf/256544",
+     "https://www.retsinformation.dk/api/pdf/241435",
+     "https://www.retsinformation.dk/eli/ft/202412L00116/dan/xml",
+     "https://www.retsinformation.dk/eli/lta/2026/1002",
+     "https://www.retsinformation.dk/eli/ft/20252XX00039",
+     "https://www.retsinformation.dk/eli/accn/B20260064005",
+     "https://www.retsinformation.dk/offentlig/vejledning/Retsinformation%20REST%20API%20vejledning%20v1.pdf",
+     "https://sprogressource.digst.govcloud.dk/dataset/retsinformation",
+     "https://www.retsinformation.dk/static/api.html",
+     "https://api.retsinformation.dk/swagger/v1/swagger.json",
+     "https://www.retsinformation.dk/sitemap.xml",
+     "https://www.retsinformation.dk/robots.txt",
+     "https://at.dk/robots.txt",
+     "https://regler.at.dk/robots.txt"
+    ]
+   },
+   {
+    "index": 308,
+    "element": "lov-1656-2024-arbejdsmarkedsraad|hjemmel_for|raad-arbejdsmarkedsraadet",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/lov-nr-1656-af-30-12-2024",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "LOV 1656/2024 is already in ret_til as https://www.retsinformation.dk/eli/lta/2024/1656/pdf. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "LOV 1656/2024 is in ret_til as its own PDF, and § 23 is read.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2024/1656/pdf",
+     "https://www.ft.dk/ripdf/samling/20241/lovforslag/l75/20241_l75_som_fremsat.pdf",
+     "https://www.retsinformation.dk/eli/ft/202412L00075/dan/pdf",
+     "https://www.lovguiden.dk/loven/lov-nr-1656-af-30-12-2024",
+     "https://www.retsinformation.dk/eli/lta/2025/220/pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/1388",
+     "https://www.danskindustri.dk/vi-radgiver-dig/di-dokumenter-for-personale/personalejuras-dokumenter/publikationer/arbejdsmiljoloven/",
+     "https://www.retsinformation.dk/eli/lta/2026/1272"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2024/1656/pdf",
+     "https://www.ft.dk/ripdf/samling/20241/lovforslag/l75/20241_l75_som_fremsat.pdf",
+     "https://www.retsinformation.dk/eli/ft/202412L00075/dan/pdf",
+     "https://www.retsinformation.dk/eli/lta/2025/220/pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/1388",
+     "https://www.danskindustri.dk/vi-radgiver-dig/di-dokumenter-for-personale/personalejuras-dokumenter/publikationer/arbejdsmiljoloven/",
+     "https://www.retsinformation.dk/eli/lta/2026/1272"
+    ]
+   },
+   {
+    "index": 316,
+    "element": "lov-arbejdsmiljoeloven|hjemmel_for|bek-bygherrens-pligter",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/arbejdsmiljøloven/37",
+    "ny": "https://www.retsinformation.dk/eli/lta/2026/442",
+    "handling": "erstat",
+    "grund": "The page is § 37 of arbejdsmiljøloven. The current consolidation is LBK 442/2026, not otherwise among these sources; BEK 1003/2026 is issued under its § 37. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "LBK 442/2026 § 37 and the preamble of BEK 1003/2026 are read; the order is issued under that consolidation.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2026/1003",
+     "https://www.retsinformation.dk/api/pdf/122592",
+     "https://www.lovguiden.dk/loven/arbejdsmiljøloven/37"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/1003",
+     "https://www.retsinformation.dk/api/pdf/122592",
+     "https://www.retsinformation.dk/eli/lta/2026/442"
+    ]
+   },
+   {
+    "index": 318,
+    "element": "lov-arbejdsmiljoeloven|hjemmel_for|bek-graensevaerdier-kemiske-agenser",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-grænseværdier-for-stoffer-og-materialer-kemiske-agenser-i-arbejdsmiljøet/1",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page mirrors the limit-value order; BEK 1129/2026 is already in ret_til and BEK 613/2026 is repealed on the day. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "The preamble of BEK 1129/2026 names § 39, stk. 1, nr. 1 and 2, § 49 and § 84, and the order is in ret_til.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "https://ft.dk/samling/20241/almdel/BEU/bilag/49/2944550.pdf",
+     "https://www.lovtidende.dk/api/pdf/242445",
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-grænseværdier-for-stoffer-og-materialer-kemiske-agenser-i-arbejdsmiljøet/1"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "https://ft.dk/samling/20241/almdel/BEU/bilag/49/2944550.pdf",
+     "https://www.lovtidende.dk/api/pdf/242445"
+    ]
+   },
+   {
+    "index": 372,
+    "element": "lov-kontinentalsokkelloven|hjemmel_for|sty-energistyrelsen",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/ve-offshorehabitatbekendtgørelsen/1",
+    "ny": "https://www.retsinformation.dk/eli/lta/2025/588",
+    "handling": "erstat",
+    "grund": "Retsinformation gives BEK 588/2025 the popular title VE-offshorehabitatbekendtgørelsen, and its § 1 names kontinentalsokkelloven § 3 a, stk. 1 and § 4, stk. 1. It is valid. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 588/2025 is valid, has the popular title, and lets Energistyrelsen decide under kontinentalsokkelloven § 3 a, stk. 1, and § 4, stk. 1.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "https://ft.dk/samling/20201/almdel/KEF/bilag/316/2398221.pdf",
+     "https://www.lovguiden.dk/loven/ve-offshorehabitatbekendtgørelsen/1",
+     "https://www.retsinformation.dk/eli/lta/2025/259/pdf",
+     "https://www.eu.dk/ripdf/samling/20171/lovforslag/l43/20171_l43_som_vedtaget.pdf",
+     "https://www.retsinformation.dk/eli/lta/2021/1431/pdf"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "https://ft.dk/samling/20201/almdel/KEF/bilag/316/2398221.pdf",
+     "https://www.retsinformation.dk/eli/lta/2025/588",
+     "https://www.retsinformation.dk/eli/lta/2025/259/pdf",
+     "https://www.eu.dk/ripdf/samling/20171/lovforslag/l43/20171_l43_som_vedtaget.pdf",
+     "https://www.retsinformation.dk/eli/lta/2021/1431/pdf"
+    ]
+   },
+   {
+    "index": 447,
+    "element": "min-by-land-og-transport|delegation|sty-vejdirektoratet",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser/2",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page mirrors BEK 845/2025, which the entry drops as repealed; BEK 1181/2026 is already in ret_til, so replacing would either duplicate it or bring the repealed order back. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1181/2026 is the delegation itself and is in ret_til.",
+    "ret_til_foer": [
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser/2",
+     "https://www.retsinformation.dk/eli/lta/2024/1541/pdf",
+     "https://www.retsinformation.dk/eli/lta/2025/288/pdf",
+     "https://www.retsinformation.dk/eli/lta/2025/288",
+     "https://www.retsinformation.dk/eli/lta/2026/1181"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2024/1541/pdf",
+     "https://www.retsinformation.dk/eli/lta/2025/288/pdf",
+     "https://www.retsinformation.dk/eli/lta/2025/288",
+     "https://www.retsinformation.dk/eli/lta/2026/1181"
+    ]
+   },
+   {
+    "index": 450,
+    "element": "min-by-land-og-transport|klageinstans|sty-vejdirektoratet",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser/34",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page mirrors BEK 845/2025, which the entry drops as repealed; BEK 1181/2026 is already in ret_til, so replacing would either duplicate it or bring the repealed order back. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "§ 29 and §§ 3, 5 and 7 of BEK 1181/2026 carry the new text, and the order is in ret_til."
+   },
+   {
+    "index": 450,
+    "element": "min-by-land-og-transport|klageinstans|sty-vejdirektoratet",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser/3",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page mirrors BEK 845/2025, which the entry drops as repealed; BEK 1181/2026 is already in ret_til, so replacing would either duplicate it or bring the repealed order back. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "§ 29 and §§ 3, 5 and 7 of BEK 1181/2026 carry the new text, and the order is in ret_til.",
+    "ret_til_foer": [
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser/34",
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-vejdirektoratets-opgaver-og-beføjelser/3",
+     "https://www.retsinformation.dk/eli/lta/2026/1181"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/1181"
+    ]
+   },
+   {
+    "index": 454,
+    "element": "min-by-land-og-transport|ressortansvar|lov-vejloven",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/vejloven/106",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "LBK 435/2024, the Vejlov the page mirrors, is already in ret_til as https://www.retsinformation.dk/eli/lta/2024/435. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "LBK 435/2024 is in ret_til, and § 6 is read.",
+    "ret_til_foer": [
+     "https://retsinformation.dk/api/pdf/243033",
+     "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "https://www.altinget.dk/transport/artikel/signe-munk-bliver-by-land-og-transportminister",
+     "https://www.lovguiden.dk/loven/vejloven/106",
+     "https://www.retsinformation.dk/eli/lta/2024/435",
+     "https://www.retsinformation.dk/eli/lta/2026/1181"
+    ],
+    "ret_til": [
+     "https://retsinformation.dk/api/pdf/243033",
+     "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "https://www.altinget.dk/transport/artikel/signe-munk-bliver-by-land-og-transportminister",
+     "https://www.retsinformation.dk/eli/lta/2024/435",
+     "https://www.retsinformation.dk/eli/lta/2026/1181"
+    ]
+   },
+   {
+    "index": 456,
+    "element": "min-by-land-og-transport|tilsyn|kommune-alle",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/folketinget/sager/lovforslag/100453",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "A Folketing case page on lovguiden. ret_til already has L 116 2024-25 from ft.dk and folketingstidende.dk and LOV 203/2025 from Retsinformation. That case number 100453 is L 116 was not proved. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "LOV 203/2025 and the bill are in ret_til. The old case page was not matched to the bill, but the claims do not need it.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2025/203/pdf",
+     "https://folketingstidende.dk/samling/20241/lovforslag/L116/20241_L116_som_fremsat.pdf",
+     "https://ft.dk/samling/20241/lovforslag/L116/bilag/2/2959871.pdf",
+     "https://www.lovguiden.dk/folketinget/sager/lovforslag/100453",
+     "https://www.ft.dk/samling/20241/lovforslag/l116/20241_l116_som_fremsat.htm",
+     "https://www.ft.dk/samling/20241/almdel/UL%C3%98/bilag/76/2995712/index.htm",
+     "https://www.retsinformation.dk/api/pdf/256544",
+     "https://www.retsinformation.dk/eli/lta/2025/203",
+     "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "https://www.retsinformation.dk/eli/lta/2025/289",
+     "https://www.retsinformation.dk/eli/lta/2024/572"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2025/203/pdf",
+     "https://folketingstidende.dk/samling/20241/lovforslag/L116/20241_L116_som_fremsat.pdf",
+     "https://ft.dk/samling/20241/lovforslag/L116/bilag/2/2959871.pdf",
+     "https://www.ft.dk/samling/20241/lovforslag/l116/20241_l116_som_fremsat.htm",
+     "https://www.ft.dk/samling/20241/almdel/UL%C3%98/bilag/76/2995712/index.htm",
+     "https://www.retsinformation.dk/api/pdf/256544",
+     "https://www.retsinformation.dk/eli/lta/2025/203",
+     "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "https://www.retsinformation.dk/eli/lta/2025/289",
+     "https://www.retsinformation.dk/eli/lta/2024/572"
+    ]
+   },
+   {
+    "index": 463,
+    "element": "min-klima-energi-og-forsyning|delegation|sty-energistyrelsen",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-energistyrelsens-opgaver-og-beføjelser",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page mirrors the Energistyrelsen order; BEK 1439/2026 is already in ret_til and BEK 244/2026 is repealed on the day. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1439/2026 § 4 is read and is in ret_til.",
+    "ret_til_foer": [
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-energistyrelsens-opgaver-og-beføjelser",
+     "https://leap.unep.org/en/countries/dk/national-legislation/order-no-244-energy-agencys-functions-and-powers",
+     "https://www.retsinformation.dk/eli/lta/2024/910/pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/810",
+     "https://www.retsinformation.dk/eli/lta/2026/1439"
+    ],
+    "ret_til": [
+     "https://leap.unep.org/en/countries/dk/national-legislation/order-no-244-energy-agencys-functions-and-powers",
+     "https://www.retsinformation.dk/eli/lta/2024/910/pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/810",
+     "https://www.retsinformation.dk/eli/lta/2026/1439"
+    ]
+   },
+   {
+    "index": 510,
+    "element": "raad-arbejdsmarkedsraadet",
+    "felt": "hjemmel.kilder",
+    "gammel": "https://www.lovguiden.dk/loven/arbejdsmilj%C3%B8loven/66a",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "LBK 442/2026 is already in ret_til. In it § 66 a is repealed and the council provision is § 66. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "LBK 442/2026 § 66 is read and is in ret_til.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2024/1656",
+     "https://www.retsinformation.dk/eli/lta/2026/442",
+     "https://www.retsinformation.dk/eli/lta/2024/1656/pdf",
+     "https://www.ft.dk/ripdf/samling/20241/lovforslag/l75/20241_l75_som_fremsat.pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/442/pdf",
+     "https://themis.dk/synopsis/docs/Lovsamling/Arbejdsmiljoeloven.html",
+     "https://www.lovguiden.dk/loven/arbejdsmilj%C3%B8loven/66a",
+     "https://www.retsinformation.dk/eli/lta/2026/1388",
+     "https://www.retsinformation.dk/eli/lta/2026/1272"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2024/1656",
+     "https://www.retsinformation.dk/eli/lta/2026/442",
+     "https://www.retsinformation.dk/eli/lta/2024/1656/pdf",
+     "https://www.ft.dk/ripdf/samling/20241/lovforslag/l75/20241_l75_som_fremsat.pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/442/pdf",
+     "https://themis.dk/synopsis/docs/Lovsamling/Arbejdsmiljoeloven.html",
+     "https://www.retsinformation.dk/eli/lta/2026/1388",
+     "https://www.retsinformation.dk/eli/lta/2026/1272"
+    ]
+   },
+   {
+    "index": 529,
+    "element": "sty-arbejdstilsynet|udsteder|bek-bygherrens-pligter",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-bygherrens-pligter",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page mirrors BEK 117/2013, repealed on the day; BEK 1003/2026 is already in ret_til. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1003/2026 is in ret_til and is the document the relation describes.",
+    "ret_til_foer": [
+     "https://www.lovtidende.dk/api/pdf/241169",
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-bygherrens-pligter",
+     "https://www.retsinformation.dk/eli/lta/2026/1003"
+    ],
+    "ret_til": [
+     "https://www.lovtidende.dk/api/pdf/241169",
+     "https://www.retsinformation.dk/eli/lta/2026/1003"
+    ]
+   },
+   {
+    "index": 571,
+    "element": "sty-vejdirektoratet|klageinstans|kommune-alle",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/praksisoversigt/vejdirektoratet/vejdirektoratet-klageproces-kompetence",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "Lovguiden's own case-practice summaries; no Retsinformation document. BEK 1181/2026, LBK 1050/2024 and LBK 435/2024 remain and carry the claim. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "LBK 435/2024 § 132, LBK 1050/2024 § 87 and BEK 1181/2026 carry most of the text and are read. The last sentence, that the complaint route for §§ 80-81 ended on 1/7/2025, is in none of them: it is LOV 753/2025 § 2, nr. 23, in force under § 5. Removing both pages without that law leaves the sentence without a source, so its address is added."
+   },
+   {
+    "index": 571,
+    "element": "sty-vejdirektoratet|klageinstans|kommune-alle",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/praksisoversigt/vejdirektoratet/saerlig-raaden-vejareal",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "Lovguiden's own case-practice summaries; no Retsinformation document. BEK 1181/2026, LBK 1050/2024 and LBK 435/2024 remain and carry the claim. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "LBK 435/2024 § 132, LBK 1050/2024 § 87 and BEK 1181/2026 carry most of the text and are read. The last sentence, that the complaint route for §§ 80-81 ended on 1/7/2025, is in none of them: it is LOV 753/2025 § 2, nr. 23, in force under § 5. Removing both pages without that law leaves the sentence without a source, so its address is added.",
+    "ret_til_foer": [
+     "https://www.lovguiden.dk/praksisoversigt/vejdirektoratet/vejdirektoratet-klageproces-kompetence",
+     "https://www.lovguiden.dk/praksisoversigt/vejdirektoratet/saerlig-raaden-vejareal",
+     "https://www.retsinformation.dk/eli/lta/2024/1050",
+     "https://www.retsinformation.dk/eli/lta/2024/435",
+     "https://www.retsinformation.dk/eli/lta/2026/1181"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2024/1050",
+     "https://www.retsinformation.dk/eli/lta/2024/435",
+     "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "https://www.retsinformation.dk/eli/lta/2025/753"
+    ]
+   },
+   {
+    "index": 588,
+    "element": "bek-maskinforordning-supplerende",
+    "felt": "identifikatorer.kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bek-nr-494-af-28-05-2026",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "BEK 494/2026 (https://www.retsinformation.dk/eli/lta/2026/494) is the document, but it amends the general machinery order 1094/2021 and names neither BEK 727/2024 nor Regulation 2023/1230, so it supports nothing about this order. BEK 956/2026 is already in ret_til. Alternative if the reader wants a pure address swap: erstat with that address. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 494/2026 is read: it amends BEK 1094/2021 and names neither BEK 727/2024 nor regulation 2023/1230. The new identifier text (entry 585) no longer mentions it. A pure address swap would add a source that supports nothing.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2026/956",
+     "https://www.retsinformation.dk/api/pdf/244136",
+     "https://www.lovguiden.dk/loven/bek-nr-494-af-28-05-2026",
+     "https://www.retsinformation.dk/eli/lta/2026/486"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/956",
+     "https://www.retsinformation.dk/api/pdf/244136",
+     "https://www.retsinformation.dk/eli/lta/2026/486"
+    ]
+   },
+   {
+    "index": 601,
+    "element": "bek-maskinforordning-supplerende|implementerer_EU|eu-reg-2023-1230",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bek-nr-494-af-28-05-2026",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "BEK 494/2026 (https://www.retsinformation.dk/eli/lta/2026/494) is the document, but it amends the general machinery order 1094/2021 and names neither BEK 727/2024 nor Regulation 2023/1230, so it supports nothing about this order. BEK 956/2026 is already in ret_til. The same holds for the EU relation. Alternative if the reader wants a pure address swap: erstat with that address. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 494/2026 is read and does not mention the regulation or this order, so it does not support the relation.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2026/956",
+     "https://www.retsinformation.dk/api/pdf/244136",
+     "https://www.lovguiden.dk/loven/bek-nr-494-af-28-05-2026"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/956",
+     "https://www.retsinformation.dk/api/pdf/244136"
+    ]
+   },
+   {
+    "index": 607,
+    "element": "sty-erhvervsstyrelsen|tilsyn|eu-reg-2023-1230",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/lov-om-produkter-og-markedsovervågning/9",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "LBK 22/2026 (produktloven), the law the page mirrors, is already in ret_til. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "LBK 22/2026 § 9 is read and is in ret_til.",
+    "ret_til_foer": [
+     "https://www.sik.dk/sites/default/files/2026-03/Folder%20byggevarer%202026.pdf",
+     "https://www.lovguiden.dk/loven/lov-om-produkter-og-markedsovervågning/9",
+     "https://sik.dk/sites/default/files/2024-01/ny_forordning_om_maskiner._webinar_17.1.24.pdf",
+     "https://erhvervsstyrelsen.dk/vejledning-maskiner-krav-efter-maskindirektivet-og-maskinforordningen",
+     "https://www.retsinformation.dk/eli/lta/2026/22",
+     "https://www.retsinformation.dk/eli/lta/2026/956"
+    ],
+    "ret_til": [
+     "https://www.sik.dk/sites/default/files/2026-03/Folder%20byggevarer%202026.pdf",
+     "https://sik.dk/sites/default/files/2024-01/ny_forordning_om_maskiner._webinar_17.1.24.pdf",
+     "https://erhvervsstyrelsen.dk/vejledning-maskiner-krav-efter-maskindirektivet-og-maskinforordningen",
+     "https://www.retsinformation.dk/eli/lta/2026/22",
+     "https://www.retsinformation.dk/eli/lta/2026/956"
+    ]
+   },
+   {
+    "index": 621,
+    "element": "min-erhverv|ressortansvar|naevn-konkurrenceankenaevnet",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-konkurrenceankenævnet/kapitel-1",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "BEK 496/2021, the order the page mirrors, is already in ret_til under its Retsinformation address. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 496/2021 is in ret_til under two Retsinformation addresses.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2021/496",
+     "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "https://fm.dk/media/rjra0oh5/8-erhvervsministeriet.pdf",
+     "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "https://www.retsinformation.dk/eli/lta/2021/496/pdf",
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-konkurrenceankenævnet/kapitel-1",
+     "https://naevneneshus.dk/media/owiiqlgz/aarsrapport-for-naevnenes-hus-2018-underskrevet.pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/1115"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2021/496",
+     "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "https://fm.dk/media/rjra0oh5/8-erhvervsministeriet.pdf",
+     "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "https://www.retsinformation.dk/eli/lta/2021/496/pdf",
+     "https://naevneneshus.dk/media/owiiqlgz/aarsrapport-for-naevnenes-hus-2018-underskrevet.pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/1115"
+    ]
+   },
+   {
+    "index": 648,
+    "element": "naevn-konkurrenceankenaevnet",
+    "felt": "hjemmel.kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-konkurrenceankenævnet/kapitel-1",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "BEK 496/2021, the order the page mirrors, is already in ret_til under its Retsinformation address. LBK 265/2025 (vandsektorloven) is also already there. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 496/2021 and LBK 265/2025 are in ret_til, and both are read."
+   },
+   {
+    "index": 648,
+    "element": "naevn-konkurrenceankenaevnet",
+    "felt": "hjemmel.kilder",
+    "gammel": "https://www.lovguiden.dk/loven/bekendtgørelse-om-konkurrenceankenævnet/5",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "BEK 496/2021, the order the page mirrors, is already in ret_til under its Retsinformation address. LBK 265/2025 (vandsektorloven) is also already there. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 496/2021 and LBK 265/2025 are in ret_til, and both are read."
+   },
+   {
+    "index": 648,
+    "element": "naevn-konkurrenceankenaevnet",
+    "felt": "hjemmel.kilder",
+    "gammel": "https://www.lovguiden.dk/loven/vandsektorloven/26",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "BEK 496/2021, the order the page mirrors, is already in ret_til under its Retsinformation address. LBK 265/2025 (vandsektorloven) is also already there. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 496/2021 and LBK 265/2025 are in ret_til, and both are read.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2021/496",
+     "https://www.retsinformation.dk/eli/lta/2026/1115",
+     "https://www.retsinformation.dk/eli/lta/2025/265",
+     "https://www.retsinformation.dk/eli/lta/2024/1150",
+     "https://www.retsinformation.dk/eli/lta/2021/496/pdf",
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-konkurrenceankenævnet/kapitel-1",
+     "https://www.lovguiden.dk/loven/bekendtgørelse-om-konkurrenceankenævnet/5",
+     "https://danskelove.dk/vandsektorloven/26",
+     "https://www.lovguiden.dk/loven/vandsektorloven/26"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2021/496",
+     "https://www.retsinformation.dk/eli/lta/2026/1115",
+     "https://www.retsinformation.dk/eli/lta/2025/265",
+     "https://www.retsinformation.dk/eli/lta/2024/1150",
+     "https://www.retsinformation.dk/eli/lta/2021/496/pdf",
+     "https://danskelove.dk/vandsektorloven/26"
+    ]
+   },
+   {
+    "index": 690,
+    "element": "bek-byggesagsgebyr",
+    "felt": "dokumenttyper.kilder",
+    "gammel": "https://www.lovguiden.dk/loven/br18/39",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "A BR18 paragraph on lovguiden, supporting only that the fee order is a binding executive order; BEK 1164/2026 is in ret_til and shows that. BR18 § 39 was not read. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1164/2026 is itself the executive order; a paragraph of BR18 is not needed.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2026/1164",
+     "https://www.bygningsreglementet.dk/media/0u3nldqc/gebyr.pdf",
+     "https://www.bygningsreglementet.dk/Administrative-bestemmelser/BRV/Gebyr",
+     "https://www.lovguiden.dk/loven/br18/39",
+     "https://rebild.dk/sites/default/files/2024-01/Takstblad%20for%20byggesagsbehandling%202024.pdf"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/1164",
+     "https://www.bygningsreglementet.dk/media/0u3nldqc/gebyr.pdf",
+     "https://www.bygningsreglementet.dk/Administrative-bestemmelser/BRV/Gebyr",
+     "https://rebild.dk/sites/default/files/2024-01/Takstblad%20for%20byggesagsbehandling%202024.pdf"
+    ]
+   },
+   {
+    "index": 692,
+    "element": "bek-affaldsvarmeprisloft",
+    "felt": "dokumenttyper.kilder",
+    "gammel": "https://www.lovguiden.dk/loven/affaldsvarmeprisloftbekendtgørelsen/14",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page belongs to the waste-heat price-cap order (1479/2025, replaced by 1131/2026). 1131/2026 is already in ret_til and carries the claim. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1131/2026 is itself the executive order and is in ret_til."
+   },
+   {
+    "index": 692,
+    "element": "bek-affaldsvarmeprisloft",
+    "felt": "dokumenttyper.kilder",
+    "gammel": "https://www.lovguiden.dk/loven/affaldsvarmeprisloftbekendtg%C3%B8relsen/7-9",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page belongs to the waste-heat price-cap order (1479/2025, replaced by 1131/2026). 1131/2026 is already in ret_til and carries the claim. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1131/2026 is itself the executive order and is in ret_til.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "https://forsyningstilsynet.dk/Media/639015831518825683/Bilag%201%20-%20Retsgrundlag.pdf",
+     "https://www.lovguiden.dk/loven/affaldsvarmeprisloftbekendtgørelsen/14",
+     "https://www.lovguiden.dk/loven/affaldsvarmeprisloftbekendtg%C3%B8relsen/7-9",
+     "https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "https://forsyningstilsynet.dk/Media/639015831518825683/Bilag%201%20-%20Retsgrundlag.pdf",
+     "https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf"
+    ]
+   },
+   {
+    "index": 693,
+    "element": "bek-affaldsvarmeprisloft|hjemmel_for|tilsyn-forsyningstilsynet",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/affaldsvarmeprisloftbekendtg%C3%B8relsen/7-9",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page belongs to the waste-heat price-cap order (1479/2025, replaced by 1131/2026). 1131/2026 is already in ret_til and carries the claim. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1131/2026 §§ 7, 9, 11 and 13 carry the new text (entry 34), and the order is in ret_til."
+   },
+   {
+    "index": 693,
+    "element": "bek-affaldsvarmeprisloft|hjemmel_for|tilsyn-forsyningstilsynet",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/affaldsvarmeprisloftbekendtgørelsen/12",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "The page belongs to the waste-heat price-cap order (1479/2025, replaced by 1131/2026). 1131/2026 is already in ret_til and carries the claim. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1131/2026 §§ 7, 9, 11 and 13 carry the new text (entry 34), and the order is in ret_til.",
+    "ret_til_foer": [
+     "https://www.lovguiden.dk/loven/affaldsvarmeprisloftbekendtg%C3%B8relsen/7-9",
+     "https://www.lovguiden.dk/loven/affaldsvarmeprisloftbekendtgørelsen/12",
+     "https://forsyningstilsynet.dk/Media/639015831518825683/Bilag%201%20-%20Retsgrundlag.pdf",
+     "https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/1131"
+    ],
+    "ret_til": [
+     "https://forsyningstilsynet.dk/Media/639015831518825683/Bilag%201%20-%20Retsgrundlag.pdf",
+     "https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/1131"
+    ]
+   },
+   {
+    "index": 696,
+    "element": "vejl-forsyningstilsynet-vejledninger",
+    "felt": "dokumenttyper.kilder",
+    "gammel": "https://lovguiden.dk/det-offentlige/forsyningstilsynet/2026-04-14-balanceansvarlige-aktoerer-faar-nye-remit-forpligtelser-som-ppets",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "A lovguiden news item about REMIT duties; no Retsinformation document. The claim (guidance documents and announcements) keeps official forsyningstilsynet.dk pages and BEK 1131/2026. The node name's example 'REMIT-vejledning april 2026' may then have no source of its own; the forsyningstilsynet.dk pages were not re-read. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "The field lists only the document types; official Forsyningstilsynet pages for both types remain. Those pages were not read again.",
+    "ret_til_foer": [
+     "https://forsyningstilsynet.dk/nyheder/2026/apr/forsyningstilsynet-ophaever-vejledning-paa-varmeomraadet",
+     "https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "https://forsyningstilsynet.dk/vejledning-og-indberetning/vejledninger/2023/vejledning-om-balanceansvarlige-aktoerers-ansvar-som-markedsdeltagere",
+     "https://forsyningstilsynet.dk/vejledning-og-indberetning/vejledninger/2026/forsyningstilsynets-praksis-paa-tarifomraadet",
+     "https://lovguiden.dk/det-offentlige/forsyningstilsynet/2026-04-14-balanceansvarlige-aktoerer-faar-nye-remit-forpligtelser-som-ppets",
+     "https://forsyningstilsynet.dk/Media/638660516540345737/Udmeldelse%20af%20prisloft%20for%20overskudsvarme%202025.pdf"
+    ],
+    "ret_til": [
+     "https://forsyningstilsynet.dk/nyheder/2026/apr/forsyningstilsynet-ophaever-vejledning-paa-varmeomraadet",
+     "https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "https://forsyningstilsynet.dk/vejledning-og-indberetning/vejledninger/2023/vejledning-om-balanceansvarlige-aktoerers-ansvar-som-markedsdeltagere",
+     "https://forsyningstilsynet.dk/vejledning-og-indberetning/vejledninger/2026/forsyningstilsynets-praksis-paa-tarifomraadet",
+     "https://forsyningstilsynet.dk/Media/638660516540345737/Udmeldelse%20af%20prisloft%20for%20overskudsvarme%202025.pdf"
+    ]
+   },
+   {
+    "index": 702,
+    "element": "lov-co2-kvoteloven|hjemmel_for|sty-energistyrelsen",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/kvotebekendtgørelsen/10",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "BEK 1453/2025, the CO2-quota order the page mirrors, is already in ret_til. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1453/2025 § 10 is read and is in ret_til.",
+    "ret_til_foer": [
+     "https://erhvervsstyrelsen.dk/flere-sektorer-bliver-omfattet-af-co2-kvoteordningen",
+     "https://www.retsinformation.dk/api/pdf/246038",
+     "https://www.lovguiden.dk/loven/kvotebekendtgørelsen/10",
+     "https://www.virk.dk/myndigheder/stat/ENS/selvbetjening/ansoeg-om-udtraeden-af-co2-kvoteordningen-for-braendstofoperatoerer/",
+     "https://www.bdo.dk/da-dk/faglig-info/brancher/energi-og-forsyning/ets2-%E2%80%93-co2-kvoteregulering-for-br%C3%A6ndselsoperat%C3%B8rer",
+     "https://www.retsinformation.dk/eli/lta/2023/1767/pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "https://www.retsinformation.dk/eli/lta/2025/1453",
+     "https://www.retsinformation.dk/eli/lta/2025/1525"
+    ],
+    "ret_til": [
+     "https://erhvervsstyrelsen.dk/flere-sektorer-bliver-omfattet-af-co2-kvoteordningen",
+     "https://www.retsinformation.dk/api/pdf/246038",
+     "https://www.virk.dk/myndigheder/stat/ENS/selvbetjening/ansoeg-om-udtraeden-af-co2-kvoteordningen-for-braendstofoperatoerer/",
+     "https://www.bdo.dk/da-dk/faglig-info/brancher/energi-og-forsyning/ets2-%E2%80%93-co2-kvoteregulering-for-br%C3%A6ndselsoperat%C3%B8rer",
+     "https://www.retsinformation.dk/eli/lta/2023/1767/pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "https://www.retsinformation.dk/eli/lta/2025/1453",
+     "https://www.retsinformation.dk/eli/lta/2025/1525"
+    ]
+   },
+   {
+    "index": 720,
+    "element": "min-by-land-og-transport|ressortansvar|lov-privatvejsloven",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/praksisoversigt/vejdirektoratet/vejdirektoratet-klageproces-kompetence",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "Lovguiden's own case-practice summary; no Retsinformation document. BEK 1181/2026 and LBK 1050/2024 remain. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1181/2026 § 5 and LBK 1050/2024 § 87 carry the claim, and both are in ret_til.",
+    "ret_til_foer": [
+     "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "https://www.retsinformation.dk/eli/lta/2025/753/pdf",
+     "https://ft.dk/samling/20111/almdel/tru/spm/544/svar/873906/1103859.pdf",
+     "https://www.lovguiden.dk/praksisoversigt/vejdirektoratet/vejdirektoratet-klageproces-kompetence",
+     "https://www.retsinformation.dk/eli/lta/2024/1050",
+     "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "https://www.retsinformation.dk/eli/lta/2025/753",
+     "https://www.retsinformation.dk/eli/lta/2025/1787",
+     "https://www.retsinformation.dk/eli/lta/2026/1274"
+    ],
+    "ret_til": [
+     "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "https://www.retsinformation.dk/eli/lta/2025/753/pdf",
+     "https://ft.dk/samling/20111/almdel/tru/spm/544/svar/873906/1103859.pdf",
+     "https://www.retsinformation.dk/eli/lta/2024/1050",
+     "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "https://www.retsinformation.dk/eli/lta/2025/753",
+     "https://www.retsinformation.dk/eli/lta/2025/1787",
+     "https://www.retsinformation.dk/eli/lta/2026/1274"
+    ]
+   },
+   {
+    "index": 722,
+    "element": "bek-certificering",
+    "felt": "tidligere_navne",
+    "gammel": "https://www.lovguiden.dk/loven/certificeringsbekendtgørelsen/44",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "BEK 1693/2023, the order the page mirrors, is already among the name entry's sources. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "BEK 1693/2023 § 44 is read and is in ret_til.",
+    "ret_til_foer": [
+     {
+      "navn": "BEK nr. 674 af 2019 (tidligere version)",
+      "periode": "5/7/2019 – 30/6/2020 (BEK nr. 674 af 1/7/2019; afløst af BEK nr. 776 af 2/6/2020, der blev afløst af BEK nr. 1304 af 17/6/2021; BEK 1304/2021 blev ophævet ved BEK 1693/2023 pr. 1/1/2024; certificeringer efter 674/2019, 776/2020 og 1304/2021 kan opretholdes, jf. § 44, stk. 2, i BEK 1693/2023)",
+      "efterfoelger": "bek-certificering",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2019/674",
+       "https://www.retsinformation.dk/eli/lta/2020/776",
+       "https://www.retsinformation.dk/eli/lta/2021/1304",
+       "https://www.retsinformation.dk/eli/lta/2023/1693",
+       "https://www.retsinformation.dk/api/pdf/239309",
+       "https://www.retsinformation.dk/eli/lta/2023/1693/pdf",
+       "https://www.lovguiden.dk/loven/certificeringsbekendtgørelsen/44",
+       "https://www.retsinformation.dk/eli/lta/2019/674/pdf"
+      ],
+      "sikkerhed": "verificeret"
+     },
+     {
+      "navn": "Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet",
+      "periode": "1/1/2024 – 31/12/2026 (titlen ændret ved BEK nr. 1255 af 02/12/2026)",
+      "efterfoelger": "bek-certificering",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2023/1693",
+       "https://www.retsinformation.dk/eli/lta/2026/1255"
+      ],
+      "sikkerhed": "verificeret"
+     }
+    ],
+    "ret_til": [
+     {
+      "navn": "BEK nr. 674 af 2019 (tidligere version)",
+      "periode": "5/7/2019 – 30/6/2020 (BEK nr. 674 af 1/7/2019; afløst af BEK nr. 776 af 2/6/2020, der blev afløst af BEK nr. 1304 af 17/6/2021; BEK 1304/2021 blev ophævet ved BEK 1693/2023 pr. 1/1/2024; certificeringer efter 674/2019, 776/2020 og 1304/2021 kan opretholdes, jf. § 44, stk. 2, i BEK 1693/2023)",
+      "efterfoelger": "bek-certificering",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2019/674",
+       "https://www.retsinformation.dk/eli/lta/2020/776",
+       "https://www.retsinformation.dk/eli/lta/2021/1304",
+       "https://www.retsinformation.dk/eli/lta/2023/1693",
+       "https://www.retsinformation.dk/api/pdf/239309",
+       "https://www.retsinformation.dk/eli/lta/2023/1693/pdf",
+       "https://www.retsinformation.dk/eli/lta/2019/674/pdf"
+      ],
+      "sikkerhed": "verificeret"
+     },
+     {
+      "navn": "Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet",
+      "periode": "1/1/2024 – 31/12/2026 (titlen ændret ved BEK nr. 1255 af 02/12/2026)",
+      "efterfoelger": "bek-certificering",
+      "kilder": [
+       "https://www.retsinformation.dk/eli/lta/2023/1693",
+       "https://www.retsinformation.dk/eli/lta/2026/1255"
+      ],
+      "sikkerhed": "verificeret"
+     }
+    ]
+   },
+   {
+    "index": 775,
+    "element": "lov-arbejdsmiljoeloven|hjemmel_for|raad-arbejdsmarkedsraadet",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/arbejdsmilj%C3%B8loven/66a",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "Both documents are already in ret_til under Retsinformation addresses: LBK 442/2026 and LOV 1656/2024. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "LBK 442/2026 § 66 and LOV 1656/2024 are in ret_til under Retsinformation addresses."
+   },
+   {
+    "index": 775,
+    "element": "lov-arbejdsmiljoeloven|hjemmel_for|raad-arbejdsmarkedsraadet",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/lov-nr-1656-af-30-12-2024",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "Both documents are already in ret_til under Retsinformation addresses: LBK 442/2026 and LOV 1656/2024. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "LBK 442/2026 § 66 and LOV 1656/2024 are in ret_til under Retsinformation addresses.",
+    "ret_til_foer": [
+     "https://www.retsinformation.dk/eli/lta/2026/442/pdf",
+     "https://themis.dk/synopsis/docs/Lovsamling/Arbejdsmiljoeloven.html",
+     "https://www.lovguiden.dk/loven/arbejdsmilj%C3%B8loven/66a",
+     "https://www.ft.dk/ripdf/samling/20241/lovforslag/l75/20241_l75_som_fremsat.pdf",
+     "https://www.retsinformation.dk/eli/lta/2024/1656/pdf",
+     "https://www.lovguiden.dk/loven/lov-nr-1656-af-30-12-2024",
+     "https://www.retsinformation.dk/eli/lta/2026/1272"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2026/442/pdf",
+     "https://themis.dk/synopsis/docs/Lovsamling/Arbejdsmiljoeloven.html",
+     "https://www.ft.dk/ripdf/samling/20241/lovforslag/l75/20241_l75_som_fremsat.pdf",
+     "https://www.retsinformation.dk/eli/lta/2024/1656/pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/1272"
+    ]
+   },
+   {
+    "index": 796,
+    "element": "lov-elsikkerhedsloven|hjemmel_for|raad-el-og-gasteknisk-sikkerhed",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/lov-nr-637-af-11-06-2024/3",
+    "ny": "https://www.retsinformation.dk/eli/lta/2024/637",
+    "handling": "erstat",
+    "grund": "The page is § 3 of LOV 637/2024, which amends elsikkerhedsloven. Its Retsinformation address is not yet among these sources. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "LOV 637/2024 § 3 amends elsikkerhedsloven, and LBK 57/2026 § 25 has the rule on the council; together they replace both old addresses."
+   },
+   {
+    "index": 796,
+    "element": "lov-elsikkerhedsloven|hjemmel_for|raad-el-og-gasteknisk-sikkerhed",
+    "felt": "kilder",
+    "gammel": "https://www.lovguiden.dk/loven/elsikkerhedsloven",
+    "ny": null,
+    "handling": "fjern",
+    "grund": "LBK 57/2026, the consolidated elsikkerhedslov, is already in ret_til as https://www.retsinformation.dk/eli/lta/2026/57/pdf. The registry's value today (nu) holds the same lovguiden address, so this also changes today's value; nu is left as it is.",
+    "dom2": "staar",
+    "dom2_grund": "LOV 637/2024 § 3 amends elsikkerhedsloven, and LBK 57/2026 § 25 has the rule on the council; together they replace both old addresses.",
+    "ret_til_foer": [
+     "https://www.lovguiden.dk/loven/lov-nr-637-af-11-06-2024/3",
+     "https://www.retsinformation.dk/eli/lta/2024/1170/pdf",
+     "https://www.lovguiden.dk/loven/elsikkerhedsloven",
+     "https://www.retsinformation.dk/eli/lta/2026/57/pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/962",
+     "https://hoeringsportalen.dk/Hearing/Details/71438"
+    ],
+    "ret_til": [
+     "https://www.retsinformation.dk/eli/lta/2024/637",
+     "https://www.retsinformation.dk/eli/lta/2024/1170/pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/57/pdf",
+     "https://www.retsinformation.dk/eli/lta/2026/962",
+     "https://hoeringsportalen.dk/Hearing/Details/71438"
+    ]
+   }
+  ],
+  "syv_poster": [
+   {
+    "index": 795,
+    "element": "sty-vejdirektoratet|klageinstans|kommune-alle",
+    "felt": "beskrivelse",
+    "dom": "staar",
+    "grund": "BEK 1181/2026 §§ 3, 5 and 40 are read. They give the same powers under vejloven § 132 and privatvejsloven § 87 and the same exception for cases where Vejdirektoratet is a party. Only the order number changes; nu matches the registry."
+   },
+   {
+    "index": 796,
+    "element": "lov-elsikkerhedsloven|hjemmel_for|raad-el-og-gasteknisk-sikkerhed",
+    "felt": "kilder",
+    "dom": "staar",
+    "grund": "BEK 962/2026 §§ 1-2 and the hearing page are read; they carry the new description in entry 341. The two lovguiden addresses go out as in the replacements above, so ret_til is that list."
+   },
+   {
+    "index": 797,
+    "element": "min-sundhed-og-kirke|ressortansvar|sty-sundhedsdatastyrelsen",
+    "felt": "kilder",
+    "dom": "staar",
+    "grund": "BEK 591/2026 § 1 is read and carries the transfer that the new description in entry 781 states, with its reservation. Only the one address is added; nu matches the registry."
+   },
+   {
+    "index": 152,
+    "element": "bek-gasanlaeg",
+    "felt": "identifikatorer.andet",
+    "dom": "staar",
+    "grund": "BEK 1251/2026 §§ 131 and 132 are read; they name all three older orders and the limit \"væsentlige ændringer\"."
+   },
+   {
+    "index": 159,
+    "element": "bek-gasanlaeg",
+    "felt": "note",
+    "dom": "staar",
+    "grund": "BEK 1251/2026 §§ 131-135 are read. Dates, orders and the notice condition in § 134, stk. 3, are right. The text leaves out the dispensation in § 134, stk. 4, and § 135, stk. 3, which is an omission and not an error."
+   },
+   {
+    "index": 221,
+    "element": "bek-roerledninger-gas",
+    "felt": "identifikatorer.andet",
+    "dom": "staar",
+    "grund": "BEK 1252/2026 §§ 123 and 124 are read; the guidance document no. 9005 is named as one document, which answers the earlier objection."
+   },
+   {
+    "index": 229,
+    "element": "bek-roerledninger-gas",
+    "felt": "note",
+    "dom": "staar",
+    "grund": "BEK 1252/2026 §§ 123-127 are read. Dates, orders and the notice condition in § 126, stk. 3, are right. The text leaves out the dispensation in § 126, stk. 4, and § 127, stk. 3, which is an omission and not an error."
+   }
+  ],
+  "frigivet": [
+   163,
+   164,
+   165,
+   166,
+   167,
+   168,
+   169,
+   170,
+   171,
+   172,
+   173,
+   174,
+   175,
+   176,
+   177,
+   178,
+   179,
+   180,
+   181,
+   182,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   251,
+   252,
+   253,
+   254,
+   255,
+   256,
+   257,
+   258,
+   259,
+   346,
+   358,
+   359,
+   360,
+   361,
+   362,
+   366,
+   367,
+   374,
+   382,
+   383,
+   397,
+   406,
+   407,
+   408,
+   409,
+   410,
+   411,
+   412,
+   435,
+   436,
+   461,
+   530,
+   773
+  ],
+  "optaelling_foer": {
+   "2027-01-01": {
+    "poster": 740,
+    "klar": 662,
+    "holdt_ude": 78,
+    "ikke_godkendt": 0,
+    "pr_spoergsmaal": {
+     "Ophæves byggeskadeforsikringsbekendtgørelsen?": 2,
+     "EU-retsakter uden opslag": 31,
+     "Love uden opslag": 30,
+     "Ikrafttræden af loven om id-kort": 8,
+     "Klageadgang i dopingsager": 9
+    }
+   },
+   "2027-01-20": {
+    "poster": 42,
+    "klar": 42,
+    "holdt_ude": 0,
+    "ikke_godkendt": 0,
+    "pr_spoergsmaal": {}
+   }
+  },
+  "optaelling": {
+   "2027-01-01": {
+    "poster": 770,
+    "klar": 751,
+    "holdt_ude": 19,
+    "ikke_godkendt": 0,
+    "pr_spoergsmaal": {
+     "Ophæves byggeskadeforsikringsbekendtgørelsen?": 2,
+     "Ikrafttræden af loven om id-kort": 8,
+     "Klageadgang i dopingsager": 9
+    }
+   },
+   "2027-01-20": {
+    "poster": 42,
+    "klar": 42,
+    "holdt_ude": 0,
+    "ikke_godkendt": 0,
+    "pr_spoergsmaal": {}
+   }
+  },
+  "afhaengige_poster": [
+   {
+    "index": 284,
+    "klar": true,
+    "grund": "Alle poster om Trafikstyrelsens opgavebekendtgørelse er fri. Føres ind efter dem."
+   },
+   {
+    "index": 294,
+    "klar": false,
+    "grund": "Venter på de ni poster om dopingsager, som stadig er holdt ude. Tæller med blandt de 751 klare, men skal blive ude."
+   },
+   {
+    "index": 302,
+    "klar": true,
+    "grund": "Teleinfrastrukturloven (post 406) og de to andre afløsere er fri. Føres ind efter dem."
+   }
+  ]
  }
 }
