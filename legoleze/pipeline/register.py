@@ -3,6 +3,7 @@
 
     python3 register.py tjek [REGISTRY.yaml]  # form, reglerne i build.py og en rundtur gennem en ny database i hukommelsen; ændrer intet
     python3 register.py diff BASE HEAD [--resume]  # én række i en Markdown-tabel pr. påstand, der er ændret mellem to versioner i git; ændrer intet
+    python3 register.py skriv [REGISTRY.yaml]  # skriv filen ud i sin fulde form gennem modellerne, uden ankre; ingen værdi ændres
     python3 register.py selftest
 
 --resume korter tabellen af til GitHubs jobresumé og skriver, hvad der er udeladt; uden den er alt med.
@@ -13,9 +14,11 @@ from __future__ import annotations
 import contextlib
 import copy
 import importlib.util
+import itertools
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -24,6 +27,7 @@ from pathlib import Path
 from typing import NamedTuple
 
 import model
+import populate
 import skema
 import yaml
 from alembic import command
@@ -164,6 +168,28 @@ def tjek(reg: dict) -> list[str]:
     except Afvist as ex:
         fejl = list(ex.args)
     return fejl + B.validate(reg)
+
+
+def skriv(sti: Path) -> dict:
+    """Skriv registeret i filen ud, som det kommer ud af databasen, i samme form som populate.gem; Afvist, og intet skrevet, når noget er galt."""
+    reg = hent(sti)
+    if fejl := tjek(reg):
+        raise Afvist(*fejl)
+    ud = rundtur(reg)
+    hoved = itertools.takewhile(lambda x: x.startswith("#"), sti.read_text(encoding="utf-8").splitlines(True))
+    populate.Dumper.add_representer(str, lambda d, s: d.represent_scalar("tag:yaml.org,2002:str", s, style="|" if "\n" in s else None))
+    tekst = "".join(hoved) + yaml.dump(ud, Dumper=populate.Dumper, allow_unicode=True, sort_keys=False, width=140, default_flow_style=False)
+    if fejl := forskelle(reg, yaml.load(tekst, Loader=Laeser)):
+        raise Afvist(*fejl)
+    with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=sti.parent, suffix=".tmp", delete=False) as fh:
+        midlertidig = Path(fh.name)
+    try:
+        midlertidig.write_text(tekst, encoding="utf-8")
+        shutil.copymode(sti, midlertidig)
+        midlertidig.replace(sti)
+    finally:
+        midlertidig.unlink(missing_ok=True)
+    return ud
 
 
 class Raekke(NamedTuple):
@@ -502,7 +528,36 @@ def selftest() -> None:
         else:
             raise AssertionError("et felt, der står to gange, blev læst uden fejl")
     _selftest_tabel(reg, galt)
+    _selftest_skriv(reg, galt)
     print("selftest ok")
+
+
+def _selftest_skriv(reg: dict, galt) -> None:
+    delt = copy.deepcopy(reg)
+    delt["edges"][1]["kilder"] = delt["edges"][0]["kilder"]
+    hoved = "# første linje\n# anden linje\n"
+
+    def henvisninger(tekst: str) -> list:
+        return [x for x in yaml.parse(tekst, Loader=yaml.CSafeLoader) if getattr(x, "anchor", None)]
+
+    with tempfile.TemporaryDirectory() as mappe:
+        sti = Path(mappe) / "registry.yaml"
+        sti.write_text(hoved + yaml.dump(delt, allow_unicode=True, sort_keys=False), encoding="utf-8")
+        assert len(henvisninger(sti.read_text(encoding="utf-8"))) == 2
+        skriv(sti)
+        foerste = sti.read_bytes()
+        tekst = foerste.decode()
+        assert tekst.startswith(hoved) and not henvisninger(tekst) and forskelle(delt, hent(sti)) == []
+        skriv(sti)
+        assert sti.read_bytes() == foerste
+        sti.write_text(yaml.dump(galt("nodes", 0, note=5), allow_unicode=True, sort_keys=False), encoding="utf-8")
+        foer = sti.read_bytes()
+        try:
+            skriv(sti)
+        except Afvist:
+            assert sti.read_bytes() == foer and list(Path(mappe).iterdir()) == [sti]
+        else:
+            raise AssertionError("et register med fejl blev skrevet")
 
 
 def _selftest_tabel(reg: dict, galt) -> None:
@@ -579,6 +634,13 @@ def main() -> int:
                 print(f"{len(fejl)} fejl", *fejl, sep="\n  - ", file=sys.stderr)
                 return 1
             print(f"OK: {len(reg['nodes'])} noder, {len(reg['edges'])} kanter og {len(reg['huller'])} huller er de samme efter en tur gennem databasen")
+        case ["skriv", *sti] if len(sti) < 2:
+            try:
+                reg = skriv(Path(sti[0]) if sti else REG)
+            except Afvist as ex:
+                print(f"{len(ex.args)} fejl, intet skrevet", *ex.args, sep="\n  - ", file=sys.stderr)
+                return 1
+            print(f"Skrevet: {len(reg['nodes'])} noder, {len(reg['edges'])} kanter og {len(reg['huller'])} huller")
         case ["diff", base, head, *resume] if resume in ([], ["--resume"]):
             try:
                 print(diff(base, head, bool(resume)), end="")
