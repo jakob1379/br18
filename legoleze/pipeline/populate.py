@@ -687,20 +687,23 @@ def hent(f: dict) -> dict:
     return pages
 
 
-def ventende(reg: dict, skift: list[dict]) -> dict[str, list[str]]:
-    """{node-id eller kant fra|type|til: ["dato felt", ...]} for de poster i skiftelisten, der ikke er ført ind: registry'et har stadig
-    postens nu. En post, hvor nu og ret_til er ens, ændrer intet og tæller ikke."""
+def ventende(reg: dict, skift: list[dict]) -> tuple[dict[str, list[str]], dict[str, list[str]]]:
+    """To opslag {node-id eller kant fra|type|til: ["dato felt", ...]} over skiftelistens poster. Første: poster, der ikke er ført ind:
+    registry'et har stadig postens nu, eller postens dag er ikke kommet, og registry'et har ikke dens ret_til. Andet: poster, hvis dag er
+    kommet, og hvor registry'et hverken har nu eller ret_til, så det ikke kan ses, om de er ført ind. En post, hvor nu og ret_til er ens,
+    ændrer intet og tæller ikke; en post om et hul gør heller ikke."""
     steder = {n["id"]: n for n in reg["nodes"]} | {"|".join((e["from"], e["type"], e["to"])): e for e in reg.get("edges", [])}
-    ud = collections.defaultdict(list)
+    venter, uvis = collections.defaultdict(list), collections.defaultdict(list)
     for s in skift:
+        if s["nu"] == s["ret_til"] or s["element"].startswith("hul:"):
+            continue
         har = steder.get(s["element"])
-        for led in re.findall(r"[^.\[\]]+", s["felt"]) if s["felt"] not in ("node", "kant", "hul") else ():
+        for led in re.findall(r"[^.\[\]]+", s["felt"]) if s["felt"] not in ("node", "kant") else ():
             har = dict(enumerate(har)).get(int(led)) if isinstance(har, list) else (har or {}).get(led)
-        if isinstance(har, dict) and isinstance(s["nu"], dict):
-            har = {k: har.get(k) for k in s["nu"]}
-        if har == s["nu"] != s["ret_til"]:
-            ud[s["element"]].append(f"{s['dato']} {s['felt']}")
-    return ud
+        er_nu, er_ret_til = (v == ({k: har.get(k) for k in v} if isinstance(har, dict) and isinstance(v, dict) else har) for v in (s["nu"], s["ret_til"]))
+        if er_nu or not er_ret_til:
+            (venter if er_nu or s["dato"] > str(datetime.date.today()) else uvis)[s["element"]].append(f"{s['dato']} {s['felt']}")
+    return venter, uvis
 
 
 def ajour(reg: dict, kataloget: dict | frozenset = frozenset(), skift: list[dict] | tuple = ()) -> list:
@@ -719,10 +722,12 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset(), skift: list[dict
     hjemmel_for-kant, når forskriftens præambel er læst og ikke nævner nodens lovfamilie (eller noden ingen har), eller når kantens
     beskrivelse har sætningen UDEN_PRAEAMBEL.
     En node, som skift (skiftelistens poster) har en ændring til, der ikke er ført ind, slås ikke op og røres ikke, og det gør dens kanter
-    og en kant med sin egen ventende post heller ikke; journalen nævner dem med venter_paa_skift.
+    og en kant med sin egen ventende post heller ikke; journalen nævner dem med venter_paa_skift. En post, hvis dag er kommet, og som
+    hverken passer før eller efter ændringen, holder intet tilbage, men journalen nævner den med skift_passer_ikke.
     Returnér journalen over noder og berørte kanter."""
     journal, ri_min, node_af, relationer, citeret, opslag = [], {}, {}, [], {}, {}
-    venter = ventende(reg, skift)
+    venter, uvis = ventende(reg, skift)
+    journal += [{"hvor": "kant " * ("|" in k) + k, "skift_passer_ikke": poster} for k, poster in uvis.items()]
 
     def kant_venter(fra: str, typ: str, til: str) -> bool:
         poster = [p for k in (f"{fra}|{typ}|{til}", fra, til) for p in venter.get(k, [])]
@@ -1258,6 +1263,16 @@ def selftest() -> None:
     log = ajour(reg2, familier, [*foert, skift("lov-holdt|hjemmel_for|bek-p", "kant", None, {"type": "hjemmel_for"})])
     assert log[0]["status"] == "Valid" and [j["hvor"] for j in log if "venter_paa_skift" in j] == ["kant lov-holdt|hjemmel_for|bek-p"] and reg2["edges"] == []
     assert ajour(reg2, familier, foert)[-1]["ny"] and reg2["edges"][0]["from"] == "lov-holdt"
+    for dato, felt, holdt, kanter in (("9999-12-31", "venter_paa_skift", True, {}),
+                                      ("2026-01-01", "skift_passer_ikke", False, {"kant lov-r|hjemmel_for|bek-p": ["2026-01-01 kant"]})):
+        reg2 = {"nodes": copy.deepcopy([lovh]), "edges": [kant("lov-r", "sandsynlig")]}
+        reg2["nodes"][0]["identifikatorer"]["eli"] = eli9
+        foer = copy.deepcopy(reg2)
+        log = ajour(reg2, familier, [{**skift(element, felt_, nu, ret_til), "dato": dato} for element, felt_, nu, ret_til in (
+            ("lov-holdt", "navn", "Et ældre navn", "Et nyt navn"), ("lov-holdt", "note", "gammel", lovh.get("note")),
+            ("lov-r|hjemmel_for|bek-p", "kant", {"beskrivelse": "§ 1."}, None), ("lov-r|hjemmel_for|bek-p", "kant", None, {"beskrivelse": RELATION}))])
+        assert {j["hvor"]: j[felt] for j in log if felt in j} == {"lov-holdt": [f"{dato} navn"], **kanter}
+        assert (reg2 == foer) == holdt
     b = [{"url": "https://www.retsinformation.dk/eli/lta/1/1", "citat": q}]
     assert certainty(b, PRIMARY, {b[0]["url"]: ("ok", page)})[0] == "verificeret"
     assert certainty(b, set(), {b[0]["url"]: ("ok", page)})[0] == "sandsynlig"
@@ -1391,7 +1406,7 @@ if __name__ == "__main__":
         gem(text, registry)
         (ROOT / "raw" / "populate" / f"{datetime.datetime.now():%Y-%m-%dT%H%M}-ajour.kontrol.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
         noder = [j for j in log if not j["hvor"].startswith("kant ")]
-        vis = ("venter_paa_skift", "flyttet_til", "konflikt", "titel_afviger", "samme_dokument_som", "ikke_i_praeamblen")
+        vis = ("venter_paa_skift", "skift_passer_ikke", "flyttet_til", "konflikt", "titel_afviger", "samme_dokument_som", "ikke_i_praeamblen")
         print({k: sum(j.get("status") == k for j in noder) for k in ("Valid", "Historic", "ulæselig")},
               {k: sum(k in j for j in log) for k in (*vis, "ny", "opgraderet_fra")},
               *(f"  {j['hvor']}: {' | '.join(f'{k}: {j[k]}' for k in vis if k in j)}" for j in log if j.keys() & set(vis)), sep="\n")

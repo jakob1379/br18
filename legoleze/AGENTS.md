@@ -41,7 +41,7 @@ Each script lists its commands in its docstring and has a `selftest` command. Ne
 - Use only addresses and API routes that already appear in the code or that a fetched page links to. When a source cannot be found, write "ikke fundet".
 - Keep the client's own User-Agent.
 - A command that fetches needs the host allowed in the sandbox (`www.retsinformation.dk`).
-- `populate.py ajour` does not look up or change a node while the change list (`SKIFTELISTE` in `populate.py`, part `skift`) has an entry for it that is not applied, that is, while the registry still holds the entry's `nu`. The node's edges, and an edge with such an entry of its own, are left alone too. The journal names them with `venter_paa_skift`.
+- `populate.py ajour` does not look up or change a node while the change list (`SKIFTELISTE` in `populate.py`, part `skift`) has an entry for it that is not applied, that is, while the registry still holds the entry's `nu`, or while the entry's day has not come and the registry does not hold its `ret_til`. The node's edges, and an edge with such an entry of its own, are left alone too. The journal names them with `venter_paa_skift`. An entry whose day has come and that matches neither `nu` nor `ret_til` holds nothing back; the journal and the output name it with `skift_passer_ikke`, and a person decides whether it was applied.
 
 ## Claims in the registry
 
