@@ -769,6 +769,12 @@ def _selftest_filer(reg: dict, liste: dict, med, drevet: dict, dag: str) -> None
     skriv_liste(med(8, reviewer=["forkert: nej"]))
     kode, ud = koer(proev, "2027-01-02", True, False, "2027-01-02")
     assert kode == 0 and "Advarsel: 15 godkendte poster er forfaldne" in ud and "7 af dem kan føres ind nu" in ud, ud
+    hent = R.hent
+    R.hent = lambda sti: {"meta": {}} if sti.name.endswith(".tmp") else hent(sti)
+    try:
+        afvist("ikke det kontrollerede register", dag, False, dag)
+    finally:
+        R.hent = hent
     assert koer(anvend, dag, False, dag)[0] == 0
     halvt = filer()
     journal = json.loads(halvt[f"{dag}-skift.kontrol.json"])
