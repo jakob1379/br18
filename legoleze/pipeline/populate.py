@@ -257,20 +257,26 @@ def check(f: dict, ids: dict, edges: set) -> list[str]:
     return errs
 
 
-def get(url: str) -> tuple[str, bytes]:
-    """(status, indhold): ok | død (404/410) | ukendt (botmur, timeout). Én forespørgsel ad gangen pr. site, også på tværs af processer."""
+def gemt(url: str) -> tuple[str, Path, bool]:
+    """Adressen, siden hentes på, dens fil i cachen, og om filen er under 7 dage gammel, så get ikke henter den igen."""
     p = urllib.parse.urlsplit(url)
     target = url
     if site(url) == "retsinformation.dk" and p.path.startswith("/eli/"):
         target = RI + re.sub(r"/(pdf|xml|html)$", "", p.path.rstrip("/")) + "/xml"
-    CACHE.mkdir(parents=True, exist_ok=True)
     cache = CACHE / (hashlib.sha1(target.encode()).hexdigest() + ".raw")
-    fresh = lambda: cache.exists() and time.time() - cache.stat().st_mtime < 7 * 86400
-    if fresh():
+    return target, cache, cache.exists() and time.time() - cache.stat().st_mtime < 7 * 86400
+
+
+def get(url: str) -> tuple[str, bytes]:
+    """(status, indhold): ok | død (404/410) | ukendt (botmur, timeout). Én forespørgsel ad gangen pr. site, også på tværs af processer."""
+    p = urllib.parse.urlsplit(url)
+    CACHE.mkdir(parents=True, exist_ok=True)
+    target, cache, fresh = gemt(url)
+    if fresh:
         return "ok", cache.read_bytes()
     with open(CACHE / (site(url) + ".lock"), "a+", encoding="utf-8") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
-        if fresh():
+        if gemt(url)[2]:
             return "ok", cache.read_bytes()
         lock.seek(0)
         wait = float(lock.read() or 0) + (10.5 if site(url) == "retsinformation.dk" else 2) - time.time()
@@ -531,6 +537,15 @@ def review(f: dict, pages: dict | None = None) -> list[dict]:
     return out
 
 
+def uden_fund(node: dict, felt: str, nodes: list[dict]) -> dict:
+    """Påstanden på et felt, ingen har undersøgt på en ny node: den fælles regels værdi, når en regel gælder, ellers en tom påstand."""
+    if regel := B.regel_for(node, felt):
+        return copy.deepcopy(RULE_TEXT.get(regel) or min((n[felt] for n in nodes if n[felt].get("regel") == regel), key=lambda x: len(x.get("kilder", []))))
+    if felt == "licens" and node["type"] in INSTANCE_TYPES:
+        return {"tekst": "ikke relevant (instans)", "kilder": [], "sikkerhed": "sandsynlig"}
+    return {**copy.deepcopy(EMPTY[felt]), "kilder": [], "sikkerhed": "ukendt"}
+
+
 def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None) -> list:
     """Føj fundets noder, kanter, rettelser og huller til reg; returnér kontroljournalen."""
     journal = []
@@ -547,11 +562,6 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
             s = cap[verdict]
         journal.append({"hvor": where, "sikkerhed": s, "dom": verdict, "belaeg": res})
         return {**{k: v for k, v in val.items() if k not in ("belaeg", "id", "felt")}, "kilder": kilder, "sikkerhed": s}
-
-    def rule(field: str, name: str) -> dict:
-        if name in RULE_TEXT:
-            return copy.deepcopy(RULE_TEXT[name])
-        return copy.deepcopy(min((n[field] for n in reg["nodes"] if n[field].get("regel") == name), key=lambda x: len(x.get("kilder", []))))
 
     def from_meta(nid: str, felt: str, val: dict, meta: dict, agent) -> dict:
         journal.append({"hvor": f"{nid}.{felt}", "sikkerhed": "verificeret", "dom": None, "metadata": meta, "agent": agent, "belaeg": []})
@@ -602,12 +612,8 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
                 out[c] = from_meta(nid, c, {"liste": doktype(meta)}, meta, None)
             elif c in n:
                 out[c] = {**copy.deepcopy(EMPTY[c]), **claim(f"{nid}.{c}", n[c], nid, felt=c)}
-            elif regel := B.regel_for(out, c):
-                out[c] = rule(c, regel)
-            elif c == "licens" and n["type"] in INSTANCE_TYPES:
-                out[c] = {"tekst": "ikke relevant (instans)", "kilder": [], "sikkerhed": "sandsynlig"}
             else:
-                out[c] = {**copy.deepcopy(EMPTY[c]), "kilder": [], "sikkerhed": "ukendt"}
+                out[c] = uden_fund(out, c, reg["nodes"])
         out["krydsref_moenstre"] = n.get("krydsref_moenstre", [])
         if "ingest" in n:
             out["ingest"] = n["ingest"]
@@ -688,20 +694,46 @@ def hent(f: dict) -> dict:
     return pages
 
 
+def led(felt: str) -> list[str]:
+    """Vejen til en skifteposts felt inde i posten; tom, når skiftet gælder hele noden, kanten eller hullet."""
+    return [] if felt in ("node", "kant", "hul") else re.findall(r"[^.\[\]]+", felt)
+
+
+def steder(reg: dict) -> dict[str, dict]:
+    """Registerets poster efter det navn, skiftelisten bruger som element."""
+    return ({n["id"]: n for n in reg["nodes"]} | {"|".join((e["from"], e["type"], e["to"])): e for e in reg.get("edges", [])}
+            | {f"hul: {h['emne']}": h for h in reg.get("huller", [])})
+
+
+def rummer(har, vaerdi) -> bool:
+    """Om registerets værdi har alt det, vaerdi har; et objekt må have flere felter, for en ny post får dem, listen ikke nævner."""
+    if isinstance(har, dict) and isinstance(vaerdi, dict):
+        return all(k in har and rummer(har[k], v) for k, v in vaerdi.items())
+    if isinstance(har, list) and isinstance(vaerdi, list):
+        return len(har) == len(vaerdi) and all(map(rummer, har, vaerdi))
+    return har == vaerdi
+
+
+def skiftet(poster: dict[str, dict], s: dict) -> tuple[bool, bool]:
+    """(registeret har skiftepostens nu, registeret har dens ret_til); poster er steder(reg)."""
+    har = poster.get(s["element"])
+    for navn in led(s["felt"]):
+        har = dict(enumerate(har)).get(int(navn)) if isinstance(har, list) else (har or {}).get(navn)
+    nu = s["nu"]
+    return nu == ({k: har.get(k) for k in nu} if isinstance(har, dict) and isinstance(nu, dict) else har), rummer(har, s["ret_til"])
+
+
 def ventende(reg: dict, skift: list[dict]) -> tuple[dict[str, list[str]], dict[str, list[str]]]:
     """To opslag {node-id eller kant fra|type|til: ["dato felt", ...]} over skiftelistens poster. Første: poster, der ikke er ført ind:
     registry'et har stadig postens nu, eller postens dag er ikke kommet, og registry'et har ikke dens ret_til. Andet: poster, hvis dag er
     kommet, og hvor registry'et hverken har nu eller ret_til, så det ikke kan ses, om de er ført ind. En post, hvor nu og ret_til er ens,
     ændrer intet og tæller ikke; en post om et hul gør heller ikke."""
-    steder = {n["id"]: n for n in reg["nodes"]} | {"|".join((e["from"], e["type"], e["to"])): e for e in reg.get("edges", [])}
+    poster = steder(reg)
     venter, uvis = collections.defaultdict(list), collections.defaultdict(list)
     for s in skift:
         if s["nu"] == s["ret_til"] or s["element"].startswith("hul:"):
             continue
-        har = steder.get(s["element"])
-        for led in re.findall(r"[^.\[\]]+", s["felt"]) if s["felt"] not in ("node", "kant") else ():
-            har = dict(enumerate(har)).get(int(led)) if isinstance(har, list) else (har or {}).get(led)
-        er_nu, er_ret_til = (v == ({k: har.get(k) for k in v} if isinstance(har, dict) and isinstance(v, dict) else har) for v in (s["nu"], s["ret_til"]))
+        er_nu, er_ret_til = skiftet(poster, s)
         if er_nu or not er_ret_til:
             (venter if er_nu or s["dato"] > str(datetime.date.today()) else uvis)[s["element"]].append(f"{s['dato']} {s['felt']}")
     return venter, uvis
@@ -1265,6 +1297,12 @@ def selftest() -> None:
     log = ajour(reg2, familier, [*foert, skift("lov-holdt|hjemmel_for|bek-p", "kant", None, {"type": "hjemmel_for"})])
     assert log[0]["status"] == "Valid" and [j["hvor"] for j in log if "venter_paa_skift" in j] == ["kant lov-holdt|hjemmel_for|bek-p"] and reg2["edges"] == []
     assert ajour(reg2, familier, foert)[-1]["ny"] and reg2["edges"][0]["from"] == "lov-holdt"
+    ny = {"id": "lov-ny", "url": {"vaerdi": eli9, "kilder": [eli9]}, "tidligere_navne": [{"navn": "x"}]}
+    ny_post = {**skift("lov-ny", "node", None, ny), "dato": "2026-01-01"}
+    ny["type"] = "lov"
+    for sikkerhed, note, uvis in (("sandsynlig", "ny", {}), ("sandsynlig", None, {}), (None, None, {"lov-ny": ["2026-01-01 node"]})):
+        har = {"id": "lov-ny", "type": "lov", "note": note, "url": {"vaerdi": eli9, "kilder": [eli9] if sikkerhed else [], "sikkerhed": sikkerhed}, "tidligere_navne": [{"navn": "x", "sikkerhed": sikkerhed}]}
+        assert ventende({"nodes": [har]}, [ny_post]) == ({}, uvis), "en ført node har felter, listen ikke nævner"
     for dato, felt, holdt, kanter in (("9999-12-31", "venter_paa_skift", True, {}),
                                       ("2026-01-01", "skift_passer_ikke", False, {"kant lov-r|hjemmel_for|bek-p": ["2026-01-01 kant"]})):
         reg2 = {"nodes": copy.deepcopy([lovh]), "edges": [kant("lov-r", "sandsynlig")]}

@@ -6,7 +6,7 @@ The site in `web/` is generated from this data: a new field, type or label can s
 
 ## Source and generated files
 
-- **Source**: `dk-regulering/registry.yaml` (the registry, written only by `pipeline/populate.py` or by hand), `pipeline/`, `raw/`, `raw/populate/2026-12-17-foraeldede-kanter.tsv` (the hand-kept list of stale catalog edges, see below), `dk-regulering/eval/rettelser.json`, `dk-regulering/eval/instruks.md`, `dk-regulering/eval/aendringer-domme.jsonl` (verdicts; re-judge an item by appending a line with `runde`, the last line per `slags` and `id` counts; a verdict given after 2026-11-28 carries its day in `dato`), `dk-regulering/eval/genfinding.jsonl` (the recall measures: per measure a header line without `id` and one line per judged item; `eval.py maal` computes the numbers from it, and a measure is re-measured by replacing its lines), `dashboard/mangler.json` (one line of JSON; keep it one line).
+- **Source**: `dk-regulering/registry.yaml` (the registry, written only by `pipeline/populate.py`, `pipeline/skift.py` or by hand), `pipeline/`, `raw/`, `raw/populate/2026-12-17-foraeldede-kanter.tsv` (the hand-kept list of stale catalog edges, see below), `dk-regulering/eval/rettelser.json`, `dk-regulering/eval/instruks.md`, `dk-regulering/eval/aendringer-domme.jsonl` (verdicts; re-judge an item by appending a line with `runde`, the last line per `slags` and `id` counts; a verdict given after 2026-11-28 carries its day in `dato`), `dk-regulering/eval/genfinding.jsonl` (the recall measures: per measure a header line without `id` and one line per judged item; `eval.py maal` computes the numbers from it, and a measure is re-measured by replacing its lines), `dashboard/mangler.json` (one line of JSON; keep it one line).
 - **Generated**: everything under `dk-regulering/katalog/`, `dk-regulering/README.md`, `huller.md`, the diagrams, `reguleringskort.html`, `intermediate/registry/`, `dk-regulering/eval/README.md` and `facit.jsonl`. Change the generator, then regenerate.
 
 After a change, regenerate in this order and commit the result with the change:
@@ -33,6 +33,26 @@ Run from `legoleze/`, with this prefix for every Python script and for `views.sh
 `register.py diff BASE HEAD` compares the registry in two git revisions and prints a Markdown table with one row per changed claim: what happened, the node, relation or gap, the field, before, after, sources and certainty mark. Removed claims come first, then claims that lost a field. It stops if its rows do not turn the old registry into the new one; the order of posts and fields is not compared. On a pull request CI puts the table in the job summary (job `check-registry`) with `--resume`: a value over 300 characters is cut to the place that changed, a cell holds at most 12 lines, and rows that do not fit in 900 kB are left out from the end, with their number stated above the table. Without `--resume` everything is printed.
 
 Each script lists its commands in its docstring and has a `selftest` command. New logic gets a case in the module's `selftest`; run the selftest of every module you touched. Lint with `nix develop -c ruff check <files>`; `dk-regulering/scripts/build.py` has two old findings that stay.
+
+## Changes that take effect on a known day
+
+`pipeline/skift.py` brings the entries of the change list (`SKIFTELISTE` in `populate.py`, part `skift`) into the registry on their day. An entry is applied only when its day has come, its last line in `reviewer` starts with `holder`, all its quotes were looked up and found, no question in `aabne` names its element or an end of its relation, and the registry still holds its `nu`. Entries of one legal change (`grupper` in the script says how they are found) are applied together or not at all. The five conditions are in the decision record named above.
+
+It runs from the repo root like `register.py`. `nix develop` gives each command a new `TMPDIR`, and with it an empty page cache and another fetch lock, so set it back:
+
+    nix develop -c env TMPDIR="${TMPDIR:-/tmp}" uv run -q --project legoleze --locked python legoleze/pipeline/skift.py proev --alle
+
+- `proev [DAY]` rehearses in memory and prints what would be applied, and what is held back and why. With `--alle` it also takes every later day in the list. CI runs it on every pull request, puts the result in the job summary and warns there about approved entries whose day has passed. Exit code 1: an approved entry matches neither `nu` nor `ret_til`, or the registry fails a check afterwards. Entries that are held back are not an error.
+- `citater` looks up every quote in `skift` and records the result on the quote (`opslag`). It fetches about 100 pages (20 minutes; see the rules below); `--kun-cache` fetches nothing. A quote that is edited afterwards counts as not looked up.
+- `--laeser` (on `proev` and `anvend`) lets a reader's `holder` stand in for a quote that was not looked up. A new relation or claim is then marked `sandsynlig` instead of `verificeret`. The default is the strict reading.
+
+On the day a person runs, in this order:
+
+1. `skift.py citater`, if quotes are not looked up, and commit the list
+2. `skift.py proev`, and check for each act that it was not postponed
+3. `skift.py anvend`. It writes `registry.yaml` and the journal `raw/populate/DAY-skift.kontrol.json`, or nothing at all. A second run changes nothing, and what was held back is applied by a later run once it passes
+4. `eksport.py katalog`, `bash pipeline/views.sh` and `build.py --check`, as above
+5. the site's generator on the real data, and an ordinary pull request that lists what was held back
 
 ## Fetching from Retsinformation
 
