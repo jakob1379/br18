@@ -632,9 +632,9 @@
 
 | Sikkerhed | Antal |
 |-----------|------:|
-| verificeret | 13738 |
-| sandsynlig | 875 |
-| ukendt | 960 |
+| verificeret | 13739 |
+| sandsynlig | 885 |
+| ukendt | 949 |
 
 ### Ukendt hjemmel/URL/adgang (371)
 
