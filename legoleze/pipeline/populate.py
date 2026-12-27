@@ -899,7 +899,10 @@ def udskriv(raw: str, reg: dict) -> str:
 def gem(raw: str, reg: dict) -> None:
     reg["meta"]["opdateret"] = f"{datetime.date.today()} (fase 7: instanslag uden for de otte domæner, flettet med pipeline/populate.py)"
     reg["meta"]["metode"] = [m for m in reg["meta"]["metode"] if not m.startswith("Fase 7 ")] + [FASE7]
-    REG.write_text(udskriv(raw, reg), encoding="utf-8")
+    tekst = udskriv(raw, reg)
+    if yaml.load(tekst, Loader=yaml.CSafeLoader) != reg:
+        raise SystemExit(f"{REG.name} er ikke skrevet: teksten læses ikke tilbage som det samme register")
+    REG.write_text(tekst, encoding="utf-8")
 
 
 def apply(paths: list[str]) -> int:
@@ -1355,6 +1358,12 @@ def selftest() -> None:
         gem("# 1\n# 2\n# 3\nmeta:\n", {"meta": {"metode": []}, "a": delt, "b": delt})
         gemt = REG.read_text(encoding="utf-8")
         assert gemt.startswith("# 1\n# 2\n# 3\nmeta:\n") and "&id" not in gemt and "*id" not in gemt
+        try:
+            gem("#\n", {"meta": {"metode": []}, "a": "a\x85b\nc"})
+        except SystemExit as ex:
+            assert "ikke skrevet" in str(ex) and REG.read_text(encoding="utf-8") == gemt
+        else:
+            raise AssertionError("gemt, selv om teksten læses tilbage som noget andet")
         REG.write_text(foer, encoding="utf-8")
         assert huller([str(d / "Z.status.json")]) == 1 and REG.read_text(encoding="utf-8") == foer and not (d / "Z.huller.kontrol.json").exists()
         assert huller([str(d / "X.status.json")]) == 0
