@@ -48,7 +48,7 @@ SQLAlchemy 2.1 models with Alembic migrations, on SQLite, in a uv project of the
 
 ## Nothing is lost
 
-The text is loaded into a new database in memory, built by the migrations, read back and compared, with the order of the fields. If anything differs, the command stops. `pipeline/register.py tjek` does this, and CI runs it on the real registry in every pull request.
+The text is loaded into a new database in memory, built by the migrations, read back and compared, with the order of the fields. If anything differs, or a field is written twice in one object, the command stops. `pipeline/register.py tjek` does this, and CI runs it on the real registry in every pull request.
 
 The models check **form**: fields, types, required fields, allowed values, that an edge joins two nodes that exist, and that no edge or id occurs twice. `build.py` checks **meaning**: sources, the shared rules, working notes and the catalog. `tjek` runs the models and the checks of `build.py` on the registry; the catalog stays with `build.py --check`.
 

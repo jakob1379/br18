@@ -13,6 +13,7 @@ import copy
 import importlib.util
 import json
 import sys
+import tempfile
 from pathlib import Path
 
 import model
@@ -36,9 +37,25 @@ class Afvist(Exception):
     pass
 
 
+class Laeser(yaml.CSafeLoader):
+    """CSafeLoader beholder kun den sidste værdi, når et objekt har samme felt to gange; her er det en fejl."""
+
+    def construct_mapping(self, node, deep=False):
+        set_ = []
+        for noegle, _ in node.value:
+            if (noegle.tag, noegle.value) in set_:
+                raise yaml.constructor.ConstructorError("i objektet", node.start_mark, f"står feltet {noegle.value!r} to gange", noegle.start_mark)
+            set_.append((noegle.tag, noegle.value))
+        return super().construct_mapping(node, deep)
+
+
 def hent(sti: Path) -> dict:
+    """Registeret i filen; Afvist, når teksten ikke kan læses, eller et felt står to gange i samme objekt."""
     with sti.open(encoding="utf-8") as fh:
-        return yaml.load(fh, Loader=yaml.CSafeLoader)
+        try:
+            return yaml.load(fh, Loader=Laeser)
+        except yaml.YAMLError as ex:
+            raise Afvist(str(ex)) from ex
 
 
 @contextlib.contextmanager
@@ -221,6 +238,18 @@ def selftest() -> None:
             raise AssertionError("modellen tog imod et tal som note")
     assert len(forskelle(reg, {**reg, "nodes": [dict(reversed(node.items())), *reg["nodes"][1:]]})) == 1
     assert len(forskelle(reg, {**reg, "edges": reg["edges"][1:]})) >= 1
+    with tempfile.TemporaryDirectory() as mappe:
+        sti = Path(mappe) / "registry.yaml"
+        linje = f"  navn: {node['navn']}\n"
+        tekst = FIXTURE.read_text(encoding="utf-8")
+        assert linje in tekst
+        sti.write_text(tekst.replace(linje, f"  navn: Et andet navn\n{linje}", 1), encoding="utf-8")
+        try:
+            hent(sti)
+        except Afvist as ex:
+            assert "feltet 'navn' to gange" in str(ex), ex
+        else:
+            raise AssertionError("et felt, der står to gange, blev læst uden fejl")
     print("selftest ok")
 
 
@@ -229,8 +258,12 @@ def main() -> int:
         case ["selftest"]:
             selftest()
         case ["tjek", *sti] if len(sti) < 2:
-            reg = hent(Path(sti[0]) if sti else REG)
-            if fejl := tjek(reg):
+            try:
+                reg = hent(Path(sti[0]) if sti else REG)
+                fejl = tjek(reg)
+            except Afvist as ex:
+                fejl = ex.args
+            if fejl:
                 print(f"{len(fejl)} fejl", *fejl, sep="\n  - ", file=sys.stderr)
                 return 1
             print(f"OK: {len(reg['nodes'])} noder, {len(reg['edges'])} kanter og {len(reg['huller'])} huller er de samme efter en tur gennem databasen")
