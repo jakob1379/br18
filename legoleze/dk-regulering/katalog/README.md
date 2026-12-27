@@ -7,7 +7,7 @@
 - Seneste udstedelsesdato i datasættet: 2026-12-22
 - Status høstet: 2026-12-25 – 2026-12-25
 - I kraft, men historiske hos Retsinformation: **365** dokumenter, som en gældende forskrift ophæver fra en dag efter statusdatoen (`status.ophaeves`: dagen, den ophævende forskrift og dens ordlyd); de tæller som gældende her
-- Kanter: 354095 · EU-retsakter refereret: 2033 · koblet til registry-noder: 730
+- Kanter: 354095 · EU-retsakter refereret: 2033 · koblet til registry-noder: 731
 
 ## Dokumenttyper
 
