@@ -5252,8 +5252,10 @@
    "fra": "C3",
    "reviewer": [
     "holder: Ophævelsen og overgangsreglen bærer den foreslåede hjemmelstekst.",
-    "holder: §§ 25 A-F står i kapitel 4 A (kontrolleret i LBK 1178/2016). Kanten beholdes med forbehold, som citatet bærer."
-   ]
+    "holder: §§ 25 A-F står i kapitel 4 A (kontrolleret i LBK 1178/2016). Kanten beholdes med forbehold, som citatet bærer.",
+    "holder: Rettet 27/12/2026: posten nævner nu sin egen lovændring i feltet lovaendring, fordi ejeren har afgjort, at det åbne spørgsmål om byggeskadeforsikringsbekendtgørelsen kun skal holde de to poster om den ude og ikke posterne om byggesagsgebyret. Værdi og citater er de samme."
+   ],
+   "lovaendring": "Ophævelsen af byggelovens kapitel 4 A, for så vidt angår byggeskadeforsikringsbekendtgørelsen (LOV nr. 1284 af 15/12/2026, § 1, nr. 4)"
   },
   {
    "dato": "2027-01-01",
@@ -6637,6 +6639,9 @@
     "navn": "Bekendtgørelse om energivirksomheder og bygningsejeres oplysningsforpligtelser overfor slutkunder og slutbrugere om energiforbrug og fakturering m.v. (energioplysningsbekendtgørelsen)",
     "ministerium": "min-klima-energi-og-forsyning",
     "status": "aktiv",
+    "domaener": [
+     "energi"
+    ],
     "url": {
      "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/1337",
      "kilder": [
@@ -6691,7 +6696,8 @@
    "fra": "D1",
    "reviewer": [
     "ikke-kontrolleret: Tilføjet efter kontrollen af listen. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet posten.",
-    "holder: Titel, nummer, dato, udsteder, hjemmel, ikrafttræden 1/1/2027 og ophævelsen af BEK nr. 1168/2025 stemmer med bekendtgørelsen."
+    "holder: Titel, nummer, dato, udsteder, hjemmel, ikrafttræden 1/1/2027 og ophævelsen af BEK nr. 1168/2025 stemmer med bekendtgørelsen.",
+    "holder: Rettet 27/12/2026: emner (energi) er tilføjet, fordi opslaget ellers ville blive ført ind uden: de fire love, den er udstedt efter, og Energistyrelsens andre bekendtgørelser om energiforbrug i bygninger har emnet energi. Emner er et valg om placering, ikke en påstand om retten."
    ]
   },
   {
@@ -13555,13 +13561,19 @@
      "kilde": "BEK nr. 190 af 19/02/2015",
      "url": "https://www.retsinformation.dk/eli/lta/2015/190",
      "citat": "2015-02-19 2015-02-26 2026-11-19 Valid 190 Lovtidende A"
+    },
+    {
+     "kilde": "BEK nr. 1002 af 12/11/2026, § 44",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1002",
+     "citat": "§ 44. Bekendtgørelsen træder i kraft den 1. januar 2027."
     }
    ],
    "fra": "A2, A5",
    "reviewer": [
     "holder: Ophævelsen 20/1/2027 står ordret. Bemærk: registeret beholder hjemmel_for og udsteder på mindst én anden ophævet bekendtgørelse (bek-driftsmaessige-forskrifter), og undersøgelsen beholder selv udsteder som historisk; at fjerne denne er et valg, ejeren skal tage.",
     "holder: Status Valid uden historisk-dato i metadata; indledningen efter BEK 493 er produktloven, så ophævelsen af lov 155/2013 rammer ikke hjemlen.",
-    "holder: Ingen afløser eller ophævelse af 190 fundet i Retsinformations henvisninger eller dokumentfortegnelsen."
+    "holder: Ingen afløser eller ophævelse af 190 fundet i Retsinformations henvisninger eller dokumentfortegnelsen.",
+    "holder: Rettet 27/12/2026: citatet fra BEK nr. 1002/2026 er tilføjet, fordi de to andre citater ikke nævner postens dag. Dagen 1/1/2027 er rigtig: hullet blev skrevet om, fordi blandt andre asbestbekendtgørelsen skifter den dag, og post 300 om hullets kilder bygger på det samme citat. 20/1/2027 er kun dagen for ophævelsen af maskinbekendtgørelsen, som teksten ikke længere nævner. Posten ændrer ikke registeret."
    ],
    "bemaerkning": "Registerets tekst nævner kun de to ændringslove og gælder både før og efter skiftet. Den forudsætter, at dokumentfortegnelsen er dannet på ny efter skiftet.",
    "flettet": "registerets værdi i dag dækker allerede skiftet"
@@ -14345,8 +14357,10 @@
    ],
    "fra": "C3",
    "reviewer": [
-    "holder: §§ 25 A-F står i kapitel 4 A (kontrolleret i LBK 1178/2016). Kanten beholdes med forbehold, som citatet bærer."
-   ]
+    "holder: §§ 25 A-F står i kapitel 4 A (kontrolleret i LBK 1178/2016). Kanten beholdes med forbehold, som citatet bærer.",
+    "holder: Rettet 27/12/2026: posten nævner nu sin egen lovændring i feltet lovaendring, fordi ejeren har afgjort, at det åbne spørgsmål om byggeskadeforsikringsbekendtgørelsen kun skal holde de to poster om den ude og ikke posterne om byggesagsgebyret. Værdi og citater er de samme."
+   ],
+   "lovaendring": "Ophævelsen af byggelovens kapitel 4 A, for så vidt angår byggeskadeforsikringsbekendtgørelsen (LOV nr. 1284 af 15/12/2026, § 1, nr. 4)"
   },
   {
    "dato": "2027-01-01",
@@ -15361,11 +15375,17 @@
      "kilde": "LOV nr. 1273 af 15/12/2026",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
      "citat": "Klager over tilstandsrapporter, der er udarbejdet før den 1. juli 2028, skal behandles af Klagenævnet for Tilstandsrapporter efter de hidtil gældende regler."
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 29",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 29. Loven træder i kraft den 1. januar 2027. Stk. 2. § 31 træder i kraft den 1. juli 2028."
     }
    ],
    "fra": "C3",
    "reviewer": [
-    "holder: Kanten beholdes med udvidet beskrivelse."
+    "holder: Kanten beholdes med udvidet beskrivelse.",
+    "holder: Rettet 27/12/2026: citatet fra § 29 er tilføjet, fordi det andet citat ikke nævner postens dag. Dagen 1/1/2027 er rigtig: kun § 31 træder i kraft 1/7/2028, så § 30, stk. 3, gælder fra 1/1/2027. 1. juli 2028 i § 30, stk. 3, er grænsen for, hvornår en rapport er udarbejdet, ikke en ikrafttrædelsesdag."
    ]
   },
   {
@@ -16499,6 +16519,9 @@
     "navn": "Teleinfrastrukturloven",
     "ministerium": "min-forskning-uddannelse-og-digitalisering",
     "status": "aktiv",
+    "domaener": [
+     "digitalisering-tele"
+    ],
     "url": {
      "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/1274",
      "kilder": [
@@ -16527,7 +16550,8 @@
    "fra": "A4",
    "reviewer": [
     "forkert: Modsiger kanterne: skiftet omdøber lov-masteloven til teleinfrastrukturloven (navn, url, katalog_id), mens kanterne og de åbne punkter forudsætter en ny node lov-teleinfrastrukturloven og en ophævet mastelov. Udføres begge, står samme lov to gange.",
-    "holder: § 44 nævner ministeren; § 49 (ministerens bemyndigelse) og Retsinformations ministeriefelt er bedre belæg."
+    "holder: § 44 nævner ministeren; § 49 (ministerens bemyndigelse) og Retsinformations ministeriefelt er bedre belæg.",
+    "holder: Rettet 27/12/2026: emner (digitalisering-tele) er tilføjet, fordi opslaget ellers ville blive ført ind uden: teleloven, Teleklagenævnet og Digitaliseringsstyrelsen, som administrerer loven, har emnet; masteloven, som den afløser, har kun et mærke fra en ældre gennemgang af flere områder. Emner er et valg om placering, ikke en påstand om retten."
    ]
   },
   {
@@ -18906,6 +18930,10 @@
     "navn": "Praksisklagenævnet",
     "ministerium": "min-erhverv",
     "status": "aktiv",
+    "domaener": [
+     "sundhed",
+     "klage-tilsyn-praksis"
+    ],
     "hjemmel": {
      "tekst": "Sundhedslovens §§ 233 a-233 f.",
      "kilder": [
@@ -18934,7 +18962,8 @@
    ],
    "fra": "C2",
    "reviewer": [
-    "holder: Nævnet findes ikke som node, og hullet om nævnet findes. §§ 233 a-233 f, § 233 e, stk. 1, og Nævnenes Hus som sekretariat står i loven; alle citater ordret. (Kilde: https://www.retsinformation.dk/eli/lta/2025/1764)"
+    "holder: Nævnet findes ikke som node, og hullet om nævnet findes. §§ 233 a-233 f, § 233 e, stk. 1, og Nævnenes Hus som sekretariat står i loven; alle citater ordret. (Kilde: https://www.retsinformation.dk/eli/lta/2025/1764)",
+    "holder: Rettet 27/12/2026: emner (sundhed, klage-tilsyn-praksis) er tilføjet, fordi opslaget ellers ville blive ført ind uden: nævnet er oprettet i sundhedsloven og er et klagenævn; Ankenævnet for besøgsrestriktioner har de samme to emner. Emner er et valg om placering, ikke en påstand om retten."
    ]
   },
   {
@@ -19203,6 +19232,9 @@
     "navn": "Digital Sundhed Danmark",
     "ministerium": "min-sundhed-og-kirke",
     "status": "aktiv",
+    "domaener": [
+     "sundhed"
+    ],
     "hjemmel": {
      "tekst": "Lov nr. 1758 af 29/12/2025 om Digital Sundhed Danmark.",
      "kilder": [
@@ -19234,7 +19266,8 @@
    "fra": "C2",
    "reviewer": [
     "holder: Etableringsdato (BEK 1261) og selvejende institution i den offentlige forvaltning (lov 1758 § 1) holder. 'Tidligere navn Sundhedsdatastyrelsen' er en forenkling: institutionen overtager også sundhed.dk, MedCom og regionale opgaver (BEK 591 §§ 2-6). (Kilde: https://www.retsinformation.dk/eli/lta/2026/1261)",
-    "holder: rettet; hjemmesidens adresse er tilføjet. En anden læser har læst kilden og lader rettelsen stå."
+    "holder: rettet; hjemmesidens adresse er tilføjet. En anden læser har læst kilden og lader rettelsen stå.",
+    "holder: Rettet 27/12/2026: emner (sundhed) er tilføjet, fordi opslaget ellers ville blive ført ind uden: Sundhedsdatastyrelsen, hvis opgaver institutionen overtager, loven om institutionen og det forberedende organ har emnet. Emner er et valg om placering, ikke en påstand om retten."
    ]
   },
   {
@@ -29801,9 +29834,7 @@
   {
    "emne": "Ikrafttræden af loven om id-kort",
    "spoergsmaal": "Kun § 17 har en fastsat dato. Hvornår træder resten i kraft, herunder klage til Arbejdsmiljøklagenævnet?",
-   "element": [
-    "lov-arbejdsmiljoeloven"
-   ],
+   "element": [],
    "hvad_afgoer_det": "En ikraftsættelsesbekendtgørelse fra ministeren.",
    "belaeg": [
     {
@@ -29817,7 +29848,7 @@
     "holder: Ordret; §§ 14, 18 og 19 har ingen dato. Lokalt katalog har kun selve loven på 'id-kort', Retsinformations henvisninger viser ingen ikrafttrædelsesbekendtgørelse, og registret har ingen node. Ingen fuld søgning på Retsinformation."
    ],
    "udfald": "uafklaret",
-   "laesning": "Kun § 17 har en dato, 1/1/2027. Resten af loven, herunder klage til Arbejdsmiljøklagenævnet, træder i kraft, når ministeren fastsætter det, og der er ingen bekendtgørelse om det i fortegnelsen pr. 25/12/2026 eller blandt Retsinformations henvisninger 26/12/2026. Efter ejerens afgørelse 6 vises loven ikke som gældende, før den er sat i kraft. § 17 ændrer arbejdsmiljølovens § 72, som ingen af posterne bygger på."
+   "laesning": "Kun § 17 har en dato, 1/1/2027. Resten af loven, herunder klage til Arbejdsmiljøklagenævnet, træder i kraft, når ministeren fastsætter det, og der er ingen bekendtgørelse om det i fortegnelsen pr. 25/12/2026 eller blandt Retsinformations henvisninger 26/12/2026. Efter ejerens afgørelse 6 vises loven ikke som gældende, før den er sat i kraft. § 17 ændrer arbejdsmiljølovens § 72, som ingen af posterne bygger på. Ejeren afgjorde den 27/12/2026, at spørgsmålet ikke længere nævner arbejdsmiljøloven, fordi ingen post bygger på den paragraf, id-kortloven ændrer. Spørgsmålet er stadig åbent, men holder ingen poster ude."
   },
   {
    "emne": "Ophæves byggeskadeforsikringsbekendtgørelsen?",
@@ -31472,6 +31503,33 @@
    "reviewer": [],
    "udfald": "afgjort af ejeren",
    "afgoerelse": "Ejerens afgørelse den 27/12/2026: opslaget bliver det samme og får det nye nummer, den nye dato og den nye adresse. Et nyt opslag oprettes kun, når en anden retsakt overtager. De 195 poster af slagsen erstattet-af står derfor, som de er."
+  },
+  {
+   "emne": "Id-kortloven og posterne om arbejdsmiljøloven",
+   "spoergsmaal": "Skal det åbne spørgsmål om, hvornår id-kortloven træder i kraft, holde posterne om arbejdsmiljøloven ude?",
+   "element": [
+    "lov-arbejdsmiljoeloven"
+   ],
+   "hvad_afgoer_det": "Ejerens valg.",
+   "belaeg": [],
+   "fra": "ejeren",
+   "reviewer": [],
+   "udfald": "afgjort af ejeren",
+   "afgoerelse": "Ejerens afgørelse den 27/12/2026: nej. Spørgsmålet nævner ikke længere arbejdsmiljøloven, for ingen post bygger på § 72, som er den paragraf, id-kortloven ændrer. Spørgsmålet er stadig åbent, men uden et element, så det holder ingen poster ude."
+  },
+  {
+   "emne": "Hvilke poster spørgsmålet om byggeskadeforsikringsbekendtgørelsen holder ude",
+   "spoergsmaal": "Skal det åbne spørgsmål om, hvorvidt byggeskadeforsikringsbekendtgørelsen ophæves, også holde posterne om byggesagsgebyret (BEK nr. 1164/2026) ude?",
+   "element": [
+    "bek-byggeskadeforsikring",
+    "lov-byggeloven|hjemmel_for|bek-byggeskadeforsikring"
+   ],
+   "hvad_afgoer_det": "Ejerens valg.",
+   "belaeg": [],
+   "fra": "ejeren",
+   "reviewer": [],
+   "udfald": "afgjort af ejeren",
+   "afgoerelse": "Ejerens afgørelse den 27/12/2026: nej. Spørgsmålet holder kun de to poster om selve forsikringsbekendtgørelsen ude (67 og 323), som derfor har deres egen lovændring i feltet lovaendring. De 20 andre poster, de før blev ført ind sammen med, føres ind 1/1/2027. Spørgsmålet er stadig åbent."
   }
  ],
  "nye_noder": [
