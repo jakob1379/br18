@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 207 · kanter: 456
+Noder: 208 · kanter: 457
 
 ```mermaid
 flowchart LR
@@ -34,6 +34,7 @@ flowchart LR
     eu_dir_2011_92["Direktiv 2011/92/EU om vurdering af visse offentlige og private projekters indvirkning på miljøet (VVM)"]:::eu
     eu_dir_2013_30["Direktiv 2013/30/EU om sikkerhed i forbindelse med offshore olie- og gasaktiviteter (offshoresikkerhedsdirektivet)"]:::eu
     eu_dir_2014_52["Direktiv 2014/52/EU om ændring af VVM-direktivet"]:::eu
+    eu_dir_1991_676["Direktiv 91/676/EØF om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget"]:::eu
     eu_dir_1992_43["Direktiv 92/43/EØF om bevaring af naturtyper samt vilde dyr og planter (habitatdirektivet)"]:::eu
     eu_dir_2008_105["Direktivet om miljøkvalitetskrav – direktiv 2008/105/EF af 16. december 2008"]:::eu
     eu_dir_2014_30["EMC-direktivet 2014/30/EU"]:::eu
@@ -651,6 +652,7 @@ flowchart LR
     min_klima_energi_og_forsyning -->|ressortansvar| bek_bbr_finansiering_kombit
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_stoej_vindmoeller
     sty_energistyrelsen -->|udsteder| bek_affaldsvarmeprisloft
+    lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_1991_676
     bek_miljoeaktiviteter -->|hjemmel_for| reg_forskrifter_bygge_anlaeg
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_spildevand -->|hjemmel_for| plan_spildevandsplan

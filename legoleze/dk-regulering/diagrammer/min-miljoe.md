@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 183 · kanter: 374
+Noder: 184 · kanter: 376
 
 ```mermaid
 flowchart LR
@@ -26,6 +26,7 @@ flowchart LR
     eu_dir_2010_75["Direktiv 2010/75/EU om industrielle emissioner (IED)"]:::eu
     eu_dir_2011_92["Direktiv 2011/92/EU om vurdering af visse offentlige og private projekters indvirkning på miljøet (VVM)"]:::eu
     eu_dir_2013_30["Direktiv 2013/30/EU om sikkerhed i forbindelse med offshore olie- og gasaktiviteter (offshoresikkerhedsdirektivet)"]:::eu
+    eu_dir_1991_676["Direktiv 91/676/EØF om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget"]:::eu
     eu_dir_1992_43["Direktiv 92/43/EØF om bevaring af naturtyper samt vilde dyr og planter (habitatdirektivet)"]:::eu
     eu_dir_2008_105["Direktivet om miljøkvalitetskrav – direktiv 2008/105/EF af 16. december 2008"]:::eu
     eu_dir_2020_2184["Drikkevandsdirektivet – direktiv (EU) 2020/2184 af 16. december 2020 (omarbejdning)"]:::eu
@@ -550,6 +551,8 @@ flowchart LR
     min_miljoe -->|udsteder| bek_habitat
     sty_miljoestyrelsen -->|udsteder| plan_natura2000_planer
     min_miljoe -->|udsteder| bek_vandindvinding
+    lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_1991_676
+    lov_vandforsyningsloven -->|implementerer_EU| eu_dir_1991_676
     bek_affald -->|hjemmel_for| plan_affaldsplan
     bek_affaldsaktoer -->|hjemmel_for| reg_affaldsregulativer
     bek_affald -->|implementerer_EU| eu_dir_2008_98

@@ -1,0 +1,126 @@
+[
+ {
+  "hvor": "eu-dir-2025-794.url",
+  "sikkerhed": "sandsynlig",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "eu-dir-2025-794.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "eu-dir-2023-2864.url",
+  "sikkerhed": "sandsynlig",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "eu-dir-2023-2864.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-aarsregnskabsloven|implementerer_EU|eu-dir-2025-794",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-aarsregnskabsloven|implementerer_EU|eu-dir-2023-2864",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-selskabsloven|implementerer_EU|eu-dir-2023-2864",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/331",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

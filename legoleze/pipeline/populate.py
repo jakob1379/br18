@@ -655,7 +655,8 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
         vals = {k: v for k, v in new.items() if k not in ("kilder", "sikkerhed")}
         same = all(old.get(k) == v for k, v in vals.items())
         kept = {k: v for k, v in old.items() if same or k != "regel"}
-        node[r["felt"]] = {**kept, **new, "kilder": list(dict.fromkeys(new["kilder"] + (old["kilder"] if same else [])))}
+        samlet = {**kept, **new, "kilder": list(dict.fromkeys(new["kilder"] + (old["kilder"] if same else [])))}
+        node[r["felt"]] = {k: v for k, v in samlet.items() if v is not None}
     for h in f.get("huller", []):
         reg["huller"].append({"emne": h["emne"], "type": h["type"], "beskrivelse": h["beskrivelse"], "noder": h.get("noder", []),
                               "kilder": [k for k in h.get("kilder", []) if B.URL_RE.match(str(k))], "domaener": [omr],
@@ -1302,6 +1303,9 @@ def selftest() -> None:
     merge(fix, reg, {u: ("ok", page)}, set())
     assert reg["nodes"][0]["url"] == {"vaerdi": "https://n.dk/", "kilder": [u], "sikkerhed": "verificeret"}
     assert merge(fix, reg, {u: ("ok", page)}, set(), {review(fix)[0]["hvor"]: "delvist"})[0]["sikkerhed"] == "sandsynlig"
+    reg["nodes"][0]["identifikatorer"] = {"celex": "3", "eli": "https://x.eu/", "kilder": [], "sikkerhed": "ukendt"}
+    merge({"omraade": "x", "rettelser": [{"id": "n", "felt": "identifikatorer", "eli": None, "belaeg": [{"url": u, "citat": q}]}]}, reg, {u: ("ok", page)}, set())
+    assert reg["nodes"][0]["identifikatorer"] == {"celex": "3", "kilder": [u], "sikkerhed": "verificeret"}, reg["nodes"][0]["identifikatorer"]
     fix["rettelser"][0]["vaerdi"] = "https://andet.dk/"
     assert "afvist" in merge(fix, reg, {u: ("død", "HTTP 404")}, set())[0] and reg["nodes"][0]["url"]["vaerdi"] == "https://n.dk/"
     pu = "https://www.retsinformation.dk/eli/lta/1/1"

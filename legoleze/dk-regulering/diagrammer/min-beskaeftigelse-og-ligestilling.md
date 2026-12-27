@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 177 · kanter: 325
+Noder: 184 · kanter: 333
 
 ```mermaid
 flowchart LR
@@ -15,20 +15,27 @@ flowchart LR
     classDef kilde fill:#eee,stroke:#666,color:#222
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_beskaeftigelse_og_ligestilling["Beskæftigelses- og Ligestillingsministeriet"]:::ministerium
+    eu_dir_2017_164["Direktiv (EU) 2017/164 om den fjerde liste over vejledende grænseværdier for erhvervsmæssig eksponering"]:::eu
+    eu_dir_2019_1831["Direktiv (EU) 2019/1831 om den femte liste over vejledende grænseværdier for erhvervsmæssig eksponering"]:::eu
     eu_dir_2023_2668["Direktiv (EU) 2023/2668 om ændring af direktiv 2009/148/EF (asbest)"]:::eu
+    eu_dir_2024_869["Direktiv (EU) 2024/869 om ændring af direktiv 2004/37/EF og 98/24/EF (grænseværdier for bly og diisocyanater)"]:::eu
     eu_dir_1999_92["Direktiv 1999/92/EF om minimumsforskrifter for sikkerhed og sundhed for arbejdstagere, som kan udsættes for risiko for eksplosiv atmosfære (ATEX-brugerdirektivet)"]:::eu
+    eu_dir_2000_39["Direktiv 2000/39/EF om den første liste over vejledende grænseværdier for erhvervsmæssig eksponering"]:::eu
     eu_dir_2000_54["Direktiv 2000/54/EF om beskyttelse af arbejdstagerne mod risici i forbindelse med at være udsat for biologiske agenser under arbejdet"]:::eu
     eu_dir_2002_44["Direktiv 2002/44/EF om fysiske agenser (vibrationer)"]:::eu
     eu_dir_2003_10["Direktiv 2003/10/EF om fysiske agenser (støj)"]:::eu
     eu_dir_2003_88["Direktiv 2003/88/EF om visse aspekter i forbindelse med tilrettelæggelse af arbejdstiden (arbejdstidsdirektivet)"]:::eu
     eu_dir_2004_37["Direktiv 2004/37/EF om beskyttelse af arbejdstagerne mod risici for at blive udsat for kræftfremkaldende stoffer, mutagener eller reproduktionstoksiske stoffer under arbejdet (CMRD)"]:::eu
+    eu_dir_2006_15["Direktiv 2006/15/EF om den anden liste over vejledende grænseværdier for erhvervsmæssig eksponering"]:::eu
     eu_dir_2006_42["Direktiv 2006/42/EF om maskiner (maskindirektivet)"]:::eu
     eu_dir_2009_104["Direktiv 2009/104/EF om minimumsforskrifter for arbejdstagernes brug af arbejdsudstyr (arbejdsudstyrsdirektivet)"]:::eu
     eu_dir_2009_148["Direktiv 2009/148/EF om beskyttelse af arbejdstagerne mod risici for asbestpåvirkning"]:::eu
+    eu_dir_2009_161["Direktiv 2009/161/EU om den tredje liste over vejledende grænseværdier for erhvervsmæssig eksponering"]:::eu
     eu_dir_2013_30["Direktiv 2013/30/EU om sikkerhed i forbindelse med offshore olie- og gasaktiviteter (offshoresikkerhedsdirektivet)"]:::eu
     eu_dir_2013_35["Direktiv 2013/35/EU om fysiske agenser (elektromagnetiske felter)"]:::eu
     eu_dir_2014_33["Direktiv 2014/33/EU om elevatorer og sikkerhedskomponenter til elevatorer"]:::eu
     eu_dir_2014_68["Direktiv 2014/68/EU om trykbærende udstyr (PED)"]:::eu
+    eu_dir_1991_322["Direktiv 91/322/EØF om etablering af vejledende grænseværdier til gennemførelse af direktiv 80/1107/EØF"]:::eu
     eu_dir_2015_1535["Europa-Parlamentets og Rådets direktiv (EU) 2015/1535 af 9. september 2015 om en informationsprocedure med hensyn til tekniske forskrifter og forskrifter for informationssamfundets tjenester (informationsproceduredirektivet, TRIS)"]:::eu
     eu_dir_2005_36["Europa-Parlamentets og Rådets direktiv 2005/36/EF af 7. september 2005 om anerkendelse af erhvervsmæssige kvalifikationer"]:::eu
     eu_reg_2008_1272["Forordning (EF) nr. 1272/2008 (CLP)"]:::eu
@@ -506,6 +513,14 @@ flowchart LR
     min_beskaeftigelse_og_ligestilling -->|tilsyn| org_seniorpensionsenheden
     min_beskaeftigelse_og_ligestilling -->|udsteder| bek_boedeforelaeg_rut
     sty_arbejdstilsynet -->|udsteder| bek_trykbaerende_udstyr
+    bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_1991_322
+    bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_2000_39
+    bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_2006_15
+    bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_2009_161
+    bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_2017_164
+    bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_2019_1831
+    bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_2024_869
+    bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_2023_2668
     bek_elevatorer -->|implementerer_EU| eu_dir_2014_33
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_trykbaerende_udstyr -->|implementerer_EU| eu_dir_2014_68

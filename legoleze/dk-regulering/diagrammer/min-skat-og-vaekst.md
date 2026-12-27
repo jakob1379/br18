@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 73 · kanter: 152
+Noder: 74 · kanter: 155
 
 ```mermaid
 flowchart LR
@@ -16,6 +16,7 @@ flowchart LR
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_skat_og_vaekst["Skatte- og Vækstministeriet"]:::ministerium
     eu_dir_2015_849["Direktiv (EU) 2015/849 om forebyggende foranstaltninger mod anvendelse af det finansielle system til hvidvask af penge eller finansiering af terrorisme (4. hvidvaskdirektiv)"]:::eu
+    eu_dir_2023_2864["Direktiv (EU) 2023/2864 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt (ESAP) og dets funktionsmåde"]:::eu
     eu_dir_2009_138["Direktiv 2009/138/EF om adgang til og udøvelse af forsikrings- og genforsikringsvirksomhed (Solvens II)"]:::eu
     eu_dir_2013_36["Direktiv 2013/36/EU om adgang til at udøve virksomhed som kreditinstitut og om tilsyn med kreditinstitutter og investeringsselskaber (CRD IV)"]:::eu
     eu_dir_2014_65["Direktiv 2014/65/EU om markeder for finansielle instrumenter (MiFID II)"]:::eu
@@ -239,6 +240,9 @@ flowchart LR
     kilde_spillemyndigheden_juridisk_vejledning -->|henviser_til| lov_spilleloven
     sty_danmarks_faengsler -->|klageinstans| sty_gaeldsstyrelsen
     lov_inddrivelsesloven -->|hjemmel_for| bek_skatteankestyrelsen
+    lov_finansiel_virksomhed -->|implementerer_EU| eu_dir_2023_2864
+    lov_forsikringsvirksomhed -->|implementerer_EU| eu_dir_2023_2864
+    lov_kapitalmarkedsloven -->|implementerer_EU| eu_dir_2023_2864
 ```
 
 [← Overblik](oversigt.md)

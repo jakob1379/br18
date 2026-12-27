@@ -1,0 +1,82 @@
+{
+ "omraade": "digitalisering-tele",
+ "noder": [
+  {
+   "id": "eu-reg-2024-1309",
+   "navn": "Forordning (EU) 2024/1309 om gigabitinfrastruktur",
+   "type": "eu-forordning",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "digitalisering-tele",
+    "eu"
+   ],
+   "url": {
+    "vaerdi": "https://eur-lex.europa.eu/eli/reg/2024/1309/oj",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+      "citat": "Som bilag 1 til loven er medtaget Europa-Parlamentets og Rådets forordning (EU) 2024/1309 af 29. april 2024 om foranstaltninger til reduktion af omkostningerne ved etablering af gigabitnet til elektronisk kommunikation, om ændring af forordning (EU) 2015/2120 og om ophævelse af direktiv 2014/61/EU (forordningen om gigabitinfrastruktur), EU-Tidende, L af 8. maj 2024."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "celex": "32024R1309",
+    "eli": "https://eur-lex.europa.eu/eli/reg/2024/1309/oj",
+    "andet": "Vedtaget 29/4/2024; EUT L af 8/5/2024. Anvendes fra 12/11/2025; enkelte bestemmelser har andre datoer (art. 19).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+      "citat": "Som bilag 1 til loven er medtaget Europa-Parlamentets og Rådets forordning (EU) 2024/1309 af 29. april 2024 om foranstaltninger til reduktion af omkostningerne ved etablering af gigabitnet til elektronisk kommunikation, om ændring af forordning (EU) 2015/2120 og om ophævelse af direktiv 2014/61/EU (forordningen om gigabitinfrastruktur), EU-Tidende, L af 8. maj 2024."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+      "citat": "Den finder anvendelse fra den 12. november 2025."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+      "citat": "under henvisning til traktaten om Den Europæiske Unions funktionsmåde, særlig artikel 114"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+      "citat": "Ifølge artikel 288 i EUF-Traktaten gælder en forordning umiddelbart i hver medlemsstat."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+      "citat": "ELI: http://data.europa.eu/eli/reg/2024/1309/oj"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "Traktaten om Den Europæiske Unions funktionsmåde, særlig art. 114 (præamblen). Forordningen gælder umiddelbart i Danmark.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+      "citat": "under henvisning til traktaten om Den Europæiske Unions funktionsmåde, særlig artikel 114"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+      "citat": "Ifølge artikel 288 i EUF-Traktaten gælder en forordning umiddelbart i hver medlemsstat."
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "eu-reg-2024-1309",
+   "type": "henviser_til",
+   "to": "eu-dir-2018-1972",
+   "beskrivelse": "Art. 2: definitionerne i direktiv (EU) 2018/1972 gælder også i forordningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "I denne forordning finder definitionerne i direktiv (EU) 2018/1972 anvendelse"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "Oplysninger, der allerede gælder i dag, fra afsnittet i_dag i skiftelisten. Hvert citat er slået op på den nævnte side. Adresserne hos EUR-Lex er ikke hentet."
+}

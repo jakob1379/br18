@@ -1,0 +1,89 @@
+{
+ "omraade": "miljoe",
+ "noder": [
+  {
+   "id": "eu-dir-1991-676",
+   "navn": "Direktiv 91/676/EØF om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget",
+   "type": "eu-direktiv",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "miljoe",
+    "eu"
+   ],
+   "url": {
+    "vaerdi": "https://eur-lex.europa.eu/eli/dir/1991/676/oj",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+      "citat": "dele af Rådets direktiv 91/676/EØF af 12. december 1991 om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget, EF-Tidende 1991, nr. L 375, side 1"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "celex": "31991L0676",
+    "eli": "https://eur-lex.europa.eu/eli/dir/1991/676/oj",
+    "andet": "Rådets direktiv af 12/12/1991; EFT L 375 af 1991, s. 1. Senest ændret ved direktiv (EU) 2026/288.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+      "citat": "dele af Rådets direktiv 91/676/EØF af 12. december 1991 om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget, EF-Tidende 1991, nr. L 375, side 1"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/759",
+      "citat": "og Kommissionens direktiv (EU) 2026/288 af 9. februar 2026 om ændring af Rådets direktiv 91/676/EØF for så vidt angår anvendelsen af visse gødningsmaterialer fra husdyrgødning, EU-Tidende, L af 10. februar 2026."
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-miljoebeskyttelsesloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-1991-676",
+   "beskrivelse": "Titelfodnoten til LBK nr. 842 af 11/09/2026 siger, at loven gennemfører dele af direktivet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2011/92/EU af 13. december 2011"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "dele af Rådets direktiv 91/676/EØF af 12. december 1991 om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget"
+    }
+   ]
+  },
+  {
+   "from": "lov-husdyrbrugloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-1991-676",
+   "beskrivelse": "Titelfodnoten til LBK nr. 1065 af 21/08/2025 siger, at loven gennemfører dele af direktivet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2011/92/EU af 13. december 2011"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1065",
+     "citat": "og dele af Rådets direktiv 91/676/EØF af 12. december 1991, EF-Tidende 1991, nr. L 375, side 1"
+    }
+   ]
+  },
+  {
+   "from": "lov-vandforsyningsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-1991-676",
+   "beskrivelse": "Titelfodnoten til LBK nr. 1149 af 28/10/2024 siger, at loven gennemfører dele af direktivet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Rådets direktiv 91/676/EØF af 12. december 1991 om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "Oplysninger, der allerede gælder i dag, fra afsnittet i_dag i skiftelisten. Hvert citat er slået op på den nævnte side. Adresserne hos EUR-Lex er ikke hentet."
+}

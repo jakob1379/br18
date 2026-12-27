@@ -1,0 +1,129 @@
+{
+ "omraade": "transport",
+ "noder": [
+  {
+   "id": "lov-cityring",
+   "navn": "Lov om en Cityring",
+   "type": "lov",
+   "ministerium": "min-by-land-og-transport",
+   "status": "aktiv",
+   "domaener": [
+    "transport"
+   ],
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/1939",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+      "citat": "Herved bekendtgøres lov nr. 552 af 6. juni 2007 om en Cityring"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2021/1939",
+    "lovtidende": "LBK nr. 1939 af 30/09/2021",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+      "citat": "Herved bekendtgøres lov nr. 552 af 6. juni 2007 om en Cityring"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+      "citat": "By-, Land- og Transportministeriet Bekendtgørelse af lov om en Cityring"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+      "citat": "bemyndiges til at træffe dispositioner i henhold til denne lov til projektering og anlæg af en Cityring som en metro."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+      "citat": "§ 2. Metroselskabet I/S forestår projektering, anlæg og drift af en Cityring."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/560",
+      "citat": "§ 14 I lov om en Cityring, jf. lovbekendtgørelse nr. 1939 af 30. september 2021, foretages følgende ændring"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/560",
+      "citat": "§ 21 Loven træder i kraft den 1. juli 2025."
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+      "citat": "Herved bekendtgøres lov nr. 552 af 6. juni 2007 om en Cityring"
+     }
+    ]
+   },
+   "note": "Loven giver hjemmel til at projektere, anlægge og drive Cityringen som metro. Metroselskabet I/S står for projektering, anlæg og drift (§ 2)."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "lov-cityring",
+   "beskrivelse": "Loven hører under by-, land- og transportministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+     "citat": "By-, Land- og Transportministeriet Bekendtgørelse af lov om en Cityring"
+    }
+   ]
+  },
+  {
+   "from": "lov-cityring",
+   "type": "hjemmel_for",
+   "to": "bek-trafikstyrelsen-opgaver",
+   "beskrivelse": "BEK nr. 169 af 27/01/2026 er bl.a. udstedt i medfør af lovens § 17, stk. 1 og 5. Trafikstyrelsen udøver ministerens beføjelse i lovens § 15, stk. 4 (§ 5), og styrelsens afgørelser efter lovens § 15 kan ikke påklages (§ 21).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+     "citat": "§ 17, stk. 1 og 5, i lov om en Cityring, jf. lovbekendtgørelse nr. 1939 af 30. september 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+     "citat": "§ 5. Transportministerens beføjelse i § 15, stk. 4, i lov om Cityring udøves af Trafikstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+     "citat": "§ 21. Afgørelser truffet af Trafikstyrelsen efter § 15 i lov om en Cityring eller regler fastsat i medfør heraf, jf. § 5 i denne bekendtgørelse, kan ikke påklages til transportministeren eller anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "from": "lov-cityring",
+   "type": "hjemmel_for",
+   "to": "sty-trafikstyrelsen",
+   "beskrivelse": "§ 15: Trafikstyrelsen godkender bl.a. den samlede tunnelkonstruktion og de banetekniske anlæg.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+     "citat": "§ 15. Trafikstyrelsen godkender følgende: 1) Den samlede tunnelkonstruktion"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+     "citat": "2) De banetekniske anlæg."
+    }
+   ]
+  },
+  {
+   "from": "lov-cityring",
+   "type": "hjemmel_for",
+   "to": "org-metroselskabet",
+   "beskrivelse": "§ 2: Metroselskabet I/S står for projektering, anlæg og drift af Cityringen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1939",
+     "citat": "§ 2. Metroselskabet I/S forestår projektering, anlæg og drift af en Cityring."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "Oplysninger, der allerede gælder i dag, fra afsnittet i_dag i skiftelisten. Hvert citat er slået op på den nævnte side. Adresserne hos EUR-Lex er ikke hentet."
+}

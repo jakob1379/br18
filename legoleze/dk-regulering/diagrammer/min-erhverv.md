@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 342 · kanter: 609
+Noder: 344 · kanter: 613
 
 ```mermaid
 flowchart LR
@@ -17,6 +17,8 @@ flowchart LR
     min_erhverv["Erhvervsministeriet"]:::ministerium
     eu_reg_2011_305["Byggevareforordningen (EU) nr. 305/2011 (CPR)"]:::eu
     eu_dir_2015_849["Direktiv (EU) 2015/849 om forebyggende foranstaltninger mod anvendelse af det finansielle system til hvidvask af penge eller finansiering af terrorisme (4. hvidvaskdirektiv)"]:::eu
+    eu_dir_2023_2864["Direktiv (EU) 2023/2864 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt (ESAP) og dets funktionsmåde"]:::eu
+    eu_dir_2025_794["Direktiv (EU) 2025/794 om ændring af de datoer, fra hvilke medlemsstaterne skal anvende visse krav til virksomheders bæredygtighedsrapportering og due diligence"]:::eu
     eu_dir_1999_92["Direktiv 1999/92/EF om minimumsforskrifter for sikkerhed og sundhed for arbejdstagere, som kan udsættes for risiko for eksplosiv atmosfære (ATEX-brugerdirektivet)"]:::eu
     eu_dir_2000_54["Direktiv 2000/54/EF om beskyttelse af arbejdstagerne mod risici i forbindelse med at være udsat for biologiske agenser under arbejdet"]:::eu
     eu_dir_2002_44["Direktiv 2002/44/EF om fysiske agenser (vibrationer)"]:::eu
@@ -951,6 +953,10 @@ flowchart LR
     bek_maskiner -->|implementerer_EU| eu_dec_2012_32
     min_erhverv -->|ressortansvar| bek_trykbaerende_udstyr
     sty_arbejdstilsynet -->|udsteder| bek_trykbaerende_udstyr
+    lov_aarsregnskabsloven -->|implementerer_EU| eu_dir_2025_794
+    lov_aarsregnskabsloven -->|implementerer_EU| eu_dir_2023_2864
+    lov_selskabsloven -->|implementerer_EU| eu_dir_2023_2864
+    lov_revisorloven -->|implementerer_EU| eu_dir_2023_2864
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| sty_faerdselsstyrelsen
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| bek_farligt_gods_vejtransport

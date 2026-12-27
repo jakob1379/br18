@@ -1,0 +1,140 @@
+{
+ "omraade": "erhvervsret",
+ "noder": [
+  {
+   "id": "eu-dir-2025-794",
+   "navn": "Direktiv (EU) 2025/794 om ændring af de datoer, fra hvilke medlemsstaterne skal anvende visse krav til virksomheders bæredygtighedsrapportering og due diligence",
+   "type": "eu-direktiv",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "erhvervsret",
+    "eu"
+   ],
+   "url": {
+    "vaerdi": "https://eur-lex.europa.eu/eli/dir/2025/794/oj",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+      "citat": "direktiv (EU) 2025/794 af 14. april 2025 om ændring af direktiv (EU) 2022/2464 og (EU) 2024/1760 for så vidt angår de datoer, fra hvilke medlemsstaterne skal anvende visse krav til virksomheders bæredygtighedsrapportering og due diligence, EU-Tidende, L af 16. april 2025"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "celex": "32025L0794",
+    "eli": "https://eur-lex.europa.eu/eli/dir/2025/794/oj",
+    "andet": "Vedtaget 14/4/2025; EUT L af 16/4/2025. Ændrer direktiv (EU) 2022/2464 og (EU) 2024/1760.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+      "citat": "direktiv (EU) 2025/794 af 14. april 2025 om ændring af direktiv (EU) 2022/2464 og (EU) 2024/1760 for så vidt angår de datoer, fra hvilke medlemsstaterne skal anvende visse krav til virksomheders bæredygtighedsrapportering og due diligence, EU-Tidende, L af 16. april 2025"
+     }
+    ]
+   }
+  },
+  {
+   "id": "eu-dir-2023-2864",
+   "navn": "Direktiv (EU) 2023/2864 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt (ESAP) og dets funktionsmåde",
+   "type": "eu-direktiv",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "erhvervsret",
+    "eu"
+   ],
+   "url": {
+    "vaerdi": "https://eur-lex.europa.eu/eli/dir/2023/2864/oj",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+      "citat": "direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde, EU-Tidende, L af 20. december 2023"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "celex": "32023L2864",
+    "eli": "https://eur-lex.europa.eu/eli/dir/2023/2864/oj",
+    "andet": "Vedtaget 13/12/2023; EUT L af 20/12/2023.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+      "citat": "direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde, EU-Tidende, L af 20. december 2023"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+      "citat": "offentliggørelse i det fælles europæiske adgangspunkt (ESAP)"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-aarsregnskabsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2025-794",
+   "beskrivelse": "Titelfodnoten til LBK nr. 402 af 23/03/2026 siger, at loven gennemfører dele af direktivet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Rådets direktiv 1982/891/EØF af 17. december 1982"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+     "citat": "og dele af Europa-Parlamentets og Rådets direktiv (EU) 2025/794 af 14. april 2025 om ændring af direktiv (EU) 2022/2464 og (EU) 2024/1760"
+    }
+   ]
+  },
+  {
+   "from": "lov-aarsregnskabsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2023-2864",
+   "beskrivelse": "Titelfodnoten, som affattet ved LOV nr. 729 af 01/09/2026, nævner direktivet blandt dem, loven gennemfører.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "1. I fodnoten til lovens titel indsættes efter »L af 21. december 2023,«: »Europa-Parlamentets og Rådets direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Rådets direktiv 1982/891/EØF af 17. december 1982"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende, jf. dog stk. 2-4."
+    }
+   ]
+  },
+  {
+   "from": "lov-selskabsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2023-2864",
+   "beskrivelse": "Titelfodnoten, som affattet ved LOV nr. 729 af 01/09/2026, siger, at loven gennemfører dele af direktivet. De nye regler om indsendelse af oplysninger til det fælles europæiske adgangspunkt (kapitel 2 a) træder først i kraft 10/1/2030.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "og dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/331",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2004/25/EF af 21. april 2004 om overtagelsestilbud"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "2. Efter kapitel 2 indsættes: Kapitel 2 a Indsendelse og videresendelse af oplysninger med henblik på offentliggørelse i det fælles europæiske adgangspunkt (ESAP)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "Stk. 4. § 5, nr. 2 og 3, træder i kraft den 10. januar 2030."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende, jf. dog stk. 2-4."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "Oplysninger, der allerede gælder i dag, fra afsnittet i_dag i skiftelisten. Hvert citat er slået op på den nævnte side. Adresserne hos EUR-Lex er ikke hentet."
+}

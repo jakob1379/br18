@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 131 · kanter: 235
+Noder: 132 · kanter: 239
 
 ```mermaid
 flowchart LR
@@ -116,6 +116,7 @@ flowchart LR
     lov_minkaflivningsloven["Lov om aflivning af og midlertidigt forbud mod hold af mink"]:::retsakt
     lov_buskoerselsloven["Lov om buskørsel"]:::retsakt
     lov_bygningsfredningsloven["Lov om bygningsfredning og bevaring af bygninger og bymiljøer"]:::retsakt
+    lov_cityring["Lov om en Cityring"]:::retsakt
     lov_masteloven["Lov om etablering og fælles udnyttelse af master til radiokommunikationsformål m.v. (masteloven)"]:::retsakt
     lov_ekspropriationsprocesloven["Lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom (ekspropriationsprocesloven)"]:::retsakt
     lov_godskoerselsloven["Lov om godskørsel"]:::retsakt
@@ -375,6 +376,10 @@ flowchart LR
     vejl_fingerplan_2019 -->|henviser_til| plan_detailhandel_hovedstadsomraadet
     min_by_land_og_transport -->|klageinstans| sty_trafikstyrelsen
     min_by_land_og_kirke -->|udsteder| bek_plandata
+    min_by_land_og_transport -->|ressortansvar| lov_cityring
+    lov_cityring -->|hjemmel_for| bek_trafikstyrelsen_opgaver
+    lov_cityring -->|hjemmel_for| sty_trafikstyrelsen
+    lov_cityring -->|hjemmel_for| org_metroselskabet
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_br18 -->|implementerer_EU| eu_dir_2010_31
     bek_br18 -.->|implementerer_EU| eu_dir_2024_1275

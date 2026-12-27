@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 139 · kanter: 262
+Noder: 140 · kanter: 263
 
 ```mermaid
 flowchart LR
@@ -22,6 +22,7 @@ flowchart LR
     eu_dir_2010_75["Direktiv 2010/75/EU om industrielle emissioner (IED)"]:::eu
     eu_dir_2011_92["Direktiv 2011/92/EU om vurdering af visse offentlige og private projekters indvirkning på miljøet (VVM)"]:::eu
     eu_dir_2014_52["Direktiv 2014/52/EU om ændring af VVM-direktivet"]:::eu
+    eu_dir_1991_676["Direktiv 91/676/EØF om beskyttelse af vand mod forurening forårsaget af nitrater, der stammer fra landbruget"]:::eu
     eu_dir_1992_43["Direktiv 92/43/EØF om bevaring af naturtyper samt vilde dyr og planter (habitatdirektivet)"]:::eu
     eu_dir_2008_105["Direktivet om miljøkvalitetskrav – direktiv 2008/105/EF af 16. december 2008"]:::eu
     eu_reg_2006_1907["Forordning (EF) nr. 1907/2006 (REACH)"]:::eu
@@ -404,6 +405,7 @@ flowchart LR
     min_miljoe -->|udsteder| bek_habitat
     min_natur_og_dyrevelfaerd -->|ressortansvar| bek_habitat
     sty_miljoestyrelsen -->|udsteder| plan_natura2000_planer
+    lov_husdyrbrugloven -->|implementerer_EU| eu_dir_1991_676
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2010_75
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2003_4
