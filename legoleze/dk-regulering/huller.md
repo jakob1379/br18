@@ -632,7 +632,7 @@
 
 | Sikkerhed | Antal |
 |-----------|------:|
-| verificeret | 13734 |
+| verificeret | 13738 |
 | sandsynlig | 875 |
 | ukendt | 960 |
 

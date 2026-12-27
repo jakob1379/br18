@@ -942,7 +942,7 @@ meta:
     og lov om en Cityring er nye, fundet i titelfodnoterne og indledningerne til danske love og bekendtgørelser. EUR-Lex er ikke hentet, så adresserne
     dér er dannet efter registrets mønster og står som sandsynlig; numre, titler og datoer er citeret fra den danske retsakt. Ingen kontrollant
     har dømt de nye påstande. Tre tekster og kilder om bekendtgørelsen om supplerende bestemmelser til maskinforordningen viser nu den gældende
-    BEK nr. 727/2024 med dens ændring. Registry''et gik fra 1.665 til 1.677 noder og fra 3.811 til 3.830 kanter (3.711 til 3.730 verificeret og
+    BEK nr. 727/2024 med dens ændring. Registry''et gik fra 1.665 til 1.677 noder og fra 3.811 til 3.834 kanter (3.711 til 3.734 verificeret og
     100 sandsynlig som før); antallet af huller (365) er det samme.'
   - Katalog ajourført 2026-12-25 fra Retsinformations søgeeksport, hentet samme dag for alle samlinger. Retsinformation markerer et dokument som
     historisk, når den ophævende forskrift er udstedt, også når ophævelsen først virker senere. Kataloget holder derfor et markeret dokument gældende
@@ -185799,6 +185799,44 @@ edges:
   sikkerhed: verificeret
   domaener:
   - transport
+- type: implementerer_EU
+  from: lov-revisorloven
+  to: eu-dir-2023-2864
+  beskrivelse: Titelfodnoten, som affattet ved LOV nr. 729 af 01/09/2026, nævner direktivet blandt dem, loven gennemfører.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/729
+  - https://www.retsinformation.dk/eli/lta/2025/206
+  sikkerhed: verificeret
+  domaener:
+  - erhvervsret
+- type: implementerer_EU
+  from: lov-finansiel-virksomhed
+  to: eu-dir-2023-2864
+  beskrivelse: Titelfodnoten til LBK nr. 432 af 16/04/2026 siger, at loven gennemfører dele af direktivet.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/432
+  sikkerhed: verificeret
+  domaener:
+  - finansiel
+- type: implementerer_EU
+  from: lov-forsikringsvirksomhed
+  to: eu-dir-2023-2864
+  beskrivelse: Titelfodnoten til LBK nr. 461 af 26/04/2026 siger, at loven gennemfører dele af direktivet.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/461
+  sikkerhed: verificeret
+  domaener:
+  - finansiel
+- type: implementerer_EU
+  from: lov-kapitalmarkedsloven
+  to: eu-dir-2023-2864
+  beskrivelse: Titelfodnoten til LBK nr. 464 af 01/05/2026 siger, at loven gennemfører dele af direktiv 2004/25/EF og 2014/65/EU, som de er ændret
+    ved dette direktiv.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/464
+  sikkerhed: verificeret
+  domaener:
+  - finansiel
 huller:
 - emne: Standarder (DS, DS/EN, Eurocodes, harmoniserede standarder) bag betalingsmur
   type: betalingsmur

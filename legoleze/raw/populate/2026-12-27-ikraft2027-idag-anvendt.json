@@ -1670,6 +1670,143 @@
      "citat": "I denne forordning finder definitionerne i direktiv (EU) 2018/1972 anvendelse"
     }
    ]
+  },
+  {
+   "index": 92,
+   "element": "lov-revisorloven|implementerer_EU|eu-dir-2023-2864",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "lov-revisorloven",
+    "to": "eu-dir-2023-2864",
+    "beskrivelse": "Titelfodnoten, som affattet ved LOV nr. 729 af 01/09/2026, nævner direktivet blandt dem, loven gennemfører.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/729",
+     "https://www.retsinformation.dk/eli/lta/2025/206"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "erhvervsret"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "§ 3 I revisorloven, jf. lovbekendtgørelse nr. 206 af 20. februar 2025, som ændret ved § 2 i lov nr. 480 af 22. maj 2024, foretages følgende ændringer: 1. I fodnoten til lovens titel ændres"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "EU-Tidende 2022, nr. L 322, side 15, og Europa-Parlamentets og Rådets direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde, EU-Tidende, L af 20. december 2023."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/206",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2006/43/EF af 17. maj 2006"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende, jf. dog stk. 2-4."
+    }
+   ],
+   "grund": "Kontrollen af dagens rettelser fandt, at relationen manglede."
+  },
+  {
+   "index": 93,
+   "element": "lov-finansiel-virksomhed|implementerer_EU|eu-dir-2023-2864",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "lov-finansiel-virksomhed",
+    "to": "eu-dir-2023-2864",
+    "beskrivelse": "Titelfodnoten til LBK nr. 432 af 16/04/2026 siger, at loven gennemfører dele af direktivet.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/432"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "finansiel"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører Rådets direktiv 86/635/EØF af 8. december 1986"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde, EU-Tidende, L af 20. december 2023"
+    }
+   ],
+   "grund": "Kontrollen af dagens rettelser fandt, at relationen manglede."
+  },
+  {
+   "index": 94,
+   "element": "lov-forsikringsvirksomhed|implementerer_EU|eu-dir-2023-2864",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "lov-forsikringsvirksomhed",
+    "to": "eu-dir-2023-2864",
+    "beskrivelse": "Titelfodnoten til LBK nr. 461 af 26/04/2026 siger, at loven gennemfører dele af direktivet.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/461"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "finansiel"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/461",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2009/138/EF af 25. november 2009"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/461",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/2864 af 13. december 2023 om ændring af visse direktiver for så vidt angår oprettelse af det fælles europæiske adgangspunkt og dets funktionsmåde, EU-Tidende, L af 20. december 2023"
+    }
+   ],
+   "grund": "Kontrollen af dagens rettelser fandt, at relationen manglede."
+  },
+  {
+   "index": 95,
+   "element": "lov-kapitalmarkedsloven|implementerer_EU|eu-dir-2023-2864",
+   "felt": "kant",
+   "udfald": "anvendt",
+   "foer": null,
+   "efter": {
+    "type": "implementerer_EU",
+    "from": "lov-kapitalmarkedsloven",
+    "to": "eu-dir-2023-2864",
+    "beskrivelse": "Titelfodnoten til LBK nr. 464 af 01/05/2026 siger, at loven gennemfører dele af direktiv 2004/25/EF og 2014/65/EU, som de er ændret ved dette direktiv.",
+    "kilder": [
+     "https://www.retsinformation.dk/eli/lta/2026/464"
+    ],
+    "sikkerhed": "verificeret",
+    "domaener": [
+     "finansiel"
+    ]
+   },
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/464",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 98/26/EF af 19. maj 1998"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/464",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2004/25/EF af 21. april 2004, EU-Tidende 2004, nr. L 142, side 12, som ændret ved Europa-Parlamentets og Rådets direktiv (EU) 2023/2864 af 13. december 2023, EU-Tidende, L af 20. december 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/464",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2014/65/EU af 15. maj 2014, EU-Tidende 2014, nr. L 173, side 349, som ændret ved Europa-Parlamentets og Rådets direktiv (EU) 2024/790 af 28. februar 2024, EU-Tidende, L af 8. marts 2024, Europa-Parlamentets og Rådets direktiv (EU) 2024/2811 af 23. oktober 2024, EU-Tidende, L af 14. november 2024, Europa-Parlamentets og Rådets direktiv (EU) 2023/2864 af 13. december 2023"
+    }
+   ],
+   "grund": "Kontrollen af dagens rettelser fandt, at relationen manglede."
   }
  ]
 }
