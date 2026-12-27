@@ -722,7 +722,8 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset(), skift: list[dict
     hjemmel_for-kant, når forskriftens præambel er læst og ikke nævner nodens lovfamilie (eller noden ingen har), eller når kantens
     beskrivelse har sætningen UDEN_PRAEAMBEL.
     En node, som skift (skiftelistens poster) har en ændring til, der ikke er ført ind, slås ikke op og røres ikke, og det gør dens kanter
-    og en kant med sin egen ventende post heller ikke; journalen nævner dem med venter_paa_skift. En post, hvis dag er kommet, og som
+    og en kant med sin egen ventende post heller ikke; journalen nævner noden og hver kant, opslaget ellers ville have ændret, med
+    venter_paa_skift. En post, hvis dag er kommet, og som
     hverken passer før eller efter ændringen, holder intet tilbage, men journalen nævner den med skift_passer_ikke.
     Returnér journalen over noder og berørte kanter."""
     journal, ri_min, node_af, relationer, citeret, opslag = [], {}, {}, [], {}, {}

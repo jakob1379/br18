@@ -372,7 +372,7 @@ def main(cfg):
                 p.pop("efterfoelger")
             sweep(p)
         for d in n["dokumenttyper"].get("liste", []):
-            if d.get("bindende") not in BINDING:
+            if not isinstance(d.get("bindende"), str) or d["bindende"] not in BINDING:
                 d["bindende"] = "ukendt"
         if n.get("ingest"):
             for f in ("vaerdi", "besvaer"):

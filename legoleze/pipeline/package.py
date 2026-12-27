@@ -32,7 +32,7 @@ for p in sorted((WF / 'workflows' / 'scripts').glob('*.js')): add(R + f'pipeline
 for p in sorted(SP.glob('dk-reg-*.js')): add(R + f'pipeline/workflows/{p.name}', p)
 # 6 pipeline code
 for n in ('run_all.sh', 'merge.py', 'finalize.py', 'seen_urls.py', 'provenance.py', 'manual_fixes.py', 'consolidate_huller.py', 'registry_sync.py', 'write_registry.py', 'write_readme.py',
-          'viz_prep.py', 'viz_kat.py', 'viz_build.py', 'viz_template.html', 'viz_script.js', 'coverage_prep.py', 'dash_prep.py', 'package.py'):
+          'viz_prep.py', 'viz_kat.py', 'viz_build.py', 'viz_template.html', 'viz_script.js', 'coverage_prep.py', 'dash_prep.py', 'package.py', 'skema.py'):
     add(R + f'pipeline/{n}', SP / n)
 for n in ('extract.py', 'prefixes.py', 'udsteder.py', 'make_jobs.py', 'resolve.py', 'resolve_keys.py', 'ressort_import.py', 'ressort_quality.py', 'katalog.py', 'census.py', 'run_corpus.sh'):
     add(R + f'pipeline/corpus/{n}', SP / 'corpus' / n)

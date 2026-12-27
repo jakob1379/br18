@@ -20,7 +20,7 @@ Three problems led to this decision:
 2. **A dated change that nobody approved, or that has an open question, is left out on its day**, together with the rest of its legal change.
 3. **The worker runs on GitHub's scheduled runner.**
 4. **`feat/legoleze` is protected before the worker gets a key**: a pull request with passing checks is required.
-5. **A repealed act stays as a node marked repealed, with its repeal date.** Its relations are removed, and a note says which provisions still apply.
+5. **A repealed act stays as a node marked repealed.** Its repeal date stands in the node's note as text; there is no date field for it. Its relations are removed, and a note says which provisions still apply.
 6. **A person merges the worker's pull request on a change day**, for now.
 7. **A new act enters the registry on its commencement day.** Until then it is only in the list of dated changes.
 8. **The field names, the allowed values and the rules get one definition, and the models are built on it.** They were spread over `populate.py` and `build.py`. The smaller first step, to leave them there, was considered and not chosen.
