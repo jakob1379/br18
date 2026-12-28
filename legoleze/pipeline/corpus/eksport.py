@@ -30,6 +30,7 @@ senere lovbekendtgørelse. Det samme gælder en ikrafttrædelsesforskrifts aendr
 når ÆndrerI også nævner dokumentet, og ellers sandsynlig. Et dokument, hvis SenereAendringer nævner ændringsforskriften, uden at ÆndrerI eller titlen nævner det, er også med, når forskriftens egen tekst
 bekræfter det (verificeret), eller når teksten ikke er læst og titlen ikke siger "ophævelse af" (sandsynlig). En hovedlov har de dokumenter i aendrer, dens egen tekst ændrer (verificeret), og de gældende, ÆndrerI
 nævner, når teksten ikke er læst (sandsynlig). Feltet aendrer_grundlag har metode, sikkerhed og kilder for de par, der kommer sådan med.
+Feltet kun_ophaever er de dokumenter i aendrer, forskriftens hentede tekst ophæver uden også at ændre dem (kun_ophaevet_af): ÆndrerI nævner også dem.
 
 De øvrige samlinger (ANDRE: Lovtidende B og C, Ministerialtidende, administrative forskrifter og afgørelser, Folketingets Ombudsmand og
 Folketingstidende) skrives som katalog/retsinformation_<samling>.jsonl direkte fra eksporten. Hjemmelsfeltet kobler dem til lovgivningen
@@ -108,6 +109,7 @@ op, er ikke afløser: de læste par står i raw/populate/2026-11-21-afloeser-opr
 from __future__ import annotations
 
 import collections
+import contextlib
 import csv
 import datetime
 import functools
@@ -269,6 +271,11 @@ def aendrede(xml: str) -> set[tuple[str, str]]:
     return {b for foer, x in zip(["", *linjer], linjer) if INDLEDT.search(x) and (b := basisforskrift(x) or (basisforskrift(f"{foer} {x}") if foer.startswith("I ") and not foer.endswith(":") else None))}
 
 
+def samme_forskrift(a: dict, b: dict) -> bool:
+    """Er a og b det samme dokument eller to versioner af samme lov (samme titel)?"""
+    return a["id"] == b["id"] or {a["type"], b["type"]} <= set(LOVE) and titelnoegle(a["navn"]) == titelnoegle(b["navn"])
+
+
 def bekraeftet(maal: str, xml: str | None, ids: dict) -> bool | None:
     """Ændrer en forskrift maal efter sin egen hentede tekst (aendrede)? Også når teksten nævner en anden version af samme lov (samme titel), for en ændringslov ændrer loven og kan være skrevet, før den
     nyeste lovbekendtgørelse kom: LOV nr. 1322 af 20. november 2025 ændrer lov om ejendomskreditselskaber, "jf. lovbekendtgørelse nr. 285 af 1. marts 2023", også som LBK nr. 1539 af 18. november 2025.
@@ -276,7 +283,7 @@ def bekraeftet(maal: str, xml: str | None, ids: dict) -> bool | None:
     if "<Linea" not in egen(xml or ""):
         return None
     baser = [ids[b] for b, dag in aendrede(xml) if b in ids and ids[b]["datoer"].get("udstedt") == dag]
-    return any(b["id"] == maal or {b["type"], ids[maal]["type"]} <= set(LOVE) and titelnoegle(b["navn"]) == titelnoegle(ids[maal]["navn"]) for b in baser)
+    return any(samme_forskrift(b, ids[maal]) for b in baser)
 
 
 def grundlag(d: dict, maal: str, felt: str, laest: bool | None) -> dict:
@@ -1054,11 +1061,35 @@ def lovversioner(tl: list[dict]) -> list[str]:
     return [nid(e["href"]) for e in tl if (e.get("documentTypeId") == 30 or e.get("isMainLaw")) and "/eli/" in (e.get("href") or "")]
 
 
-def senere_aendret(udstedt: str, tl: list[dict] | None, felt: str | None, ids: dict, ophaever: str | None = None) -> list[str]:
+def retter_direkte(maal: str, xml: str, ids: dict) -> bool:
+    """Har forskriftens egen tekst (saetninger) en sætning, der nævner maal med nummer og dato (også med en forkert dag, eller en anden version af samme lov: samme_forskrift) og retter i det uden linjen
+    "I ... foretages følgende ændring(er):" (RETTELSE: "I lov nr. X ... ændres § 3 således:", "§ 3 i bekendtgørelse nr. X ... affattes således:") eller ophæver en del af det ("§ 1, stk. 1, i lov om taxikørsel m.v.,
+    jf. lovbekendtgørelse nr. 107 af 30. januar 2013, ophæves den 1. marts 2018" i lov nr. 1538 af 19. december 2017, der ophæver resten senere)? En sætning, der begynder med "I lov nr. X ..." eller et sted i maal (STEDET:
+    "I § 3 i lov nr. X ... bliver stk. 3 til stk. 2"), er en rettelse uanset verbet, medmindre den kun siger, at stedet gælder, eller hvad det fastsætter (GAELDER). Læst bredt, så en rettelse hellere læses for meget end overses. Ikke en
+    rettelse: et citat, et nummer fra "som ændret ved" (egne_henvisninger), en ledsætning ("der ændres ved § 5", "indtil de erstattes af nye regler") og regler udstedt i medfør af maal (HJEMMEL_I)."""
+    aar, nr = maal.split("-")[-2:]
+    for s in (LEDSAETNING.sub("", CITAT.sub("»«", s)) for enhed in saetninger(xml) for s in enhed):
+        for foer, m in egne_henvisninger(s, NUMMER):
+            dag = henvist_dag(m)
+            naevnt = ([aar, nr] == [dag[:4], m[1]] if m[1] else ids[maal]["datoer"].get("udstedt") == dag) or (b := ids.get(f"lta-{dag[:4]}-{m[1]}")) and samme_forskrift(b, ids[maal])
+            delvis_ = re.search(r"\bophæve[sr]\b", s) and (EN_DEL.search(re.split(r"\bophæve[sr]\b|[:;]", s[:m.start()])[-1]) or DELVIS_EFTER.search(s, m.end()))
+            stedet = STEDET.fullmatch(s[:m.start()]) and not GAELDER.search(s)
+            if naevnt and (SAMME.search(s, m.end()) or not HJEMMEL_I.search(foer) and (RETTELSE.search(s) or RETTER_I.search(foer) or stedet or delvis_)):
+                return True
+    return False
+
+
+def kun_ophaevet_af(ophaevet: dict, ids: dict, xml) -> dict:
+    """{dokument: de forskrifter, der ophæver det (ophaevet: ophaevelser_i_tekst), når deres egen tekst (xml(id)) ikke viser, at de også ændrer det (bekraeftet, retter_direkte)}. Lov nr. 871 af 21. juni 2022 ophæver
+    lov nr. 691 af 8. juni 2018 i § 32 og ændrer den i § 34: den er ikke med. Feltet aendrer afgør det ikke, for ÆndrerI nævner også det, en ændringsforskrift kun ophæver."""
+    return {x: {o["vaerdi"] for o in ophaevelser if not bekraeftet(x, xml(o["vaerdi"]), ids) and not retter_direkte(x, xml(o["vaerdi"]), ids)} for x, ophaevelser in ophaevet.items()}
+
+
+def senere_aendret(udstedt: str, tl: list[dict] | None, felt: str | None, ids: dict, ophaevere: set = frozenset()) -> list[str]:
     """Katalog-id'er for de love, der har ændret dokumentet og er underskrevet efter udstedt. Med tidslinje: ændringslovene (documentTypeId 20)
     og de andre hovedlove, der har ændret loven (10 uden isMainLaw); ikrafttrædelsesbekendtgørelser (90) og lovens egne versioner tæller ikke.
-    Uden tidslinje (bekendtgørelser): eksportens felt SenereAendringer. Ingen, når udstedt mangler. ophaever er den forskrift, der ophæver et
-    dokument, som holdes i kraft (status.ophaeves): den står begge steder, men ændrer det ikke."""
+    Uden tidslinje (bekendtgørelser): eksportens felt SenereAendringer. Ingen, når udstedt mangler. ophaevere er de forskrifter, der
+    kun ophæver dokumentet (kun_ophaevet_af), uanset om det holdes i kraft: de står begge steder, men ændrer det ikke."""
     if not udstedt:
         return []
     if tl is not None:
@@ -1066,7 +1097,7 @@ def senere_aendret(udstedt: str, tl: list[dict] | None, felt: str | None, ids: d
                 if (e.get("documentTypeId") == 20 or (e.get("documentTypeId") == 10 and not e.get("isMainLaw"))) and "/eli/" in (e.get("href") or "")]
     else:
         kand = [(i, ids[i]["datoer"].get("udstedt", "")) for i in henvist(felt, ids)]
-    return list(dict.fromkeys(i for i, u in kand if i in ids and i != ophaever and u > udstedt))
+    return list(dict.fromkeys(i for i, u in kand if i in ids and i not in ophaevere and u > udstedt))
 
 
 NAVNEPAR = r"»([^«»]*)«(?: ændres)? til: »([^«»]*)«"
@@ -1507,9 +1538,20 @@ LISTE = re.compile(r"\bophæves\b[^.]*:\s*$")
 DELVIS = re.compile(r"§|\bkapitel\b|\bafsnit\b|\bstk\.", re.IGNORECASE)
 UNDTAGEN = re.compile(r"\bbortset fra\b|\bmed undtagelse af\b", re.IGNORECASE)
 DELVIS_EFTER = re.compile(r"\bophæves\s+(?:§|kapitel\b|afsnit\b|stk\.|(?:følgende\s+)?bestemmelser)", re.IGNORECASE)
+OPHAEVES_VED = re.compile(r"(?:(?!\bophæves\b).)*\b(?:der|som)\s+(?:\w+\s+)?ophæves\s+ved\s+§", re.IGNORECASE | re.DOTALL)
 FORSKRIFT = r"(?:§[^;:]*?\bi\s+)?(?:\w*(?:lov|bekendtgørelse|anordning|cirkulære|vejledning|skrivelse)\s*)?"
-GENNEM = re.compile(rf"\b(?:affattet|ændret)(?:\s+senest)?\s+ved\s+{FORSKRIFT}$", re.IGNORECASE)
+GENNEM = re.compile(rf"\b(?:affattet|ændret)(?:\s+(?:senest|bl\.a\.))?\s+ved\s+{FORSKRIFT}$", re.IGNORECASE)
 GENNEM_OGSAA = re.compile(rf"(?:,|\s+og)\s+{FORSKRIFT}", re.IGNORECASE)
+CITAT = re.compile(r"»[^«]*«")
+RETTENDE = r"ændres|(?:ny)?affattes|indsættes|indføjes|tilføjes|udgår|slettes|erstattes|rettes\b|sættes\b(?! i kraft)|forlænges|forkortes|udskydes|udelades"
+LEDSAETNING = re.compile(rf"\b(?:der|som)\s+(?:samtidig\s+)?(?:{RETTENDE}|ophæves)\b|\bindtil (?:de|den|det|disse|der)\b(?! \d)[^,;]*", re.IGNORECASE)
+RETTELSE = re.compile(rf"\b(?:{RETTENDE}|får (?:følgende|e[nt] ny)|følgende ændring|foretages\b.*\bændring|ændring\w*\b.*\bforetages)|^I (?!medfør|henhold).*:\s*(?:\d+\.)?$", re.IGNORECASE)
+HJEMMEL_I = re.compile(rf"\b(?:medfør af|henhold til|hjemmel i|(?:fastsat|udstedt|meddelt|truffet|givet) efter)\b(?:(?!\b(?:{RETTENDE}|ophæves|foretages|fastsættes)\b).)*$", re.IGNORECASE)
+RETTER_I = re.compile(r"\b(?:ændrer|affatter|indsætter|tilføjer|sletter|retter|forlænger|forkorter|udskyder|erstatter(?= §))\b", re.IGNORECASE)
+SAMME = re.compile(rf"\b(?:{RETTENDE})\b.*\bi samme (?:lov|bekendtgørelse|anordning|cirkulære|vejledning|skrivelse)\b", re.IGNORECASE)
+STEDET = re.compile(r"(?:I |(?=§|kapitel|afsnit|bilag|stk\.))(?:(?:§|kapitel|afsnit|bilag|stk\.)[^:;]*?\b(?:i|til) )?\w*(?:lov|bekendtgørelse|anordning|cirkulære|vejledning|skrivelse)\b[^:;]*", re.IGNORECASE)
+GAELDER = re.compile(r"^(?!.*\bikke længere\b).*\b(?:finder\b.*\banvendelse|gælder|anvendes|forbliver|opretholdes|er der fastsat)\b", re.IGNORECASE)
+EN_DEL = re.compile(rf"{DELVIS.pattern}|\bbilag\b", re.IGNORECASE)
 BEVAR = re.compile(r"\b(?:fastsat|udstedt)\s+(?:i henhold til|i medfør af|efter|med hjemmel i)\b.*\bforbliver i kraft\b", re.IGNORECASE)
 
 
@@ -1529,9 +1571,20 @@ def punktsaetninger(afsnit: list[tuple[str | None, str]]):
                 yield s, linje_, intro, par, tekst
 
 
+def egne_henvisninger(s: str, nummer: re.Pattern) -> list[tuple[str, re.Match]]:
+    """(teksten siden forrige henvisning, henvisningen) for hver henvisning (nummer) i en sætning, der ikke er fra "som affattet ved" eller "som ændret ved", heller ikke den næste i rækken (GENNEM, GENNEM_OGSAA)."""
+    egne, slut, gennem = [], 0, False
+    for m in nummer.finditer(s):
+        mellem, slut = s[slut:m.start()], m.end()
+        gennem = bool(GENNEM.search(mellem) or gennem and GENNEM_OGSAA.fullmatch(mellem))
+        egne += [] if gennem else [(mellem, m)]
+    return egne
+
+
 def ophaevede(afsnit: list[tuple[str | None, str]], nummer: re.Pattern, verbum: str = r"ophæve[sr]") -> list[tuple]:
     """(henvisning, sætning, paragraf, paragraffens tekst, linjen før opregningen eller "") for hver henvisning (nummer: et mønster for nummer og dato) i en forskrifts ophævelsesbestemmelser:
-    "... nr. X af <dato> ... ophæves", "Bekendtgørelsen ophæver ... nr. X af <dato>" eller et punkt under "... ophæves ...:". Ikke en ophævelse: en bemyndigelse ("kan" før henvisningen), en delvis ophævelse (bortset fra, med undtagelse af, enkelte paragraffer, også efter henvisningen: "I lov nr. X ... ophæves § 5"), et nummer
+    "... nr. X af <dato> ... ophæves", "Bekendtgørelsen ophæver ... nr. X af <dato>" eller et punkt under "... ophæves ...:". Ikke en ophævelse: en bemyndigelse ("kan" før henvisningen), en delvis ophævelse (bortset fra, med undtagelse af, enkelte paragraffer, også efter henvisningen: "I lov nr. X ... ophæves § 5"), en ledsætning, der henviser til selve ophævelsen
+    ("bestemmelserne i lov nr. X ..., der ophæves ved § 5": § 5 siger, om det er hele loven, og læses for sig), et nummer
     fra "som affattet ved" eller "som ændret ved" (også de næste i rækken: "som ændret ved bekendtgørelse nr. X af <dato> og bekendtgørelse nr. Y af <dato>"), regler, der "forbliver i kraft, indtil de ophæves", og linjen "I lov nr. … foretages følgende ændringer". verbum: de ord, der tæller som ophævelse."""
     ud, ophaeve = [], re.compile(rf"\b(?:{verbum})\b")
     skel = re.compile(nummer.pattern + rf"|{ophaeve.pattern}|\bsamt\b|:|;", re.IGNORECASE)
@@ -1539,14 +1592,12 @@ def ophaevede(afsnit: list[tuple[str | None, str]], nummer: re.Pattern, verbum: 
         liste = "ophæves" not in s and LISTE.search(intro) and re.match(r"\d+\)", linje_)
         if not (ophaeve.search(s) or liste) or UNDTAGEN.search(s) or "forbliver i kraft" in ophaeve.split(intro if liste else s)[0] or INDLEDT.search(s) or re.search(r"\bkan ophæves\b", s):
             continue
-        egne, slut, gennem = [], 0, False
-        for m in nummer.finditer(s):
-            mellem, slut = s[slut:m.start()], m.end()
-            gennem = bool(GENNEM.search(mellem) or gennem and GENNEM_OGSAA.fullmatch(mellem))
-            egne += [] if gennem else [m]
+        egne = [m for _, m in egne_henvisninger(s, nummer)]
         for m, naeste in zip(egne, [*egne[1:], None]):
             pre, efter = s[:m.start()], s[m.end():naeste.start() if naeste else None]
-            if not re.search(r"\bkan\b", pre + (intro if liste else "")) and not DELVIS.search(skel.split(pre)[-1]) and not DELVIS_EFTER.search(efter):
+            led = skel.split(pre)[-1]
+            delvis_ = DELVIS.search(led) or DELVIS_EFTER.search(efter)
+            if not re.search(r"\bkan\b", pre + (intro if liste else "")) and not delvis_ and not OPHAEVES_VED.match(s, m.end()):
                 ud.append((m, s, par, tekst, intro if liste else ""))
     return ud
 
@@ -1927,7 +1978,6 @@ def katalog() -> dict:
     tekstfil = KAT / "tekst.jsonl"
     hentet = [t for t in map(json.loads, tekstfil.open(encoding="utf-8")) if t["id"] in ids] if tekstfil.exists() else []
     udstedt = lambda i: ids[i]["datoer"].get("udstedt", "")
-    ophaever = lambda i: ids[i]["status"].get("ophaeves", {}).get("vaerdi")
     kaeder = [lovversioner(tl) for tl in tls]
 
     def satte() -> dict:
@@ -1984,6 +2034,12 @@ def katalog() -> dict:
         if e.get("metode") == TITELMATCH:
             titler[e["from"]].append(e["to"])
     stats["ændrede dokumenter (aendrer)"] = dict(ret_aendrer(docs, titler, eks, ids, laes))
+    ophaevere = kun_ophaevet_af(ophaevet, ids, raa)
+    for d in docs:
+        d.pop("kun_ophaever", None)
+        if kun := [m for m in d.get("aendrer", []) if d["id"] in ophaevere.get(m, ())]:
+            d["kun_ophaever"] = kun
+    stats["heraf dokumenter, forskriften kun ophæver (kun_ophaever)"] = sum(len(d.get("kun_ophaever", [])) for d in docs)
 
     hjemmel = {i: [accession[a] for a in r.get("HjemmelVedroerer", "").split(",") if a in accession and accession[a] != i] for i, r in eks.items() if i in ids}
     versioner = collections.defaultdict(list)
@@ -2039,9 +2095,10 @@ def katalog() -> dict:
     stats["forskrifter med titelfodnote affattet ved en ændringsforskrift"] = len(ny["noter"])
     dele, egne, delfejl = {"praeambel": {}, "noter": {}}, set(), set()
     tidslinje_for = {i: tl for tl in tls for i in lovversioner(tl)}
+    senere_til = lambda i: senere_aendret(udstedt(i), tidslinje_for.get(i), eks.get(i, {}).get("SenereAendringer"), ids, ophaevere.get(i, frozenset()))
     udstedt_tekst = {t["id"]: {"praeambel": t.get("praeambel", ""), "noter": t.get("noter", [])[:t.get("n_titelnoter", 0)]} for t in hentet if t["id"].startswith("lta-") and ids[t["id"]]["status"]["vaerdi"] == "gældende"}
     for b in sorted(udstedt_tekst.keys() | ny["praeambel"].keys() | ny["noter"].keys()):
-        laest, fejl = delvis(b, ids, senere_aendret(udstedt(b), tidslinje_for.get(b), eks.get(b, {}).get("SenereAendringer"), ids, ophaever(b)), ny, udstedt_tekst.get(b, {}), laes, idag, bekendtgjort, sat.get)
+        laest, fejl = delvis(b, ids, senere_til(b), ny, udstedt_tekst.get(b, {}), laes, idag, bekendtgjort, sat.get)
         delfejl |= fejl
         for felt, (a, ved, tekst) in laest.items():
             dele[felt][b], ny[felt][b] = ved, (a or ved[0], tekst)
@@ -2103,7 +2160,7 @@ def katalog() -> dict:
     navne, navneskift, uden_node, venter, undtaget = instansnavne(reg), {}, set(), set(), set()
     for t in hentet:
         hoved = t["id"].startswith("lta-") and ids[t["id"]].get("dokumentrolle") == "hoved"
-        senere = senere_aendret(ids[t["id"]]["datoer"].get("udstedt", ""), tidslinje_for.get(t["id"]), eks.get(t["id"], {}).get("SenereAendringer"), ids, ophaever(t["id"])) if hoved else []
+        senere = senere_til(t["id"]) if hoved else []
         basis = {t["id"], *lovversioner(tidslinje_for.get(t["id"], []))}
         ordnet = sorted(senere, key=udstedt) if t.get("klage_tilsyn") or t.get("domstol") else []
         for a in ordnet:
@@ -2189,6 +2246,40 @@ def unavngivne() -> str:
                 eks.setdefault(f, f"{t['id']} {par}: {saetning[:200]}")
     raekker = sorted(saetninger, key=lambda f: (-len(dok[f]), -saetninger[f], f))
     return "navn\tsætninger\tdokumenter\teksempel\n" + "".join(f"{f}\t{saetninger[f]}\t{len(dok[f])}\t{eks[f]}\n" for f in raekker)
+
+
+def proevekatalog(idag: str, eksport: list[dict], xml: dict, tekster: list[dict], noder: list[dict]) -> tuple[list[dict], list[dict], dict]:
+    """Kanterne, dokumenterne i Lovtidende A og reguleringskortets data (viz_kat.py) fra en hel kørsel af katalog i en midlertidig mappe: Lovtidende A i eksporten, der er hentet idag, de hentede tekster (xml: {id: tekst}) med deres rækker i tekst.jsonl og registry'ets noder."""
+    navne = ("L", "KAT", "EKS", "TL", "OPRYDNING", "FORAELDEDE", "modul")
+    gem, reg, tmp = {n: globals()[n] for n in navne}, P.REG, Path(tempfile.mkdtemp())
+    T = modul("tekst", HERE / "tekst.py")
+    T.XML = tmp / "xml"
+    globals().update(L=tmp, KAT=tmp, EKS=tmp / "eksport", TL=tmp / "tidslinjer.jsonl", OPRYDNING=tmp / "oprydning.tsv", FORAELDEDE=tmp / "foraeldede.tsv", modul=lambda navn, sti: T)
+    P.REG = tmp / "registry.yaml"
+    filer = {"registry.yaml": json.dumps({"nodes": noder, "edges": []}), "oprydning.tsv": "gammel\tny\n", "foraeldede.tsv": "kant\taendret_ved\n", "kanter.jsonl": "", "eu_index.jsonl": "", "retsinformation_lta.jsonl": "",
+             "tekst.jsonl": "".join(map(linje, tekster)), "eksport/hentet": idag, "eksport/lta.jsonl": "".join(map(linje, eksport)), **{f"eksport/{s}.jsonl": "" for s in ANDRE},
+             **{f"dashboard/{n}.json": "[]" for n in ("omraader", "maalt", "fremdrift", "mangler")}}
+    try:
+        for navn, indhold in filer.items():
+            (tmp / navn).parent.mkdir(exist_ok=True)
+            (tmp / navn).write_text(indhold, encoding="utf-8")
+        for i, x in xml.items():
+            T.sti(i).parent.mkdir(parents=True, exist_ok=True)
+            T.sti(i).write_bytes(T.gzip.compress(x.encode()))
+        katalog()
+        kanter, docs = ([json.loads(x) for x in (tmp / f"{n}.jsonl").open(encoding="utf-8")] for n in ("kanter", "retsinformation_lta"))
+        kort = tmp / "kort"
+        for mappe in (kort / "data", kort / "dk-regulering"):
+            mappe.mkdir(parents=True)
+        (kort / "dk-regulering" / "katalog").symlink_to(tmp)
+        shutil.copy(HERE.parent / "viz_kat.py", kort)
+        with contextlib.redirect_stdout(io.StringIO()):
+            gem["modul"]("viz_kat", kort / "viz_kat.py")
+        return kanter, docs, json.loads((kort / "data" / "viz_kat.json").read_text(encoding="utf-8"))
+    finally:
+        globals().update(gem)
+        P.REG = reg
+        shutil.rmtree(tmp)
 
 
 def selftest() -> None:
@@ -2711,7 +2802,7 @@ def selftest() -> None:
     assert senere_aendret("2016-09-25", byg, None, kendt) == ["lta-2018-734", "lta-2019-9"]
     assert senere_aendret("2025-01-01", byg, "LOV nr 3 af 01/03/2024", kendt) == []
     assert senere_aendret("2020-01-01", None, "BEK nr 3 af 01/03/2024,BEK nr 2 af 01/01/2010", kendt) == ["lta-2024-3"] and senere_aendret("2020-01-01", None, None, kendt) == []
-    assert senere_aendret("2016-09-25", byg, None, kendt, "lta-2019-9") == ["lta-2018-734"] and senere_aendret("2020-01-01", None, "BEK nr 3 af 01/03/2024", kendt, "lta-2024-3") == []
+    assert senere_aendret("2016-09-25", byg, None, kendt, {"lta-2019-9"}) == ["lta-2018-734"] and senere_aendret("2020-01-01", None, "BEK nr 3 af 01/03/2024", kendt, {"lta-2024-3"}) == []
     assert senere_aendret("", byg, None, kendt) == [] == senere_aendret("", None, "BEK nr 3 af 01/03/2024", kendt)
     omdoebt = [lov("s", "Bekendtgørelse af lov om sommerhuse", 2013, "historisk", afloeser_mangler=True), lov("u", "Bekendtgørelse af lov om udlejning", 2024, "gældende"),
                lov("g", "Bekendtgørelse af gammel lov", 1990, "historisk", gaeldende_version="u"), lov("h", "Bekendtgørelse af den gamle lov", 1995, "historisk")]
@@ -3186,8 +3277,13 @@ def selftest() -> None:
                   "Bekendtgørelse nr. 7 af 1. februar 2020, som senest ændret ved § 3 i bekendtgørelse nr. 40 af 1. maj 2020, bekendtgørelse nr. 41 af 1. maj 2021 og § 2 i bekendtgørelse nr. 42 af 1. maj 2022, ophæves."):
         assert [m[1] for m, *_ in ophaevede([("§ 9", ogsaa)], NUMMER)] == ["7"], ogsaa
     assert [m[1] for m, *_ in ophaevede([("§ 9", "Bekendtgørelse nr. 7 af 1. februar 2020, som ændret ved bekendtgørelse nr. 40 af 1. maj 2020, og bekendtgørelse nr. 8 af 1. februar 2020 ophæves.")], NUMMER)] == ["7", "8"]
+    for hele in ("Lov nr. 7 af 1. februar 2020 om æbler ophæves ved § 8 i denne lov.", "Lov nr. 7 af 1. februar 2020 om æbler ophæves, og regler udstedt efter lov nr. 9 af 1. februar 2020, der ophæves ved § 8, forbliver i kraft."):
+        assert [m[1] for m, *_ in ophaevede([("§ 9", hele)], NUMMER)] == ["7"], hele
     for ikke in ("Bekendtgørelse nr. 7 af 1. februar 2020 kan ophæves af ministeren.", "Bekendtgørelse nr. 7 af 1. februar 2020 ophæves, bortset fra § 3.", "§ 3 i bekendtgørelse nr. 7 af 1. februar 2020 ophæves.", "Ministeren kan bestemme, at bekendtgørelse nr. 7 af 1. februar 2020 ophæves.",
                  "Regler udstedt efter bekendtgørelse nr. 7 af 1. februar 2020 forbliver i kraft, indtil de ophæves.", "I lov nr. 7 af 1. februar 2020 om æbler foretages følgende ændringer: § 5 ophæves.",
+                 "Regler udstedt i medfør af de bestemmelser i lov om æbler, jf. lovbekendtgørelse nr. 7 af 1. februar 2020, der ophæves ved § 8, nr. 6, forbliver i kraft.",
+                 *(f"{led} lov nr. 7 af 1. februar 2020{og}, {ved} § 8, forbliver i kraft." for led in ("De regler i", "Bestemmelserne i", "De hidtidige bestemmelser i", "De bestemmelser om tilsyn i", "Regler udstedt i medfør af")
+                   for og in ("", " og lov nr. 9 af 1. februar 2020") for ved in ("der ophæves ved", "som samtidig ophæves ved")),
                  "I lov om æbler, jf. lovbekendtgørelse nr. 7 af 1. februar 2020, som senest ændret ved lov nr. 40 af 1. maj 2020, ophæves § 108.", "I bekendtgørelse nr. 7 af 1. februar 2020 om æbler udgår eller ophæves følgende bestemmelser:"):
         assert ophaevede([("§ 9", ikke)], NUMMER) == [], ikke
     hd = lambda i, status="historisk", markeret="2026-12-17", type_="bekendtgørelse", u=None, rolle="hoved", navn="Bekendtgørelse om æbler": {"id": i, "navn": navn, "type": type_, "dokumentrolle": rolle, "kilder": [f"https://x.dk/{i}"],
@@ -3217,6 +3313,47 @@ def selftest() -> None:
     assert holdt(minister)[1]["lta-2020-7"] == "ophævelsens dag kan ikke læses: lta-2026-99"
     h, g = holdt(y, idag="2027-01-01")
     assert not h and g["lta-2020-7"] == "ophævelsen er trådt i kraft: 2027-01-01 ved lta-2026-99"
+    aebler = "nr. 7 af 1. februar 2020 om æbler"
+    lids = {d["id"]: d for d in (hd("lta-2020-7", type_="lov", navn="Lov om æbler"), hd("lta-2021-8", type_="lovbekendtgørelse", navn="Bekendtgørelse af lov om æbler"), hd("lta-2026-99", "gældende", type_="lov", navn="Lov om frugt", u="2026-12-16"))}
+
+    def kun_ophaevet(saetning: str) -> bool:
+        xml = forskrift((8, "Loven træder i kraft den 1. januar 2027."), (9, f"Lov {aebler} ophæves."), (10, saetning))
+        fund = ophaevelser_i_tekst([("lta-2026-99", xml)], lids, nummerindeks(lids), {}, afsnit_, lambda i: lids[i]["datoer"]["udstedt"], {})
+        assert fund.keys() == {"lta-2020-7"}, saetning
+        return kun_ophaevet_af(fund, lids, lambda i: xml) == {"lta-2020-7": {"lta-2026-99"}}
+
+    for retter in (f"I lov {aebler} foretages følgende ændring:", f"I lov {aebler} ændres § 3 således:", f"§ 3 i lov {aebler} affattes således:", f"I § 3, stk. 2, i lov {aebler} indsættes »frisk«.",
+                   f"I lov {aebler}, som ændret ved lov nr. 40 af 1. maj 2020, udgår § 3.", "I lov om æbler, jf. lovbekendtgørelse nr. 8 af 1. februar 2021, ændres »frisk« til: »ny«.", f"I medfør af § 5 i lov om frugt ændres § 3 i lov {aebler}.",
+                   f"§ 3 i lov {aebler}, ophæves den 1. juli 2026.", f"I lov {aebler} ophæves § 3.", f"§ 3 i lov nr. 9 af 1. februar 2020 og lov {aebler} ophæves.", f"Bilag 1 til lov {aebler} ophæves.", f"I lov {aebler}:",
+                   f"I § 3 i lov {aebler} rettes »5 kr.« til »6 kr.«.", f"I § 3 i lov {aebler} sættes »6 kr.« i stedet for »5 kr.«.", f"Fristen i § 3 i lov {aebler} forlænges til den 1. januar 2030.", f"§ 3 i lov {aebler} udskydes til den 1. januar 2030.",
+                   f"§ 3 i lov {aebler} finder ikke længere anvendelse og udelades.", f"§ 3 i lov {aebler} gælder ikke længere.", f"Denne lov ændrer § 3 i lov {aebler}.", f"I § 3 i lov {aebler} bliver stk. 3 til stk. 2.", f"I henhold til overgangsreglen i lov {aebler}, ændres § 3 i samme lov."):
+        assert not kun_ophaevet(retter), retter
+    for naevner_ in (f"Regler udstedt i medfør af lov {aebler} forbliver i kraft, indtil de ophæves eller erstattes af nye regler.", f"Regler udstedt i medfør af § 3 i lov {aebler} ophæves.", f"Loven gælder ikke for sager efter lov {aebler}.",
+                     f"Bestemmelserne i lov {aebler}, der ændres ved § 8, gælder for ansøgninger fra 2025.", f"I lov nr. 9 af 1. februar 2020 om pærer, som ændret bl.a. ved § 1 i lov nr. 40 af 1. maj 2020 og § 2 i lov {aebler}, ændres § 3.", f"I lov nr. 9 af 1. februar 2020 om pærer ændres »lov {aebler}« til: »denne lov«.",
+                     f"§ 3 i lov {aebler} finder fortsat anvendelse for sager fra 2025.", f"I § 3 i lov {aebler} er der fastsat regler om frister.", f"Tilladelser til sætteskippere efter lov {aebler} bevarer deres gyldighed.", f"Lov {aebler} sættes i kraft for Grønland."):
+        assert kun_ophaevet(naevner_), naevner_
+    raekke = lambda i, type_, titel, dag, markeret="", **k: {"EliUrl": f"https://retsinformation.dk/eli/{i.replace('-', '/')}", "DokumentType": type_, "Titel": titel, "UnderskriftDato": dag, "ACCN": i,
+                                                             **({"Historisk": "True", "HistoriskDato": markeret} if markeret else {"Historisk": "False"}), **k}
+    eksport = [raekke("lta-2020-7", "Bekendtgørelse", "Bekendtgørelse om æbler", "20200201", "20261217", SenereAendringer="BEK nr 3 af 01/02/2021,BEK nr 99 af 16/12/2026"),
+               raekke("lta-2021-3", "Ændringsbekendtgørelse", "Bekendtgørelse om ændring af bekendtgørelse om æbler", "20210201", "20261217", ÆndrerI="BEK nr 7 af 01/02/2020"),
+               raekke("lta-2026-99", "Bekendtgørelse", "Bekendtgørelse om frugt", "20261216"),
+               raekke("lta-2018-691", "Lov", "Lov om pærer", "20180608", "20220621", SenereAendringer="LOV nr 871 af 21/06/2022"),
+               raekke("lta-2022-871", "Lov", "Lov om dadler", "20220621", ÆndrerI="LOV nr 691 af 08/06/2018"),
+               raekke("lta-2025-5", "Bekendtgørelse", "Bekendtgørelse om figner", "20250102", "20261217", SenereAendringer="BEK nr 6 af 16/12/2026"),
+               raekke("lta-2026-6", "Ændringsbekendtgørelse", "Bekendtgørelse om ændring af bekendtgørelse om figner", "20261216", ÆndrerI="BEK nr 5 af 02/01/2025"),
+               raekke("lta-2025-8", "Bekendtgørelse", "Bekendtgørelse om blommer", "20250102", "20261217", SenereAendringer="BEK nr 9 af 16/12/2026"),
+               raekke("lta-2026-9", "Ændringsbekendtgørelse", "Bekendtgørelse om ændring af bekendtgørelse om blommer", "20261216", ÆndrerI="BEK nr 8 af 02/01/2025")]
+    xml = {"lta-2026-99": y["lta-2026-99"], "lta-2026-6": forskrift((1, i2027, "Bekendtgørelse nr. 5 af 2. januar 2025 om figner ophæves.")),
+           "lta-2026-9": forskrift((1, "I bekendtgørelse nr. 8 af 2. januar 2025 om blommer ændres § 3 således:", "1. Prisen er 5 kr."), (2, i2027, "Bekendtgørelse nr. 8 af 2. januar 2025 om blommer ophæves.")),
+           "lta-2022-871": forskrift((31, "Loven træder i kraft den 1. juli 2022."), (32, "Lov nr. 691 af 8. juni 2018 om pærer ophæves."), (34, "I lov nr. 691 af 8. juni 2018 om pærer foretages følgende ændring:", "1. § 5 ophæves."))}
+    klage = [{"id": i, "klage_tilsyn": [["§ 4", "Afgørelser efter § 3 kan påklages til Frugtnævnet."]]} for i in ("lta-2020-7", "lta-2018-691", "lta-2025-5", "lta-2025-8")]
+    frugtnaevn = {"id": "naevn-frugt", "navn": "Frugtnævnet", "type": "nævn", **{f: {"sikkerhed": "ukendt"} for f in P.B.CLAIM_FIELDS}}
+    for dag in ("2026-12-25", "2027-01-01"):
+        kanter, docs, kort = proevekatalog(dag, eksport, xml, klage + [{"id": i} for i in xml], [frugtnaevn])
+        fundet = {e["to"]: e.get("senere_aendret_ved") for e in kanter if e["type"] == "klageinstans"}
+        assert fundet == {"lta-2020-7": ["lta-2021-3"], "lta-2018-691": ["lta-2022-871"], "lta-2025-5": None, "lta-2025-8": ["lta-2026-9"]}, (dag, fundet)
+        assert {d["id"]: (d["aendrer"], d.get("kun_ophaever")) for d in docs if "aendrer" in d} == {"lta-2021-3": (["lta-2020-7"], None), "lta-2022-871": (["lta-2018-691"], None), "lta-2026-6": (["lta-2025-5"], ["lta-2025-5"]), "lta-2026-9": (["lta-2025-8"], None)}, (dag, docs)
+        assert {r[0]: r[12] for r in kort["rows"] if r[0] in ("2022-871", "2026-6", "2026-9")} == {"2022-871": "2018-691", "2026-6": "", "2026-9": "2025-8"}, (dag, kort)
     assert holdt({})[1]["lta-2020-7"] == "ingen hentet gældende forskrift ophæver dokumentet med nummer og dato: Retsinformation nævner lta-2026-99"
     for tekst_, andre_, egen_, grund in ((y, {"lta-2020-7": hd("lta-2020-7", markeret="2026-12-01")}, "", "markeret som historisk, før"), (y, {"lta-2026-99": hd("lta-2026-99", u="2026-12-16")}, "", "ingen hentet gældende"),
                                          (y, {}, "2027-01-01", "dokumentet træder først selv i kraft senere"), ({"lta-2026-99": forskrift((9, op))}, {}, "", "ophævelsens dag kan ikke læses: lta-2026-99")):

@@ -32,7 +32,7 @@ for d in sorted(gd.values(), key=lambda d: (d["datoer"].get("udstedt") or ""), r
                  ",".join(d.get("registry_ids") or []),
                  ",".join(t[4:] + ("" if c == "verificeret" else "~") for t, c in refs[d["id"]][:8]),
                  ",".join(t[3:] + ("*" if imp else "") for t, imp in eus[d["id"]][:8]),
-                 ",".join(t[4:] + "~" * ((d["id"], t) in usikker) for t in d.get("aendrer") or []),
+                 ",".join(t[4:] + "~" * ((d["id"], t) in usikker) for t in d.get("aendrer") or [] if t not in (d.get("kun_ophaever") or [])),
                  d["identifikatorer"]["lovtidende"] or ""])
 out = {"n_total": len(docs), "n_hist": len(docs) - len(gd), "pr": max(d["status"]["pr"] or "" for d in docs), "max_udstedt": max(d["datoer"].get("udstedt") or "" for d in docs),
        "types": types, "udst": udst, "mins": mins, "omr": omr, "rows": rows,

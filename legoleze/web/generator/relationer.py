@@ -9,13 +9,12 @@ from itertools import product
 import lister
 import lovtekst
 import md
-from data import EU_TYPER, Data, mappe, samling, udstedt
+from data import EU_TYPER, IKRAFTTYPER, Data, mappe, samling, udstedt
 from etiketter import etiket
 
 MAKS_AABNE_RAEKKER = 25
 MAKS_AABNE_OVER_TEKST = 10
 MAKS_AABNE_AENDRINGER = 2
-IKRAFTTYPER = {"ikrafttrædelsesbekendtgørelse", "ikrafttrædelsesanordning"}
 RAEKKEFOELGE = [
     ("hjemmel_for", "ind"),
     ("hjemmel_for", "ud"),

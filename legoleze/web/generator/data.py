@@ -17,6 +17,7 @@ import build
 SAMLINGER = ("lta", "ltb", "ltc", "mt", "ft", "fob", "retsinfo")
 SAMLINGER_MED_KALDENAVN = ("lta", "ltb", "ltc", "mt", "retsinfo")
 EU_TYPER = {"eu-direktiv", "eu-forordning", "eu-afgørelse"}
+IKRAFTTYPER = {"ikrafttrædelsesbekendtgørelse", "ikrafttrædelsesanordning"}
 UDEN_DATO = "1753-01-01"
 LFS_POINTER = b"version https://git-lfs"
 EU_NUMMER = re.compile(r"eu-\w+-(\d{4})-(\d+)")
@@ -367,7 +368,7 @@ class Data:
 
     @cached_property
     def _aendret_af(self) -> dict[str, dict[str, str]]:
-        """Metoden bag hver ændring: "retsinformation" uden forbehold, ellers den metode, der gør den sandsynlig (aendrer_grundlag eller katalogets sammenligning af titler). Retsinformations egne lister
+        """Metoden bag hver ændring (ikke et dokument, forskriften kun ophæver: kun_ophaever; en ikrafttrædelsesforskrift bliver, for den sætter også i kraft): "retsinformation" uden forbehold, ellers den metode, der gør den sandsynlig (aendrer_grundlag eller katalogets sammenligning af titler). Retsinformations egne lister
         (ÆndrerI, der gør en titelkant verificeret, og senere_aendret_ved) går forud."""
         indeks = defaultdict(dict)
         for id, dok in self.gaeldende.items():
@@ -376,6 +377,9 @@ class Data:
             for grundlag in dok.get("aendrer_grundlag") or []:
                 if grundlag["sikkerhed"] != "verificeret":
                     indeks[grundlag["til"]][id] = grundlag["metode"]
+            if dok["type"] not in IKRAFTTYPER:
+                for maal in dok.get("kun_ophaever") or []:
+                    del indeks[maal][id]
         for kant in self._katalogkanter:
             if kant["metode"] == "titel-navnematch" and kant["sikkerhed"] != "verificeret" and kant["from"] in indeks.get(kant["to"], {}):
                 indeks[kant["to"]][kant["from"]] = kant["metode"]
