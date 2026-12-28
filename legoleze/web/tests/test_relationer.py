@@ -151,6 +151,7 @@ def aendret() -> tuple[Path, list[str]]:
             grundlag = {"til": KUN_I_SENERE, "metode": metode, "sikkerhed": sikkerhed, "kilder": DOKUMENTER[KUN_I_SENERE]["kilder"]}
             ret_dokument(data, id, aendrer=[*DOKUMENTER[id]["aendrer"], KUN_I_SENERE], aendrer_grundlag=[grundlag])
         ret_dokument(data, OPHAEVER, aendrer=[*DOKUMENTER[OPHAEVER]["aendrer"], KUN_I_SENERE], kun_ophaever=[KUN_I_SENERE])
+        ret_dokument(data, IKRAFT, kun_ophaever=DOKUMENTER[IKRAFT]["aendrer"])
         ret_linjer(data / KANTER, lambda k: k.update(senere_aendret_ved=nye[:3]) if (k["from"], k["to"]) == ("naevn-huslejenaevn", LEJELOVEN) else None)
         ret_linjer(data / KANTER, lambda k: k.update(senere_aendret_ved=[LEJELOVEN, IKRAFT]) if (k["from"], k["to"]) == ("dom-boligretten", "lta-2019-929") else None)
 
@@ -344,6 +345,12 @@ class RelationerTest(unittest.TestCase):
         advarsel = re.search(r'(?s)<div class="admonition warning">.*?</div>', artikel(aendret()[0], sti))[0]
         self.assertIn("Ændret af 2 senere ændringslove", tekst(advarsel))
         self.assertFalse([r for r in raekker(advarsel) if viser(r, sti, OPHAEVER)])
+
+    def test_en_ikrafttraedelsesforskrift_der_ogsaa_ophaever_staar_stadig_som_den_der_saetter_i_kraft(self) -> None:
+        sti = f"dok/{DOKUMENTER[IKRAFT]['aendrer'][0]}"
+        html = artikel(aendret()[0], sti)
+        self.assertIn("Sat i kraft ved", tekst(html))
+        self.assertIn(IKRAFT, " ".join(maal(html, sti)))
 
     def test_registerets_begrundelse_staar_foldet_under_raekken_paa_begge_sider(self) -> None:
         egne_ord = [k for k in kanter() if k["metode"] == "bestemmelse" or "domaener" in k]
