@@ -1064,14 +1064,17 @@ def lovversioner(tl: list[dict]) -> list[str]:
 def retter_direkte(maal: str, xml: str, ids: dict) -> bool:
     """Har forskriftens egen tekst (saetninger) en sætning, der nævner maal med nummer og dato (også med en forkert dag, eller en anden version af samme lov: samme_forskrift) og retter i det uden linjen
     "I ... foretages følgende ændring(er):" (RETTELSE: "I lov nr. X ... ændres § 3 således:", "§ 3 i bekendtgørelse nr. X ... affattes således:") eller ophæver en del af det ("§ 1, stk. 1, i lov om taxikørsel m.v.,
-    jf. lovbekendtgørelse nr. 107 af 30. januar 2013, ophæves den 1. marts 2018" i lov nr. 1538 af 19. december 2017, der ophæver resten senere)? Læst bredt, så en rettelse hellere læses for meget end overses. Ikke en
+    jf. lovbekendtgørelse nr. 107 af 30. januar 2013, ophæves den 1. marts 2018" i lov nr. 1538 af 19. december 2017, der ophæver resten senere)? En sætning, der begynder med "I lov nr. X ..." eller et sted i maal (STEDET:
+    "I § 3 i lov nr. X ... bliver stk. 3 til stk. 2"), er en rettelse uanset verbet, medmindre den kun siger, at stedet gælder, eller hvad det fastsætter (GAELDER). Læst bredt, så en rettelse hellere læses for meget end overses. Ikke en
     rettelse: et citat, et nummer fra "som ændret ved" (egne_henvisninger), en ledsætning ("der ændres ved § 5", "indtil de erstattes af nye regler") og regler udstedt i medfør af maal (HJEMMEL_I)."""
     aar, nr = maal.split("-")[-2:]
     for s in (LEDSAETNING.sub("", CITAT.sub("»«", s)) for enhed in saetninger(xml) for s in enhed):
         for foer, m in egne_henvisninger(s, NUMMER):
             dag = henvist_dag(m)
             naevnt = ([aar, nr] == [dag[:4], m[1]] if m[1] else ids[maal]["datoer"].get("udstedt") == dag) or (b := ids.get(f"lta-{dag[:4]}-{m[1]}")) and samme_forskrift(b, ids[maal])
-            if naevnt and not HJEMMEL_I.search(foer) and (RETTELSE.search(s) or re.search(r"\bophæve[sr]\b", s) and (EN_DEL.search(re.split(r"\bophæve[sr]\b|[:;]", s[:m.start()])[-1]) or DELVIS_EFTER.search(s, m.end()))):
+            delvis_ = re.search(r"\bophæve[sr]\b", s) and (EN_DEL.search(re.split(r"\bophæve[sr]\b|[:;]", s[:m.start()])[-1]) or DELVIS_EFTER.search(s, m.end()))
+            stedet = STEDET.fullmatch(s[:m.start()]) and not GAELDER.search(s)
+            if naevnt and (SAMME.search(s, m.end()) or not HJEMMEL_I.search(foer) and (RETTELSE.search(s) or RETTER_I.search(foer) or stedet or delvis_)):
                 return True
     return False
 
@@ -1540,10 +1543,14 @@ FORSKRIFT = r"(?:§[^;:]*?\bi\s+)?(?:\w*(?:lov|bekendtgørelse|anordning|cirkul�
 GENNEM = re.compile(rf"\b(?:affattet|ændret)(?:\s+(?:senest|bl\.a\.))?\s+ved\s+{FORSKRIFT}$", re.IGNORECASE)
 GENNEM_OGSAA = re.compile(rf"(?:,|\s+og)\s+{FORSKRIFT}", re.IGNORECASE)
 CITAT = re.compile(r"»[^«]*«")
-RETTENDE = r"ændres|(?:ny)?affattes|indsættes|indføjes|tilføjes|udgår|slettes|erstattes"
+RETTENDE = r"ændres|(?:ny)?affattes|indsættes|indføjes|tilføjes|udgår|slettes|erstattes|rettes\b|sættes\b(?! i kraft)|forlænges|forkortes|udskydes|udelades"
 LEDSAETNING = re.compile(rf"\b(?:der|som)\s+(?:samtidig\s+)?(?:{RETTENDE}|ophæves)\b|\bindtil (?:de|den|det|disse|der)\b(?! \d)[^,;]*", re.IGNORECASE)
 RETTELSE = re.compile(rf"\b(?:{RETTENDE}|får (?:følgende|e[nt] ny)|følgende ændring|foretages\b.*\bændring|ændring\w*\b.*\bforetages)|^I (?!medfør|henhold).*:\s*(?:\d+\.)?$", re.IGNORECASE)
 HJEMMEL_I = re.compile(rf"\b(?:medfør af|henhold til|hjemmel i|(?:fastsat|udstedt|meddelt|truffet|givet) efter)\b(?:(?!\b(?:{RETTENDE}|ophæves|foretages|fastsættes)\b).)*$", re.IGNORECASE)
+RETTER_I = re.compile(r"\b(?:ændrer|affatter|indsætter|tilføjer|sletter|retter|forlænger|forkorter|udskyder|erstatter(?= §))\b", re.IGNORECASE)
+SAMME = re.compile(rf"\b(?:{RETTENDE})\b.*\bi samme (?:lov|bekendtgørelse|anordning|cirkulære|vejledning|skrivelse)\b", re.IGNORECASE)
+STEDET = re.compile(r"(?:I |(?=§|kapitel|afsnit|bilag|stk\.))(?:(?:§|kapitel|afsnit|bilag|stk\.)[^:;]*?\b(?:i|til) )?\w*(?:lov|bekendtgørelse|anordning|cirkulære|vejledning|skrivelse)\b[^:;]*", re.IGNORECASE)
+GAELDER = re.compile(r"^(?!.*\bikke længere\b).*\b(?:finder\b.*\banvendelse|gælder|anvendes|forbliver|opretholdes|er der fastsat)\b", re.IGNORECASE)
 EN_DEL = re.compile(rf"{DELVIS.pattern}|\bbilag\b", re.IGNORECASE)
 BEVAR = re.compile(r"\b(?:fastsat|udstedt)\s+(?:i henhold til|i medfør af|efter|med hjemmel i)\b.*\bforbliver i kraft\b", re.IGNORECASE)
 
@@ -3317,10 +3324,13 @@ def selftest() -> None:
 
     for retter in (f"I lov {aebler} foretages følgende ændring:", f"I lov {aebler} ændres § 3 således:", f"§ 3 i lov {aebler} affattes således:", f"I § 3, stk. 2, i lov {aebler} indsættes »frisk«.",
                    f"I lov {aebler}, som ændret ved lov nr. 40 af 1. maj 2020, udgår § 3.", "I lov om æbler, jf. lovbekendtgørelse nr. 8 af 1. februar 2021, ændres »frisk« til: »ny«.", f"I medfør af § 5 i lov om frugt ændres § 3 i lov {aebler}.",
-                   f"§ 3 i lov {aebler}, ophæves den 1. juli 2026.", f"I lov {aebler} ophæves § 3.", f"§ 3 i lov nr. 9 af 1. februar 2020 og lov {aebler} ophæves.", f"Bilag 1 til lov {aebler} ophæves.", f"I lov {aebler}:"):
+                   f"§ 3 i lov {aebler}, ophæves den 1. juli 2026.", f"I lov {aebler} ophæves § 3.", f"§ 3 i lov nr. 9 af 1. februar 2020 og lov {aebler} ophæves.", f"Bilag 1 til lov {aebler} ophæves.", f"I lov {aebler}:",
+                   f"I § 3 i lov {aebler} rettes »5 kr.« til »6 kr.«.", f"I § 3 i lov {aebler} sættes »6 kr.« i stedet for »5 kr.«.", f"Fristen i § 3 i lov {aebler} forlænges til den 1. januar 2030.", f"§ 3 i lov {aebler} udskydes til den 1. januar 2030.",
+                   f"§ 3 i lov {aebler} finder ikke længere anvendelse og udelades.", f"§ 3 i lov {aebler} gælder ikke længere.", f"Denne lov ændrer § 3 i lov {aebler}.", f"I § 3 i lov {aebler} bliver stk. 3 til stk. 2.", f"I henhold til overgangsreglen i lov {aebler}, ændres § 3 i samme lov."):
         assert not kun_ophaevet(retter), retter
     for naevner_ in (f"Regler udstedt i medfør af lov {aebler} forbliver i kraft, indtil de ophæves eller erstattes af nye regler.", f"Regler udstedt i medfør af § 3 i lov {aebler} ophæves.", f"Loven gælder ikke for sager efter lov {aebler}.",
-                     f"Bestemmelserne i lov {aebler}, der ændres ved § 8, gælder for ansøgninger fra 2025.", f"I lov nr. 9 af 1. februar 2020 om pærer, som ændret bl.a. ved § 1 i lov nr. 40 af 1. maj 2020 og § 2 i lov {aebler}, ændres § 3.", f"I lov nr. 9 af 1. februar 2020 om pærer ændres »lov {aebler}« til: »denne lov«."):
+                     f"Bestemmelserne i lov {aebler}, der ændres ved § 8, gælder for ansøgninger fra 2025.", f"I lov nr. 9 af 1. februar 2020 om pærer, som ændret bl.a. ved § 1 i lov nr. 40 af 1. maj 2020 og § 2 i lov {aebler}, ændres § 3.", f"I lov nr. 9 af 1. februar 2020 om pærer ændres »lov {aebler}« til: »denne lov«.",
+                     f"§ 3 i lov {aebler} finder fortsat anvendelse for sager fra 2025.", f"I § 3 i lov {aebler} er der fastsat regler om frister.", f"Tilladelser til sætteskippere efter lov {aebler} bevarer deres gyldighed.", f"Lov {aebler} sættes i kraft for Grønland."):
         assert kun_ophaevet(naevner_), naevner_
     raekke = lambda i, type_, titel, dag, markeret="", **k: {"EliUrl": f"https://retsinformation.dk/eli/{i.replace('-', '/')}", "DokumentType": type_, "Titel": titel, "UnderskriftDato": dag, "ACCN": i,
                                                              **({"Historisk": "True", "HistoriskDato": markeret} if markeret else {"Historisk": "False"}), **k}
