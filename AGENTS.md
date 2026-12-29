@@ -30,6 +30,10 @@ The five default triage labels, in the Linear label group `triage`. See `.agents
 
 Single-context, with ADRs in `adr/` at the repo root because `docs/` is the published site. See `.agents/domain.md`.
 
+### Legoleze loop
+
+A scheduled run works the legoleze tickets within a token budget: `.agents/legoleze-loop.md`. Before dispatching a subagent for legoleze work, give it `.agents/legoleze-swarm.md`.
+
 ## Generated site for legoleze
 
 `legoleze/web/` is a second zensical site, generated from the data in `legoleze/`. Commands and rules: `legoleze/AGENTS.md`.

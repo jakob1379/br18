@@ -1,6 +1,6 @@
 # Issue tracker: Linear
 
-Issues and specs for this repo live in Linear, workspace `jgalabs`. Use the Linear connector tools (`mcp__claude_ai_Linear__*`) for all operations. The `gh` CLI is not used for issues.
+Issues and specs for this repo live in Linear, workspace `jgalabs`. Use the Linear connector tools the session has (find them with ToolSearch `linear`) for all operations. The operation names below are those of the `claude_ai_Linear` connector; another connector names them differently (`ListIssues`, `CreateIssue`, `UpdateIssue`, `PostComment`) and takes ids where this one takes names. The `gh` CLI is not used for issues.
 
 Every issue for this repo has:
 
