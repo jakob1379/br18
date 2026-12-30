@@ -531,7 +531,7 @@ def afloesning(meta: dict, eli: str, foert: dict) -> tuple[dict, dict, dict]:
         if "grund" not in laest and laest.get("dag", "") <= i_dag:
             return {**ny, "eli": ny_eli}, {**laest, "kilder": [ny_eli, *andre], "sikkerhed": "sandsynlig"} if laest else {}, kommende
         if not historisk and ("dag" not in kommende or laest.get("dag", "9") < kommende["dag"]):
-            kommende = {"betegnelse": betegnelse(ny), "eli": ny_eli, **laest, "siden": samme.get("siden", i_dag), "kontrolleret": i_dag,
+            kommende = {"betegnelse": betegnelse(ny), "eli": ny_eli, **laest, "siden": foert.get("siden", i_dag), "kontrolleret": i_dag,
                         "kilder": [ny_eli, eli, *andre], "sikkerhed": "sandsynlig"}
     return {}, {}, kommende or foert
 
@@ -1454,6 +1454,9 @@ def selftest() -> None:
         koer(peger, nyeste, fil=tredje)
         n, h, log = koer(peger, aeldste)
         assert h["eli"] == naermest and n["identifikatorer"]["eli"] == gml and naermest in log[-1]["holdes"], (nyeste, aeldste, h)
+    koer(peger, ikr.format(2998), fil=tredje)
+    _, h, log = koer(aeldre, ikr.format(2999))
+    assert (h["eli"], h["siden"]) == (tredje, "2026-01-01") and "holdt siden 2026-01-01" in log[-1]["holdes"], "nyt kommende dokument, samme holdning"
     koer(peger, ikr.format(2999), fil=tredje)
     put(nye_ + "/xml", "<Dokument/>")
     n = copy.deepcopy(haand)
