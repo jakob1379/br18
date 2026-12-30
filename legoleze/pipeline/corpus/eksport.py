@@ -22,6 +22,9 @@ Retsinformations ressortfelt på alle gældende dokumenter, hvor feltet med sikk
 dokumenter uden et sådant felt får ministerium og retsområde fra den lov, de er udstedt efter eller ændrer. Resten står i
 eksport/klassifikation_job.json; svarene læses fra eksport/klassifikation.json. Ressortkanter til dokumenter, der ikke længere gælder, fjernes.
 
+udstedt_af på en bekendtgørelse, ændringsbekendtgørelse eller et cirkulære er underskriftsstedet i den hentede tekst (metode underskriftssted), når teksten har et andet end "x";
+ellers står værdien fra eksporten eller nummerpræfikset. Eksportens AdministrerendeMyndighed står i feltet administrerende_myndighed.
+
 En ændringsforskrifts felt aendrer (ret_aendrer) er de dokumenter, Retsinformations felt ÆndrerI nævner, og for ændringsforskrifter fra bulk-høsten desuden dem, et navnematch på titlen peger på
 (kanterne med metode titel-navnematch). Et dokument, kun titlen peger på, er ikke med, når ÆndrerI nævner andre dokumenter i kataloget, og hverken dokumentets SenereAendringer eller
 ændringsforskriftens egen hentede tekst siger, at det er ændret; kanten bliver så stående som en henvisning uden ordet ændrer (titelkant). ÆndrerI er ikke altid fuldstændigt: LOV nr. 557 af 2012
@@ -149,6 +152,8 @@ SAMLINGER = {"lta": 1, "ltb": 2, "ltc": 3, "mt": 4, "retsinfo": 5, "ft": 6, "fob
 ANDRE = ("ltb", "ltc", "mt", "retsinfo", "fob", "ft")
 PRAKSIS = {"endelig-adm-afgørelse", "afgørelse", "udtalelse", "udtalelser", "dom", "kommentar"}
 METODE = "retsinformation-eksport"
+UNDERSKRIFT = "underskriftssted"
+UNDERSKREVNE = ("bekendtgørelse", "ændringsbekendtgørelse", "cirkulære")
 UDEN_FELT = {"arvet": "overtaget fra den lovgivning, dokumentet hører under", "haiku": "maskinelt klassificeret ud fra dokumentets titel, type og myndighed"}
 PRAEAMBEL = "praeambel"
 FODNOTE = "fodnote"
@@ -1538,10 +1543,10 @@ LISTE = re.compile(r"\bophæves\b[^.]*:\s*$")
 DELVIS = re.compile(r"§|\bkapitel\b|\bafsnit\b|\bstk\.", re.IGNORECASE)
 UNDTAGEN = re.compile(r"\bbortset fra\b|\bmed undtagelse af\b", re.IGNORECASE)
 DELVIS_EFTER = re.compile(r"\bophæves\s+(?:§|kapitel\b|afsnit\b|stk\.|(?:følgende\s+)?bestemmelser)", re.IGNORECASE)
-OPHAEVES_VED = re.compile(r"(?:(?!\bophæves\b).)*\b(?:der|som)\s+(?:\w+\s+)?ophæves\s+ved\s+§", re.IGNORECASE | re.DOTALL)
-FORSKRIFT = r"(?:§[^;:]*?\bi\s+)?(?:\w*(?:lov|bekendtgørelse|anordning|cirkulære|vejledning|skrivelse)\s*)?"
-GENNEM = re.compile(rf"\b(?:affattet|ændret)(?:\s+(?:senest|bl\.a\.))?\s+ved\s+{FORSKRIFT}$", re.IGNORECASE)
-GENNEM_OGSAA = re.compile(rf"(?:,|\s+og)\s+{FORSKRIFT}", re.IGNORECASE)
+OPHAEVES_VED = re.compile(r"(?:(?!\bophæves\b).)*\b(?:der|som)\s+(?:\w+\s+)?ophæves\s+(?:ved|i\s+medfør\s+af)\s+§", re.IGNORECASE | re.DOTALL)
+FORSKRIFT = r"(?:§[^;:]*?\bi\s+|§\s*\d+\s+)?(?:(?:kongelig\s+)?\w*(?:lov|bekendtgørelse|anordning|cirkulære|vejledning|skrivelse)(?:n|en|t|et)?\s*)?"
+GENNEM = re.compile(rf"\b(?:(?:affattet|ændret)(?:\s+(?:bl\.a\.?|blandt andet))?|senest)\s+ved(?:\s+(?:bl\.a\.?|blandt andet))?\s+{FORSKRIFT}$", re.IGNORECASE)
+GENNEM_OGSAA = re.compile(rf"(?:,|\s+og|,?(?:\s+og)?\s+ved)\s+{FORSKRIFT}", re.IGNORECASE)
 CITAT = re.compile(r"»[^«]*«")
 RETTENDE = r"ændres|(?:ny)?affattes|indsættes|indføjes|tilføjes|udgår|slettes|erstattes|rettes\b|sættes\b(?! i kraft)|forlænges|forkortes|udskydes|udelades"
 LEDSAETNING = re.compile(rf"\b(?:der|som)\s+(?:samtidig\s+)?(?:{RETTENDE}|ophæves)\b|\bindtil (?:de|den|det|disse|der)\b(?! \d)[^,;]*", re.IGNORECASE)
@@ -1978,6 +1983,14 @@ def katalog() -> dict:
     tekstfil = KAT / "tekst.jsonl"
     hentet = [t for t in map(json.loads, tekstfil.open(encoding="utf-8")) if t["id"] in ids] if tekstfil.exists() else []
     udstedt = lambda i: ids[i]["datoer"].get("udstedt", "")
+    underskrevet = {t["id"]: t["underskrevet_af"] for t in hentet if t.get("underskrevet_af") not in (None, "x")}
+    for d in alle:
+        if d["type"] in UNDERSKREVNE and d["id"] in underskrevet:
+            d["udstedt_af"] = {**d["udstedt_af"], "vaerdi": underskrevet[d["id"]], "metode": UNDERSKRIFT, "sikkerhed": "verificeret"}
+        if d["id"] in eks:
+            d.pop("administrerende_myndighed", None)
+            if myndighed := eks[d["id"]].get("AdministrerendeMyndighed"):
+                d["administrerende_myndighed"] = myndighed
     kaeder = [lovversioner(tl) for tl in tls]
 
     def satte() -> dict:
@@ -2249,7 +2262,7 @@ def unavngivne() -> str:
 
 
 def proevekatalog(idag: str, eksport: list[dict], xml: dict, tekster: list[dict], noder: list[dict]) -> tuple[list[dict], list[dict], dict]:
-    """Kanterne, dokumenterne i Lovtidende A og reguleringskortets data (viz_kat.py) fra en hel kørsel af katalog i en midlertidig mappe: Lovtidende A i eksporten, der er hentet idag, de hentede tekster (xml: {id: tekst}) med deres rækker i tekst.jsonl og registry'ets noder."""
+    """Kanterne, dokumenterne og reguleringskortets data (viz_kat.py) fra en hel kørsel af katalog i en midlertidig mappe: rækkerne i eksporten, der er hentet idag, de hentede tekster (xml: {id: tekst}) med deres rækker i tekst.jsonl og registry'ets noder."""
     navne = ("L", "KAT", "EKS", "TL", "OPRYDNING", "FORAELDEDE", "modul")
     gem, reg, tmp = {n: globals()[n] for n in navne}, P.REG, Path(tempfile.mkdtemp())
     T = modul("tekst", HERE / "tekst.py")
@@ -2257,7 +2270,7 @@ def proevekatalog(idag: str, eksport: list[dict], xml: dict, tekster: list[dict]
     globals().update(L=tmp, KAT=tmp, EKS=tmp / "eksport", TL=tmp / "tidslinjer.jsonl", OPRYDNING=tmp / "oprydning.tsv", FORAELDEDE=tmp / "foraeldede.tsv", modul=lambda navn, sti: T)
     P.REG = tmp / "registry.yaml"
     filer = {"registry.yaml": json.dumps({"nodes": noder, "edges": []}), "oprydning.tsv": "gammel\tny\n", "foraeldede.tsv": "kant\taendret_ved\n", "kanter.jsonl": "", "eu_index.jsonl": "", "retsinformation_lta.jsonl": "",
-             "tekst.jsonl": "".join(map(linje, tekster)), "eksport/hentet": idag, "eksport/lta.jsonl": "".join(map(linje, eksport)), **{f"eksport/{s}.jsonl": "" for s in ANDRE},
+             "tekst.jsonl": "".join(map(linje, tekster)), "eksport/hentet": idag, **{f"eksport/{s}.jsonl": "".join(linje(r) for r in eksport if nid(r["EliUrl"]).startswith(s + "-")) for s in ("lta", *ANDRE)},
              **{f"dashboard/{n}.json": "[]" for n in ("omraader", "maalt", "fremdrift", "mangler")}}
     try:
         for navn, indhold in filer.items():
@@ -2267,7 +2280,8 @@ def proevekatalog(idag: str, eksport: list[dict], xml: dict, tekster: list[dict]
             T.sti(i).parent.mkdir(parents=True, exist_ok=True)
             T.sti(i).write_bytes(T.gzip.compress(x.encode()))
         katalog()
-        kanter, docs = ([json.loads(x) for x in (tmp / f"{n}.jsonl").open(encoding="utf-8")] for n in ("kanter", "retsinformation_lta"))
+        kanter = [json.loads(x) for x in (tmp / "kanter.jsonl").open(encoding="utf-8")]
+        docs = [json.loads(x) for f in sorted(tmp.glob("retsinformation_*.jsonl")) for x in f.open(encoding="utf-8")]
         kort = tmp / "kort"
         for mappe in (kort / "data", kort / "dk-regulering"):
             mappe.mkdir(parents=True)
@@ -3277,6 +3291,12 @@ def selftest() -> None:
                   "Bekendtgørelse nr. 7 af 1. februar 2020, som senest ændret ved § 3 i bekendtgørelse nr. 40 af 1. maj 2020, bekendtgørelse nr. 41 af 1. maj 2021 og § 2 i bekendtgørelse nr. 42 af 1. maj 2022, ophæves."):
         assert [m[1] for m, *_ in ophaevede([("§ 9", ogsaa)], NUMMER)] == ["7"], ogsaa
     assert [m[1] for m, *_ in ophaevede([("§ 9", "Bekendtgørelse nr. 7 af 1. februar 2020, som ændret ved bekendtgørelse nr. 40 af 1. maj 2020, og bekendtgørelse nr. 8 af 1. februar 2020 ophæves.")], NUMMER)] == ["7", "8"]
+    a, b = "nr. 40 af 1. maj 2020", "nr. 41 af 1. maj 2021"
+    for kaede in (f"som ændret ved lov {a} om pærer og senest ved § 3 i lov {b}", f"som ændret ved lov {a} om pærer, og senest ved lov {b}", f"der senest ved bekendtgørelse {b} er ændret",
+                  f"som ændret ved § 2 i lov {a} og ved lov {b}", f"som ændret ved lov {a}, ved § 2 i lov {b}", f"som ændret ved lov {a}, og ved bekendtgørelse {b}",
+                  f"som ændret bl.a ved § 3 i lov {a}", f"som ændret ved blandt andet bekendtgørelse {a}", f"som ændret ved kongelig anordning {a}", f"som ændret ved bekendtgørelsen {a}",
+                  f"som ændret ved lov {a} og senest ved § 4 lov {b}"):
+        assert [m[1] for _, m in egne_henvisninger(f"I lov nr. 7 af 1. februar 2020, {kaede}, ophæves § 3.", NUMMER)] == ["7"], kaede
     for hele in ("Lov nr. 7 af 1. februar 2020 om æbler ophæves ved § 8 i denne lov.", "Lov nr. 7 af 1. februar 2020 om æbler ophæves, og regler udstedt efter lov nr. 9 af 1. februar 2020, der ophæves ved § 8, forbliver i kraft."):
         assert [m[1] for m, *_ in ophaevede([("§ 9", hele)], NUMMER)] == ["7"], hele
     for ikke in ("Bekendtgørelse nr. 7 af 1. februar 2020 kan ophæves af ministeren.", "Bekendtgørelse nr. 7 af 1. februar 2020 ophæves, bortset fra § 3.", "§ 3 i bekendtgørelse nr. 7 af 1. februar 2020 ophæves.", "Ministeren kan bestemme, at bekendtgørelse nr. 7 af 1. februar 2020 ophæves.",
@@ -3284,7 +3304,7 @@ def selftest() -> None:
                  "Regler udstedt i medfør af de bestemmelser i lov om æbler, jf. lovbekendtgørelse nr. 7 af 1. februar 2020, der ophæves ved § 8, nr. 6, forbliver i kraft.",
                  *(f"{led} lov nr. 7 af 1. februar 2020{og}, {ved} § 8, forbliver i kraft." for led in ("De regler i", "Bestemmelserne i", "De hidtidige bestemmelser i", "De bestemmelser om tilsyn i", "Regler udstedt i medfør af")
                    for og in ("", " og lov nr. 9 af 1. februar 2020") for ved in ("der ophæves ved", "som samtidig ophæves ved")),
-                 "I lov om æbler, jf. lovbekendtgørelse nr. 7 af 1. februar 2020, som senest ændret ved lov nr. 40 af 1. maj 2020, ophæves § 108.", "I bekendtgørelse nr. 7 af 1. februar 2020 om æbler udgår eller ophæves følgende bestemmelser:"):
+                 "Lov nr. 7 af 1. februar 2020 om æbler, der ophæves i medfør af § 55, gælder for sager fra 2025.", "I lov om æbler, jf. lovbekendtgørelse nr. 7 af 1. februar 2020, som senest ændret ved lov nr. 40 af 1. maj 2020, ophæves § 108.", "I bekendtgørelse nr. 7 af 1. februar 2020 om æbler udgår eller ophæves følgende bestemmelser:"):
         assert ophaevede([("§ 9", ikke)], NUMMER) == [], ikke
     hd = lambda i, status="historisk", markeret="2026-12-17", type_="bekendtgørelse", u=None, rolle="hoved", navn="Bekendtgørelse om æbler": {"id": i, "navn": navn, "type": type_, "dokumentrolle": rolle, "kilder": [f"https://x.dk/{i}"],
         "status": {"vaerdi": status}, "datoer": {"udstedt": u or f"{i.split('-')[1]}-02-01", **({"historisk_markeret": markeret} if status == "historisk" else {})}}
@@ -3354,6 +3374,13 @@ def selftest() -> None:
         assert fundet == {"lta-2020-7": ["lta-2021-3"], "lta-2018-691": ["lta-2022-871"], "lta-2025-5": None, "lta-2025-8": ["lta-2026-9"]}, (dag, fundet)
         assert {d["id"]: (d["aendrer"], d.get("kun_ophaever")) for d in docs if "aendrer" in d} == {"lta-2021-3": (["lta-2020-7"], None), "lta-2022-871": (["lta-2018-691"], None), "lta-2026-6": (["lta-2025-5"], ["lta-2025-5"]), "lta-2026-9": (["lta-2025-8"], None)}, (dag, docs)
         assert {r[0]: r[12] for r in kort["rows"] if r[0] in ("2022-871", "2026-6", "2026-9")} == {"2022-871": "2018-691", "2026-6": "", "2026-9": "2025-8"}, (dag, kort)
+    titler_ = {"lta-2026-1": "Bekendtgørelse", "lta-2026-2": "Ændringsbekendtgørelse", "retsinfo-2026-3": "Cirkulære (1 sp)", "lta-2026-4": "Lov"}
+    underskrevne = [raekke(i, t, f"{t} om kvæder", "20260102", Ressort="Æbleministeriet", **({"AdministrerendeMyndighed": "Kvædestyrelsen"} if i != "lta-2026-4" else {})) for i, t in titler_.items()]
+    steder = {"lta-2026-1": "Pærestyrelsen", "lta-2026-2": "x", "retsinfo-2026-3": "Pærestyrelsen", "lta-2026-4": "Pærestyrelsen"}
+    docs = proevekatalog("2026-12-25", underskrevne, {}, [{"id": i, "underskrevet_af": v} for i, v in steder.items()], [frugtnaevn])[1]
+    assert {d["id"]: (d["udstedt_af"]["vaerdi"], d["udstedt_af"]["metode"], d.get("administrerende_myndighed")) for d in docs} == {
+        "lta-2026-1": ("Pærestyrelsen", UNDERSKRIFT, "Kvædestyrelsen"), "lta-2026-2": ("Kvædestyrelsen", METODE, "Kvædestyrelsen"),
+        "retsinfo-2026-3": ("Pærestyrelsen", UNDERSKRIFT, "Kvædestyrelsen"), "lta-2026-4": ("Æbleministeriet", METODE, None)}, docs
     assert holdt({})[1]["lta-2020-7"] == "ingen hentet gældende forskrift ophæver dokumentet med nummer og dato: Retsinformation nævner lta-2026-99"
     for tekst_, andre_, egen_, grund in ((y, {"lta-2020-7": hd("lta-2020-7", markeret="2026-12-01")}, "", "markeret som historisk, før"), (y, {"lta-2026-99": hd("lta-2026-99", u="2026-12-16")}, "", "ingen hentet gældende"),
                                          (y, {}, "2027-01-01", "dokumentet træder først selv i kraft senere"), ({"lta-2026-99": forskrift((9, op))}, {}, "", "ophævelsens dag kan ikke læses: lta-2026-99")):
