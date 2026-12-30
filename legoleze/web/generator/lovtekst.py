@@ -36,6 +36,9 @@ SYMBOLER = str.maketrans({
     "\uf0b3": "≥", "\uf0b4": "×", "\uf0b7": "•", "\uf0b8": "÷", "\uf0e0": "→", "\uf0f2": "∫", "\uf0fc": "✓", "\uf106": "☐",
 })
 PRIVATTEGN = re.compile("[\ue000-\uf8ff\U000f0000-\U0010fffd]")
+# En tom Char mellem to andre står for et tabt mellemrum, undtagen hvor det andet stykke hører sammen med det første.
+HAENGER_PAA_NAESTE = re.compile(r"(\s|[(\[»/]|\S-|\s[”\"])$")
+HAENGER_PAA_FORRIGE = re.compile(r"(\s|[,.;:?!)\]«]|-\w)")
 ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate("første anden tredje fjerde femte sjette syvende ottende niende tiende".split(), 1)}
 
 
@@ -84,6 +87,15 @@ def linje(tekst: str) -> str:
 
 def indryk(tekst: str) -> str:
     return re.sub(r"\n(?=.)", "\n    ", tekst)
+
+
+def mangler_mellemrum(foer: ElementTree.Element, efter: ElementTree.Element) -> bool:
+    venstre, hoejre = ren(foer.text), ren(efter.text)
+    if not venstre or not hoejre or HAENGER_PAA_NAESTE.search(venstre) or HAENGER_PAA_FORRIGE.match(hoejre):
+        return False
+    if re.search(r"\d\.$", venstre) and hoejre[0].isdigit():
+        return False
+    return not re.search("Superscript|Subscript", efter.get("formaChar", ""))
 
 
 def numre(betegnelse: str) -> list[str]:
@@ -144,11 +156,28 @@ class Omsaetter:
                 note = " ".join(map(self.celle, indhold))
                 return f"<sup>{esc(e.findtext('Explicatus'))}</sup> <small>&#91;{note}&#93;</small>"
             blokke = [blok for barn in indhold for blok in self.blokke(barn, citat=True)]
+            kildenummer = ren(e.findtext("Explicatus")).strip()
+            if kildenummer.rstrip(")") != str(len(self.noter) + 1):
+                blokke = markeret(linje(esc(kildenummer)), list(filter(None, blokke)))
             self.noter.append(indryk("\n\n".join(filter(None, blokke))))
             return f"[^n{len(self.noter)}]"
         if e.tag not in ("Linea", "Rubrica", "Titel", "Exitus"):
             self.ukendte.add(e.tag)
-        return ("" if e.tag == "Linea" else " ").join(self.inline(barn, raa) for barn in e)
+        if e.tag == "Linea":
+            return self.linea(e, raa)
+        return " ".join(self.inline(barn, raa) for barn in e)
+
+    def linea(self, e: ElementTree.Element, raa: bool) -> str:
+        ud, forrige, tom = [], None, False
+        for barn in e:
+            if barn.tag == "Char" and not barn.text:
+                tom = True
+                continue
+            if tom and forrige is not None and barn.tag == "Char" and mangler_mellemrum(forrige, barn):
+                ud.append(" ")
+            ud.append(self.inline(barn, raa))
+            forrige, tom = barn if barn.tag == "Char" else None, False
+        return "".join(ud)
 
     def tabel(self, e: ElementTree.Element) -> str:
         titler, raekker = [], []

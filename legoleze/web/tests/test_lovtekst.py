@@ -27,6 +27,10 @@ def exitus(tekst_: str, forma: str = "") -> str:
     return f'<Exitus formaForma="{forma}">{linea(tekst_)}</Exitus>'
 
 
+def exitus_af(indhold: str) -> str:
+    return f"<Exitus>{indhold}</Exitus>"
+
+
 def paragraf(nummer: str, *indhold: str) -> str:
     return f"<Paragraf><Explicatus>{nummer}</Explicatus>{''.join(indhold)}</Paragraf>"
 
@@ -190,6 +194,40 @@ class AfsnitTest(unittest.TestCase):
 
         self.assertIn("Loven.[^n1] Mere.[^n2]", ud)
         self.assertTrue(ud.endswith("[^n1]: Gennemfører direktivet.\n\n[^n2]: <table><tr><td>celle</td></tr></table>"), ud)
+
+    def test_tom_char_giver_et_mellemrum_mellem_ord_men_deler_ikke_ord(self) -> None:
+        kursiv = '<Char formaChar="Italic">mindst en</Char><Char></Char><Char formaChar="Italic">gang om ugen</Char>'
+        sager = {
+            ("område", "inden for"): "område inden for",
+            ("for ", "tiden"): "for tiden",
+            ("for", " tiden"): "for tiden",
+            ("stk. 4,", "2. pkt."): "stk. 4, 2. pkt.",
+            ("ij", ", som"): "ij, som",
+            ("(", "tal)"): "(tal)",
+            ("udgår: »", "efter«"): "udgår: »efter«",
+            ("kolonnen ”", "Prøvning”"): "kolonnen ”Prøvning”",
+            ("sektoren", "«."): "sektoren«.",
+            ("infundibul-i-", "formis"): "infundibul-i-formis",
+            ("afvikling -", "kapitel"): "afvikling - kapitel",
+            ("Claw back", "-klausul"): "Claw back-klausul",
+            ("SKM2017.", "437."): "SKM2017.437.",
+        }
+        for chars, vist in sager.items():
+            with self.subTest(chars):
+                self.assertEqual(afsnit(exitus_af(linea(chars[0], "", chars[1]))).split("\n\n")[1], vist)
+        ud = afsnit(exitus_af(f"<Linea>{kursiv}</Linea>") + exitus_af('<Linea><Char>C</Char><Char></Char><Char formaChar="Subscript">0</Char></Linea>'))
+
+        self.assertIn("<em>mindst en</em> <em>gang om ugen</em>", ud)
+        self.assertIn("C<sub>0</sub>", ud)
+
+    def test_fodnote_beholder_kildens_nummer_naar_det_afviger_fra_det_nye(self) -> None:
+        stjerne = f"<Nota><Explicatus>*)</Explicatus>{exitus('Stjerne.')}</Nota>"
+        en = f"<Nota><Explicatus>1)</Explicatus>{exitus('Et.')}</Nota>"
+        tre = f"<Nota><Explicatus>3)</Explicatus>{exitus('Tre.')}</Nota>"
+
+        ud = afsnit(exitus_af(f"{linea('A')}{stjerne}{linea(' (se note 1)')}{en}{linea(' B')}{tre}"))
+
+        self.assertTrue(ud.endswith("[^n1]: &#42;) Stjerne.\n\n[^n2]: 1) Et.\n\n[^n3]: Tre."), ud)
 
     def test_bilag_med_gentagne_paragraffer_faar_entydige_ankre(self) -> None:
         indhold = paragraf("§ 1.", stk("", exitus("a"))) + paragraf("§ 1.", stk("", exitus("b")))
