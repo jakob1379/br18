@@ -17,7 +17,6 @@ import importlib.util
 import json
 import os
 import re
-import shutil
 import subprocess
 import sys
 import tempfile
@@ -171,22 +170,16 @@ def tjek(reg: dict) -> list[str]:
 
 def skriv(sti: Path) -> dict:
     """Skriv registeret i filen ud, som det kommer ud af databasen, i samme form som populate.gem; Afvist, og intet skrevet, når noget er galt."""
-    sti = sti.resolve()
+    raa = sti.read_text(encoding="utf-8")
     reg = hent(sti)
     if fejl := tjek(reg):
         raise Afvist(*fejl)
     ud = rundtur(reg)
-    tekst = populate.udskriv(sti.read_text(encoding="utf-8"), ud)
+    tekst = populate.udskriv(raa, ud)
     if fejl := forskelle(reg, yaml.load(tekst, Loader=Laeser)):
         raise Afvist(*fejl)
-    with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=sti.parent, suffix=".tmp", delete=False) as fh:
-        midlertidig = Path(fh.name)
-    try:
-        midlertidig.write_text(tekst, encoding="utf-8")
-        shutil.copymode(sti, midlertidig)
-        midlertidig.replace(sti)
-    finally:
-        midlertidig.unlink(missing_ok=True)
+    if not populate.erstat(sti, raa, tekst):
+        raise Afvist(f"{sti.name} er ændret, siden den blev læst; intet skrevet")
     return ud
 
 
@@ -564,6 +557,24 @@ def _selftest_skriv(reg: dict, galt) -> None:
                 assert sti.read_bytes() == foer and list(Path(mappe).iterdir()) == [sti]
             else:
                 raise AssertionError(f"skrevet trods fejl: {ord_}")
+
+        sti.write_text(yaml.dump(reg, allow_unicode=True, sort_keys=False), encoding="utf-8")
+        udskriv = populate.udskriv
+
+        def en_anden_skriver(raa: str, r: dict) -> str:
+            sti.write_text(raa + "# en anden\n", encoding="utf-8")
+            return udskriv(raa, r)
+
+        populate.udskriv = en_anden_skriver
+        try:
+            skriv(sti)
+        except Afvist as ex:
+            assert "ændret, siden den blev læst" in str(ex), ex
+            assert sti.read_text(encoding="utf-8").endswith("# en anden\n") and list(Path(mappe).iterdir()) == [sti]
+        else:
+            raise AssertionError("skrevet oven i en anden skrivning")
+        finally:
+            populate.udskriv = udskriv
 
 
 def _selftest_tabel(reg: dict, galt) -> None:
