@@ -4,11 +4,11 @@
     python3 extract.py <seed-dir>
     python3 extract.py selftest
 """
-import json, os, re, sys
+import json, os, re, runpy, sys
 from collections import Counter
 from multiprocessing import Pool
 
-SEED = sys.argv[1]
+SEED = sys.argv[1] if len(sys.argv) > 1 else ''
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'docs.jsonl')
 MONTHS = {m: i + 1 for i, m in enumerate('januar februar marts april maj juni juli august september oktober november december'.split())}
 
@@ -122,6 +122,8 @@ if __name__ == '__main__':
         assert eu_refs('direktiv(EU) 2023/1791 af 13. september 2023 samt ophævelse af direktiv 2012/27/EU') == {'dir:2023/1791': 1, 'dir:2012/27': 1}
         assert eu_refs('direktiv (EU) 2023/1791, direktivet(EU) 2018/2001 og direktiv nr. 98/24/EF') == {'dir:2023/1791': 1, 'dir:2018/2001': 1, 'dir:1998/24': 1}
         assert not eu_refs('direktiv2012/27/EU, direktivforslag (EU) 2023/1791 og direktiv(er) 2012/27')
+        sys.argv = sys.argv[:1]
+        assert runpy.run_path(__file__)['eu_refs'], 'modulet kan importeres uden argument'
         print('selftest ok'); sys.exit()
     files = sorted(x for x in os.listdir(SEED) if x.endswith('.json'))
     n = 0; errs = []
