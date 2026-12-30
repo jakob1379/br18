@@ -286,6 +286,38 @@ class AfsnitTest(unittest.TestCase):
                 self.assertFalse(lovtekst.er_vist(ud))
 
 
+def kundgjort(**meta: str) -> tuple[str, str] | None:
+    felter = {"AnnouncedIn": "Lovtidende A", "DiesSigni": "2023-03-07", "DiesEdicti": "2023-03-08", "Republished": "Nej", **meta}
+    xml = f"<Dokument><Meta>{''.join(f'<{tag}>{v}</{tag}>' for tag, v in felter.items() if v)}</Meta></Dokument>"
+    with tempfile.TemporaryDirectory() as mappe:
+        fil = Path(mappe) / "t.xml.gz"
+        fil.write_bytes(gzip.compress(xml.encode()))
+        return lovtekst.kundgjort(fil)
+
+
+class KundgjortTest(unittest.TestCase):
+    def test_kundgoerelsesdagen_og_hvor(self) -> None:
+        self.assertEqual(kundgjort(), ("2023-03-08", "Lovtidende A"))
+        self.assertEqual(kundgjort(AnnouncedIn="Ministerialtidende", DiesEdicti="2023-03-07"), ("2023-03-07", "Ministerialtidende"))
+        self.assertEqual(kundgjort(DiesEdicti="2023-07-05", Republished=""), ("2023-07-05", "Lovtidende A"))
+
+    def test_upaalidelig_dag_vises_ikke(self) -> None:
+        sager = [
+            {"DiesSigni": "1967-05-18", "DiesEdicti": "2015-03-04"},
+            {"DiesEdicti": "2023-03-06"},
+            {"DiesEdicti": "2023-07-06"},
+            {"Republished": "Ja"},
+            {"AnnouncedIn": "Retsinformation"},
+            {"AnnouncedIn": ""},
+            {"DiesSigni": ""},
+            {"DiesEdicti": ""},
+        ]
+
+        for meta in sager:
+            with self.subTest(meta):
+                self.assertIsNone(kundgjort(**meta))
+
+
 def lovtekstdel(id: str) -> str:
     html = artikel(bygget(), f"dok/{id}")
     return html[html.index('<h2 id="tekst"') :]
@@ -302,6 +334,10 @@ class BygningTest(unittest.TestCase):
         html = side(bygget(), "dok/lta-2022-341")
         menu = html[html.index("md-sidebar--secondary") : html.index("<article")]
         self.assertEqual([a for a in overskrifter if a.startswith("kap")], re.findall(r'href="#(kap[^"]+)"', menu))
+
+    def test_faktaboksen_viser_kundgoerelsesdagen_naar_den_er_paalidelig(self) -> None:
+        self.assertRegex(tekst(artikel(bygget(), "dok/lta-2014-1249")), r"Udstedt 25-11-2014 Kundgjort 28-11-2014 i Lovtidende A ")
+        self.assertNotIn("Kundgjort", tekst(artikel(bygget(), "dok/lta-2022-341")))
 
     def test_anker_aabner_paragraffen(self) -> None:
         self.assertRegex(lovtekstdel("lta-2022-341"), r'<h3 id="p2">§ 2\.')

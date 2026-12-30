@@ -4,6 +4,7 @@ import gzip
 import html
 import re
 from collections import Counter
+from datetime import date
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -55,6 +56,20 @@ def afsnit(data: Data, id: str) -> str:
 
 def er_vist(afsnit_: str) -> bool:
     return not afsnit_.startswith(tuple(f"{OVERSKRIFT}\n\n{grund}" for grund in (IKKE_HENTET, INGEN_TEKST, FOR_LANG)))
+
+
+def kundgjort(fil: Path) -> tuple[str, str] | None:
+    """Dag og tidende for kundgørelsen. DiesEdicti kan også være dagen for en genudgivelse eller en senere registrering."""
+    with gzip.open(fil) as fh:
+        meta = next((e for _, e in ElementTree.iterparse(fh) if e.tag == "Meta"), None)
+    if meta is None:
+        return None
+    tidende, underskrevet, dag = (meta.findtext(tag, "").strip() for tag in ("AnnouncedIn", "DiesSigni", "DiesEdicti"))
+    if not (tidende.startswith("Lovtidende") or tidende == "Ministerialtidende") or not (underskrevet and dag):
+        return None
+    if meta.findtext("Republished") == "Ja" or not 0 <= (date.fromisoformat(dag) - date.fromisoformat(underskrevet)).days <= 120:
+        return None
+    return dag, tidende
 
 
 def omsaet(fil: Path, id: str, kilde: str) -> str:
