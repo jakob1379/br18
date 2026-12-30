@@ -1538,10 +1538,10 @@ LISTE = re.compile(r"\bophæves\b[^.]*:\s*$")
 DELVIS = re.compile(r"§|\bkapitel\b|\bafsnit\b|\bstk\.", re.IGNORECASE)
 UNDTAGEN = re.compile(r"\bbortset fra\b|\bmed undtagelse af\b", re.IGNORECASE)
 DELVIS_EFTER = re.compile(r"\bophæves\s+(?:§|kapitel\b|afsnit\b|stk\.|(?:følgende\s+)?bestemmelser)", re.IGNORECASE)
-OPHAEVES_VED = re.compile(r"(?:(?!\bophæves\b).)*\b(?:der|som)\s+(?:\w+\s+)?ophæves\s+ved\s+§", re.IGNORECASE | re.DOTALL)
-FORSKRIFT = r"(?:§[^;:]*?\bi\s+)?(?:\w*(?:lov|bekendtgørelse|anordning|cirkulære|vejledning|skrivelse)\s*)?"
-GENNEM = re.compile(rf"\b(?:affattet|ændret)(?:\s+(?:senest|bl\.a\.))?\s+ved\s+{FORSKRIFT}$", re.IGNORECASE)
-GENNEM_OGSAA = re.compile(rf"(?:,|\s+og)\s+{FORSKRIFT}", re.IGNORECASE)
+OPHAEVES_VED = re.compile(r"(?:(?!\bophæves\b).)*\b(?:der|som)\s+(?:\w+\s+)?ophæves\s+(?:ved|i\s+medfør\s+af)\s+§", re.IGNORECASE | re.DOTALL)
+FORSKRIFT = r"(?:§[^;:]*?\bi\s+|§\s*\d+\s+)?(?:(?:kongelig\s+)?\w*(?:lov|bekendtgørelse|anordning|cirkulære|vejledning|skrivelse)(?:n|en|t|et)?\s*)?"
+GENNEM = re.compile(rf"\b(?:(?:affattet|ændret)(?:\s+(?:bl\.a\.?|blandt andet))?|senest)\s+ved(?:\s+(?:bl\.a\.?|blandt andet))?\s+{FORSKRIFT}$", re.IGNORECASE)
+GENNEM_OGSAA = re.compile(rf"(?:,|\s+og|,?(?:\s+og)?\s+ved)\s+{FORSKRIFT}", re.IGNORECASE)
 CITAT = re.compile(r"»[^«]*«")
 RETTENDE = r"ændres|(?:ny)?affattes|indsættes|indføjes|tilføjes|udgår|slettes|erstattes|rettes\b|sættes\b(?! i kraft)|forlænges|forkortes|udskydes|udelades"
 LEDSAETNING = re.compile(rf"\b(?:der|som)\s+(?:samtidig\s+)?(?:{RETTENDE}|ophæves)\b|\bindtil (?:de|den|det|disse|der)\b(?! \d)[^,;]*", re.IGNORECASE)
@@ -3277,6 +3277,12 @@ def selftest() -> None:
                   "Bekendtgørelse nr. 7 af 1. februar 2020, som senest ændret ved § 3 i bekendtgørelse nr. 40 af 1. maj 2020, bekendtgørelse nr. 41 af 1. maj 2021 og § 2 i bekendtgørelse nr. 42 af 1. maj 2022, ophæves."):
         assert [m[1] for m, *_ in ophaevede([("§ 9", ogsaa)], NUMMER)] == ["7"], ogsaa
     assert [m[1] for m, *_ in ophaevede([("§ 9", "Bekendtgørelse nr. 7 af 1. februar 2020, som ændret ved bekendtgørelse nr. 40 af 1. maj 2020, og bekendtgørelse nr. 8 af 1. februar 2020 ophæves.")], NUMMER)] == ["7", "8"]
+    a, b = "nr. 40 af 1. maj 2020", "nr. 41 af 1. maj 2021"
+    for kaede in (f"som ændret ved lov {a} om pærer og senest ved § 3 i lov {b}", f"som ændret ved lov {a} om pærer, og senest ved lov {b}", f"der senest ved bekendtgørelse {b} er ændret",
+                  f"som ændret ved § 2 i lov {a} og ved lov {b}", f"som ændret ved lov {a}, ved § 2 i lov {b}", f"som ændret ved lov {a}, og ved bekendtgørelse {b}",
+                  f"som ændret bl.a ved § 3 i lov {a}", f"som ændret ved blandt andet bekendtgørelse {a}", f"som ændret ved kongelig anordning {a}", f"som ændret ved bekendtgørelsen {a}",
+                  f"som ændret ved lov {a} og senest ved § 4 lov {b}"):
+        assert [m[1] for _, m in egne_henvisninger(f"I lov nr. 7 af 1. februar 2020, {kaede}, ophæves § 3.", NUMMER)] == ["7"], kaede
     for hele in ("Lov nr. 7 af 1. februar 2020 om æbler ophæves ved § 8 i denne lov.", "Lov nr. 7 af 1. februar 2020 om æbler ophæves, og regler udstedt efter lov nr. 9 af 1. februar 2020, der ophæves ved § 8, forbliver i kraft."):
         assert [m[1] for m, *_ in ophaevede([("§ 9", hele)], NUMMER)] == ["7"], hele
     for ikke in ("Bekendtgørelse nr. 7 af 1. februar 2020 kan ophæves af ministeren.", "Bekendtgørelse nr. 7 af 1. februar 2020 ophæves, bortset fra § 3.", "§ 3 i bekendtgørelse nr. 7 af 1. februar 2020 ophæves.", "Ministeren kan bestemme, at bekendtgørelse nr. 7 af 1. februar 2020 ophæves.",
@@ -3284,7 +3290,7 @@ def selftest() -> None:
                  "Regler udstedt i medfør af de bestemmelser i lov om æbler, jf. lovbekendtgørelse nr. 7 af 1. februar 2020, der ophæves ved § 8, nr. 6, forbliver i kraft.",
                  *(f"{led} lov nr. 7 af 1. februar 2020{og}, {ved} § 8, forbliver i kraft." for led in ("De regler i", "Bestemmelserne i", "De hidtidige bestemmelser i", "De bestemmelser om tilsyn i", "Regler udstedt i medfør af")
                    for og in ("", " og lov nr. 9 af 1. februar 2020") for ved in ("der ophæves ved", "som samtidig ophæves ved")),
-                 "I lov om æbler, jf. lovbekendtgørelse nr. 7 af 1. februar 2020, som senest ændret ved lov nr. 40 af 1. maj 2020, ophæves § 108.", "I bekendtgørelse nr. 7 af 1. februar 2020 om æbler udgår eller ophæves følgende bestemmelser:"):
+                 "Lov nr. 7 af 1. februar 2020 om æbler, der ophæves i medfør af § 55, gælder for sager fra 2025.", "I lov om æbler, jf. lovbekendtgørelse nr. 7 af 1. februar 2020, som senest ændret ved lov nr. 40 af 1. maj 2020, ophæves § 108.", "I bekendtgørelse nr. 7 af 1. februar 2020 om æbler udgår eller ophæves følgende bestemmelser:"):
         assert ophaevede([("§ 9", ikke)], NUMMER) == [], ikke
     hd = lambda i, status="historisk", markeret="2026-12-17", type_="bekendtgørelse", u=None, rolle="hoved", navn="Bekendtgørelse om æbler": {"id": i, "navn": navn, "type": type_, "dokumentrolle": rolle, "kilder": [f"https://x.dk/{i}"],
         "status": {"vaerdi": status}, "datoer": {"udstedt": u or f"{i.split('-')[1]}-02-01", **({"historisk_markeret": markeret} if status == "historisk" else {})}}
