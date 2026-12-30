@@ -40,6 +40,13 @@
 }
 
 [data-md-color-scheme="slate"] {
+  --br18-rust: #f0a06b;
+  --br18-rust-dark: #f7b98f;
+  --br18-accent: #f0a06b;
+  --br18-paper: #211f1b;
+  --br18-paper-dark: #2e2b26;
+  --br18-paper-darker: #4a463f;
+  --md-accent-fg-color: var(--br18-accent);
   --md-default-bg-color: #211f1b;
   --md-default-fg-color: #f3f1ed;
   --md-default-fg-color--light: #dcd8ce;
