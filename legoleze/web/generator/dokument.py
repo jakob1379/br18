@@ -113,6 +113,8 @@ def oplysninger(data: Data, dok: dict, fra: str) -> str:
         ("Udstedt af", paastand(md.esc(navn), udsteder["sikkerhed"], etiket("metode", udsteder["metode"]), fra)),
         ("Emne", emne(data, dok, fra)),
     ]
+    if myndighed := dok.get("administrerende_myndighed"):
+        raekker.insert(4, ("Administrerende myndighed", md.esc(myndighed)))
     if dok["territorium"] != "DK":
         raekker.append(("Område", etiket("territorium", dok["territorium"])))
     if ikraft := [d for d, metode in data.aendret_af(dok["id"]) if relationer.saetter_i_kraft(d, metode)]:

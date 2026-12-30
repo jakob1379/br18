@@ -1,6 +1,6 @@
 # Dansk regulering: kortlægning til RAG
 
-**Kortlagt i dybden (registry):** byggeri · bolig · plan · energi · miljø · arbejdsmiljø · brand · el/gas/VVS. **Instanslag tilføjet i fase 7:** ældre · arbejdsmarked og ydelser · digitalisering og tele · erhvervsret · familie- og personret · finansiel regulering · fiskeri · fødevarer · forbruger og konkurrence · forskning og videregående uddannelse · forsvar · internationale aftaler · kirke og trossamfund · kultur og medier · landbrug og dyr · offentlig økonomi og personale · persondata · retspleje og domstole · skat og afgifter · social · søfart · statsret · strafferet og politi · sundhed · transport · udlændinge og integration · undervisning · valg (864 noder; senest opdateret 2026-12-27). **Bredt (katalog):** hele Lovtidende A – 63997 love, lovbekendtgørelser, bekendtgørelser og anordninger, heraf 14503 gældende, og Retsinformations øvrige samlinger – 131622 cirkulærer, vejledninger, afgørelser, lovforslag m.m., heraf 89974 gældende. **Status pr. 2026-10-28** (katalogets dokumentstatus pr. 2026-12-25).
+**Kortlagt i dybden (registry):** byggeri · bolig · plan · energi · miljø · arbejdsmiljø · brand · el/gas/VVS. **Instanslag tilføjet i fase 7:** ældre · arbejdsmarked og ydelser · digitalisering og tele · erhvervsret · familie- og personret · finansiel regulering · fiskeri · fødevarer · forbruger og konkurrence · forskning og videregående uddannelse · forsvar · internationale aftaler · kirke og trossamfund · kultur og medier · landbrug og dyr · offentlig økonomi og personale · persondata · retspleje og domstole · skat og afgifter · social · søfart · statsret · strafferet og politi · sundhed · transport · udlændinge og integration · undervisning · valg (864 noder; senest opdateret 2026-12-30). **Bredt (katalog):** hele Lovtidende A – 63997 love, lovbekendtgørelser, bekendtgørelser og anordninger, heraf 14503 gældende, og Retsinformations øvrige samlinger – 131622 cirkulærer, vejledninger, afgørelser, lovforslag m.m., heraf 89974 gældende. **Status pr. 2026-10-28** (katalogets dokumentstatus pr. 2026-12-25).
 
 Kortlægningen dækker myndigheder, retsakter, klage- og tilsynsveje, EU-retsakter og dokumentkilder. Den skal bruges til at bygge et krydsrefereret korpus (udvidelse af `jakob1379/br18`), hvor søgning kan følge hjemmelskæder fra lov til bekendtgørelse til vejledning til praksis. Der er **ikke** hentet dokumenter til korpusset; katalog-laget er metadata og krydsreferencer udledt af en offentlig bulk-høst.
 
@@ -11,7 +11,7 @@ To lag:
 
 | Fil | Indhold |
 |-----|---------|
-| [`registry.yaml`](registry.yaml) | **Sandheden.** Indeholder meta, regering, ressortomlægninger, uafklarede konflikter, 1677 noder, 3834 kanter og 365 huller. |
+| [`registry.yaml`](registry.yaml) | **Sandheden.** Indeholder meta, regering, ressortomlægninger, uafklarede konflikter, 1677 noder, 3835 kanter og 365 huller. |
 | [`diagrammer/oversigt.md`](diagrammer/oversigt.md) | Mermaid-overblik over ministerier og instanser, med ét diagram pr. ministerområde (21 aktive ministerier plus nedlagte/omdøbte). |
 | [`datakilder.md`](datakilder.md) | Datakilder sorteret efter ingest-prioritet (værdi ÷ besvær) i tre tabeller: portaler/databaser, udstedende instanser og retsakter/samlinger. |
 | [`huller.md`](huller.md) | Betalingsmur, kun PDF, intet API, uklare forhold og ikke-fundne kilder. |
@@ -139,7 +139,7 @@ Den fulde liste over ressortomlægninger med datoer og kilder står i `registry.
 - `krydsref_moenstre[]` med typiske henvisningsmønstre i teksten, nyttige som regex ved ingest.
 - `ingest` (værdi og besvær 1-5), `note` og `baseline`.
 
-**Kanter** (hjemmel_for 1250, ressortansvar 900, udsteder 489, henviser_til 384, implementerer_EU 329, klageinstans 201, tilsyn 186, domstolsproevelse 62, delegation 33) har `from`, `type`, `to`, `beskrivelse`, `kilder[]`, `sikkerhed` og `domaener`. `from` er altid den aktive part:
+**Kanter** (hjemmel_for 1250, ressortansvar 900, udsteder 490, henviser_til 384, implementerer_EU 329, klageinstans 201, tilsyn 186, domstolsproevelse 62, delegation 33) har `from`, `type`, `to`, `beskrivelse`, `kilder[]`, `sikkerhed` og `domaener`. `from` er altid den aktive part:
 
 | Kanttype | Betydning |
 |----------|-----------|
