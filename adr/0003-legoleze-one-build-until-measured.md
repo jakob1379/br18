@@ -6,7 +6,7 @@ Date: 2026-12-30. Status: proposed.
 
 The harvest of law texts is finished. With all of them the site has the same pages as before, 35,163, but 564 MB of Markdown instead of 345 MB. The page count is far below the stall at about 63,500 pages. Memory is what may force a split.
 
-**One build does not complete under the low limit set. Whether it completes under the high set is not known.** Two cold builds were run on 2026-12-30, both under the low set (6 GB cap). The first was stopped by a fault in `maaling/maal.sh`, since corrected. The second reached `MemoryHigh`, filled its swap and almost stood still: no HTML page after about 6,770 s of the Zensical step, no kill by the memory limit, 6,153 MB of memory and swap in use when the two-hour limit of the agent's shell stopped it. The numbers are in `legoleze/web/LIMITS.md`. By the rule there a whole build would take about 6.3 GB. That is an estimate from one point, and the peak may be higher.
+**One build did not complete in two hours under the low limit set, in one run on a machine that was not idle. Whether it completes under the high set is not known.** Two cold builds were run on 2026-12-30, both under the low set (6 GB cap). The first was stopped by a fault in `maaling/maal.sh`, since corrected. The second reached `MemoryHigh`, filled its swap and almost stood still: no HTML page after about 6,770 s of the Zensical step, no kill by the memory limit, 6,153 MB of memory and swap in use when the two-hour limit of the agent's shell stopped it. The numbers are in `legoleze/web/LIMITS.md`. By the rule there a whole build would take about 6.3 GB. That is an estimate from one point, and the peak may be higher: the second run held 6,153 MB before it had written one HTML page.
 
 ## Decision
 
@@ -56,7 +56,7 @@ Nothing of this has been built. A trial on the test fixture, compared page by pa
 
 ## Consequences
 
-- A build with all texts does not complete under the low limits. It holds the build lock until someone stops it. The harvested texts are not on `main`.
+- A build with all texts did not complete in two hours under the low limits. It holds the build lock until someone stops it. The harvested texts are not on `main`.
 - The generator takes 306 to 380 s with all texts, against 111 s on 2026-12-23, whatever the number of builds.
 - A split runs the Zensical step twice, needs the same Zensical version in both, and makes the site depend on the format of `search.json`. ADR 0001 avoided that dependency.
 - When a build under the high set is measured, this record is accepted with one build, or rewritten with the split as the decision.
