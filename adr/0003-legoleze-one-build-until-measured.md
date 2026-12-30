@@ -12,7 +12,8 @@ The harvest of law texts is finished. With all of them the site has the same pag
 
 1. **Keep one build for now.** [ADR 0001](0001-legoleze-web-one-generated-zensical-project.md) stands.
 2. **Correct `maal.sh` and measure again before anything is split.** One cold build that completes under a limit set of `build.sh` means one build is enough under that set. The caps in `build.sh` are not raised.
-3. **If the build does not fit, split it in two with joined output**, as below. That needs the owner's yes first, as `LIMITS.md` requires.
+3. **If the build is killed under both limit sets, split it in two with joined output**, as below. That needs the owner's yes first, as `LIMITS.md` requires.
+4. **If it completes under the high set (8 GB cap) and is killed under the low set (6 GB cap), the owner decides** between a site that builds only when 9 GB is free, which is when `build.sh` picks the high set, and the split. The estimate of 6.3 GB points at this case.
 
 ## The split, if it is needed
 
