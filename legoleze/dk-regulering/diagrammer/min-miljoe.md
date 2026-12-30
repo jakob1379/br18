@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 184 · kanter: 376
+Noder: 184 · kanter: 375
 
 ```mermaid
 flowchart LR
@@ -340,7 +340,6 @@ flowchart LR
     min_miljoe -->|udsteder| bek_stoejkortlaegning
     min_miljoe -->|udsteder| vejl_lokalplanlaegning
     org_danmarks_miljoeportal -->|udsteder| kilde_dk_jord
-    region_alle -->|udsteder| kilde_dk_jord
     region_alle -->|udsteder| plan_jordforurening_indsatsplaner
     region_alle -->|udsteder| plan_raastofplan
     sty_by_og_landskabsstyrelsen -->|udsteder| vejl_planloven_vejledninger

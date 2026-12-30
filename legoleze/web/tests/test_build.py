@@ -59,6 +59,14 @@ class BygTest(unittest.TestCase):
         self.assertRegex(html, rf'{ministerium}</a> · <a href="[^"]*om/#{lov["ministerium"]["sikkerhed"]}">')
         self.assertIn(f'href="{lov["kilder"][0].removesuffix("/xml")}"', html)
 
+    def test_underskriftssted_og_administrerende_myndighed_har_hver_sin_raekke(self) -> None:
+        udsteder = {**self.dokumenter[LEJELOVEN]["udstedt_af"], "vaerdi": "Pærestyrelsen", "metode": "underskriftssted"}
+        resultat, ud = byg_aendret(lambda data: ret_dokument(data, LEJELOVEN, udstedt_af=udsteder, administrerende_myndighed="Kvædestyrelsen"))
+
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        synlig = tekst(artikel(ud, f"dok/{LEJELOVEN}"))
+        self.assertRegex(synlig, r"Udstedt af Pærestyrelsen · \S.*?underskriftsstedet i dokumentets tekst Administrerende myndighed Kvædestyrelsen Emne")
+
     def test_hver_side_har_eget_dokument_kilde_og_forbehold(self) -> None:
         for id in self.dokumentsider():
             with self.subTest(id):

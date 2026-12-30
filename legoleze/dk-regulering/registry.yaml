@@ -4,7 +4,7 @@ meta:
   titel: 'Kortlægning af dansk regulering: byggeri, bolig, plan, energi, miljø, arbejdsmiljø, brand, el/gas/VVS – plus katalog over hele Lovtidende
     A'
   dato: '2026-10-28'
-  opdateret: '2026-12-27 (fase 7: instanslag uden for de otte domæner, flettet med pipeline/populate.py)'
+  opdateret: '2026-12-30 (fase 7: instanslag uden for de otte domæner, flettet med pipeline/populate.py)'
   formaal: Kortlægning (ikke indhentning) af myndigheder, retsakter, klage-/tilsynsveje, EU-retsakter og dokumentkilder til et krydsrefereret
     RAG-korpus (udvidelse af jakob1379/br18), så søgning kan følge hjemmelskæder lov → bekendtgørelse → vejledning → praksis.
   scope:
@@ -29121,7 +29121,7 @@ nodes:
     begrundelse: Ejendomsspecifik status, ikke regeltekst; perifert for hjemmelskæder.
   note: Data stammer fra regionerne og udstilles via org-danmarks-miljoeportal (et samarbejde mellem kommuner, regioner og Ministeriet for Natur
     og Dyrevelfærd). Kortlægninger vises først efter afgørelse. Et komplet DKjord-udtræk blev i 2015 begæret hos Danske Regioner med henvisning
-    til miljøoplysningsloven og PSI-reglerne (udfaldet er ukendt).
+    til miljøoplysningsloven og PSI-reglerne (udfaldet er ukendt). Regionsrådene indberetter oplysninger om de kortlagte arealer til DKjord.
 - id: kilde-dma
   navn: Digital MiljøAdministration (DMA, dma.mst.dk)
   type: dokumentkilde
@@ -157983,17 +157983,6 @@ edges:
   - el-gas-vvs
 - type: udsteder
   from: region-alle
-  to: kilde-dk-jord
-  beskrivelse: Regionerne leverer kortlægningsafgørelserne og jordforureningsattester
-  kilder:
-  - https://www.retsinformation.dk/eli/lta/2014/658/pdf
-  - https://grundsalg.toender.dk/media/bwqgpfwf/jordforureningsattest-fra-region-syddanmark-for-matr-264a-landeby-nr-løgum.pdf
-  - https://rn.dk/-/media/Rn_dk/Regional-Udvikling/Jord-og-vand/Indberetning-til-MST-og-Redegoerelser-for-de-5-regioner/Indberetning-for-jordforurening_2024_30-04-2025-a.pdf
-  sikkerhed: verificeret
-  domaener:
-  - kommunalt
-- type: udsteder
-  from: region-alle
   to: kilde-kommunale-dagsordener
   beskrivelse: Regionale dagsordener (fx edagsorden.regionh.dk)
   kilder:
@@ -186315,6 +186304,15 @@ edges:
   sikkerhed: verificeret
   domaener:
   - finansiel
+- type: udsteder
+  from: sty-trafik-bygge-og-boligstyrelsen
+  to: bek-skorstensfejer
+  beskrivelse: BEK nr. 541 af 22/05/2017 er underskrevet i Trafik-, Bygge- og Boligstyrelsen.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2017/541
+  sikkerhed: verificeret
+  domaener:
+  - brand
 huller:
 - emne: Standarder (DS, DS/EN, Eurocodes, harmoniserede standarder) bag betalingsmur
   type: betalingsmur
