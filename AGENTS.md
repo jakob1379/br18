@@ -15,7 +15,8 @@
 
 ## testing
 - CI runs `nix develop -c uv run python -m unittest discover -s tests`.
-- `tests/test_audit_br18_parity.py` takes 2 to 3 minutes; the other test files take about 30 seconds together. Run the files as separate jobs with `ls tests/test_*.py | xargs -P4 -n1 nix develop -c uv run python -m unittest`, and pick single tests in the slow file with `-k <name>`.
+- `tests/test_audit_br18_parity.py` takes 2 to 3 minutes; the other test files take about a minute together. Run the files as separate jobs with `ls tests/test_*.py | xargs -P4 -n1 nix develop -c uv run python -m unittest`, and pick single tests in the slow file with `-k <name>`.
+- `tests/test_theme_contrast.py` and the parity audit start Chromium from `CHROMIUM_PATH`, which the devshell sets: run them through `nix develop`.
 - to test the parity audit without Chromium, write each origin record with `cache_file()` and pass `--offline`.
 - to run `scripts/regenerate_docs.sh` on a small project, use `RegenerateTest` in `tests/test_regenerate_docs.py`.
 - `scripts/link_references.py` never changes a link that is already there. After removing a heading, search for links to its id, turn them back into plain text and run the script again.
