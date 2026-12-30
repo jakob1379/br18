@@ -159470,7 +159470,8 @@ edges:
   - https://www.lovtidende.dk/api/pdf/224932
   - https://www.lovguiden.dk/loven/bekendtgørelse-om-krav-til-fyrværkeri-og-andre-pyrotekniske-artikler/1
   sikkerhed: verificeret
-  domaener: []
+  domaener:
+  - brand
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -159484,7 +159485,8 @@ edges:
   - https://www.retsinformation.dk/api/pdf/234664
   - https://www2.mst.dk/Udgiv/publikationer/2019/12/978-87-7038-139-0.pdf
   sikkerhed: verificeret
-  domaener: []
+  domaener:
+  - natur-vand-kyst
 - from: min-miljoe
   type: udsteder
   to: vejl-landzoneadministration
@@ -159493,7 +159495,8 @@ edges:
   kilder:
   - https://plst.dk/Media/637916702612436135/landzonevejledning2002_0.pdf
   sikkerhed: verificeret
-  domaener: []
+  domaener:
+  - plan
 - from: min-by-land-og-kirke
   type: udsteder
   to: bek-plst-henlaeggelse
@@ -159502,7 +159505,8 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/470/pdf
   sikkerhed: verificeret
-  domaener: []
+  domaener:
+  - plan
 - from: kilde-danish-law-mcp
   type: henviser_til
   to: kilde-retsinformation
@@ -159510,6 +159514,8 @@ edges:
   kilder:
   - https://github.com/Ansvar-Systems/danish-law-mcp
   sikkerhed: verificeret
+  domaener:
+  - datakilder-standarder
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:

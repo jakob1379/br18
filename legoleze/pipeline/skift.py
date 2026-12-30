@@ -615,9 +615,10 @@ def selftest() -> None:
     assert efter["org-ny"]["url"]["sikkerhed"] == "sandsynlig", "intet citat er slået op på institutionens egen adresse"
     assert efter["lov-ny|hjemmel_for|" + raad] == {**ny_kant, "sikkerhed": "verificeret", "domaener": poster[raad]["domaener"]} and poster[raad]["domaener"]
     tilsyn = lambda **andet: post("org-ny|tilsyn|" + raad, "kant", {"from": "org-ny", "type": "tilsyn", "to": raad, "beskrivelse": "Tilsyn.", "kilder": [lov], **andet})
-    for ekstra, emner in (({}, ["social"]), ({"domaener": ["bolig"]}, ["bolig"]), ({"domaener": []}, [])):
+    for ekstra, emner in (({}, ["social"]), ({"domaener": ["bolig"]}, ["bolig"])):
         t = udfald({**liste, "skift": [tilsyn(**ekstra), gruppe_a[2]]})
         assert t.fejl == [] and P.steder(t.efter)["org-ny|tilsyn|" + raad]["domaener"] == emner, (t.fejl, emner)
+    assert "ingen domaener" in "".join(udfald({**liste, "skift": [tilsyn(domaener=[]), gruppe_a[2]]}).fejl)
     assert "**Nye noder uden emner, som en person skal udfylde: 1**\n\n- lov-ny\n" in rapport(trin, liste["skift"], grupper(liste["skift"]), "")
     assert efter[ophaevet] == {**poster[ophaevet], "status": "ophævet", "note": gruppe_a[4]["ret_til"]} and f"{ophaevet}|hjemmel_for|{raad}" not in efter
     assert hul not in efter and (efter[rettet_hul]["beskrivelse"], efter[rettet_hul]["kilder"]) == ("Hullet er skrevet om.", [bek])

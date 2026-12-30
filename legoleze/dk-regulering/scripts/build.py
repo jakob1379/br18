@@ -151,6 +151,8 @@ def validate(reg: dict) -> list[str]:
         if key in seen_edges:
             err(f"kant {label}: dublet")
         seen_edges.add(key)
+        if not e.get("domaener"):
+            err(f"kant {label}: ingen domaener")
         errors.extend(_check_claim(f"kant {label}", e))
 
     for i, h in enumerate(reg["huller"]):
@@ -938,6 +940,10 @@ def selftest() -> None:
                  "PDF'en svarede 429 den 23/12/2026.", "Åbent er kun, om fristen gælder.", "Nyeste konsoliderede version set: 02006R1907-20260511.", "Ifølge søgeopsummering er den gældende.", "At nævnet fører tilsyn, er ikke belagt."):
         for fejl in (med({"note": galt}), med({"adgang": {**paastand, "note": galt}}), med(h={"beskrivelse": galt})):
             assert len(fejl) == 1 and "arbejdsnote" in fejl[0], (galt, fejl)
+    emner = lambda **e: validate({"meta": {}, "nodes": [node], "edges": [{"from": "naevn-x", "type": "tilsyn", "to": "naevn-x", **paastand, **e}], "huller": []})
+    assert emner(domaener=["brand"]) == []
+    for galt in ({}, {"domaener": []}):
+        assert len(fejl := emner(**galt)) == 1 and "domaener" in fejl[0], (galt, fejl)
     assert arbejdsnoter("n", {"licens": {"vaerdi": "Set i JGA-205."}}) and not arbejdsnoter("n", {"url": {"vaerdi": "https://github.com/x/danish-law-mcp"}})
     for galt in ("tekst", [{"tekst": "uden fil"}], [{"fil": "/tmp/x.json"}], [{"fil": "raw/../x.json"}], [{"fil": "raw/populate/2026-12-24-jga-614.json", "run": 1}]):
         assert len(med({"proveniens": galt})) == 1 == len(med(h={"proveniens": galt})), galt
