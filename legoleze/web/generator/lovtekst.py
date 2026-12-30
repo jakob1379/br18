@@ -59,7 +59,10 @@ def er_vist(afsnit_: str) -> bool:
 
 
 def kundgjort(fil: Path) -> tuple[str, str] | None:
-    """Dag og tidende for kundgørelsen. DiesEdicti kan også være dagen for en genudgivelse eller en senere registrering."""
+    """Dag og tidende for kundgørelsen. DiesEdicti kan også være dagen for en genudgivelse eller en senere registrering.
+
+    Er der mere end 30 dage fra underskriften, ligger dagen i Lovtidende A oftest længe efter nabonumrenes, så den vises ikke.
+    """
     with gzip.open(fil) as fh:
         meta = next((e for _, e in ElementTree.iterparse(fh) if e.tag == "Meta"), None)
     if meta is None:
@@ -67,7 +70,7 @@ def kundgjort(fil: Path) -> tuple[str, str] | None:
     tidende, underskrevet, dag = (meta.findtext(tag, "").strip() for tag in ("AnnouncedIn", "DiesSigni", "DiesEdicti"))
     if not (tidende.startswith("Lovtidende") or tidende == "Ministerialtidende") or not (underskrevet and dag):
         return None
-    if meta.findtext("Republished") == "Ja" or not 0 <= (date.fromisoformat(dag) - date.fromisoformat(underskrevet)).days <= 120:
+    if meta.findtext("Republished") == "Ja" or not 0 <= (date.fromisoformat(dag) - date.fromisoformat(underskrevet)).days <= 30:
         return None
     return dag, tidende
 
