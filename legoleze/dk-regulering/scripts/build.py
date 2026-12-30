@@ -345,7 +345,7 @@ def validate_katalog(reg: dict, kat: dict) -> list[str]:
         for t in [d.get("gaeldende_version"), d.get("lov"), d.get("afloeser_fra"), d.get("titelfodnote_affattet_ved")] + list(d.get("aendrer") or []):
             if t and t not in docs:
                 err(f"katalog {i}: henvisning til ukendt dokument {t!r}")
-        kun = d.get("kun_ophaever") or []
+        kun = d.get("kun_ophaever", [])
         if not isinstance(kun, list) or any(m not in (d.get("aendrer") or []) for m in kun):
             err(f"katalog {i}: kun_ophaever skal være en liste af dokumenter i aendrer")
         grundlag = d.get("aendrer_grundlag") or []
@@ -868,7 +868,7 @@ def selftest() -> None:
         assert len(fejl) == 1 and "liste af objekter" in fejl[0], (form, fejl)
     kun = lambda v: {**kat(), "docs": [{**doc("lta-2016-1178"), "aendrer": ["lta-2018-734"], "kun_ophaever": v}, doc("lta-2018-734")]}
     assert validate_katalog(reg, kun(["lta-2018-734"])) == []
-    for galt in (["lta-2016-1178"], "lta-2018-734"):
+    for galt in (["lta-2016-1178"], "lta-2018-734", "", 0, {}, None):
         fejl = validate_katalog(reg, kun(galt))
         assert len(fejl) == 1 and "kun_ophaever" in fejl[0], (galt, fejl)
     hist = lambda **e: {**kat(metode="bestemmelse", **e), "docs": [{**doc("lta-2016-1178"), "status": {"vaerdi": "historisk", "sikkerhed": "sandsynlig"}}, doc("lta-2018-734")]}
