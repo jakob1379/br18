@@ -17,12 +17,13 @@ IKKE_HENTET = "Teksten er ikke hentet."
 INGEN_TEKST = "Retsinformations XML har ingen tekst."
 FOR_LANG = "Teksten er for lang til at blive vist her."
 FODNOTER_HER = "///Footnotes Go Here///"
-UDEN_MARKERING = set(
-    "Dokument DokumentIndhold TitelGruppe ParagrafGruppe TekstGruppe BilagIndhold Indledning Resume Hymne Praeambel Index "
-    "Aendring AendringAktion AendringDefinition Bemaerkninger BemaerkningIndhold AlmindeligeBemaerkninger "
-    "BemaerkningerTilForslagetsEnkelteBestemmelser BemaerkningerTilParagraf DokumentHoved UnderTitel TitelPrefiks "
-    "UnderskriftGruppe UnderskriftStedDato Underskriver Segl Rykningsklausul Traktat TraktatTabel Afslutning".split()
-)
+UDEN_MARKERING = {
+    "Dokument", "DokumentIndhold", "TitelGruppe", "ParagrafGruppe", "TekstGruppe", "BilagIndhold", "Indledning", "Resume",
+    "Hymne", "Praeambel", "Index", "Aendring", "AendringAktion", "AendringDefinition", "Bemaerkninger",
+    "BemaerkningIndhold", "AlmindeligeBemaerkninger", "BemaerkningerTilForslagetsEnkelteBestemmelser",
+    "BemaerkningerTilParagraf", "DokumentHoved", "UnderTitel", "TitelPrefiks", "UnderskriftGruppe", "UnderskriftStedDato",
+    "Underskriver", "Segl", "Rykningsklausul", "Traktat", "TraktatTabel", "Afslutning",
+}
 NIVEAUER = {"Bog": "bog", "Afsnit": "afs", "Kapitel": "kap", "Bilag": "bilag", "BilagTilBemaerkninger": "bembilag"}
 PARAGRAFFER = {"Paragraf", "IkraftCentreretParagraf", "AendringCentreretParagraf"}
 FORMATER = {"Bold": "strong", "Italic": "em", "Underline": "u", "Superscript": "sup", "Subscript": "sub"}
@@ -43,7 +44,7 @@ HAENGER_PAA_FORRIGE = re.compile(r"(\s|[,.;:?!)\]«]|-\w)")
 # Et ord eller symbol, der er delt i to: S|KTST, SO|2, NO|x og d|s (i og å er ord). Efter sænket skrift også CO2|e- og N|0.
 DELT = re.compile(r"^[A-HJ-ZÆØÅ]\n[A-ZÆØÅ]{2,}$|\b[A-Z]{2}\n[x\d]$|(^|\s)[a-hj-zæø]\n[a-hj-zæø]$")
 DELT_EFTER_SAENKET = re.compile(r"[a-z]-|\d+$")
-ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate("første anden tredje fjerde femte sjette syvende ottende niende tiende".split(), 1)}
+ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate(["første", "anden", "tredje", "fjerde", "femte", "sjette", "syvende", "ottende", "niende", "tiende"], 1)}
 
 
 def afsnit(data: Data, id: str) -> str:

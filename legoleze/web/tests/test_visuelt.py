@@ -12,7 +12,20 @@ from itertools import pairwise
 from urllib.parse import urljoin, urlsplit
 
 import yaml
-from byg import FIXTURE, artikel, byg_aendret, bygget, dokumenter, element, ny_mappe, ret_dokument, side, soegeindeks, tekst, uden_foldede
+from byg import (
+    FIXTURE,
+    artikel,
+    byg_aendret,
+    bygget,
+    dokumenter,
+    element,
+    ny_mappe,
+    ret_dokument,
+    side,
+    soegeindeks,
+    tekst,
+    uden_foldede,
+)
 from test_register import kendetegn, sted, uden_mellemrum
 
 SITE = "https://site/"

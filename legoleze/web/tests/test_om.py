@@ -6,8 +6,18 @@ import unittest
 from urllib.parse import urljoin, urlsplit
 
 import yaml
-
-from byg import FIXTURE, artikel, byg_aendret, bygget, dokumenter, laes_linjer, ret_register, soeg, tekst, tilfoej_dokumenter
+from byg import (
+    FIXTURE,
+    artikel,
+    byg_aendret,
+    bygget,
+    dokumenter,
+    laes_linjer,
+    ret_register,
+    soeg,
+    tekst,
+    tilfoej_dokumenter,
+)
 
 LAGSIDER = ("regler", "vejledning", "praksis", "forarbejder")
 MARKERINGER = ("verificeret", "sandsynlig", "ukendt")
