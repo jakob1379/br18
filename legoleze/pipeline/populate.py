@@ -1402,6 +1402,7 @@ def selftest() -> None:
     for grund, *led in (("fastsætte dagen", "Ministeren fastsætter tidspunktet for bekendtgørelsens ikrafttræden."), ("siger ikke", kap.format(2020)), ("siger ikke",),
                         ("siger ikke", "Med undtagelse af kapitel 3 træder bekendtgørelsen i kraft den 1. januar 2999.", "Reglerne om gebyr træder i kraft den 1. januar 2020."),
                         ("siger ikke", "Kap. 3 træder i kraft den 1. januar 2020."), ("siger ikke", "Bekendtgørelsens regler om gebyr træder i kraft den 1. januar 2020."),
+                        ("siger ikke", "Ikrafttræden af bilag 1 til Bekendtgørelsen træder i kraft den 1. januar 2020."),
                         ("siger ikke", "For Bornholm træder bekendtgørelsen i kraft den 1. januar 2020."),
                         ("siger ikke", "Bekendtgørelsen træder i kraft den 1. januar 2020 for så vidt angår tingbogen."),
                         ("flere dage: 2020-01-01, 2999-01-01", ikr.format(2020), "Bekendtgørelsen træder i kraft den 1. januar 2999 for Bornholm."),
