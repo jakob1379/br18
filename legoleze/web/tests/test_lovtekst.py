@@ -27,6 +27,19 @@ def exitus(tekst_: str, forma: str = "") -> str:
     return f'<Exitus formaForma="{forma}">{linea(tekst_)}</Exitus>'
 
 
+def rubrica(tekst_: str, forma: str = "Tekstoverskrift") -> str:
+    return f'<TekstGruppe><Rubrica formaForma="{forma}">{linea(tekst_)}</Rubrica></TekstGruppe>'
+
+
+def bilag(nummer: str, *indhold: str) -> str:
+    return f"<Bilag><Explicatus>{nummer}</Explicatus><BilagIndhold>{''.join(indhold)}</BilagIndhold></Bilag>"
+
+
+def overskrifter(ud: str) -> list[tuple[int, str]]:
+    """Niveau og titel for hver overskrift under "Tekst"."""
+    return [(len(m[1]), m[2]) for m in re.finditer(r"^(#+) (.*) \{", ud, re.MULTILINE)][1:]
+
+
 def exitus_af(indhold: str) -> str:
     return f"<Exitus>{indhold}</Exitus>"
 
@@ -93,6 +106,87 @@ class AfsnitTest(unittest.TestCase):
         ud = afsnit(exitus("a", "Overskriftstekst3") + exitus("b", "Overskriftstekst3") + exitus("c", "Overskriftstekst2") + exitus("d", "Overskriftstekst3"))
 
         self.assertEqual(re.findall(r"^(#+) (\w)", ud, re.MULTILINE), [("##", "T"), ("###", "a"), ("###", "b"), ("###", "c"), ("####", "d")])
+
+    def test_overskrifter_i_et_bilag_staar_under_bilagets_titel(self) -> None:
+        indhold = exitus("Jurisdiktion", "Kapiteloverskrift") + paragraf("§ 1.") + rubrica("Omkostninger") + exitus("Gebyr", "Overskriftstekst2")
+
+        ud = afsnit(paragraf("§ 1."), bilag("Bilag 1", indhold) + bilag("Bilag 2", paragraf("§ 1.")) + exitus("Efter", "Overskriftstekst1"))
+
+        self.assertEqual(overskrifter(ud), [
+            (3, "§ 1."), (2, "Bilag 1"), (3, "Jurisdiktion"), (4, "§ 1."), (3, "Omkostninger"), (4, "Gebyr"), (2, "Bilag 2"), (3, "§ 1."), (2, "Efter"),
+        ])
+
+    def test_kapitel_eller_artikel_og_dens_titel_bliver_en_overskrift(self) -> None:
+        sager = {
+            "rubrica og exitus": rubrica("Artikel 2") + exitus("Skatter", "Kapiteloverskrift"),
+            "exitus og rubrica": exitus("Artikel 2", "Tekstoverskrift") + rubrica("Skatter"),
+            "to rubrikker": rubrica("Artikel 2", "Kapiteloverskrift") + rubrica("Skatter"),
+            "nummer uden overskriftsformat": exitus("Artikel 2", "Kapitelnummer") + exitus("Skatter", "Kapiteloverskrift"),
+            "tankestreg i titlen": rubrica("Artikel 2") + rubrica("– Skatter"),
+            "tom linje imellem": rubrica("Artikel 2") + exitus("") + exitus("Skatter", "Kapiteloverskrift"),
+        }
+        for navn, xml in sager.items():
+            with self.subTest(navn):
+                ud = afsnit(xml + exitus("Brødtekst."))
+                self.assertEqual(ud.split("\n\n")[1:], ["## Artikel 2 – Skatter { #artikel-2 data-search-exclude }", "Brødtekst."])
+        for nummer in ("KAPITEL IV", "Kapitel 1 a", "Artikel 107p", "ARTIKEL XI."):
+            with self.subTest(nummer):
+                self.assertEqual(overskrifter(afsnit(rubrica(nummer) + rubrica("Titel"))), [(2, f"{nummer} – Titel")])
+
+    def test_titlen_faar_nummerets_niveau(self) -> None:
+        ud = afsnit(exitus("Kapitel 1", "Overskriftstekst1") + exitus("Regler", "Overskriftstekst2") + exitus("Artikel 1", "Overskriftstekst2") + exitus("Emne", "Overskriftstekst1"))
+
+        self.assertEqual(overskrifter(ud), [(2, "Kapitel 1 – Regler"), (3, "Artikel 1 – Emne")])
+
+    def test_nummer_uden_egen_titel_lige_efter_staar_alene(self) -> None:
+        artikel_1 = rubrica("Artikel 1")
+        sager = {
+            "nyt nummer": (rubrica("Kapitel 1") + artikel_1, [(2, "Kapitel 1"), (2, "Artikel 1")]),
+            "nummereret afsnit": (rubrica("Kapitel 1") + rubrica("1.1 Baggrund"), [(2, "Kapitel 1"), (3, "1.1 Baggrund")]),
+            "brødtekst imellem": (artikel_1 + exitus("Brødtekst.") + rubrica("Titel"), [(2, "Artikel 1"), (2, "Titel")]),
+            "figur imellem": (artikel_1 + '<Exitus><Image src="a.jpg"/></Exitus>' + rubrica("Titel"), [(2, "Artikel 1"), (2, "Titel")]),
+            "nyt bilag": (artikel_1 + bilag("Bilag 1", rubrica("Titel")), [(2, "Artikel 1"), (2, "Bilag 1"), (3, "Titel")]),
+        }
+        for navn, (xml, vist) in sager.items():
+            with self.subTest(navn):
+                self.assertEqual(overskrifter(afsnit(xml)), vist)
+        i_tabel = afsnit(f"<Table><Tr>{celle(exitus('Artikel 1'), exitus('Titel', 'Tekstoverskrift'))}</Tr></Table>")
+        self.assertIn("<td>Artikel 1<br>Titel</td>", i_tabel)
+
+    def test_nummeret_bestemmer_niveauet_uanset_rubrica_eller_exitus(self) -> None:
+        numre = [rubrica("1. A"), exitus("1.1. B", "Overskriftstekst1"), exitus("1.1.1 C", "Tekstoverskrift"), rubrica("1.2. D"), exitus("2. E", "Kapiteloverskrift")]
+
+        self.assertEqual(overskrifter(afsnit("".join(numre))), [(2, "1. A"), (3, "1.1. B"), (4, "1.1.1 C"), (3, "1.2. D"), (2, "2. E")])
+        self.assertEqual([n for n, _ in overskrifter(afsnit(bilag("Bilag 1", *numre)))], [2, 3, 4, 5, 4, 3])
+
+    def test_underafsnit_staar_under_sit_nummer_og_datoer_er_ikke_numre(self) -> None:
+        ud = afsnit("".join(exitus(t, "Overskriftstekst" + n) for t, n in (("A", "1"), ("1. B", "2"), ("1.1 C", "2"), ("1.1.2008 D", "1"), ("2.500 E", "1"))))
+
+        self.assertEqual(overskrifter(ud), [(2, "A"), (3, "1. B"), (4, "1.1 C"), (2, "1.1.2008 D"), (2, "2.500 E")])
+
+    def test_unummereret_overskrift_i_nummerets_format_staar_paa_nummerets_niveau(self) -> None:
+        ud = afsnit("".join(rubrica(t) for t in ("3 A", "3.1 B", "Hydrologi", "3.1.1 C", "3.2 D", "Kapitel 2: E", "4.1 F", "Til § 1")))
+
+        self.assertEqual(overskrifter(ud), [
+            (2, "3 A"), (3, "3.1 B"), (3, "Hydrologi"), (4, "3.1.1 C"), (3, "3.2 D"), (2, "Kapitel 2: E"), (3, "4.1 F"), (2, "Til § 1"),
+        ])
+
+    def test_aendringsloves_bestemmelser_faar_en_overskrift_foer_den_foerste(self) -> None:
+        def ikraft(tekst_: str, nummer: str) -> str:
+            return f"<Ikraft>{exitus(tekst_)}<IkraftCentreretParagraf><Explicatus>{nummer}</Explicatus></IkraftCentreretParagraf></Ikraft>"
+
+        kapitel = f"<Kapitel><Explicatus>Kapitel 1</Explicatus>{paragraf('§ 11.')}</Kapitel>"
+        love = "Ikrafttrædelses- og overgangsbestemmelser i ændringslove"
+
+        ud = afsnit(kapitel + ikraft("Lov nr. 560 af 24. juni 2005 indeholder:", "§ 6") + ikraft("Lov nr. 1336 indeholder:", "§ 13"))
+
+        self.assertEqual(overskrifter(ud), [(2, "Kapitel 1"), (3, "§ 11."), (2, love), (3, "§ 6"), (3, "§ 13")])
+        for anker in ("ikraft", "ikraft1-p6", "ikraft2-p13"):
+            self.assertIn(f"{{ #{anker} data-search-exclude }}", ud)
+        self.assertIn(f"## {love} {{ #ikraft data-search-exclude }}\n\nLov nr. 560", ud)
+        anordning = afsnit(ikraft("Kongelig anordning nr. 573 af 9. august 1990 indeholder:", "§ 2"))
+        self.assertEqual(overskrifter(anordning)[0], (2, "Ikrafttrædelses- og overgangsbestemmelser i ændringsanordninger"))
+        self.assertEqual(overskrifter(afsnit(f"<Ikraft>{exitus('1) Matrikul træder i Kraft den 1. Jan. 1844.')}</Ikraft>")), [])
 
     def test_mellemrubrik_kan_kendes_fra_anden_fed_tekst(self) -> None:
         ud = afsnit(f"<ParagrafGruppe><Rubrica>{linea('Formål')}</Rubrica>{paragraf('§ 1.')}</ParagrafGruppe>")

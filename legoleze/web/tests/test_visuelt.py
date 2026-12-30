@@ -295,6 +295,20 @@ class VisueltTest(unittest.TestCase):
         self.assertLessEqual(knap["bottom"], top["bottom"])
         self.assertTrue(knap["left"] >= titel["right"] or knap["right"] <= titel["left"], (knap, titel))
 
+    def test_bog_og_afsnit_er_stoerre_end_kapitel_og_mindre_end_tekst(self) -> None:
+        tekst_, bog, afsnit, kapitel, ikraft = maal_i_telefonbredde(
+            f"dok/{MED_TEKST}",
+            """['tekst', 'bog1', 'afs1', 'kap1', 'ikraft'].map(id => {
+                const h2 = doc.getElementById(id) || doc.querySelector('article').appendChild(Object.assign(doc.createElement('h2'), {id}));
+                return parseFloat(getComputedStyle(h2).fontSize);
+            })""".replace("\n", " "),
+        )
+
+        self.assertGreater(tekst_, bog)
+        self.assertGreater(bog, afsnit)
+        self.assertGreater(afsnit, kapitel)
+        self.assertEqual(kapitel, ikraft)
+
     def test_markeringer_staar_ikke_i_parentes(self) -> None:
         for sti in sider():
             with self.subTest(sti):

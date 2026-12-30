@@ -4,6 +4,7 @@ import gzip
 import html
 import re
 from collections import Counter
+from collections.abc import Iterator
 from datetime import date
 from pathlib import Path
 from xml.etree import ElementTree
@@ -26,6 +27,10 @@ UDEN_MARKERING = {
 }
 NIVEAUER = {"Bog": "bog", "Afsnit": "afs", "Kapitel": "kap", "Bilag": "bilag", "BilagTilBemaerkninger": "bembilag"}
 PARAGRAFFER = {"Paragraf", "IkraftCentreretParagraf", "AendringCentreretParagraf"}
+OVERSKRIFTSFORMAT = re.compile(r"(?:Overskriftstekst|Tekstoverskrift|Afsnitsoverskrift|Kapiteloverskrift)(\d?)")
+NUMMER_UDEN_TITEL = re.compile(r"\W*(?:kapitel|artikel)\s+(?:\d+|[ivxlc]+)\s?[a-z]?\W*", re.IGNORECASE)
+OVERORDNET = re.compile(r"\W*(?:kapitel|artikel|bilag|afsnit|til §)", re.IGNORECASE)
+PUNKTNUMMER = re.compile(r"(\d{1,2}(?:\.\d{1,2})*)\.?(?![\d.])")
 FORMATER = {"Bold": "strong", "Italic": "em", "Underline": "u", "Superscript": "sup", "Subscript": "sub"}
 # Entiteter, fordi en tabel i en liste eller et citat ikke læses som rå HTML, men som markdown.
 TEGN = str.maketrans({**{t: f"&#{ord(t)};" for t in "\\`*_[]{}#|~^"}, "&": "&amp;", "<": "&lt;", ">": "&gt;"})
@@ -80,8 +85,8 @@ def kundgjort(fil: Path) -> tuple[str, str] | None:
 
 
 def omsaet(fil: Path, id: str, kilde: str) -> str:
-    omsaetter = Omsaetter()
     rod = ElementTree.fromstring(gzip.decompress(fil.read_bytes()))
+    omsaetter = Omsaetter(numre_til_titler(rod))
     blokke = omsaetter.blokke(rod)
     omsaetter.ukendte |= {barn.tag for blad in rod.iter() if blad.tag in ("Char", "Explicatus") for barn in blad}
     if omsaetter.ukendte:
@@ -131,6 +136,41 @@ def fed(tekst: str, klasse: str = "") -> list[str]:
     return [f"<strong{f' class="{klasse}"' if klasse else ''}>{tekst}</strong>"] if tekst else []
 
 
+def stil(e: ElementTree.Element) -> int:
+    """Overskriftens niveau i kildens eget format, eller 0, når teksten ikke er en overskrift."""
+    format_ = OVERSKRIFTSFORMAT.search(e.get("formaForma", ""))
+    return min(int(format_[1] or 1), 3) if format_ else 0
+
+
+def led(e: ElementTree.Element) -> Iterator[ElementTree.Element]:
+    """Det, der adskiller to stykker tekst, i dokumentets rækkefølge, uden at gå ind i tabeller, noter og citeret ny tekst."""
+    if e.tag not in UDEN_MARKERING or e.tag == "AendringNyTekst":
+        yield e
+    if e.tag in ("Meta", "Table", "Nota", "AendringNyTekst"):
+        return
+    for barn in e:
+        if not (barn.tag == "Linea" and e.tag in ("Exitus", "Rubrica") or barn.tag == "Rubrica" and e.tag in NIVEAUER):
+            yield from led(barn)
+
+
+def numre_til_titler(rod: ElementTree.Element) -> dict[ElementTree.Element, ElementTree.Element]:
+    """For hver titel, der står lige efter et bart "Kapitel 1" eller "Artikel 1": elementet med nummeret."""
+    ud, forrige = {}, None
+    for e in led(rod):
+        if e.tag not in ("Exitus", "Rubrica"):
+            forrige = None
+            continue
+        tekst = ren(" ".join("".join(c.text or "" for c in barn.iter("Char")) for barn in e if barn.tag == "Linea")).strip()
+        kun_tekst = {barn.tag for barn in e.iter()} <= {e.tag, "Linea", "Char"}
+        if not tekst and kun_tekst:
+            continue
+        er_nummer = bool(NUMMER_UDEN_TITEL.fullmatch(tekst))
+        if forrige is not None and tekst and stil(e) and not er_nummer and not PUNKTNUMMER.match(tekst):
+            ud[e] = forrige
+        forrige = e if er_nummer and kun_tekst else None
+    return ud
+
+
 def markeret(maerke: str, blokke: list[str]) -> list[str]:
     if not maerke:
         return blokke
@@ -140,21 +180,50 @@ def markeret(maerke: str, blokke: list[str]) -> list[str]:
 
 
 class Omsaetter:
-    def __init__(self) -> None:
+    def __init__(self, nummer_til: dict[ElementTree.Element, ElementTree.Element]) -> None:
+        self.nummer_til = nummer_til
+        self.flyttet = set(nummer_til.values())
         self.har_figurer = False
         self.noter: list[str] = []
         self.ankre: Counter[str] = Counter()
         self.ukendte: set[str] = set()
         self.ikraft = 0
         self.over = [(2, 2)]
+        self.grund = 2
+        self.punktnumre: dict[str, int] = {}
+        self.forskudt = (0, 0)
 
     def overskrift(self, niveau: int, titel: str, anker: str = "") -> str:
         """Overskriften på kildens niveau, men aldrig mere end ét niveau under den, den hører til."""
         while len(self.over) > 1 and self.over[-1][0] >= niveau:
             self.over.pop()
-        vist = min(niveau, self.over[-1][1] + 1)
+        vist = min(niveau, self.over[-1][1] + 1, 6)
         self.over.append((niveau, vist))
         return f"{'#' * vist} {titel} {{ {f'#{anker} ' if anker else ''}data-search-exclude }}"
+
+    def rubrik(self, e: ElementTree.Element, titel: str) -> str:
+        """Overskriften for en Rubrica eller Exitus. Et punktnummer bestemmer niveauet: 1.1 står under 1.
+
+        Uden nummer følger overskriften den sidste nummererede i samme eller et højere format.
+        """
+        if (nummer := self.nummer_til.pop(e, None)) is not None:
+            tekst = self.inline(nummer).strip()
+            self.forskudt = (0, 0)
+            anker = self.anker("-".join(re.findall(r"\w+", re.sub(r"<[^>]+>", "", tekst).lower())))
+            return self.overskrift(self.grund - 1 + (stil(nummer) or stil(e)), f"{tekst} – {re.sub(r'^[–-] *', '', titel)}", anker)
+        niveau = self.grund - 1 + stil(e)
+        ren_titel = re.sub(r"<[^>]+>", "", titel)
+        if punktnummer := PUNKTNUMMER.match(ren_titel):
+            over = punktnummer[1].rpartition(".")[0]
+            dybde = punktnummer[1].count(".")
+            niveau = self.punktnumre[over] + 1 if over in self.punktnumre else max(niveau, self.grund + dybde)
+            self.forskudt = (stil(e), niveau - (self.grund - 1 + stil(e)))
+            self.punktnumre[punktnummer[1]] = niveau
+        elif stil(e) < self.forskudt[0] or OVERORDNET.match(ren_titel):
+            self.forskudt = (0, 0)
+        else:
+            niveau += self.forskudt[1]
+        return self.overskrift(niveau, titel)
 
     def anker(self, navn: str) -> str:
         self.ankre[navn] += 1
@@ -246,7 +315,7 @@ class Omsaetter:
         def boern(sti: str = sti, citat: bool = citat, uden: tuple[str, ...] = ("Explicatus",)) -> list[str]:
             return [blok for barn in e if barn.tag not in uden for blok in self.blokke(barn, sti, citat)]
 
-        if tag == "Meta":
+        if tag == "Meta" or e in self.flyttet:
             return []
         if tag in ("Linea", "Char", "Nota", "Image"):
             return [linje(self.inline(e))]
@@ -258,8 +327,8 @@ class Omsaetter:
             return fed(esc(e.text).strip())
         if tag == "Rubrica":
             titel = self.inline(e).strip()
-            if titel and not citat and "verskrift" in e.get("formaForma", ""):
-                return [self.overskrift(3, titel)]
+            if titel and not citat and stil(e):
+                return [self.rubrik(e, titel)]
             return fed(titel, "" if citat else "mellemrubrik")
         if tag in NIVEAUER:
             rubrikker = [self.inline(r).strip() for r in e.findall("Rubrica")]
@@ -270,17 +339,24 @@ class Omsaetter:
             if citat:
                 return [*fed(titel), *boern(uden=uden)]
             anker = self.anker(sti + NIVEAUER[tag] + nummer)
-            return [self.overskrift(2, titel, anker), *boern(f"{anker}-" if tag == "Bilag" else sti, uden=uden)]
+            self.punktnumre.clear()
+            self.forskudt = (0, 0)
+            grund = self.grund
+            overskrift = self.overskrift(grund, titel, anker)
+            self.grund += tag.startswith("Bilag")
+            blokke = boern(f"{anker}-" if tag == "Bilag" else sti, uden=uden)
+            self.grund = grund
+            return [overskrift, *blokke]
         if tag == "Ikraft":
             self.ikraft += 1
-            return boern(f"ikraft{self.ikraft}-")
+            return [*self.ikraftoverskrift(e), *boern(f"ikraft{self.ikraft}-")]
         if tag in PARAGRAFFER:
             if citat or not nummer:
                 return [*fed(esc(betegnelse)), *boern()]
             anker = self.anker(f"{sti}p{nummer}")
             flere = numre(betegnelse)[1:] if betegnelse.startswith("§§") else []
             ekstra = "".join(f'<span id="{self.anker(f"{sti}p{n}")}"></span>' for n in flere)
-            return [self.overskrift(3, esc(betegnelse), anker), ekstra, *boern(anker)]
+            return [self.overskrift(self.grund + 1, esc(betegnelse), anker), ekstra, *boern(anker)]
         if tag == "Stk":
             anker = f"{sti}-stk{nummer or 1}"
             attribut = f' id="{(anker := self.anker(anker))}"' if i_paragraf else ""
@@ -303,13 +379,20 @@ class Omsaetter:
             self.ukendte.add(tag)
         return boern(uden=())
 
+    def ikraftoverskrift(self, e: ElementTree.Element) -> list[str]:
+        """Overskriften over den første bestemmelse, der nævner sin ændringslov ved nummer. Forordninger fra 1800-tallet gør ikke."""
+        tekst = ren("".join(e.itertext())).strip()
+        if "ikraft" in self.ankre or not re.search(r"\bnr\. ?\d", tekst):
+            return []
+        forskrifter = "ændringsanordninger" if re.match(r"(kongelig )?anordning\b", tekst, re.IGNORECASE) else "ændringslove"
+        return [self.overskrift(2, f"Ikrafttrædelses- og overgangsbestemmelser i {forskrifter}", self.anker("ikraft"))]
+
     def exitus(self, e: ElementTree.Element, sti: str, citat: bool) -> list[str]:
-        niveau = re.search(r"(?:Overskriftstekst|Tekstoverskrift|Afsnitsoverskrift|Kapiteloverskrift)(\d?)", e.get("formaForma", ""))
         ud, loeb = [], []
 
         def toem() -> None:
             if tekst := " ".join(loeb).strip():
-                ud.append(self.overskrift(min(int(niveau[1] or 1) + 1, 4), tekst) if niveau and not citat else linje(tekst))
+                ud.append(self.rubrik(e, tekst) if stil(e) and not citat else linje(tekst))
             loeb.clear()
 
         for barn in e:
