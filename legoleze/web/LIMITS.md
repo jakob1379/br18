@@ -41,7 +41,27 @@ Full build on the real data, 2026-12-27, 35,162 pages, 345 MB of Markdown, under
 
 - **Per page**: 44 to 57 KB before any content (the table of small pages). For this site that is about 1.9 GB.
 - **Per content**: the other 2.7 GB follows the 345 MB of Markdown, about 8 MB of memory for each MB of Markdown.
-- **Estimate for law text on every document page** (not measured): the 4,641 texts shown today are 55 MB as stored and 160 MB as Markdown. The 23,411 texts being fetched would add 680 to 965 MB of Markdown, and by the line above 5 to 8 GB of memory. One build would then need 10 to 12 GB, above the limits in `build.sh`. The line rests on one point: measure a build with more texts before you decide on it.
+- **Estimate for one build with all harvested texts** (not measured): 564 MB of Markdown (next section) and the two lines above give about 6.3 GB. That is above the 6 GB cap of the low limits in `build.sh` and below the 8 GB cap of the high ones. The line rests on one point.
+
+## All harvested texts: the generator is measured, the build is not
+
+Run once on 2026-12-30, Zensical 0.1.8, cold, on a copy with the 20,030 harvested files that are not on `main` and a new text index (27,314 documents), under the low limits of `build.sh`. **`maal.sh` stopped the build by mistake, so it does not show whether one build is enough.**
+
+| | |
+|---|---:|
+| Pages | 35,163 |
+| Markdown | 564 MB |
+| Law text in it | 429 MB on 14,515 pages |
+| Generator | about 306 s |
+| Zensical step until it was stopped | about 118 s |
+| Highest memory until then | 4.5 GB |
+| Swap in use when it was stopped | 0.4 GB |
+| Kills by the memory limit | 0 |
+
+- **4.5 GB is a lower bound**, not the peak of a whole build.
+- **The verdict `gået i stå` was wrong.** Zensical wrote files to `.cache` until the second it was stopped. `maal.sh` compares the CPU time of the living processes with the highest sum it has seen. When the generator ends, its CPU time (about 300 s here) leaves the sum, and Zensical has 120 s to pass it. With the shorter generator run of 2026-12-27 it did.
+- Until `maal.sh` is corrected, do not trust `gået i stå` from a run of `build.sh` with this much text. `smaasider.sh` starts no generator, so the page count table is not affected.
+- 13,528 document pages still say that the text is not fetched. That includes files that hold only metadata. 9 texts are over `MAKS_TEGN` and are not shown.
 
 ## Search: one entry per document, no law text
 
