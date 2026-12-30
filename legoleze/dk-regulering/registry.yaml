@@ -4,7 +4,7 @@ meta:
   titel: 'Kortlægning af dansk regulering: byggeri, bolig, plan, energi, miljø, arbejdsmiljø, brand, el/gas/VVS – plus katalog over hele Lovtidende
     A'
   dato: '2026-10-28'
-  opdateret: '2026-12-27 (fase 7: instanslag uden for de otte domæner, flettet med pipeline/populate.py)'
+  opdateret: '2026-12-30 (fase 7: instanslag uden for de otte domæner, flettet med pipeline/populate.py)'
   formaal: Kortlægning (ikke indhentning) af myndigheder, retsakter, klage-/tilsynsveje, EU-retsakter og dokumentkilder til et krydsrefereret
     RAG-korpus (udvidelse af jakob1379/br18), så søgning kan følge hjemmelskæder lov → bekendtgørelse → vejledning → praksis.
   scope:
@@ -186315,6 +186315,15 @@ edges:
   sikkerhed: verificeret
   domaener:
   - finansiel
+- type: udsteder
+  from: sty-trafik-bygge-og-boligstyrelsen
+  to: bek-skorstensfejer
+  beskrivelse: BEK nr. 541 af 22/05/2017 er underskrevet i Trafik-, Bygge- og Boligstyrelsen.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2017/541
+  sikkerhed: verificeret
+  domaener:
+  - brand
 huller:
 - emne: Standarder (DS, DS/EN, Eurocodes, harmoniserede standarder) bag betalingsmur
   type: betalingsmur

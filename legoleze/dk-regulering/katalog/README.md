@@ -105,46 +105,46 @@
 
 | Udsteder | Antal |
 |---|---:|
-| ukendt | 17187 |
-| Beskæftigelsesministeriet | 3868 |
-| Justitsministeriet | 3288 |
-| Fødevareministeriet / Ministeriet for Fødevarer, Landbrug og Fiskeri | 3146 |
-| Undervisningsministeriet | 3040 |
-| Skatteministeriet | 2652 |
-| Erhvervsministeriet | 2498 |
-| Økonomi- og Erhvervsministeriet | 2202 |
-| Miljøministeriet | 2201 |
-| Indenrigs- og Sundhedsministeriet | 2068 |
-| Miljø- og Fødevareministeriet | 1796 |
-| Ministeriet for Fødevarer, Landbrug og Fiskeri | 1473 |
-| Børne- og Undervisningsministeriet | 1313 |
-| Kulturministeriet | 1192 |
-| Transportministeriet | 1121 |
-| Erhvervs- og Vækstministeriet | 1068 |
-| Klima-, Energi- og Forsyningsministeriet | 780 |
-| Uddannelses- og Forskningsministeriet | 763 |
-| Socialministeriet | 730 |
-| Sundheds- og Ældreministeriet / Sundhedsministeriet | 678 |
-| Udlændinge- og Integrationsministeriet | 617 |
-| Trafikministeriet / Transport- og Energiministeriet | 558 |
-| Ministeriet for Sundhed og Forebyggelse | 501 |
-| Finansministeriet | 457 |
-| Familie- og Forbrugerministeriet | 432 |
-| Ministeriet for Videnskab, Teknologi og Udvikling | 422 |
-| Social- og Ældreministeriet / Social-, Bolig- og Ældreministeriet / Social- og Boligministeriet | 385 |
+| ukendt | 17175 |
+| Beskæftigelsesministeriet | 3653 |
+| Justitsministeriet | 3268 |
+| Undervisningsministeriet | 3036 |
+| Fødevareministeriet / Ministeriet for Fødevarer, Landbrug og Fiskeri | 3025 |
+| Skatteministeriet | 2648 |
+| Erhvervsministeriet | 2333 |
+| Økonomi- og Erhvervsministeriet | 2162 |
+| Miljøministeriet | 2140 |
+| Indenrigs- og Sundhedsministeriet | 2041 |
+| Miljø- og Fødevareministeriet | 1715 |
+| Ministeriet for Fødevarer, Landbrug og Fiskeri | 1384 |
+| Børne- og Undervisningsministeriet | 1262 |
+| Kulturministeriet | 1179 |
+| Transportministeriet | 1075 |
+| Erhvervs- og Vækstministeriet | 1039 |
+| Socialministeriet | 728 |
+| Uddannelses- og Forskningsministeriet | 718 |
+| Klima-, Energi- og Forsyningsministeriet | 655 |
+| Sundheds- og Ældreministeriet / Sundhedsministeriet | 655 |
+| Udlændinge- og Integrationsministeriet | 606 |
+| Trafikministeriet / Transport- og Energiministeriet | 550 |
+| Ministeriet for Sundhed og Forebyggelse | 496 |
+| Finansministeriet | 459 |
+| Familie- og Forbrugerministeriet | 431 |
+| Ministeriet for Videnskab, Teknologi og Udvikling | 421 |
 | Social- og Indenrigsministeriet | 381 |
-| Energi-, Forsynings- og Klimaministeriet | 380 |
-| Arbejdsministeriet | 369 |
-| Sundhedsministeriet | 336 |
-| Forsvarsministeriet | 328 |
-| Transport-, Bygnings- og Boligministeriet | 315 |
-| Økonomi- og Indenrigsministeriet | 306 |
+| Arbejdsministeriet | 366 |
+| Energi-, Forsynings- og Klimaministeriet | 356 |
+| Sundhedsministeriet | 353 |
+| Social- og Ældreministeriet / Social-, Bolig- og Ældreministeriet / Social- og Boligministeriet | 339 |
+| Forsvarsministeriet | 312 |
+| Økonomi- og Indenrigsministeriet | 305 |
 | Ministeriet for Flygtninge, Indvandrere og Integration | 300 |
-| Kirkeministeriet | 295 |
+| Transport-, Bygnings- og Boligministeriet | 290 |
+| Kirkeministeriet | 281 |
 | Statsministeriet | 255 |
-| Klima- og Energiministeriet | 252 |
-| Transport- og Boligministeriet | 249 |
 | Børne- og Socialministeriet | 241 |
+| Klima- og Energiministeriet | 240 |
+| Transport- og Boligministeriet | 218 |
 
 ## Kanter
 

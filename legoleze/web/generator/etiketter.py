@@ -199,6 +199,7 @@ METODE = {
     "registry": "fra registeret",
     "retsinformation": "oplyst af Retsinformation",
     "retsinformation-eksport": "oplyst af Retsinformation",
+    "underskriftssted": "underskriftsstedet i dokumentets tekst",
     "senere-aendringer": "oplyst af Retsinformation på det ændrede dokument",
     "tekst": "læst i teksten",
     "tekst-regex": "fundet i teksten",

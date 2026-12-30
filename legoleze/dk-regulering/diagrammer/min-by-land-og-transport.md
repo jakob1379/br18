@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 132 · kanter: 239
+Noder: 136 · kanter: 244
 
 ```mermaid
 flowchart LR
@@ -20,6 +20,7 @@ flowchart LR
     eu_dir_2024_1275["Direktiv (EU) 2024/1275 om bygningers energimæssige ydeevne (omarbejdning, EPBD)"]:::eu
     eu_dir_2011_92["Direktiv 2011/92/EU om vurdering af visse offentlige og private projekters indvirkning på miljøet (VVM)"]:::eu
     eu_dir_1992_43["Direktiv 92/43/EØF om bevaring af naturtyper samt vilde dyr og planter (habitatdirektivet)"]:::eu
+    eu_dir_2005_36["Europa-Parlamentets og Rådets direktiv 2005/36/EF af 7. september 2005 om anerkendelse af erhvervsmæssige kvalifikationer"]:::eu
     eu_reg_2023_1804["Forordning (EU) 2023/1804 om etablering af infrastruktur for alternative drivmidler (AFIR)"]:::eu
     eu_dir_2009_147["Fuglebeskyttelsesdirektivet – direktiv 2009/147/EF af 30. november 2009"]:::eu
     eu_dir_2012_18["Seveso III-direktivet (direktiv 2012/18/EU om kontrol med risikoen for større uheld med farlige stoffer)"]:::eu
@@ -36,6 +37,7 @@ flowchart LR
     org_metroselskabet["Metroselskabet I/S"]:::instans
     org_naviair["Naviair"]:::instans
     sty_plan_og_landdistriktsstyrelsen["Plan- og Landdistriktsstyrelsen"]:::instans
+    sty_social_og_boligstyrelsen["Social- og Boligstyrelsen"]:::instans
     org_sund_og_baelt_holding["Sund og Bælt Holding A/S"]:::instans
     org_trafikselskaber["Trafikselskaber (efter lov om trafikselskaber)"]:::instans
     sty_trafikstyrelsen["Trafikstyrelsen"]:::instans
@@ -51,6 +53,7 @@ flowchart LR
     kilde_pkn_afgoerelser["Planklagenævnets afgørelser"]:::kilde
     kilde_praksisportalen["Praksisportalen (kendelser og afgørelser om ekspropriation, taksation og minkerstatning)"]:::kilde
     org_raadet_for_sikker_trafik["Rådet for Sikker Trafik"]:::kilde
+    org_skorstensfejere["Skorstensfejere (lovpligtigt skorstensfejerarbejde)"]:::kilde
     kilde_trafikstyrelsen_bl_bj["Trafikstyrelsens love og regler (BL, BJ og øvrige forskrifter)"]:::kilde
     org_chauffoeruddannelsescentre["Uddannelsescentre for erhvervschauffører (godkendt af Færdselsstyrelsen)"]:::kilde
     dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
@@ -136,6 +139,7 @@ flowchart LR
     lov_luftfartsloven["Luftfartsloven"]:::retsakt
     vejl_nationale_interesser["Oversigt over nationale interesser i kommuneplanlægning (1. oktober 2025)"]:::retsakt
     lov_postloven["Postloven"]:::retsakt
+    bek_skorstensfejer["Skorstensfejerbekendtgørelsen (brandværnsforanstaltninger for aftrækssystemer og fyringsanlæg)"]:::retsakt
     lov_taxiloven["Taxiloven"]:::retsakt
     vejl_fingerplan_2019["Vejledning om Fingerplan 2019 (VEJ nr. 9281 af 27/03/2019)"]:::retsakt
     vejl_individuel_maaling["Vejledning om individuel måling (VEJ nr. 9880 af 03/12/2020)"]:::retsakt
@@ -380,10 +384,15 @@ flowchart LR
     lov_cityring -->|hjemmel_for| bek_trafikstyrelsen_opgaver
     lov_cityring -->|hjemmel_for| sty_trafikstyrelsen
     lov_cityring -->|hjemmel_for| org_metroselskabet
+    sty_trafik_bygge_og_boligstyrelsen -->|udsteder| bek_skorstensfejer
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
+    bek_skorstensfejer -->|hjemmel_for| kommune_alle
+    bek_skorstensfejer -->|hjemmel_for| org_skorstensfejere
     bek_br18 -->|implementerer_EU| eu_dir_2010_31
     bek_br18 -.->|implementerer_EU| eu_dir_2024_1275
     bek_br18 -->|implementerer_EU| eu_dir_2012_27
+    bek_skorstensfejer -->|implementerer_EU| eu_dir_2005_36
+    bek_skorstensfejer -->|hjemmel_for| sty_social_og_boligstyrelsen
     bek_br18 -->|implementerer_EU| eu_dir_2023_2413
 ```
 
