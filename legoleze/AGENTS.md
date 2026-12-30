@@ -138,6 +138,8 @@ Run from the repo root:
 
 `build.sh [DATA_DIR] [BUILD_DIR]` writes to `legoleze/web/build/` by default, which git ignores. Never commit generated pages.
 
+`legoleze/web/assets/stylesheets/extra.css` is a stylesheet of its own, not a copy of `docs/stylesheets/extra.css`: a change in one does not belong in the other by default.
+
 A value the generator does not know stops the build and is named in the error. Add it where it belongs:
 
 - document type: its layer in `LAG` in `legoleze/web/generator/data.py` and its label in `legoleze/web/generator/etiketter.py`
