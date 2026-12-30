@@ -17,9 +17,9 @@ The harvest of law texts is finished. With all of them the site has the same pag
 
 ### Which point the second measurement meets
 
-None as it is worded. Point 2 is not met: the build did not complete. Points 3 and 4 speak of a build that is killed, and this one was slowed, not killed. In effect the low set has failed, which is the first half of points 3 and 4. The other half, a build under the high set, is not measured: the owner allowed that run only after a kill, and only with 9 GB available.
+None as it is worded. Point 2 is not met: the build did not complete. Points 3 and 4 speak of a build that is killed, and this one was slowed, not killed. In effect the build did not complete under the low set in two hours, which is close to the first half of points 3 and 4. The other half, a build under the high set, is not measured: the owner allowed that run only after a kill, and only with 9 GB available.
 
-**The owner decides** whether a build that does not complete counts as killed. If it does, one cold build under the high set decides between point 3 and point 4. Until then point 1 stands.
+**The owner decided on 2026-12-30** to test another site generator first: a simple build of this corpus with Astro or another framework suited to its size. No build under the high set and no split is started before that test reports. Until then point 1 stands, and the harvested texts are not merged into `main`.
 
 ## The split, if it is needed
 

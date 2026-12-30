@@ -65,7 +65,7 @@ Run twice on 2026-12-30, Zensical 0.1.8, cold, on a copy with the 20,030 harvest
 
 The second run:
 
-- **It needs more than the low limits give.** Its own memory and its swap were 6,153 MB together when it was stopped. `MemoryHigh` and `MemorySwapMax` together are 6,144 MB. This is a lower bound, not the peak of a whole build.
+- **It went past the point where the kernel slows it, not past the hard cap.** Its own memory and its swap were 6,153 MB together when it was stopped. `MemoryHigh` (5 GB) and `MemorySwapMax` (1 GB) together are 6,144 MB. `MemoryMax` (6 GB of memory) was not reached, and nothing was killed. How much memory a whole build needs is not known.
 - **At `MemoryHigh` the kernel slows the build, it does not kill it.** The swap was full after about 140 s of the Zensical step. In the last 9 minutes, the only stretch where the two were logged apart, Zensical got about 1 s of CPU time for its own work and 214 s went to the kernel, and it read 16 GB from disk. When it was stopped it had read 257 GB in all. The last file it wrote is `search.json`, at 13:25:29.
 - `maal.sh` does not see this state: the kernel's CPU time counts as progress, so its stall clock restarts. The signs in this run: full swap, a rising `high` count in the scope's `memory.events`, and no new file.
 - **One run, on a machine that was not idle.** Memory and swap were 9 MB over what `MemoryHigh` and the swap allowance give together. The memory available fell to 1.0 GB at times, and the swap filled before the build had reached its own `MemoryHigh`. That can change the time, not the sum of 6,153 MB.
