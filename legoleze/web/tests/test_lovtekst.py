@@ -45,11 +45,14 @@ def celle(*indhold: str, attributter: str = "") -> str:
 
 
 def afsnit(indhold: str, bilag: str = "") -> str:
-    xml = f"<Dokument><Meta><Year>2000</Year></Meta><DokumentIndhold>{indhold}</DokumentIndhold>{bilag}</Dokument>"
+    return afsnit_af(f"<Dokument><Meta><Year>2000</Year></Meta><DokumentIndhold>{indhold}</DokumentIndhold>{bilag}</Dokument>")
+
+
+def afsnit_af(xml: str | None) -> str:
     with tempfile.TemporaryDirectory() as mappe:
-        (Path(mappe) / "t.xml.gz").write_bytes(gzip.compress(xml.encode()))
+        (Path(mappe) / "t.xml.gz").write_bytes(gzip.compress((xml or "").encode()))
         dok = {"id": ID, "status": {"vaerdi": "gældende"}, "kilder": [f"{URL}/xml"]}
-        katalog = {"docs": [dok], "edges": [], "eu": [], "tekst": [{"id": ID, "xml": "t.xml.gz"}]}
+        katalog = {"docs": [dok], "edges": [], "eu": [], "tekst": [] if xml is None else [{"id": ID, "xml": "t.xml.gz"}]}
         data = Data(Path(mappe), {"nodes": [], "edges": [], "huller": []}, katalog, {}, [])
         return lovtekst.afsnit(data, ID)
 
@@ -232,10 +235,17 @@ class AfsnitTest(unittest.TestCase):
             self.assertIn(ID, str(fejl.exception))
 
     def test_uden_tekst_og_for_lang_tekst_henviser_til_retsinformation(self) -> None:
-        link = f"Læs den på [Retsinformation]({URL})."
+        link = f"[Retsinformation]({URL})."
+        sager = {
+            f"Retsinformations XML har ingen tekst. Se dokumentet på {link}": afsnit_af("<Dokument><Meta/></Dokument>"),
+            f"Teksten er ikke hentet. Læs den på {link}": afsnit_af(None),
+            f"Teksten er for lang til at blive vist her. Læs den på {link}": afsnit(exitus("x" * 2_000_001)),
+        }
 
-        self.assertEqual(afsnit(""), f"{OVERSKRIFT}\n\nTeksten er ikke hentet. {link}")
-        self.assertEqual(afsnit(exitus("x" * 2_000_001)), f"{OVERSKRIFT}\n\nTeksten er for lang til at blive vist her. {link}")
+        for besked, ud in sager.items():
+            with self.subTest(besked):
+                self.assertEqual(ud, f"{OVERSKRIFT}\n\n{besked}")
+                self.assertFalse(lovtekst.er_vist(ud))
 
 
 def lovtekstdel(id: str) -> str:
@@ -274,10 +284,14 @@ class BygningTest(unittest.TestCase):
         self.assertNotRegex("".join(citater), r"<h\d|id=\"p\d")
 
     def test_side_uden_tekst_siger_det(self) -> None:
-        for id in ("lta-1938-247", "lta-2013-1604"):
+        sager = {
+            "lta-1938-247": "Retsinformations XML har ingen tekst. Se dokumentet på Retsinformation",
+            "lta-2013-1604": "Teksten er ikke hentet. Læs den på Retsinformation",
+        }
+        for id, besked in sager.items():
             with self.subTest(id):
                 html = lovtekstdel(id)
-                self.assertIn("Teksten er ikke hentet. Læs den på Retsinformation", tekst(html))
+                self.assertIn(besked, tekst(html))
                 self.assertIn(f'href="{dokumenter()[id]["kilder"][0].removesuffix("/xml")}"', html)
 
     def test_lovteksten_vises_bogstaveligt_og_er_ikke_i_soegeindekset(self) -> None:

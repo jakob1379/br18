@@ -13,6 +13,7 @@ from data import Data
 MAKS_TEGN = 2_000_000
 OVERSKRIFT = "## Tekst { #tekst data-search-exclude }"
 IKKE_HENTET = "Teksten er ikke hentet."
+INGEN_TEKST = "Retsinformations XML har ingen tekst."
 FOR_LANG = "Teksten er for lang til at blive vist her."
 FODNOTER_HER = "///Footnotes Go Here///"
 UDEN_MARKERING = set(
@@ -44,12 +45,13 @@ def afsnit(data: Data, id: str) -> str:
     tekst = omsaet(data.rod / post["xml"], id, kilde) if post else ""
     if tekst and len(tekst) <= MAKS_TEGN:
         return f"{OVERSKRIFT}\n\n{tekst}"
-    grund = FOR_LANG if tekst else IKKE_HENTET
-    return f"{OVERSKRIFT}\n\n{grund} Læs den på {md.kilde(kilde, 'Retsinformation')}."
+    grund = FOR_LANG if tekst else INGEN_TEKST if post else IKKE_HENTET
+    henvisning = "Se dokumentet på" if grund == INGEN_TEKST else "Læs den på"
+    return f"{OVERSKRIFT}\n\n{grund} {henvisning} {md.kilde(kilde, 'Retsinformation')}."
 
 
 def er_vist(afsnit_: str) -> bool:
-    return not afsnit_.startswith((f"{OVERSKRIFT}\n\n{IKKE_HENTET}", f"{OVERSKRIFT}\n\n{FOR_LANG}"))
+    return not afsnit_.startswith(tuple(f"{OVERSKRIFT}\n\n{grund}" for grund in (IKKE_HENTET, INGEN_TEKST, FOR_LANG)))
 
 
 def omsaet(fil: Path, id: str, kilde: str) -> str:
