@@ -55,6 +55,20 @@ def afsnit(indhold: str, bilag: str = "") -> str:
 
 
 class AfsnitTest(unittest.TestCase):
+    def test_symboltegn_oversaettes_i_broedtekst_haevet_skrift_og_tabel(self) -> None:
+        haevet = '<Exitus><Linea><Char>3,3\uf0b410</Char><Char formaChar="Superscript">\uf02a\uf01e</Char></Linea></Exitus>'
+        tabel = f"<Table><Tr>{celle(exitus(chr(0xF0A8) + ' Ja'))}</Tr></Table>"
+
+        ud = afsnit(exitus("139\uf0b0C og \uf0a3 1/3, L \uf01e≥ 37 m") + haevet + f"<Exitus>{tabel}</Exitus>")
+
+        self.assertIn("139°C og ≤ 1/3, L ≥ 37 m", ud)
+        self.assertIn("3,3×10<sup>∗</sup>", ud)
+        self.assertIn("<td>☐ Ja</td>", ud)
+
+    def test_ukendt_privattegn_stopper_bygningen(self) -> None:
+        with self.assertRaisesRegex(SystemExit, r"U\+F0AA.*lta-2000-1"):
+            afsnit(exitus("a \uf0aa b"))
+
     def test_kapitel_paragraf_og_stk_faar_overskrifter_og_ankre(self) -> None:
         kapitel = f"<Kapitel><Explicatus>Kapitel 1</Explicatus><Rubrica>{linea('Formål')}</Rubrica>{{}}</Kapitel>"
 

@@ -27,6 +27,14 @@ FORMATER = {"Bold": "strong", "Italic": "em", "Underline": "u", "Superscript": "
 # Entiteter, fordi en tabel i en liste eller et citat ikke læses som rå HTML, men som markdown.
 TEGN = str.maketrans({**{t: f"&#{ord(t)};" for t in "\\`*_[]{}#|~^"}, "&": "&amp;", "<": "&lt;", ">": "&gt;"})
 USYNLIG = re.compile("[\u00ad\u200b-\u200d\u2060\ufeff]")
+# Word gemmer tegn fra Symbol- og Wingdings-skrifterne som U+F0xx, som almindelige skrifter ikke kan vise. XML'en nævner ikke
+# skriften: F061, F03F og F106 er afkrydsningsfelter i de tekster, der har dem, og F01E er et løst tegn foran "≥".
+SYMBOLER = str.maketrans({
+    "\uf01e": "", "\uf020": " ", "\uf02a": "∗", "\uf02b": "+", "\uf031": "1", "\uf03f": "☐", "\uf053": "Σ", "\uf059": "Ψ",
+    "\uf05d": "]", "\uf061": "☐", "\uf063": "χ", "\uf068": "η", "\uf06f": "☐", "\uf0a3": "≤", "\uf0a8": "☐", "\uf0b0": "°",
+    "\uf0b3": "≥", "\uf0b4": "×", "\uf0b7": "•", "\uf0b8": "÷", "\uf0e0": "→", "\uf0f2": "∫", "\uf0fc": "✓", "\uf106": "☐",
+})
+PRIVATTEGN = re.compile("[\ue000-\uf8ff\U000f0000-\U0010fffd]")
 ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate("første anden tredje fjerde femte sjette syvende ottende niende tiende".split(), 1)}
 
 
@@ -53,11 +61,14 @@ def omsaet(fil: Path, id: str, kilde: str) -> str:
         raise SystemExit(f"Ukendt element i lovteksten: {', '.join(sorted(omsaetter.ukendte))} i dokumentet {id}")
     noter = [f"[^n{nummer}]: {note}" for nummer, note in enumerate(omsaetter.noter, 1)]
     figurer = [f"Figurer er ikke medtaget. Se dem på {md.kilde(kilde, 'Retsinformation')}."] if omsaetter.har_figurer else []
-    return "\n\n".join([*figurer, *filter(None, blokke), *([FODNOTER_HER] if noter else []), *noter])
+    ud = "\n\n".join([*figurer, *filter(None, blokke), *([FODNOTER_HER] if noter else []), *noter])
+    if ukendte := sorted(set(PRIVATTEGN.findall(ud))):
+        raise SystemExit(f"Ukendt privattegn i lovteksten: {', '.join(f'U+{ord(t):04X}' for t in ukendte)} i dokumentet {id}")
+    return ud
 
 
 def ren(tekst: str | None) -> str:
-    return re.sub(r"\s+", " ", USYNLIG.sub("", tekst or ""))
+    return re.sub(r"\s+", " ", USYNLIG.sub("", (tekst or "").translate(SYMBOLER)))
 
 
 def esc(tekst: str | None) -> str:
