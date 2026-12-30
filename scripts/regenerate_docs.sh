@@ -24,6 +24,12 @@ done
 [[ $# -gt 0 ]] || usage
 
 docs="$project/docs"
+relative="$(cd "$docs" && realpath -m --relative-to=. -- "$@")"
+mapfile -t dirs <<<"$relative"
+for dir in "${dirs[@]}"; do
+  case "$dir" in . | .. | ../*) usage ;; esac
+done
+set -- "${dirs[@]}"
 py=(uv run --project "$repo" python)
 stage="$(mktemp -d)"
 work="$(mktemp -d)"
