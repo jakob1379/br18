@@ -114,7 +114,7 @@ Large files are in Git LFS, so run git inside the dev shell, outside the sandbox
 
     nix develop -c bash -c 'git add legoleze && git commit -q -F <message file>'
 
-Stage `legoleze` (or named paths), never everything. Conventional commit messages. Pushing is the user's step, except in the loop (`.agents/legoleze-loop.md`).
+Stage `legoleze` (or named paths), never everything. Conventional commit messages. Pushing is the user's step.
 
 ## The generated site (`web/`)
 
