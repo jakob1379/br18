@@ -80,6 +80,8 @@ Measured on 2026-12-27:
 
 The first migration after this one adds `ikraft`: the day the act or body that the node points at commenced, with sources and a certainty mark. It is optional, starts empty, and is stored as text with a rule that it is a real calendar day. A new act or body gets its own node, and the old node is set repealed on the day. A reissued order keeps its node, and the day changes with the number.
 
+The same migration adds `identifikatorer.afloeses_af`: a coming document that `populate.py ajour` has found and not moved the node to, with its day and quote, or with the reason the day cannot be read (owner's decision, 30 December 2026). Such a node stays on the document in force, and every run of `ajour` checks it again and lists it, so no hold waits for a person to remember it.
+
 ## The worker
 
 One command runs the same way in a checkout and on the runner, every night. It keeps no state of its own. The list of dated changes stays a readable text file in git.

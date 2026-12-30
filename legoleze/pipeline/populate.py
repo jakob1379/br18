@@ -11,7 +11,8 @@
                                              # skriver registry.yaml + STATUS.huller.kontrol.json
     python3 populate.py ajour                # slå alle aktive retsakter op: gældende version, senere ændringer og de kanter, Retsinformation fører;
                                              # én journal pr. kørsel i raw/populate/DATO[TKLOKKESLÆT]-ajour.kontrol.json; noder, som SKIFTELISTE
-                                             # har en ændring til, der ikke er ført ind, slås ikke op og står der med venter_paa_skift
+                                             # har en ændring til, der ikke er ført ind, slås ikke op og står der med venter_paa_skift; noder, der
+                                             # venter på, at et udstedt dokument træder i kraft, prøves igen hver gang og står der med holdes
     python3 populate.py sitemap              # Retsinformations sitemap som fortegnelse over alle dokumenter: intermediate/corpus/retsinformation_sitemap.jsonl
     python3 populate.py selftest
 
@@ -83,6 +84,7 @@ from skema import (
     STATUS,
     VALUE_KEYS,
     fejl,
+    foraeldet,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -327,7 +329,7 @@ def ri_meta(url: str) -> dict:
     """Retsinformations egne metadata for et ELI-dokument; tom, hvis de ikke kan læses eller ikke passer til adressen."""
     status, raw = get(url)
     block = re.search(rb"(?s)<Meta\b.*?</Meta>", raw) if status == "ok" else None
-    fields = "DocumentType|Year|Number|DiesSigni|DocumentTitle|PopularTitle|Status|DateOfHistoricMark|Ministry|UniqueDocumentId"
+    fields = "DocumentType|Year|Number|DiesSigni|DocumentTitle|PopularTitle|Status|DateOfHistoricMark|Ministry|UniqueDocumentId|DiesEdicti"
     m = dict(re.findall(rf"<({fields})>([^<]*)<", block.group(0).decode("utf-8", "replace"))) if block else {}
     path = re.sub(r"/(pdf|xml|html)$", "", urllib.parse.urlsplit(url).path.rstrip("/"))
     return m if m.get("DiesSigni") and path.endswith(f"/{m.get('Year')}/{m.get('Number')}") else {}
@@ -373,9 +375,14 @@ def tidslinje(meta: dict) -> list[dict]:
     return tl if isinstance(tl, list) else []
 
 
+def hovedlove(tl: list[dict]) -> list[dict]:
+    """Hovedlovene og lovbekendtgørelserne i en tidslinje, nyeste først."""
+    return sorted((d for d in tl if d.get("documentTypeId") == 30 or d.get("isMainLaw")), key=_dato, reverse=True)
+
+
 def gaeldende(tl: list[dict]) -> dict:
     """Den nyeste ikke-historiske hovedlov eller lovbekendtgørelse i en tidslinje; tom, hvis ingen."""
-    return max((d for d in tl if (d.get("documentTypeId") == 30 or d.get("isMainLaw")) and not d.get("isHistoric")), key=_dato, default={})
+    return next((d for d in hovedlove(tl) if not d.get("isHistoric")), {})
 
 
 def henvisninger(meta: dict) -> dict:
@@ -427,20 +434,97 @@ def praeambelhjemmel(praeambel: str) -> list[tuple[str, list[str]]]:
     return ud
 
 
-def afloeser(meta: dict) -> dict:
-    """Metadata (plus eli) for den gældende version af et historisk dokument; ellers tom. For en hovedlov eller lovbekendtgørelse er det den
-    nyeste gældende i tidslinjen, for andre dokumenter (bekendtgørelse, vejledning, cirkulære) det gældende dokument med samme titel blandt dem,
-    der har ændret eller ophævet det."""
+def afloesere(meta: dict) -> list[tuple[str, bool]]:
+    """[(adresse, om Retsinformation markerer det som historisk)] for de dokumenter, der kan have afløst et historisk dokument, nyeste først;
+    ellers tom. For en hovedlov eller lovbekendtgørelse er det hovedlovene og lovbekendtgørelserne i tidslinjen, for andre dokumenter
+    (bekendtgørelse, vejledning, cirkulære) dem med samme titel blandt dem, der har ændret eller ophævet det. Et historisk dokument er kun
+    med, når det er nyere."""
     kind = meta.get("DocumentType", "").split("#")[0].split()
-    code = DOC_KINDS.get(kind[0], kind[0]) if kind else ""
-    href = None
-    if meta.get("Status") == "Historic" and "Æ" not in kind[1:] and code in ("LBK", "LOV"):
-        href = gaeldende(tidslinje(meta)).get("href")
-    elif meta.get("Status") == "Historic" and "Æ" not in kind[1:]:
-        samme = [r for r in henvisninger(meta).get(SENERE, []) if not r.get("isHistorical") and norm(r.get("title", "")) == norm(meta.get("DocumentTitle", ""))]
-        href = max(samme, key=lambda r: r.get("offentliggoerelsesDato", "").split("-")[::-1])["eliPath"] if samme else None
-    ny_meta = ri_meta(RI + href) if href else {}
-    return {**ny_meta, "eli": RI + href} if ny_meta else {}
+    if meta.get("Status") != "Historic" or "Æ" in kind[1:]:
+        return []
+    if kind and DOC_KINDS.get(kind[0], kind[0]) in ("LBK", "LOV"):
+        return [(RI + d["href"], bool(d.get("isHistoric"))) for d in hovedlove(tidslinje(meta)) if not d.get("isHistoric") or str(_dato(d)) > meta["DiesSigni"]]
+    samme = [r for r in henvisninger(meta).get(SENERE, []) if norm(r.get("title", "")) == norm(meta.get("DocumentTitle", ""))]
+    return [(RI + r["eliPath"], bool(r.get("isHistorical")))
+            for r in sorted(samme, key=lambda r: r.get("offentliggoerelsesDato", "").split("-")[::-1], reverse=True)]
+
+
+def afloeser(meta: dict) -> dict:
+    """Metadata (plus eli) for den nyeste version af et historisk dokument, som ikke selv er historisk (afloesere); ellers tom. Den kan være
+    udstedt uden at være trådt i kraft."""
+    eli = next((eli for eli, historisk in afloesere(meta) if not historisk), "")
+    ny_meta = ri_meta(eli) if eli else {}
+    return {**ny_meta, "eli": eli} if ny_meta else {}
+
+
+@functools.cache
+def eksport():
+    """Modulet corpus/eksport.py, som læser en forskrifts ikrafttrædelsesled af dens egen tekst."""
+    spec = importlib.util.spec_from_file_location("eksport", ROOT / "pipeline" / "corpus" / "eksport.py")
+    modul = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(modul)
+    return modul
+
+
+DEL = re.compile(r"§|\b(?:kapit|afsnit|bilag)", re.IGNORECASE)
+
+
+def ikrafttraeden(meta: dict, eli: str) -> dict:
+    """Hvornår et dokument træder i kraft efter sin egen tekst: {dag, citat} (sætningen, dagen er læst i) eller {grund}, når dagen ikke kan
+    læses; tom for et dokument, der er i kraft, uden at teksten giver den ene dag: en lovbekendtgørelse, som gengiver love, der gælder, og en
+    forskrift, hvor hver af flere dage er kommet. Dagen er den for hele dokumentet; et led om en paragraf, et kapitel, et afsnit eller et bilag
+    (DEL) tæller ikke. "Dagen efter bekendtgørelsen i Lovtidende" regnes fra DiesEdicti. Uden for Lovtidende gælder også den dag, dokumentet
+    siger, at det selv har virkning fra."""
+    if meta["DocumentType"].startswith(("LBK", "Lovbekendtgørelse")):
+        return {}
+    e, xml, bekendtgjort = eksport(), get(eli)[1].decode("utf-8", "replace"), meta.get("DiesEdicti")
+    led = [(dag, minister, virkning) for emne, dag, minister, virkning in e.ikraftled(xml, bekendtgjort) if not DEL.search(emne) and (dag or e.EGET_EMNE.search(emne))]
+    dage, virkninger = ({dag for dag, _, v in led if v is virkning} for virkning in (False, True))
+    saetninger = [s for enhed in e.saetninger(xml) for s in enhed]
+    citater = [s for s in saetninger for m in e.IKRAFT.finditer(s) if (m[3] or m[4]) and e.EGET_EMNE.search(s[:m.start()]) and not DEL.search(s[:m.start()])]
+    if not dage and "/eli/lta/" not in eli:
+        fund = [(f"{m[3]}-{e.X.MONTHS[m[2]]:02d}-{int(m[1]):02d}", s) for s in saetninger for m in e.EGENVIRKNING.finditer(s)]
+        dage, citater = {dag for dag, _ in fund}, [s for _, s in fund]
+    if len(dage) == 1 and None not in dage and citater and max(dage | virkninger) in dage:
+        return {"dag": dage.pop(), "citat": citater[0]}
+    if led and e.i_kraft(xml, str(datetime.date.today()), bekendtgjort):
+        return {}
+    flere = sorted(filter(None, dage | virkninger))
+    return {"grund": "teksten overlader det til en myndighed at fastsætte dagen" if any(minister for _, minister, _ in led)
+            else f"teksten nævner flere dage: {', '.join(flere)}" if len(flere) > 1
+            else "teksten har en bestemmelse om ikrafttræden, men dagen kan ikke læses" if led
+            else "teksten siger ikke, hvornår hele dokumentet træder i kraft"}
+
+
+def afloesning(meta: dict, eli: str, foert: dict) -> tuple[dict, dict, dict]:
+    """(metadata plus eli for det dokument, der er trådt i kraft i stedet for dokumentet eli; nodens ikraft; det kommende dokument som
+    identifikatorer.afloeses_af), hver især tom, når der ikke er et. Kandidaterne (afloesere) læses fra den nyeste til den første, der er i
+    kraft; det kommende er det nærmeste, der ikke er. Et historisk dokument tæller kun, når et nyere endnu ikke er i kraft, for markeringen
+    sættes, når afløseren udstedes. foert er nodens afloeses_af: det prøves igen, også når Retsinformation ikke længere fører til det, og
+    står uændret, når det ikke kan læses. En dag, der er ført med en anden kilde end de to dokumenter (en ikrafttrædelsesbekendtgørelse), står
+    ved magt."""
+    i_dag, kommende, kandidater = str(datetime.date.today()), {}, afloesere(meta)
+    if foert and all(historisk for _, historisk in kandidater):
+        kandidater.insert(0, (foert["eli"], False))
+        if (foert_meta := ri_meta(foert["eli"])).get("Status") == "Historic":
+            kandidater = [*afloesere(foert_meta), (foert["eli"], True)]
+            foert = {**{k: v for k, v in foert.items() if k not in ("dag", "citat")}, "kontrolleret": i_dag,
+                     "grund": "dokumentet er selv markeret som historisk, og dets afløser er ikke identificeret"}
+    for ny_eli, historisk in kandidater:
+        if historisk and not kommende:
+            continue
+        ny = ri_meta(ny_eli)
+        if not ny:
+            break
+        samme = foert if foert.get("eli") == ny_eli else {}
+        andre = [k for k in samme.get("kilder", []) if k not in (ny_eli, eli)] if "dag" in samme else []
+        laest = {k: samme[k] for k in ("dag", "citat")} if andre else ikrafttraeden(ny, ny_eli)
+        if "grund" not in laest and laest.get("dag", "") <= i_dag:
+            return {**ny, "eli": ny_eli}, {**laest, "kilder": [ny_eli, *andre], "sikkerhed": "sandsynlig"} if laest else {}, kommende
+        if not historisk:
+            kommende = {"betegnelse": betegnelse(ny), "eli": ny_eli, **laest, "siden": samme.get("siden", i_dag), "kontrolleret": i_dag,
+                        "kilder": [ny_eli, eli, *andre], "sikkerhed": "sandsynlig"}
+    return {}, {}, kommende or foert
 
 
 def numre(tekst: str) -> set[str]:
@@ -667,6 +751,7 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
         kept = {k: v for k, v in old.items() if same or k != "regel"}
         samlet = {**kept, **new, "kilder": list(dict.fromkeys(new["kilder"] + (old["kilder"] if same else [])))}
         node[r["felt"]] = {k: v for k, v in samlet.items() if v is not None}
+        ryd(node)
     for h in f.get("huller", []):
         reg["huller"].append({"emne": h["emne"], "type": h["type"], "beskrivelse": h["beskrivelse"], "noder": h.get("noder", []),
                               "kilder": [k for k in h.get("kilder", []) if B.URL_RE.match(str(k))], "domaener": [omr],
@@ -743,13 +828,10 @@ def ventende(reg: dict, skift: list[dict]) -> tuple[dict[str, list[str]], dict[s
     return venter, uvis
 
 
-@functools.cache
-def eksport():
-    """Modulet corpus/eksport.py, som læser en forskrifts ikrafttræden af dens egen tekst."""
-    spec = importlib.util.spec_from_file_location("eksport", ROOT / "pipeline" / "corpus" / "eksport.py")
-    modul = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(modul)
-    return modul
+def ryd(node: dict) -> None:
+    """Fjern nodens ikraft og kommende dokument, når de hører til et andet dokument end det, noden nu peger på (foraeldet)."""
+    for *vej, felt in foraeldet(node):
+        (node[vej[0]] if vej else node).pop(felt)
 
 
 def ajour(reg: dict, kataloget: dict | frozenset = frozenset(), skift: list[dict] | tuple = ()) -> list:
@@ -760,9 +842,10 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset(), skift: list[dict
     Et dokument uden for Lovtidende A får ikke feltet, når noden ikke har det i forvejen.
     Står det gældende dokument i kataloget (kataloget: dets id'er), peger nodens katalog_id på det. En node uden adresse på Retsinformation
     slås op på det dokument, dens katalog_id peger på.
-    Træder det afløsende dokument i kraft senere end i dag, flyttes noden ikke, og dokumentet noteres i identifikatorer.afloeses_af med dagen.
-    Dagen er den, afloeses_af allerede har for dokumentet, ellers den, dokumentets egen tekst giver (eksport.forskriftsdag); kan den ikke læses,
-    flyttes noden. En flytning skriver dagen i nodens ikraft (sandsynlig) eller fjerner et ikraft, der hørte til det tidligere dokument.
+    Et afløsende dokument, der træder i kraft senere end i dag, eller hvis dag ikke kan læses, flyttes noden ikke til: noden holdes på dokumentet i
+    kraft, og det kommende noteres i identifikatorer.afloeses_af med dag og citat eller med grunden, den dag, noden har været holdt siden, og
+    den dag, det sidst er kontrolleret. Hver kørsel prøver hvert af dem igen (afloesning), og journalen slutter med alle, der står i
+    registry'et (holdes), også dem på noder, kørslen ikke slog op. En flytning skriver dagen i nodens ikraft; et ikraft, der hører til et andet dokument, fjernes.
     Er kataloget {id: lovfamilie}, læses også præamblen i hver forskrift: en lov eller bekendtgørelse, præamblen nævner som hjemmel, og
     som er en node (samme lovfamilie som nodens katalog_id), får en hjemmel_for-kant, eller kanten bekræftes. En hjemmel_for-kant til
     forskriften fra en node, hvis lovfamilie præamblen ikke nævner, prøves mod lovens tidslinje hos Retsinformation: citerer præamblen en
@@ -807,13 +890,7 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset(), skift: list[dict
         if not hedder(n["navn"], meta, nummer=n["type"] in ("lov", "bekendtgørelse")):
             j["titel_afviger"] = meta.get("DocumentTitle")
             continue
-        ny, dag, kommende = afloeser(meta), None, {}
-        if ny:
-            foert = ids.get("afloeses_af") or {}
-            dag = foert["dag"] if foert.get("eli") == ny["eli"] else eksport().forskriftsdag(get(ny["eli"])[1].decode("utf-8", "replace"), None)
-            if dag and dag > str(datetime.date.today()):
-                kommende, ny = {"betegnelse": betegnelse(ny), "eli": ny["eli"], "dag": dag}, {}
-                j["kommende"] = f"{kommende['betegnelse']} træder i kraft {dag}"
+        ny, ikraft, kommende = afloesning(meta, eli, ids["afloeses_af"] if "afloeses_af" in ids and not foraeldet(n) else {})
         nu, nu_eli = ny or meta, ny.get("eli", eli)
         ri_min[n["id"]], opslag[n["id"]] = (ressort(nu, reg), nu_eli), nu
         if node_af.setdefault(nu_eli, n["id"]) != n["id"]:
@@ -824,7 +901,7 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset(), skift: list[dict
         if gammel and not behold and gammel != betegnelse(nu):
             nyt["lovtidende_tidligere"] = gammel
         if kommende:
-            nyt["afloeses_af"] = kommende
+            nyt["afloeses_af"] = {**kommende, "kilder": list(dict.fromkeys(nu_eli if k == eli else k for k in kommende["kilder"]))}
         h = henvisninger(nu)
         if h:
             nyt["senere_aendringer"] = [{"betegnelse": r["shortName"].strip(), "eli": RI + r["eliPath"]} for r in h.get(SENERE, [])]
@@ -838,22 +915,21 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset(), skift: list[dict
         aendring = "Æ" in meta.get("DocumentType", "").split("#")[0].split()[1:]
         if ny:
             j["flyttet_til"] = f"{betegnelse(ny)} {ny.get('DocumentTitle')}"
-            nyt["katalog_note"] = (f"Den tidligere udgave, {betegnelse(meta)}, er historisk ({meta.get('DateOfHistoricMark', 'dato ukendt')}); "
+            nyt["katalog_note"] = (f"Den tidligere udgave, {betegnelse(meta)}, er {'historisk (' + meta.get('DateOfHistoricMark', 'dato ukendt') + ')' if meta.get('Status') == 'Historic' else 'afløst'}; "
                                    f"den gældende udgave fremgår af Retsinformation (pr. {datetime.date.today():%d/%m/%Y}).")
             if re.sub(r"/(pdf|xml|html)$", "", url.rstrip("/")) == eli:
                 n["url"] = {**n["url"], "vaerdi": ny["eli"], "kilder": list(dict.fromkeys([ny["eli"], *n["url"].get("kilder", [])])), "sikkerhed": "verificeret"}
         elif meta.get("Status") == "Historic" and "katalog_note" not in ids and not aendring and not kommende:
             nyt["katalog_note"] = (f"Retsinformation markerer denne version som historisk ({meta.get('DateOfHistoricMark', 'dato ukendt')}); "
                                    f"den gældende afløser er ikke identificeret (pr. {datetime.date.today():%d/%m/%Y}).")
-        if ny:
-            n.pop("ikraft", None)
-            if dag:
-                n["ikraft"] = {"dag": dag, "kilder": [nu_eli], "sikkerhed": "sandsynlig"}
-        if kommende or "ikraft" in n:
-            reg.setdefault("meta", {})["skema"] = "0002"
-        n["identifikatorer"] = {**{k: v for k, v in ids.items() if k not in ("kilder", "sikkerhed") and not (k == "afloeses_af" and v["eli"] == nu_eli)}, **nyt,
+        n["identifikatorer"] = {**{k: v for k, v in ids.items() if k not in ("kilder", "sikkerhed", "afloeses_af")}, **nyt,
                                 "kilder": list(dict.fromkeys([nu_eli, *ids.get("kilder", [])])),
                                 "sikkerhed": ids.get("sikkerhed", "ukendt") if behold else "verificeret"}
+        if ikraft:
+            n["ikraft"] = ikraft
+        ryd(n)
+        if kommende or "ikraft" in n:
+            reg.setdefault("meta", {})["skema"] = "0002"
         kid = "-".join(nu_eli.split("/")[-3:])
         if kid in kataloget and n.get("katalog_id") != kid:
             n["katalog_id"] = j["katalog_id"] = kid
@@ -924,6 +1000,11 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset(), skift: list[dict
                 bestemmelser[i_familie[familie[c]]] += b
         for fra, b in bestemmelser.items():
             skriv(fra, "hjemmel_for", til, kilde, f"Forskriftens præambel nævner {', '.join(dict.fromkeys(b))} som hjemmel.", praeambel=list(dict.fromkeys(b)))
+    for n in reg["nodes"]:
+        if h := n["status"] == "aktiv" and (n.get("identifikatorer") or {}).get("afloeses_af"):
+            dage = (datetime.date.today() - datetime.date.fromisoformat(h["siden"])).days
+            journal.append({"hvor": f"{n['id']}.identifikatorer", "holdes": f"{h['betegnelse']} ({h['eli']}), {'træder i kraft ' + h['dag'] if 'dag' in h else h['grund']}; "
+                                                                            f"holdt siden {h['siden']} ({dage} dage), kontrolleret {h['kontrolleret']}"})
     return journal
 
 
@@ -1249,31 +1330,108 @@ def selftest() -> None:
                    "identifikatorer": {"lovtidende": "LBK nr. 9 af 01/09/2026 med senere ændringer", "kilder": [], "sikkerhed": "sandsynlig"}}
     assert ajour({"nodes": [kun_katalog], "edges": []})[0]["status"] == "Valid" and kun_katalog["identifikatorer"]["eli"] == RI + "/eli/lta/2026/9"
     assert kun_katalog["identifikatorer"]["lovtidende"] == "LBK nr. 9 af 01/09/2026 med senere ændringer" and kun_katalog["identifikatorer"]["sikkerhed"] == "sandsynlig"
-    bm = meta.replace("LBK H#X", "BEK H#X")
-    ikr = "<IkraftCentreretParagraf><Stk><Exitus><Linea><Char>Bekendtgørelsen træder i kraft den 1. januar {}.</Char></Linea></Exitus></Stk></IkraftCentreretParagraf></Dokument>"
-    gml, nye_ = RI + "/eli/lta/2024/2", RI + "/eli/lta/2026/8"
+    bm = meta.replace("LBK H#X", "BEK H#X").replace("<Status>", "<DiesEdicti>2026-08-02</DiesEdicti><Status>")
+    def krop(*led: str) -> str:
+        return "".join(f"<Paragraf><Explicatus>§ {9 + nr}.</Explicatus><Stk><Exitus><Linea><Char>{x}</Char></Linea></Exitus></Stk></Paragraf>" for nr, x in enumerate(led)) + "</Dokument>"
+
+    ikr = "Bekendtgørelsen træder i kraft den 1. januar {}."
+    gml, nye_, tredje = (RI + f"/eli/lta/{x}" for x in ("2024/2", "2026/8", "2026/18"))
     put(gml + "/xml", bm.format(2024, 2, "Historic") + "</Dokument>")
-    put(RI + "/api/document/2/references/1", json.dumps({"referenceGroups": [{"header": SENERE, "references": [
-        {"shortName": "BEK nr 8", "title": "Bekendtgørelse af sundhedsloven", "eliPath": "/eli/lta/2026/8", "offentliggoerelsesDato": "01-08-2026"}]}]}))
-    put(RI + "/api/document/8/references/1", "{}")
+    def efterfulgt(nr: int, *poster: tuple[str, str, bool]) -> None:
+        put(RI + f"/api/document/{nr}/references/1", json.dumps({"referenceGroups": [{"header": SENERE, "references": [
+            {"shortName": "BEK", "title": "Bekendtgørelse af sundhedsloven", "eliPath": sti, "offentliggoerelsesDato": dag, "isHistorical": hist} for sti, dag, hist in poster]}]}))
+
+    efterfulgt(2, ("/eli/lta/2026/8", "01-08-2026", False))
+    efterfulgt(8)
+    efterfulgt(18)
     peger = {**copy.deepcopy(gl), "id": "bek-n", "type": "bekendtgørelse", "url": {"vaerdi": gml, "kilder": [gml], "sikkerhed": "verificeret"},
              "identifikatorer": {"eli": gml, "lovtidende": "BEK nr. 2 af 01/02/2024", "kilder": [gml], "sikkerhed": "verificeret"}}
-    put(nye_ + "/xml", bm.format(2026, 8, "Valid") + ikr.format(2999))
-    venter_n = copy.deepcopy(peger)
-    reg3 = {"meta": {}, "nodes": [venter_n], "edges": []}
-    log = ajour(reg3)
-    kommende = {"betegnelse": "BEK nr. 8 af 01/08/2026", "eli": nye_, "dag": "2999-01-01"}
-    assert venter_n["identifikatorer"]["afloeses_af"] == kommende and venter_n["identifikatorer"]["eli"] == venter_n["url"]["vaerdi"] == gml
-    assert "flyttet_til" not in log[0] and "2999-01-01" in log[0]["kommende"] and reg3["meta"]["skema"] == "0002"
+    i_dag = str(datetime.date.today())
+
+    def koer(node: dict, *led: str, status: str = "Valid", fil: str = nye_) -> tuple[dict, dict, list]:
+        """Noden efter en kørsel, hvor den nye bekendtgørelse har leddene; dens afloeses_af; og journalen."""
+        put(fil + "/xml", bm.format(*fil.split("/")[-2:], status) + krop(*led))
+        n = copy.deepcopy(node)
+        r = {"meta": {}, "nodes": [n], "edges": []}
+        log = ajour(r)
+        assert (r["meta"].get("skema") == "0002") == ("ikraft" in n or "afloeses_af" in n["identifikatorer"]), "meta.skema følger felterne"
+        assert not foraeldet(n) and not fejl(PAASTANDE["identifikatorer"], n["identifikatorer"], "ids")
+        assert [x["hvor"] for x in log if "holdes" in x] == ["bek-n.identifikatorer"] * ("afloeses_af" in n["identifikatorer"])
+        return n, n["identifikatorer"].get("afloeses_af"), log
+
+    venter_n, h, log = koer(peger, ikr.format(2999))
+    assert h == {"betegnelse": "BEK nr. 8 af 01/08/2026", "eli": nye_, "dag": "2999-01-01", "citat": ikr.format(2999), "siden": i_dag, "kontrolleret": i_dag,
+                 "kilder": [nye_, gml], "sikkerhed": "sandsynlig"}
+    assert venter_n["identifikatorer"]["eli"] == venter_n["url"]["vaerdi"] == gml and "flyttet_til" not in log[0] and "2999-01-01" in log[-1]["holdes"]
     assert "katalog_note" not in venter_n["identifikatorer"] and "ikraft" not in venter_n
-    venter_n["identifikatorer"]["afloeses_af"]["dag"] = "2020-01-01"
-    for n in (venter_n, copy.deepcopy(peger)):
-        if n is not venter_n:
-            put(nye_ + "/xml", bm.format(2026, 8, "Valid") + ikr.format(2020))
-            n["ikraft"] = {"dag": "2001-01-01", "kilder": [], "sikkerhed": "ukendt"}
-        log = ajour({"meta": {}, "nodes": [n], "edges": []})
-        assert "flyttet_til" in log[0] and "kommende" not in log[0] and n["identifikatorer"]["eli"] == n["url"]["vaerdi"] == nye_
-        assert "afloeses_af" not in n["identifikatorer"] and n["ikraft"] == {"dag": "2020-01-01", "kilder": [nye_], "sikkerhed": "sandsynlig"}
+
+    ikraft = {"dag": "2020-01-01", "citat": ikr.format(2020), "kilder": [nye_], "sikkerhed": "sandsynlig"}
+    for foer in (peger, venter_n, {**peger, "ikraft": {"dag": "2001-01-01", "kilder": [gml], "sikkerhed": "ukendt"}}):
+        n, h, log = koer(foer, ikr.format(2020))
+        assert "flyttet_til" in log[0] and not h and n["identifikatorer"]["eli"] == n["url"]["vaerdi"] == nye_ and n["ikraft"] == ikraft
+    n, _, _ = koer(peger, "Bekendtgørelsen træder i kraft dagen efter bekendtgørelsen i Lovtidende.")
+    assert n.get("ikraft", {}).get("dag") == "2026-08-03"
+
+    kap = "Kapitel 3 træder i kraft den 1. januar {}."
+    _, h, _ = koer(peger, ikr.format(2998), kap.format(2999))
+    assert h["dag"] == "2998-01-01", "et kapitel med sin egen dag skjuler ikke dagen for hele dokumentet"
+    n, _, _ = koer(peger, ikr.format(2020), kap.format(2999))
+    assert n["ikraft"]["dag"] == "2020-01-01"
+    for grund, *led in (("fastsætte dagen", "Ministeren fastsætter tidspunktet for bekendtgørelsens ikrafttræden."), ("siger ikke", kap.format(2020)), ("siger ikke",),
+                        ("flere dage: 2020-01-01, 2999-01-01", ikr.format(2020), "Bekendtgørelsen træder i kraft den 1. januar 2999 for Bornholm."),
+                        ("kan ikke læses", "Bekendtgørelsen træder i kraft, når aftalen er indgået.")):
+        n, h, log = koer(peger, *led)
+        assert grund in h["grund"] and "dag" not in h and n["identifikatorer"]["eli"] == gml and grund in log[-1]["holdes"], (grund, h)
+        aeldre = copy.deepcopy(n)
+        aeldre["identifikatorer"]["afloeses_af"].update(siden="2026-01-01", kontrolleret="2026-01-02")
+        _, h, log = koer(aeldre, *led)
+        assert (h["siden"], h["kontrolleret"]) == ("2026-01-01", i_dag) and "holdt siden 2026-01-01" in log[-1]["holdes"]
+        efterfulgt(2)
+        n, h, _ = koer(aeldre, ikr.format(2020))
+        assert n["identifikatorer"]["eli"] == nye_ and not h, "et noteret dokument prøves igen, også når Retsinformation ikke længere fører til det"
+        efterfulgt(2, ("/eli/lta/2026/8", "01-08-2026", False))
+    n, h, _ = koer({**peger, "ikraft": {**ikraft, "kilder": [gml]}}, ikr.format(2020), "Bekendtgørelsen træder i kraft den 1. januar 2021 for Bornholm.")
+    assert n["identifikatorer"]["eli"] == nye_ and not h and "ikraft" not in n, "alle dage er kommet, men der er ikke én"
+
+    haand = copy.deepcopy(aeldre)
+    haand["identifikatorer"]["afloeses_af"] = {**{k: v for k, v in aeldre["identifikatorer"]["afloeses_af"].items() if k != "grund"}, "dag": "2020-02-01",
+                                               "citat": "Bekendtgørelse nr. 8 af 1. august 2026 sættes i kraft den 1. februar 2020.", "kilder": [nye_, gml, tredje]}
+    n, _, _ = koer(haand, "Ministeren fastsætter tidspunktet for bekendtgørelsens ikrafttræden.")
+    assert n["ikraft"]["dag"] == "2020-02-01" and n["ikraft"]["kilder"] == [nye_, tredje] and "sættes i kraft" in n["ikraft"]["citat"]
+    haand["identifikatorer"]["afloeses_af"]["dag"] = "2999-02-01"
+    _, h, _ = koer(haand, "Ministeren fastsætter tidspunktet for bekendtgørelsens ikrafttræden.")
+    assert h["dag"] == "2999-02-01" and h["kilder"] == [nye_, gml, tredje]
+
+    efterfulgt(2)
+    _, h, _ = koer(aeldre, status="Historic")
+    assert "markeret som historisk" in h["grund"] and h["kontrolleret"] == i_dag
+    put(nye_ + "/xml", "<Dokument/>")
+    n = copy.deepcopy(aeldre)
+    log = ajour({"meta": {}, "nodes": [n], "edges": []})
+    assert n["identifikatorer"]["afloeses_af"] == aeldre["identifikatorer"]["afloeses_af"] and "kontrolleret 2026-01-02" in log[-1]["holdes"], "en side, der ikke kan læses, ophæver intet"
+    log = ajour({"nodes": [{**n, "navn": "Noget helt andet"}], "edges": []})
+    assert "titel_afviger" in log[0] and "holdes" in log[-1], "en node, kørslen ikke når frem til, nævnes stadig"
+
+    for hist in (False, True):
+        efterfulgt(2, ("/eli/lta/2026/8", "01-08-2026", hist), ("/eli/lta/2026/18", "01-12-2026", False))
+        koer(peger, ikr.format(2999), fil=tredje)
+        n, h, _ = koer(peger, ikr.format(2020), status="Historic" if hist else "Valid")
+        assert n["identifikatorer"]["eli"] == nye_ and n["ikraft"]["dag"] == "2020-01-01" and (h["eli"], h["kilder"]) == (tredje, [tredje, nye_]), "det mellemste dokument gælder nu"
+        _, h, _ = koer(n, ikr.format(2020))
+        assert h["eli"] == tredje, "det kommende dokument på en node, der peger på et gældende, prøves også igen"
+    flyttet = copy.deepcopy(venter_n)
+    flyttet["identifikatorer"].update(eli=tredje, lovtidende="BEK nr. 18 af 01/18/2026", kilder=[tredje])
+    flyttet["url"]["vaerdi"] = tredje
+    n, h, _ = koer(flyttet, ikr.format(2020))
+    assert not h and n["identifikatorer"]["eli"] == tredje, "et kommende dokument, der hørte til et andet, flytter ikke noden"
+    node = copy.deepcopy({**venter_n, "ikraft": {"dag": "2024-03-01", "kilder": [gml], "sikkerhed": "sandsynlig"}})
+    ret = {"id": "bek-n", "felt": "identifikatorer", "belaeg": [{"url": tredje, "citat": "Bekendtgørelsen træder i kraft den 1. januar 2020"}]}
+    for eli_, holdt in ((gml, True), (tredje, False)):
+        merge({"omraade": "x", "rettelser": [{**ret, "eli": eli_}]}, {"nodes": [node], "edges": [], "huller": []}, {tredje: ("ok", ikr.format(2020))}, PRIMARY)
+        assert node["identifikatorer"]["eli"] == eli_ and ("ikraft" in node, "afloeses_af" in node["identifikatorer"]) == (holdt, holdt), "en rettelse til et andet dokument rydder felterne"
+    vejl = {"DocumentType": "VEJ#X", "DiesEdicti": ""}
+    put(RI + "/eli/retsinfo/2026/8/xml", "<Dokument>" + krop("Vejledningen har virkning fra den 1. januar 2999."))
+    assert ikrafttraeden(vejl, RI + "/eli/retsinfo/2026/8") == {"dag": "2999-01-01", "citat": "Vejledningen har virkning fra den 1. januar 2999."}
     indl = ("<Indledning><Char>I medfør af § 5, stk. 2, i sundhedsloven,</Char><Nota><Char>1) Note.</Char></Nota><Char>jf. lovbekendtgørelse nr. 7 af 1. juli 2025, "
             "og § 3 i lov nr. 44 af 1. april 2020 om pærer fastsættes:</Char></Indledning></Dokument>")
     assert praeambel(indl) == "I medfør af § 5, stk. 2, i sundhedsloven, jf. lovbekendtgørelse nr. 7 af 1. juli 2025, og § 3 i lov nr. 44 af 1. april 2020 om pærer fastsættes:"
@@ -1546,7 +1704,7 @@ if __name__ == "__main__":
         gem(text, registry)
         (ROOT / "raw" / "populate" / f"{datetime.datetime.now():%Y-%m-%dT%H%M}-ajour.kontrol.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
         noder = [j for j in log if not j["hvor"].startswith("kant ")]
-        vis = ("venter_paa_skift", "skift_passer_ikke", "flyttet_til", "kommende", "konflikt", "titel_afviger", "samme_dokument_som", "ikke_i_praeamblen")
+        vis = ("venter_paa_skift", "skift_passer_ikke", "flyttet_til", "holdes", "konflikt", "titel_afviger", "samme_dokument_som", "ikke_i_praeamblen")
         print({k: sum(j.get("status") == k for j in noder) for k in ("Valid", "Historic", "ulæselig")},
               {k: sum(k in j for j in log) for k in (*vis, "ny", "opgraderet_fra")},
               *(f"  {j['hvor']}: {' | '.join(f'{k}: {j[k]}' for k in vis if k in j)}" for j in log if j.keys() & set(vis)), sep="\n")

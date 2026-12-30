@@ -44,6 +44,7 @@ from skema import (
     REGLER,
     RETSINFORMATION,
     STATUS,
+    foraeldet,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -118,7 +119,16 @@ def validate(reg: dict) -> list[str]:
             errors.extend(_check_claim(f"{nid}.{f}", claim))
         if "ikraft" in n:
             errors.extend(_check_claim(f"{nid}.ikraft", n["ikraft"]))
-        if reg["meta"].get("skema", "0001") == "0001" and ("ikraft" in n or "afloeses_af" in (n.get("identifikatorer") or {})):
+            if n["ikraft"].get("sikkerhed") == "verificeret" and not n["ikraft"].get("citat"):
+                err(f"{nid}.ikraft: verificeret uden citat")
+        kommende = (n.get("identifikatorer") or {}).get("afloeses_af")
+        if kommende:
+            errors.extend(_check_claim(f"{nid}.identifikatorer.afloeses_af", kommende))
+            if ("dag" in kommende) == ("grund" in kommende) or ("dag" in kommende) != ("citat" in kommende):
+                err(f"{nid}.identifikatorer.afloeses_af: skal have enten dag og citat eller grund")
+        for sti in foraeldet(n):
+            err(f"{nid}.{'.'.join(sti)}: hører til et andet dokument end det, noden peger på")
+        if reg["meta"].get("skema", "0001") == "0001" and ("ikraft" in n or kommende):
             err(f"{nid}: meta.skema skal være '0002', når en node har ikraft eller identifikatorer.afloeses_af")
         url = n.get("url", {}).get("vaerdi")
         if url is not None and url not in NO_URL and not URL_RE.match(str(url)):

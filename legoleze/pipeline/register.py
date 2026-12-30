@@ -430,9 +430,14 @@ def _objekter(vaerdi, sti: tuple = ()):
 
 
 def _tabeller(session: Session) -> list:
-    # En tilføjet kolonne står til sidst i tabellen, så leddene sammenlignes uden rækkefølge.
     raekker = session.execute(text("SELECT type, name, sql FROM sqlite_master WHERE tbl_name != 'alembic_version' ORDER BY type, name")).all()
-    return [(art, navn, sorted(filter(None, re.split(r"\s*[,\n]\s*", sql or "")))) for art, navn, sql in raekker]
+    return [(art, navn, _led(sql)) for art, navn, sql in raekker]
+
+
+def _led(sql: str | None) -> list[str]:
+    """Kolonnerne og reglerne i en tabel uden rækkefølge, for en tilføjet kolonne står til sidst; rækkefølgen inden for én regel, som en sammensat nøgle, er med."""
+    hoved, _, led = (sql or "").rpartition(")")[0].partition("(")
+    return [hoved, *sorted(" ".join(x.split()) for x in re.split(r",(?![^()]*\))", led))]
 
 
 def selftest() -> None:
@@ -488,18 +493,32 @@ def selftest() -> None:
     afvist("skal være tekst, fik None", tom)
     assert any("verificeret uden kilde" in x for x in tjek(galt("edges", 0, kilder=[], sikkerhed="verificeret")))
 
-    ny = galt("nodes", 0, ikraft={"dag": "2027-01-01", "kilder": [], "sikkerhed": "sandsynlig"})
-    ny["nodes"][0]["identifikatorer"]["afloeses_af"] = {"betegnelse": "BEK nr. 1 af 01/12/2026", "eli": "https://x.dk/", "dag": "2999-01-01"}
+    nr = next(nr for nr, n in enumerate(reg["nodes"]) if n["identifikatorer"].get("eli") and n["status"] == "aktiv" and "afloeses_af" not in n["identifikatorer"])
+    peger = reg["nodes"][nr]["identifikatorer"]["eli"]
+    ikraft = {"dag": "2027-01-01", "kilder": [peger], "sikkerhed": "sandsynlig"}
+    ny = galt("nodes", nr, ikraft=ikraft)
+    kommende = ny["nodes"][nr]["identifikatorer"]["afloeses_af"] = {
+        "betegnelse": "BEK nr. 1 af 01/12/2026", "eli": "https://x.dk/", "dag": "2999-01-01", "citat": "Bekendtgørelsen træder i kraft den 1. januar 2999.",
+        "siden": "2026-12-30", "kontrolleret": "2026-12-30", "kilder": ["https://x.dk/", peger], "sikkerhed": "sandsynlig"}
+    ny["meta"].pop("skema", None)
     assert any("meta.skema" in x for x in tjek(ny))
     ny["meta"]["skema"] = "0002"
     assert tjek(ny) == [], tjek(ny)
     for dag in ("2027-02-30", "1/1/2027", "20270101"):
-        ny["nodes"][0]["ikraft"]["dag"] = dag
+        ny["nodes"][nr]["ikraft"] = {**ikraft, "dag": dag}
         afvist("skal være en dag", ny)
-    ny["nodes"][0]["ikraft"] = {"dag": "2027-01-01", "kilder": [], "sikkerhed": "verificeret"}
-    assert any("verificeret uden kilde" in x for x in tjek(ny))
+    for ord_, aendret in (("ikraft: verificeret uden kilde", {"kilder": []}), ("ikraft: verificeret uden citat", {}), ("ikraft: hører til et andet dokument", {"kilder": ["https://y.dk/"]})):
+        ny["nodes"][nr]["ikraft"] = {**ikraft, "sikkerhed": "verificeret", **aendret}
+        assert any(ord_ in x for x in tjek(ny)), ord_
+    ny["nodes"][nr]["ikraft"] = ikraft
+    for ord_, vaek, aendret in (("enten dag og citat eller grund", "citat", {}), ("enten dag og citat eller grund", "", {"grund": "x"}), ("verificeret uden kilde", "", {"kilder": [], "sikkerhed": "verificeret"}),
+                                ("afloeses_af: hører til et andet dokument", "", {"kilder": ["https://x.dk/"]}), ("felt mangler: kontrolleret", "kontrolleret", {})):
+        ny["nodes"][nr]["identifikatorer"]["afloeses_af"] = {k: v for k, v in {**kommende, **aendret}.items() if k != vaek}
+        assert any(ord_ in x for x in tjek(ny)), ord_
     afvist("ukendt værdi '0003'", galt("meta", skema="0003"))
 
+    for ens, sql in ((True, "CREATE TABLE t (b TEXT, a TEXT, UNIQUE (a, b, c, d))"), (False, "CREATE TABLE t (a TEXT, b TEXT, UNIQUE (a, c, b, d))")):
+        assert (_led("CREATE TABLE t (a TEXT, b TEXT, UNIQUE (a, b, c, d))") == _led(sql)) is ens, sql
     with database() as session, database(migreret=False) as af_modellerne:
         assert _tabeller(session) == _tabeller(af_modellerne), "migrationerne og modellerne giver ikke den samme database"
         indlaes(reg, session)

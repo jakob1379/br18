@@ -54,13 +54,14 @@ PAASTANDE = {
     "adgang": _paastand({"vaerdier": [ACCESS]}, note=str, identifikator=str, identifikatorer=[str], formater=[str], sprog=[str], regel=str),
     "identifikatorer": _paastand({}, eli=str, lovtidende=str, lovtidende_tidligere=str, celex=str, journalnr=str, andet=str, katalog_note=str,
                                  gaeldende_i_katalog=str, senere_aendringer=[Objekt({"betegnelse": str, "eli": str}, {})], aendringer_kontrolleret=str,
-                                 afloeses_af=Objekt({"betegnelse": str, "eli": str, "dag": datetime.date}, {})),
+                                 afloeses_af=_paastand({"betegnelse": str, "eli": str, "siden": datetime.date, "kontrolleret": datetime.date},
+                                                       dag=datetime.date, citat=str, grund=str)),
     "licens": _paastand({"tekst": str}, hjemmel=str, licens_kode=str, retsgrundlag=[str], regel=str),
     "opdatering": _paastand({"frekvens": str}, versionshistorik=str, regel=str),
 }
 CLAIM_FIELDS = tuple(PAASTANDE)
 BASELINE = _paastand({})
-IKRAFT = _paastand({"dag": datetime.date})
+IKRAFT = _paastand({"dag": datetime.date}, citat=str)
 TIDLIGERE_NAVN = _paastand({"navn": str, "periode": str}, efterfoelger=str, note=str)
 NODE = Objekt(
     {"id": str, "navn": str, "type": NODE_TYPES, "ministerium": str, "status": STATUS, "domaener": [str], "tidligere_navne": [TIDLIGERE_NAVN],
@@ -172,6 +173,15 @@ def _navn(nr: int, post) -> str:
         return str(nr)
     kant = "|".join(str(post.get(k)) for k in ("from", "type", "to")) if "from" in post else None
     return str(post.get("id") or post.get("emne") or post.get("navn") or kant or nr)
+
+
+def foraeldet(node: dict) -> list[tuple]:
+    """Stien til ikraft og identifikatorer.afloeses_af, når feltet hører til et andet dokument end det, noden nu peger på: dokumentets adresse
+    (identifikatorer.eli) står ikke i feltets kilder. Det kommende dokument er også forældet, når noden selv peger på det eller ikke er aktiv."""
+    ids = node.get("identifikatorer") or {}
+    kommende, ikraft = ids.get("afloeses_af"), node.get("ikraft")
+    return ([("ikraft",)] * bool(ikraft and ids.get("eli") not in (ikraft.get("kilder") or []))
+            + [("identifikatorer", "afloeses_af")] * bool(kommende and (ids.get("eli") not in (kommende.get("kilder") or []) or ids["eli"] == kommende.get("eli") or node.get("status") != "aktiv")))
 
 
 def fejl(form, vaerdi, hvor: str) -> list[str]:

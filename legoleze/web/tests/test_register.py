@@ -96,6 +96,8 @@ def vaerdier(noegle: str, v) -> tuple[list[str], list[str]]:
         return [s for post in v for s in (post["type"], BINDENDE[post["bindende"]], post.get("note", ""))], []
     if noegle == "senere_aendringer":
         return [a["betegnelse"] for a in v], [a["eli"] for a in v]
+    if noegle == "afloeses_af":
+        return [v["betegnelse"], v.get("citat") or v["grund"], v["sikkerhed"], *("-".join(reversed(v[k].split("-"))) for k in ("dag", "kontrolleret") if k in v)], v["kilder"]
     if noegle == "vaerdier":
         return [{"ikke-relevant": "Ikke relevant"}.get(a, a) for a in v], []
     if noegle == "sprog":
@@ -167,6 +169,17 @@ class RegisterTest(unittest.TestCase):
         for node in uden_side:
             dok = dokumenter().get(node.get("katalog_id"))
             self.assertTrue(node["status"] == "ophævet" or (dok and dok["status"]["vaerdi"] != "gældende" and node["status"] != "aktiv"), node["id"])
+
+    def test_kommende_dokument_vises_med_dag_eller_grund(self) -> None:
+        holdt = {id: n for id, n in NODER.items() if "afloeses_af" in n["identifikatorer"]}
+
+        self.assertEqual({"dag" in n["identifikatorer"]["afloeses_af"] for n in holdt.values()}, {True, False})
+        for id, node in holdt.items():
+            with self.subTest(id):
+                [punkt] = [p for p in re.findall(r"(?s)<li>.*?</li>", artikel(bygget(), sted(node))) if tekst(p).startswith("Afløses af")]
+                for s in vaerdier("afloeses_af", node["identifikatorer"]["afloeses_af"])[0]:
+                    self.vist(punkt, s)
+                self.assertIn("træder i kraft" if "dag" in node["identifikatorer"]["afloeses_af"] else "ikke fastslået", tekst(punkt))
 
     def test_aktiv_node_med_dokument_der_ikke_gaelder_har_side_med_banner(self) -> None:
         dok = dokumenter()[NODER[IKKE_GAELDENDE]["katalog_id"]]

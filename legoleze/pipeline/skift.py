@@ -39,7 +39,7 @@ from typing import NamedTuple
 
 import populate as P
 import register as R
-from skema import CLAIM_FIELDS, EMPTY, PRIMARY
+from skema import CLAIM_FIELDS, EMPTY, PRIMARY, foraeldet
 
 HOLDT = {"dom": "ikke godkendt af den seneste læser", "citat": "et citat er ikke slået op eller ikke genfundet", "spoergsmaal": "rører et åbent spørgsmål",
          "dato": "lovændringens poster har ikke samme dag",
@@ -342,6 +342,9 @@ def foer_ind(reg: dict, skift: list[dict], klar: list[int]) -> tuple[dict, dict[
         if paastand and paastand["sikkerhed"] == "verificeret":
             poster[element] = sat(poster[element], sti, "sandsynlig")
             skrevet |= {i: {**skrevet[i], "sikkerhed": "sandsynlig"} for i in klar if (skift[i]["element"], skift[i]["felt"]) == (element, "kant") and skrevet[i]}
+    for element in dict.fromkeys(skift[i]["element"] for i in klar):
+        for sti in foraeldet(poster.get(element) or {}):
+            poster[element] = sat(poster[element], [*sti], None)
     liste = lambda sektion: [p for navn, p in poster.items() if sektion == ("huller" if navn.startswith("hul: ") else "edges" if "|" in navn else "nodes")]
     return {**reg, **{sektion: liste(sektion) for sektion in ("nodes", "edges", "huller")}}, skrevet
 
@@ -365,14 +368,17 @@ def kontrol(foer: dict, efter: dict, skift: list[dict], klar: list[int]) -> list
         stier[skift[i]["element"]].append(tuple(P.led(skift[i]["felt"])))
     for element, *sti in nedsatte(skift, klar):
         stier[element].append(tuple(sti))
-    fejl = []
+    fejl, foer_poster, poster = [], P.steder(foer), P.steder(efter)
+    for element in stier.keys() & foer_poster.keys() & poster.keys():
+        a, b = foer_poster[element], poster[element]
+        if "identifikatorer" in a:
+            stier[element] += foraeldet({**a, "status": b["status"], "identifikatorer": {**a["identifikatorer"], "eli": b["identifikatorer"].get("eli")}})
     for r in R.raekker(foer, efter):
         navn = {"nodes": lambda p: p[0], "edges": lambda p: "|".join(p[:3]), "huller": lambda p: f"hul: {p[0]}"}.get(r.sektion, str)(r.post)
         felt = () if r.felt is None else (r.felt if isinstance(r.felt, str) else r.felt[0],)
         stederne = [felt] if felt == ("tidligere_navne",) else aendrede(r.foer, r.efter, felt)
         fejl += [f"{navn} {'.'.join(sti)}: ændringen hører ikke til en post, der føres ind" for sti in stederne
                  if not any(sti[:len(egen)] == egen for egen in stier[navn])]
-    poster = P.steder(efter)
     fejl += [f"post {i}: {skift[i]['element']} {skift[i]['felt']} har ikke fået sin ret_til" for i in klar if not P.skiftet(poster, skift[i])[1]]
     return fejl + R.tjek(efter)
 
@@ -629,6 +635,19 @@ def selftest() -> None:
     assert kontrol(reg, trin.efter, liste["skift"], sorted(trin.skrevet)[1:])[0].startswith("lov-ny|hjemmel_for|"), "en ændring uden en post skal findes"
     uden_note = P.steder(udfald({**liste, "skift": [post(ophaevet, "note", None)]}).efter)[ophaevet]
     assert "note" not in uden_note
+
+    lejelov_eli = poster["lov-lejeloven"]["identifikatorer"]["eli"]
+    peger = copy.deepcopy(reg)
+    node = P.steder(peger)["lov-lejeloven"]
+    peger["meta"]["skema"] = "0002"
+    node["ikraft"] = {"dag": "2022-07-01", "kilder": [lejelov_eli], "sikkerhed": "sandsynlig"}
+    node["identifikatorer"]["afloeses_af"] = {"betegnelse": "LOV nr. 9001 af 15/12/2026", "eli": lov, "grund": "teksten siger ikke, hvornår hele dokumentet træder i kraft",
+                                              "siden": "2026-12-30", "kontrolleret": "2026-12-30", "kilder": [lov, lejelov_eli], "sikkerhed": "sandsynlig"}
+    for skiftet_, vaek in ((post("lov-lejeloven", "identifikatorer.eli", bek), {"ikraft", "afloeses_af"}), (post("lov-lejeloven", "status", "ophævet"), {"afloeses_af"}),
+                           (post("lov-lejeloven", "note", "En note."), set())):
+        t = udfald({**liste, "skift": [skiftet_]}, peger)
+        n = P.steder(t.efter)["lov-lejeloven"]
+        assert t.fejl == [] and {"ikraft", "afloeses_af"} - n.keys() - n["identifikatorer"].keys() == vaek, (t.fejl, vaek)
 
     def ude(l: dict, holdt: set, grund: str, **kw) -> Trin:
         t = udfald(l, **kw)
