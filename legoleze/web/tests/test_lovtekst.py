@@ -150,6 +150,21 @@ class AfsnitTest(unittest.TestCase):
 
         self.assertIn("<table><tr><td><table><tr><td>inde</td></tr></table></td></tr></table>", ud)
 
+    def test_traktat_traktattabel_og_afslutning_viser_deres_tekst(self) -> None:
+        def tabel(ord_: str) -> str:
+            return f"<TraktatTabel><Exitus><Table><Tr>{celle(exitus(ord_))}</Tr></Table></Exitus></TraktatTabel>"
+
+        traktat = f"<Traktat><TekstGruppe>{exitus('Artikel 1')}</TekstGruppe>{tabel('indlejret')}</Traktat>"
+
+        ud = afsnit(traktat + tabel("alene") + f"<Afslutning>{exitus('Udfærdiget i Haag.')}</Afslutning>")
+
+        self.assertEqual(ud.split("\n\n")[1:], [
+            "Artikel 1",
+            "<table><tr><td>indlejret</td></tr></table>",
+            "<table><tr><td>alene</td></tr></table>",
+            "Udfærdiget i Haag.",
+        ])
+
     def test_fodnote_i_teksten_nummereres_og_staar_nederst(self) -> None:
         note = f"<Nota><Explicatus>1)</Explicatus>{exitus('Gennemfører direktivet.')}</Nota>"
         tabelnote = f"<Nota><Explicatus>2)</Explicatus><Exitus><Table><Tr>{celle(exitus('celle'))}</Tr></Table></Exitus></Nota>"
