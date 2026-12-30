@@ -19,7 +19,7 @@ UDEN_MARKERING = set(
     "Dokument DokumentIndhold TitelGruppe ParagrafGruppe TekstGruppe BilagIndhold Indledning Resume Hymne Praeambel Index "
     "Aendring AendringAktion AendringDefinition Bemaerkninger BemaerkningIndhold AlmindeligeBemaerkninger "
     "BemaerkningerTilForslagetsEnkelteBestemmelser BemaerkningerTilParagraf DokumentHoved UnderTitel TitelPrefiks "
-    "UnderskriftGruppe UnderskriftStedDato Underskriver Segl Rykningsklausul".split()
+    "UnderskriftGruppe UnderskriftStedDato Underskriver Segl Rykningsklausul Traktat TraktatTabel Afslutning".split()
 )
 NIVEAUER = {"Bog": "bog", "Afsnit": "afs", "Kapitel": "kap", "Bilag": "bilag", "BilagTilBemaerkninger": "bembilag"}
 PARAGRAFFER = {"Paragraf", "IkraftCentreretParagraf", "AendringCentreretParagraf"}
