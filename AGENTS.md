@@ -11,6 +11,7 @@
 - pick the subagent model per job: Haiku for high-volume checkable work (judging, extraction, classification), Sonnet for well-scoped research, coding and review, Opus for long or hard agentic work; look up the current models in https://platform.claude.com/docs/en/about-claude/models/choosing-a-model
 - manage python dependencies using uv (`nix develop -c uv ...`)
 - prefer using bash tools over custom python scripts.
+- stay inside the usage limit: before dispatching subagents or workflows, run `timeout 25 ai-usagebar usage --json` on the host (it is the user's own tool, not in the devshell, and needs the sandbox disabled) and, in the entry whose `id` is `anthropic`, compare `percent` with `elapsed_percent` on `Weekly (7d)` and `Fable (7d)`. Dispatch only while `percent` is below `elapsed_percent` on both. Go past that line only when the user explicitly says so; when the command fails, dispatch nothing and say so.
 
 ## references
 use context 7 or the @librarian of simply websearch
@@ -29,6 +30,10 @@ The five default triage labels, in the Linear label group `triage`. See `.agents
 ### Domain docs
 
 Single-context, with ADRs in `adr/` at the repo root because `docs/` is the published site. See `.agents/domain.md`.
+
+### Legoleze subagents
+
+Before dispatching a subagent for legoleze work, give it `.agents/legoleze-swarm.md`.
 
 ## Generated site for legoleze
 
