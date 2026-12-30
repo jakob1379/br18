@@ -78,7 +78,7 @@ Decisions that a rule cannot make are kept as reviewed data in the repository ro
 nix develop -c uv run python -m unittest discover -s tests
 ```
 
-GitHub Actions builds the site with `scripts/build-docs.sh` on every pull request and push to `main`. A weekly job checks external links and whether the linked laws are still the current versions on retsinformation.dk.
+GitHub Actions builds the site with `scripts/build-docs.sh` and runs these tests on every pull request and push to `main`. A weekly job checks external links and whether the linked laws are still the current versions on retsinformation.dk.
 
 ## Credits
 
