@@ -1227,7 +1227,7 @@ def omdoebninger(xml: str, traadt=None, navne: dict | None = None) -> list[tuple
         elif m[1] is not None and basis and (o := OVERALT.match(d := ren(m[1])) or INAEVNT.match(d)) and (not traadt or traadt(sted(e, m.start()))):
             u, kun = o.groupdict().get("u"), [{k.lower() for k in re.findall(r"§ (\d+(?: [a-zA-Z])?)(?![\w-])", o["s"])}] if "s" in o.groupdict() else []
             ud += [(basis, set(re.findall(r"\d+", u or "")) if not u or UNDTAGET.fullmatch(u) else None, g, n, *kun) for g, n in re.findall(NAVNEPAR, o["par"])
-                   if not kun or navne is None or P.norm(g) in navne or P.norm(n) in navne]
+                   if not kun or navne is None or bag_navnet(P.norm(g), navne) or bag_navnet(P.norm(n), navne)]
     return ud
 
 
@@ -1454,6 +1454,11 @@ def i_kraft(xml: str, idag: str, bekendtgjort: str | None = None, sted: tuple[st
     return not all(virkning for *_, virkning in led) and all(dag and dag <= idag for _, dag, *_ in led)
 
 
+def bag_navnet(navn: str, navne: dict) -> str | None:
+    """Instansen bag et normaliseret navn i et navneskift: "direktøren for X" er X."""
+    return navne.get(navn) or navne.get(navn.removeprefix("direktøren for "))
+
+
 def omdoeb(node: str | None, par: str | None, saetning: str, skift: list[tuple[str, list[tuple[set, str, str]]]], navne: dict) -> tuple[str | None, list[str]]:
     """Den instans, node er blevet til efter de gennemgående navneskift i skift ([(ændringsforskrift, [(undtagne paragrafnumre, gammelt navn, nyt navn)])], ældste først; navne: instansnavne),
     og de ændringsforskrifter, der har flyttet den. Et navneskift flytter noden, når det gamle navn er nodens og står i sætningen, det nye navn er en anden node, og paragraffen ikke er
@@ -1465,12 +1470,12 @@ def omdoeb(node: str | None, par: str | None, saetning: str, skift: list[tuple[s
     her = " ".join(re.findall(r"\d+|[a-zæøå]+", (par or "").lower()))
     for a, klausuler in skift:
         kand = [(g, n) for u, g, n, *kun in ((u, P.norm(g), P.norm(n), *k) for u, g, n, *k in klausuler)
-                if node and (navne.get(g) == node or g in egne) and g != n and f" {g}" in s and nr not in u and (not kun or her in kun[0])]
-        hop = next((x for x in kand if navne.get(x[1], node) != node), kand[0] if kand else None)
+                if node and (bag_navnet(g, navne) == node or g in egne) and g != n and f" {g}" in s and nr not in u and (not kun or her in kun[0])]
+        hop = next((x for x in kand if (bag_navnet(x[1], navne) or node) != node), kand[0] if kand else None)
         if hop:
             s, egne, lag = s.replace(f" {hop[0]}", f" {hop[1]}"), {hop[1]}, [*lag, a]
-            if navne.get(hop[1], node) != node:
-                node, ved, egne, lag = navne[hop[1]], [*ved, *lag], set(), []
+            if (ny := bag_navnet(hop[1], navne) or node) != node:
+                node, ved, egne, lag = ny, [*ved, *lag], set(), []
     return node, ved
 
 
@@ -2181,7 +2186,7 @@ def katalog() -> dict:
                 navneskift[a] = (omdoebninger(laes(a) or "", traadt(a), navne), omdoebninger(laes(a) or "", None, navne))
         skift, v, u = gaeldende_skift(ordnet, navneskift, basis)
         venter, undtaget = venter | v, undtaget | u
-        uden_node |= {f"{g} → {n} ({a} i {t['id']})" for a, klausuler in skift for _, g, n, *_ in klausuler if bool(navne.get(P.norm(g))) != bool(navne.get(P.norm(n)))}
+        uden_node |= {f"{g} → {n} ({a} i {t['id']})" for a, klausuler in skift for _, g, n, *_ in klausuler if bool(bag_navnet(P.norm(g), navne)) != bool(bag_navnet(P.norm(n), navne))}
         led = klage_og_tilsyn(t.get("klage_tilsyn", []) if hoved else [], ids[t["id"]]["type"] in LOVE, klager, tilsyn, skift, navne)
         for til, fra, par, saetning in retsveje(t.get("domstol", []) if hoved else [], proevelse):
             foej(led, skift, navne, PROEVELSE, til, fra, par, saetning)
@@ -3186,6 +3191,14 @@ def selftest() -> None:
     i23 = [("lta-2026-7", [(set(), "Frugtstyrelsen", "Æblestyrelsen", {"23", "24", "16 c"})])]
     assert [omdoeb("sty-frugt", p, "Afgørelser kan påklages til Frugtstyrelsen.", i23, nv) for p in ("§ 23", "§ 24", "§ 16 C,", "§ 25", "§ 23 a", "§ 16", "§ 2", None)] == [
         *[("sty-aeble", ["lta-2026-7"])] * 3, *[("sty-frugt", [])] * 5]
+    ministre = myndigheder({"nodes": [{"id": i, "type": "ministerium", "navn": n} for i, n in (("min-erhverv", "Erhvervsministeriet"), ("min-miljoe", "Miljøministeriet"), ("min-natur", "Ministeriet for Natur og Dyrevelfærd"))]})
+    nh = {**{k: v[0] for k, v in ministre.items()}, "nævnenes hus": "sty-nh"}
+    til_nh = [par("I bekendtgørelse nr. 65 af 16. januar 2019 om behandling af forbrugerklager i Nævnenes Hus samt Forbrugerklagenævnet foretages følgende ændringer:")
+              + aen(f"<Linea><Char>I § 8, stk. 3, 1. pkt., ændres »{g}« til: »{n}«.</Char></Linea>") for g, n in (
+                  ("erhvervsministeren", "direktøren for Nævnenes Hus"), ("Erhvervsministeren", "Direktøren for Nævnenes Hus"), ("ministeren.", "direktøren for Nævnenes Hus."), ("Ministeren", "Direktøren for Nævnenes Hus"))]
+    assert [len(omdoebninger(x, None, nh)) for x in til_nh] == [1] * 4
+    assert [omdoeb("min-erhverv", "§ 8", "Erhvervsministeren fører tilsyn.", [("lta-2026-1117", [k[1:] for k in omdoebninger(x, None, nh)])], nh)[0] for x in til_nh[:2]] == ["sty-nh"] * 2
+    assert [bag_navnet(P.norm(n), nh) for n in ("Miljøministeren", "Ministeren for natur og dyrevelfærd", "Ministeren", "direktøren for Frugtkontoret")] == ["min-miljoe", "min-natur", None, None]
     led = collections.defaultdict(lambda: collections.defaultdict(list))
     foej(led, skift, nv, "tilsyn", "sty-frugt", None, "§ 6", "Frugtstyrelsen fører tilsyn.")
     foej(led, skift, nv, "klageinstans", "sty-p", "sty-frugt", "§ 8", "Frugtstyrelsens afgørelser kan påklages til Pærestyrelsen.")
