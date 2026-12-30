@@ -460,14 +460,7 @@ def escape_unresolved_reference_labels(markdown: str) -> str:
 
 LEGAL_PARAGRAPH = r"§\s*\d+(?:\s*[a-zæøå](?![a-zæøå]))?"
 LEGAL_PARAGRAPH_RE = re.compile(rf"^(?P<label>{LEGAL_PARAGRAPH})(?P<rest>.*)$", re.IGNORECASE)
-LINKED_LEGAL_PARAGRAPH_RE = re.compile(
-    rf"^\[(?P<label>{LEGAL_PARAGRAPH})\]\([^)]*\)(?P<rest>.*)$",
-    re.IGNORECASE,
-)
-LEGAL_SECTION_LINK_RE = re.compile(r"^\[(?P<label>§[^\]]+)\]\([^)]*\)\s*$")
 HEADING_LINE_RE = re.compile(r"^(?P<marks>#{1,6})\s+(?P<title>.*?)(?:\s+\{(?P<attrs>[^}]*)\})?\s*$")
-INLINE_LEGAL_SPLIT_RE = re.compile(rf"(?<![§\w/])(?={LEGAL_PARAGRAPH}\s+[A-ZÆØÅ][a-zæøå])")
-TRAILING_LEGAL_MARKER_RE = re.compile(rf"^(?P<prefix>.+?)(?P<label>{LEGAL_PARAGRAPH})\s*$", re.IGNORECASE)
 
 
 def legal_anchor(label: str) -> str:
@@ -487,169 +480,28 @@ def add_attr_id_to_heading(line: str, anchor_id: str) -> str:
 
 
 def promote_legal_paragraph_headings(markdown: str) -> str:
-    """Make official legal paragraph markers addressable Markdown headings.
-
-    BR18 pages often contain bare text rows like ``§ 5`` or linked rows like
-    ``[§ 6a](...) Følgende ...``.  Zensical cannot infer that these legal
-    markers are section headings, and CSS-only decoration would not create TOC,
-    search, or anchor targets.  Convert the markers to explicit headings with
-    stable ``paragraf-*`` ids while keeping source UUIDs on enclosing section
-    headings.
-    """
     lines = markdown.splitlines()
     first_h1 = next((line for line in lines if line.startswith("# ")), "")
     if first_h1 and "§" not in first_h1:
         return markdown
     out: list[str] = []
-    pending_section_label: str | None = None
-
-    def append_heading(line: str) -> None:
-        if out and out[-1] != "":
-            out.append("")
-        out.append(line)
-
-    def emit_paragraph(label: str, rest: str = "") -> None:
-        append_heading(f"### {label.strip()} {{#{legal_anchor(label)}}}")
-        rest = rest.strip()
-        if rest:
-            out.append("")
-            out.append(rest)
-
-    def is_inline_reference_continuation(text: str) -> bool:
-        """Return true when text following a § marker is reference syntax, not heading text."""
-        text = text.strip()
-        return bool(text and (re.match(r"[,.;:]", text) or re.match(r"[a-zæøå]", text)))
-
-    i = 0
-    while i < len(lines):
-        raw = lines[i].rstrip()
+    for line in lines:
+        raw = line.rstrip()
         stripped = raw.strip()
-
-        if stripped in {"[]", "Linket er kopieret", "Til top []", "Fold alle ind"}:
-            i += 1
-            continue
-
-        linked = LINKED_LEGAL_PARAGRAPH_RE.match(stripped)
-        if linked:
-            rest = linked.group("rest").strip()
-            next_text = ""
-            if not rest:
-                for candidate in lines[i + 1 : min(i + 4, len(lines))]:
-                    if candidate.strip():
-                        next_text = candidate.strip()
-                        break
-            if is_inline_reference_continuation(rest) or (not rest and next_text and is_inline_reference_continuation(next_text)):
-                out.append(raw)
-            else:
-                emit_paragraph(linked.group("label"), rest)
-            i += 1
-            continue
-
-        section_link = LEGAL_SECTION_LINK_RE.match(stripped)
-        if section_link:
-            pending_section_label = section_link.group("label").strip()
-            i += 1
-            continue
-
         heading = HEADING_LINE_RE.match(stripped)
-        if heading and pending_section_label and not heading.group("title").startswith("§"):
-            attrs = (heading.group("attrs") or "").strip()
-            attr_text = f" {{{attrs}}}" if attrs else ""
-            append_heading(f"{heading.group('marks')} {pending_section_label} {heading.group('title')}{attr_text}")
-            pending_section_label = None
-            i += 1
-            continue
-        pending_section_label = None
-
-        if heading:
-            if heading.group("title").startswith("§"):
-                label_match = LEGAL_PARAGRAPH_RE.match(heading.group("title"))
-                if label_match and " - " not in heading.group("title") and len(heading.group("marks")) >= 3:
-                    append_heading(add_attr_id_to_heading(stripped, legal_anchor(label_match.group("label"))))
-                else:
-                    append_heading(raw)
-            else:
-                out.append(raw)
-            i += 1
-            continue
-
-        para = LEGAL_PARAGRAPH_RE.match(stripped)
-        chunks = [chunk.strip() for chunk in INLINE_LEGAL_SPLIT_RE.split(stripped) if chunk.strip()]
-        if para and not stripped.startswith("#"):
-            label = para.group("label")
-            rest = para.group("rest").strip()
-            if is_inline_reference_continuation(rest):
-                out.append(raw)
-                i += 1
-                continue
-            if not rest:
-                next_text = ""
-                for candidate in lines[i + 1 : min(i + 4, len(lines))]:
-                    if candidate.strip():
-                        next_text = candidate.strip()
-                        break
-                if next_text and re.match(r"[a-zæøå]", next_text):
-                    out.append(raw)
-                    i += 1
-                    continue
-            # Split paragraphs that pandoc glued together: "§ 1 text § 2 text".
-            if len(chunks) > 1 and all(LEGAL_PARAGRAPH_RE.match(chunk) for chunk in chunks):
-                for chunk in chunks:
-                    m = LEGAL_PARAGRAPH_RE.match(chunk)
-                    if m:
-                        emit_paragraph(m.group("label"), m.group("rest"))
-                        out.append("")
-                while out and out[-1] == "":
-                    out.pop()
-            else:
-                emit_paragraph(label, rest)
-            i += 1
-            continue
-
-        if len(chunks) > 1 and any(LEGAL_PARAGRAPH_RE.match(chunk) for chunk in chunks[1:]):
-            first = chunks[0]
-            if first:
-                out.append(first)
+        title = heading.group("title") if heading else stripped
+        para = LEGAL_PARAGRAPH_RE.match(title)
+        rest = para.group("rest").strip() if para else ""
+        if heading and para and " - " not in title and len(heading.group("marks")) >= 3:
+            raw = add_attr_id_to_heading(stripped, legal_anchor(para.group("label")))
+        elif para and not heading and not re.match(r"[,.;:a-zæøå]", rest):
+            raw = f"### {para.group('label').strip()} {{#{legal_anchor(para.group('label'))}}}"
+            if rest:
+                raw += f"\n\n{rest}"
+            if out and out[-1] != "":
                 out.append("")
-            for chunk in chunks[1:]:
-                m = LEGAL_PARAGRAPH_RE.match(chunk)
-                if m:
-                    emit_paragraph(m.group("label"), m.group("rest"))
-                    out.append("")
-                else:
-                    out.append(chunk)
-                    out.append("")
-            while out and out[-1] == "":
-                out.pop()
-            i += 1
-            continue
-
-        trailing = TRAILING_LEGAL_MARKER_RE.match(stripped)
-        if trailing and not stripped.startswith("#"):
-            next_text = ""
-            for candidate in lines[i + 1 : min(i + 4, len(lines))]:
-                if candidate.strip():
-                    next_text = candidate.strip()
-                    break
-            if next_text and re.match(r"[A-ZÆØÅ]", next_text):
-                out.append(trailing.group("prefix").rstrip())
-                out.append("")
-                emit_paragraph(trailing.group("label"))
-                i += 1
-                continue
-
-        if heading and heading.group("title").startswith("§"):
-            label_match = LEGAL_PARAGRAPH_RE.match(heading.group("title"))
-            if label_match and " - " not in heading.group("title"):
-                out.append(add_attr_id_to_heading(stripped, legal_anchor(label_match.group("label"))))
-                i += 1
-                continue
-
         out.append(raw)
-        i += 1
-
-    text = "\n".join(out)
-    text = re.sub(r"\n{3,}", "\n\n", text)
+    text = re.sub(r"\n{3,}", "\n\n", "\n".join(out))
     return text + ("\n" if markdown.endswith("\n") else "")
 
 UUID = r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
@@ -788,11 +640,7 @@ def convert_file(path: Path, docs_root: Path, delete_html: bool) -> bool:
     markdown = TABLE_BLOCK_RE.sub(stash_table, markdown)
     markdown = normalize_markdown_linebreak_artifacts(markdown)
     markdown = attach_anchor_reference_ids(markdown)
-    for _ in range(4):
-        promoted = promote_legal_paragraph_headings(markdown)
-        if promoted == markdown:
-            break
-        markdown = promoted
+    markdown = promote_legal_paragraph_headings(markdown)
     markdown = escape_unresolved_reference_labels(markdown)
     markdown = TABLE_TOKEN_RE.sub(lambda m: tables[int(m.group(1))], markdown)
     markdown = markdown.replace(f' "{TRIGGER_TITLE}")', ")")

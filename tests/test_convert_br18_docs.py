@@ -266,6 +266,17 @@ class ConvertTest(unittest.TestCase):
 
         self.assertIn("*Stk. 2.* Det fulde brandforløb.\n\n### § 101 {#paragraf-101}\n\n§ 100 kan fraviges", markdown)
 
+    def test_paragraph_reference_before_a_line_break_stays_in_its_sentence(self) -> None:
+        markdown = self.convert("<ul><li>For byggeri omfattet af byggelovens § 25<br>A. Læs mere her.</li></ul>")
+
+        self.assertNotIn("#", markdown)
+        self.assertIn("byggelovens § 25", markdown)
+
+    def test_paragraph_holding_only_a_link_to_a_range_of_paragraphs_is_kept(self) -> None:
+        markdown = self.convert('<p>Se</p><p><a href="https://example.com/krav">§ 8 - § 10</a></p><p>Tekst</p>')
+
+        self.assertIn("Se\n\n[§ 8 - § 10](https://example.com/krav)\n\nTekst\n", markdown)
+
     def test_empty_headings_are_dropped(self) -> None:
         markdown = self.convert("<p>Standarder:</p><h4><br></h4><p>DS/CEN/TR 16879:2016</p><h4>&nbsp;</h4><h4>Køb standarden</h4>")
 
