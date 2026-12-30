@@ -7,6 +7,7 @@
                                                         # DATO må ikke ligge efter i dag
     python3 skift.py citater [--kun-cache]              # slå hvert citat i listens skift op på sin side og skriv udfaldet og dagen på citatet i listen;
                                                         # --kun-cache bruger kun de sider, der er hentet inden for 7 dage, og henter intet
+    python3 skift.py forfaldne [DATO]                   # koden er 1, når en godkendt post med dag til og med DATO (i dag) ikke er ført ind. Skriver intet
     python3 skift.py selftest
 
 En post føres ind, når dens dag er kommet, og
@@ -36,6 +37,7 @@ import tempfile
 from collections import Counter, defaultdict
 from pathlib import Path
 from typing import NamedTuple
+from zoneinfo import ZoneInfo
 
 import populate as P
 import register as R
@@ -469,15 +471,30 @@ def rapport(trin: Trin, skift: list[dict], gruppe: list[list[int]], siden: str) 
     return "\n".join(ud) + "\n"
 
 
+def godkendte_ude(a: Afgoerelse) -> list[int]:
+    """Posterne, hvis dag er kommet, som den seneste læser har godkendt, og som registeret ikke har."""
+    return sorted(i for i in (*a.klar, *a.holdt) if "dom" not in a.holdt.get(i, {}))
+
+
 def forfaldne(trin: Trin | None, skift: list[dict], i_dag: str) -> str:
     """Advarslen om godkendte poster, hvis dag var før i dag, og som registeret endnu ikke har."""
-    poster = [i for i in (*trin.afgoerelse.klar, *trin.afgoerelse.holdt) if skift[i]["dato"] < i_dag and "dom" not in trin.afgoerelse.holdt.get(i, {})] if trin else []
+    poster = [i for i in godkendte_ude(trin.afgoerelse) if skift[i]["dato"] < i_dag] if trin else []
     if not poster:
         return ""
     klar = [i for i in poster if i in trin.afgoerelse.klar]
     return (f"### Advarsel: {len(poster)} godkendte poster er forfaldne og ikke ført ind\n\n"
             f"{len(klar)} af dem kan føres ind nu med `skift.py anvend`; resten holdes ude af grundene nedenfor.\n\n"
-            + "".join(f"- {skift[i]['dato']} post {i} {skift[i]['element']} ({skift[i]['felt']})\n" for i in sorted(poster)) + "\n")
+            + "".join(f"- {skift[i]['dato']} post {i} {skift[i]['element']} ({skift[i]['felt']})\n" for i in poster) + "\n")
+
+
+def tjek_forfaldne(dag: str) -> int:
+    reg, liste = R.hent(P.REG), json.loads(P.SKIFTELISTE.read_text(encoding="utf-8"))
+    skift = liste["skift"]
+    poster = godkendte_ude(afgoer(reg, liste, dag, foert_ind(skift), False, grupper(skift)))
+    for i in poster:
+        print(f"- {skift[i]['dato']} post {i} {skift[i]['element']} ({skift[i]['felt']})")
+    print(f"{len(poster)} godkendte poster er forfaldne og ikke ført ind pr. {dag}")
+    return 1 if poster else 0
 
 
 def proev(dag: str, alle: bool, laeser: bool, i_dag: str) -> int:
@@ -767,6 +784,11 @@ def _selftest_filer(reg: dict, liste: dict, med, drevet: dict, dag: str) -> None
     afvist("er ikke kommet endnu", dag, False, "2026-12-31")
     assert koer(anvend, "2026-12-31", False, dag)[0] == 0 and filer().keys() == foer.keys()
 
+    skriv_liste(liste)
+    assert koer(tjek_forfaldne, "2026-12-31")[0] == 0
+    kode, ud = koer(tjek_forfaldne, dag)
+    assert kode == 1 and "16 godkendte poster er forfaldne" in ud and filer().keys() == foer.keys(), ud
+
     skriv_liste(med(8, reviewer=["forkert: nej"]))
     kode, ud = koer(proev, "2027-01-02", True, False, "2027-01-02")
     assert kode == 0 and "Advarsel: 15 godkendte poster er forfaldne" in ud and "7 af dem kan føres ind nu" in ud, ud
@@ -786,6 +808,7 @@ def _selftest_filer(reg: dict, liste: dict, med, drevet: dict, dag: str) -> None
     skriv_liste(liste)
     assert koer(anvend, "2027-01-02", False, "2027-01-02")[0] == 0
     helt = R.hent(P.REG)
+    assert koer(tjek_forfaldne, "2027-01-02")[0] == 0
     ventet = list(forloeb(reg, liste, dag, False, False, set()))[-1].efter
     assert R.raekker({**ventet, "meta": {}}, {**helt, "meta": {}}) == [], "det, der blev holdt ude, føres ind senere, når det er godkendt"
     foer = filer()
@@ -810,12 +833,12 @@ def _selftest_filer(reg: dict, liste: dict, med, drevet: dict, dag: str) -> None
 
 
 def main() -> int:
-    i_dag = str(datetime.date.today())
+    i_dag = str(datetime.datetime.now(ZoneInfo("Europe/Copenhagen")).date())
     kommando, *args = sys.argv[1:] or [""]
     flag, resten = {a for a in args if a.startswith("--")}, [a for a in args if not a.startswith("--")]
-    kendt = {"proev": {"--alle", "--laeser"}, "anvend": {"--laeser"}, "citater": {"--kun-cache"}, "selftest": set()}.get(kommando)
+    kendt = {"proev": {"--alle", "--laeser"}, "anvend": {"--laeser"}, "citater": {"--kun-cache"}, "forfaldne": set(), "selftest": set()}.get(kommando)
     dag = resten[0] if resten else i_dag
-    if kendt is None or flag - kendt or len(resten) > (kommando in ("proev", "anvend")):
+    if kendt is None or flag - kendt or len(resten) > (kommando in ("proev", "anvend", "forfaldne")):
         sys.exit(__doc__)
     try:
         if str(datetime.date.fromisoformat(dag)) != dag:
@@ -830,6 +853,8 @@ def main() -> int:
                 return anvend(dag, "--laeser" in flag, i_dag)
             case "citater":
                 return citater("--kun-cache" in flag, i_dag)
+            case "forfaldne":
+                return tjek_forfaldne(dag)
     except R.Afvist as ex:
         print(*ex.args, sep="\n  - ", file=sys.stderr)
         return 1
