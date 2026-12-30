@@ -60,7 +60,7 @@ Run once on 2026-12-30, Zensical 0.1.8, cold, on a copy with the 20,030 harveste
 
 - **4.5 GB is a lower bound**, not the peak of a whole build.
 - **The verdict `gået i stå` was wrong.** Zensical wrote files to `.cache` until the second it was stopped. `maal.sh` compares the CPU time of the living processes with the highest sum it has seen. When the generator ends, its CPU time (about 300 s here) leaves the sum, and Zensical has 120 s to pass it. With the shorter generator run of 2026-12-27 it did.
-- Until `maal.sh` is corrected, do not trust `gået i stå` from a run of `build.sh` with this much text. `smaasider.sh` starts no generator, so the page count table is not affected.
+- `maal.sh` is corrected in commit 2698a6e20: its stall clock also restarts when the CPU sum falls. `maaling/maal_tjek.sh` checks that in about 40 s. Do not trust `gået i stå` from an older `maal.sh` on a run of `build.sh` with this much text. `smaasider.sh` starts no generator, so the page count table is not affected.
 - 13,528 document pages still say that the text is not fetched. That includes files that hold only metadata. 9 texts are over `MAKS_TEGN` and are not shown.
 
 ## Search: one entry per document, no law text

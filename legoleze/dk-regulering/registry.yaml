@@ -2695,13 +2695,12 @@ nodes:
     eli: https://www.retsinformation.dk/eli/lta/2026/609
     lovtidende: BEK nr. 609 af 29/06/2026 (Lovtidende A, udgivet 30/06/2026)
     journalnr: Arbejdstilsynet j.nr. 2025-142269
-    andet: Udstedt af Beskæftigelses- og Ligestillingsministeriet med Arbejdstilsynet som myndighed. Afløser formentlig BEK nr. 1234 af 2018 (eli/lta/2018/1234).
+    andet: Udstedt af Arbejdstilsynet. Afløser formentlig BEK nr. 1234 af 2018 (eli/lta/2018/1234).
     senere_aendringer: []
     aendringer_kontrolleret: '2026-12-23'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/609
     - https://www.retsinformation.dk/eli/lta/2026/609/pdf
-    - https://www.lovguiden.dk/loven/bekendtgørelse-om-arbejdets-udførelse/27
     - https://www.retsinformation.dk/eli/lta/2018/1234/pdf
     sikkerhed: verificeret
   licens:
@@ -3017,8 +3016,8 @@ nodes:
     - https://www.retsinformation.dk/api/pdf/231544
     sikkerhed: verificeret
   identifikatorer:
-    andet: 'Udstedt af Erhvervsministeriet med Erhvervsstyrelsen som myndighed. Hjemmel: lov om produkter og markedsovervågning, LBK nr. 22 af
-      08/01/2026. Gennemfører direktiv 2014/34/EU, som ændret ved direktiv (EU) 2024/2749.'
+    andet: 'Udstedt af Erhvervsstyrelsen. Hjemmel: lov om produkter og markedsovervågning, LBK nr. 22 af 08/01/2026. Gennemfører direktiv 2014/34/EU,
+      som ændret ved direktiv (EU) 2024/2749.'
     eli: https://www.retsinformation.dk/eli/lta/2026/484
     lovtidende: BEK nr. 484 af 28/05/2026
     katalog_note: Den tidligere udgave, BEK nr. 811 af 03/06/2022, er historisk (28/5/2026); den gældende udgave fremgår af Retsinformation (pr.
@@ -3030,9 +3029,6 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2026/484
     - https://www.retsinformation.dk/eli/lta/2022/811/pdf
     - https://www.retsinformation.dk/api/pdf/231544
-    - https://www.tekniq.dk/brancheviden/fagomraaderne/produktion/maskiner-og-maskinsikkerhed/atex-eksplosionssikring/atex-direktiverne
-    - https://eur-lex.europa.eu/DA/legal-content/summary/equipment-used-in-potentially-explosive-atmospheres-atex-directive.html
-    - https://sik.dk/sites/default/files/2018-10/EL%20Sammenligningstabel%20for%20ATEX.pdf
     - https://www.retsinformation.dk/eli/lta/2022/811/xml
     sikkerhed: verificeret
   licens:
