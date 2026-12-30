@@ -40,6 +40,7 @@ import itertools
 import json
 import os
 import re
+import shutil
 import signal
 import subprocess
 import sys
@@ -929,19 +930,36 @@ def udskriv(raw: str, reg: dict) -> str:
     return "".join(hoved) + yaml.dump(reg, Dumper=Dumper, allow_unicode=True, sort_keys=False, width=140, default_flow_style=False)
 
 
+def erstat(sti: Path, raa: str, tekst: str) -> bool:
+    """Skriv tekst i sti gennem en midlertidig fil; False, og intet skrevet, når filen ikke længere har raa, den tekst, den blev læst som."""
+    sti = sti.resolve()
+    with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=sti.parent, suffix=".tmp", delete=False) as fh:
+        midlertidig = Path(fh.name)
+    try:
+        midlertidig.write_text(tekst, encoding="utf-8")
+        shutil.copymode(sti, midlertidig)
+        if sti.read_text(encoding="utf-8") != raa:
+            return False
+        midlertidig.replace(sti)
+    finally:
+        midlertidig.unlink(missing_ok=True)
+    return True
+
+
 def gem(raw: str, reg: dict) -> None:
     reg["meta"]["opdateret"] = f"{datetime.date.today()} (fase 7: instanslag uden for de otte domæner, flettet med pipeline/populate.py)"
     reg["meta"]["metode"] = [m for m in reg["meta"]["metode"] if not m.startswith("Fase 7 ")] + [FASE7]
     tekst = udskriv(raw, reg)
     if yaml.load(tekst, Loader=yaml.CSafeLoader) != reg:
         raise SystemExit(f"{REG.name} er ikke skrevet: teksten læses ikke tilbage som det samme register")
-    REG.write_text(tekst, encoding="utf-8")
+    if not erstat(REG, raw, tekst):
+        raise SystemExit(f"{REG.name} er ændret, siden den blev læst; intet skrevet")
 
 
 def apply(paths: list[str]) -> int:
     raw = REG.read_text(encoding="utf-8")
     reg = yaml.load(raw, Loader=yaml.CSafeLoader)
-    bad = merged = 0
+    bad, journaler = 0, {}
     for path in paths:
         f = json.loads(Path(path).read_text(encoding="utf-8"))
         errs = check(f, *index(reg))
@@ -957,8 +975,7 @@ def apply(paths: list[str]) -> int:
         domfile = Path(path).with_suffix(".dom.json")
         dom = {d["hvor"]: d["dom"] for d in json.loads(domfile.read_text(encoding="utf-8"))} if domfile.exists() else None
         journal = merge(f, reg, pages, primary, dom)
-        merged += 1
-        Path(path).with_suffix(".kontrol.json").write_text(json.dumps(journal, ensure_ascii=False, indent=1), encoding="utf-8")
+        journaler[Path(path).with_suffix(".kontrol.json")] = journal
         tal = {s: sum(j["sikkerhed"] == s for j in journal) for s in sorted(CERTAINTY)}
         used = {site(b["url"]) for j in journal for b in j["belaeg"]}
         print(f"\n{path}: {len(f.get('noder', []))} noder, {len(f.get('kanter', []))} kanter, {len(f.get('rettelser', []))} rettelser, {len(f.get('huller', []))} huller; påstande {tal}")
@@ -969,9 +986,11 @@ def apply(paths: list[str]) -> int:
             for b in j["belaeg"]:
                 if (b["andel"] or 0) < OK:
                     print(f"  ikke genfundet [{b['status']} {b['andel']}] {j['hvor']}: {b['url']}")
-    if not merged:
+    if not journaler:
         return 1
     gem(raw, reg)
+    for fil, journal in journaler.items():
+        fil.write_text(json.dumps(journal, ensure_ascii=False, indent=1), encoding="utf-8")
     return 1 if bad else 0
 
 
@@ -1395,15 +1414,18 @@ def selftest() -> None:
         assert huller([str(d / "Y.status.json")]) == 0 and any(h["emne"] == "g4" for h in yaml.safe_load(REG.read_text(encoding="utf-8"))["huller"])
         (d / "Y.status.json").unlink()
         delt = ["https://x.dk/"]
+        REG.write_text("# 1\n# 2\n# 3\nmeta:\n", encoding="utf-8")
         gem("# 1\n# 2\n# 3\nmeta:\n", {"meta": {"metode": []}, "a": delt, "b": delt})
         gemt = REG.read_text(encoding="utf-8")
         assert gemt.startswith("# 1\n# 2\n# 3\nmeta:\n") and "&id" not in gemt and "*id" not in gemt
-        try:
-            gem("#\n", {"meta": {"metode": []}, "a": "a\x85b\nc"})
-        except SystemExit as ex:
-            assert "ikke skrevet" in str(ex) and REG.read_text(encoding="utf-8") == gemt
-        else:
-            raise AssertionError("gemt, selv om teksten læses tilbage som noget andet")
+        for galt, raa, ord_ in (({"meta": {"metode": []}, "a": "a\x85b\nc"}, gemt, "læses ikke tilbage"),
+                                ({"meta": {"metode": []}, "a": "ny"}, "# læst før en anden skrev\n", "ændret, siden den blev læst")):
+            try:
+                gem(raa, galt)
+            except SystemExit as ex:
+                assert ord_ in str(ex) and REG.read_text(encoding="utf-8") == gemt and list(REG.parent.glob("*.tmp")) == []
+            else:
+                raise AssertionError(f"gemt trods fejl: {ord_}")
         REG.write_text(foer, encoding="utf-8")
         assert huller([str(d / "Z.status.json")]) == 1 and REG.read_text(encoding="utf-8") == foer and not (d / "Z.huller.kontrol.json").exists()
         assert huller([str(d / "X.status.json")]) == 0
