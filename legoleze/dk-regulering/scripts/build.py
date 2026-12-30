@@ -254,6 +254,7 @@ CAT_SAMLINGER = {"ltb": "Lovtidende B", "ltc": "Lovtidende C", "mt": "Ministeria
                  "ft": "Folketingstidende (lovforslag, betænkninger, beslutningsforslag)"}
 EU_ID = re.compile(r"^eu-(dir|reg|dec)-\d{4}-\d+$")
 CELEX = re.compile(r"^3\d{4}[LRD]\d{4,}$")
+HUL_UDEN_GAELDENDE = "Retsakter, der står som aktive i registeret, men ikke som gældende i registerets dokumentfortegnelse"
 
 
 def load_katalog() -> dict | None:
@@ -301,6 +302,11 @@ def validate_katalog(reg: dict, kat: dict) -> list[str]:
         if i in docs:
             err(f"katalog {i}: dublet")
         docs[i] = d
+    kendte = {i for h in reg.get("huller", []) if h.get("emne") == HUL_UDEN_GAELDENDE for i in h.get("noder") or []}
+    for n in reg["nodes"]:
+        dok = docs.get(n.get("katalog_id"))
+        if n.get("status") == "aktiv" and dok and (dok.get("status") or {}).get("vaerdi") != "gældende" and n["id"] not in kendte:
+            err(f"{n['id']}: aktiv, men katalog_id {n['katalog_id']!r} er ikke gældende i kataloget; peg på den gældende udgave, ret status, eller før noden under hullet {HUL_UDEN_GAELDENDE!r}")
     for i, d in docs.items():
         if d.get("type") not in CAT_TYPES and (str(i).startswith("lta-") or not CAT_TYPE.match(str(d.get("type")))):
             err(f"katalog {i}: ukendt type {d.get('type')!r}")
@@ -841,6 +847,11 @@ def selftest() -> None:
     for i, ids, antal in (("lta-2018-734", (), 1), ("lta-2016-1178", ("naevn-x",), 2), (None, ("naevn-x",), 1), ("lta-2099-1", (), 1), ("", (), 1)):
         fejl = peger(i, *ids)
         assert len(fejl) == antal and all("naevn-x" in f and "katalog_id" in f for f in fejl), (i, ids, fejl)
+    uden = lambda status="aktiv", huller=(): validate_katalog({"nodes": [{**reg["nodes"][0], "status": status, "katalog_id": "lta-2018-734"}], "huller": list(huller)},
+                                                              {**kat(), "docs": [doc("lta-2016-1178"), {**doc("lta-2018-734"), "registry_ids": ["naevn-x"], "status": {"vaerdi": "historisk", "sikkerhed": "sandsynlig"}}]})
+    fejl = uden()
+    assert len(fejl) == 1 and all(o in fejl[0] for o in ("naevn-x", "lta-2018-734", HUL_UDEN_GAELDENDE)), fejl
+    assert uden(huller=[{"emne": HUL_UDEN_GAELDENDE, "noder": ["naevn-x"]}]) == [] == uden("ophævet") and uden(huller=[{"emne": "Andet", "noder": ["naevn-x"]}]) == fejl
     grundlag = lambda aendrer=("lta-2018-734",), **g: {**kat(), "docs": [{**doc("lta-2016-1178"), "aendrer": list(aendrer), "aendrer_grundlag": [
         {"til": "lta-2018-734", "metode": "senere-aendringer", "sikkerhed": "sandsynlig", "kilder": ["https://www.retsinformation.dk/eli/lta/2018/734"], **g}]}, doc("lta-2018-734")]}
     assert validate_katalog(reg, grundlag()) == []

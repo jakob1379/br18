@@ -7,7 +7,7 @@ from collections.abc import Iterator
 import lister
 import md
 import relationer
-from data import Data, gaeldende
+from data import Data, build, gaeldende
 from etiketter import etiket
 
 PAASTANDE = ("url", "hjemmel", "dokumenttyper", "adgang", "identifikatorer", "licens", "opdatering")
@@ -19,7 +19,6 @@ UDEN_ETIKET = {"vaerdi", "tekst", "liste", "vaerdier"}
 MAKS_NAVNELINJE = 120
 OPHOERT = ("nedlagt", "omdøbt", "ophævet")
 OPHOERTE = "Nedlagte og omdøbte"
-HUL_UDEN_GAELDENDE = "Retsakter, der står som aktive i registeret, men ikke som gældende i registerets dokumentfortegnelse"
 
 
 def fra_registeret(data: Data, noder: list[dict], id: str, fra: str, foerst: str = "") -> str:
@@ -81,7 +80,7 @@ def ikke_gaeldende(data: Data, node: dict, fra: str) -> str:
             "Registeret fører stadig retskilden som aktiv."
         )
     ]
-    linjer += [f"Registerets kendte hul: {data.prosa(hul['beskrivelse'], fra)}" for hul in data.huller_for(node["id"]) if hul["emne"] == HUL_UDEN_GAELDENDE]
+    linjer += [f"Registerets kendte hul: {data.prosa(hul['beskrivelse'], fra)}" for hul in data.huller_for(node["id"]) if hul["emne"] == build.HUL_UDEN_GAELDENDE]
     return "\n".join(['!!! warning "Dokumentet står ikke som gældende"', *(f"\n    {linje}\n    {md.SKJUL}" for linje in linjer)])
 
 
