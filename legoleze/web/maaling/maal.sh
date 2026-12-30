@@ -2,6 +2,8 @@
 set -uo pipefail
 # maal.sh NAVN KOMMANDO...: tid, højeste sum af processernes resident memory (prøve hvert 2. sekund) og om byggeriet går i stå (ingen CPU i MAAL_STALL s, ellers 120; uret starter også forfra, når en proces slutter). Tager selv låsen; loggen står i $TMPDIR/NAVN.log og resultatlinjen i NAVN.resultat. MAAL_LOCK vælger en anden lås. Cgroup'ens memory.peak duer ikke som mål: filcachen fylder den op til MemoryHigh.
 navn=$1; shift
+stall=${MAAL_STALL:-120}
+[[ $stall =~ ^[1-9][0-9]*$ ]] || { echo "MAAL_STALL skal være et helt tal over 0: $stall" >&2; exit 2; }
 log=${TMPDIR:-/tmp}/$navn.log
 exec 9>"${MAAL_LOCK:-/tmp/legoleze-web.lock}"
 flock 9
@@ -20,7 +22,7 @@ while kill -0 "$sid" 2>/dev/null; do
   ((rss > rss_max)) && rss_max=$rss
   nu=$(date +%s)
   if ((cpu > cpu_sidst + 50 || cpu < cpu_sidst)); then cpu_sidst=$cpu cpu_tid=$nu; fi
-  if ((nu - cpu_tid > ${MAAL_STALL:-120})); then
+  if ((nu - cpu_tid > stall)); then
     udfald="gået i stå"
     kill -TERM -- -"$sid"
     sleep 3
