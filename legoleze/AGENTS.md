@@ -79,6 +79,8 @@ On the day a person does this, from top to bottom. `skift.py` and `register.py` 
 - A command that fetches needs the host allowed in the sandbox (`www.retsinformation.dk`).
 - `populate.py ajour` does not look up or change a node while the change list (`SKIFTELISTE` in `populate.py`, part `skift`) has an entry for it that is not applied, that is, while the registry still holds the entry's `nu`, or while the entry's day has not come and the registry does not hold its `ret_til`. The node's edges, and an edge with such an entry of its own, are left alone too. The journal names them with `venter_paa_skift`. An entry whose day has come and that matches neither `nu` nor `ret_til` holds nothing back; the journal and the output name it with `skift_passer_ikke`, and a person decides whether it was applied.
 
+- `populate.py ajour` does not move a node to a document that commences after today: the node keeps the document in force and names the coming one in `identifikatorer.afloeses_af` (`betegnelse`, `eli`, `dag`). The day is the one already recorded there, else the one the coming document's own text gives for the whole document. When neither gives a day, the node is moved as before. A node's `ikraft` is the day its document commenced. A registry with either field says `meta.skema: '0002'`.
+
 ## Claims in the registry
 
 - Every node and edge has a source and a certainty mark: `verificeret`, `sandsynlig` or `ukendt`. `verificeret` needs a verbatim quote that `populate.py apply` has checked against the source.

@@ -2,7 +2,7 @@
 
 Date: 2026-12-27. Status: accepted.
 
-This record covers the whole direction. The first parts are in place: the models, the first migration, the check in CI and the table of changed claims. The guarded write, `ikraft` and the worker follow in their own pull requests.
+This record covers the whole direction. The first parts are in place: the models, the first migration, the check in CI and the table of changed claims. The guarded write and `ikraft` followed (migration `0002`); the worker follows in its own pull request.
 
 ## Context
 

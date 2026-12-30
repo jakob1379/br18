@@ -116,6 +116,10 @@ def validate(reg: dict) -> list[str]:
                 err(f"{nid}.{f}: mangler eller er ikke et objekt")
                 continue
             errors.extend(_check_claim(f"{nid}.{f}", claim))
+        if "ikraft" in n:
+            errors.extend(_check_claim(f"{nid}.ikraft", n["ikraft"]))
+        if reg["meta"].get("skema", "0001") == "0001" and ("ikraft" in n or "afloeses_af" in (n.get("identifikatorer") or {})):
+            err(f"{nid}: meta.skema skal være '0002', når en node har ikraft eller identifikatorer.afloeses_af")
         url = n.get("url", {}).get("vaerdi")
         if url is not None and url not in NO_URL and not URL_RE.match(str(url)):
             err(f"{nid}.url: hverken URL eller {sorted(NO_URL)}: {url!r}")

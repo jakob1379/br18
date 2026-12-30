@@ -430,8 +430,9 @@ def _objekter(vaerdi, sti: tuple = ()):
 
 
 def _tabeller(session: Session) -> list:
-    # shortcut: teksten skal være ens, også kolonnernes rækkefølge; sammenlign kolonnerne som mængder, når en migration tilføjer en kolonne til en tabel.
-    return session.execute(text("SELECT type, name, sql FROM sqlite_master WHERE tbl_name != 'alembic_version' ORDER BY type, name")).all()
+    # En tilføjet kolonne står til sidst i tabellen, så leddene sammenlignes uden rækkefølge.
+    raekker = session.execute(text("SELECT type, name, sql FROM sqlite_master WHERE tbl_name != 'alembic_version' ORDER BY type, name")).all()
+    return [(art, navn, sorted(filter(None, re.split(r"\s*[,\n]\s*", sql or "")))) for art, navn, sql in raekker]
 
 
 def selftest() -> None:
@@ -486,6 +487,18 @@ def selftest() -> None:
     tom["nodes"][0]["note"] = None
     afvist("skal være tekst, fik None", tom)
     assert any("verificeret uden kilde" in x for x in tjek(galt("edges", 0, kilder=[], sikkerhed="verificeret")))
+
+    ny = galt("nodes", 0, ikraft={"dag": "2027-01-01", "kilder": [], "sikkerhed": "sandsynlig"})
+    ny["nodes"][0]["identifikatorer"]["afloeses_af"] = {"betegnelse": "BEK nr. 1 af 01/12/2026", "eli": "https://x.dk/", "dag": "2999-01-01"}
+    assert any("meta.skema" in x for x in tjek(ny))
+    ny["meta"]["skema"] = "0002"
+    assert tjek(ny) == [], tjek(ny)
+    for dag in ("2027-02-30", "1/1/2027", "20270101"):
+        ny["nodes"][0]["ikraft"]["dag"] = dag
+        afvist("skal være en dag", ny)
+    ny["nodes"][0]["ikraft"] = {"dag": "2027-01-01", "kilder": [], "sikkerhed": "verificeret"}
+    assert any("verificeret uden kilde" in x for x in tjek(ny))
+    afvist("ukendt værdi '0003'", galt("meta", skema="0003"))
 
     with database() as session, database(migreret=False) as af_modellerne:
         assert _tabeller(session) == _tabeller(af_modellerne), "migrationerne og modellerne giver ikke den samme database"

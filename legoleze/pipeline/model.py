@@ -4,6 +4,8 @@ Et felt af en anden form, et ukendt felt og et manglende felt bliver afvist. Et 
 """
 from __future__ import annotations
 
+import datetime
+
 import skema
 from sqlalchemy import (
     JSON,
@@ -29,7 +31,7 @@ class Form(TypeDecorator):
         self.form = form
         if form is int:
             self.impl = Integer()
-        elif form is not str and not isinstance(form, set):
+        elif form not in (str, datetime.date) and not isinstance(form, set):
             self.impl = JSON(none_as_null=True)
 
     def process_bind_param(self, value, dialect):
@@ -61,7 +63,7 @@ class TidligereNavn(Base):
 
 
 PAASTANDE = {felt: type(felt.capitalize(), (Base,), {"__table__": _tabel(felt, form, [_node_id()])})
-             for felt, form in {**skema.PAASTANDE, "baseline": skema.BASELINE}.items()}
+             for felt, form in {**skema.PAASTANDE, "baseline": skema.BASELINE, "ikraft": skema.IKRAFT}.items()}
 
 
 class Node(Base):
