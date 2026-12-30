@@ -211,6 +211,15 @@ class AfsnitTest(unittest.TestCase):
             ("afvikling -", "kapitel"): "afvikling - kapitel",
             ("Claw back", "-klausul"): "Claw back-klausul",
             ("SKM2017.", "437."): "SKM2017.437.",
+            ("S", "KTST"): "SKTST",
+            ("SO", "2"): "SO2",
+            ("NO", "x"): "NOx",
+            ("dybgang d", "s"): "dybgang ds",
+            ("Bilag", "2"): "Bilag 2",
+            ("ARTIKEL", "1"): "ARTIKEL 1",
+            ("§ 4", "a"): "§ 4 a",
+            ("§ 10 a", "i"): "§ 10 a i",
+            ("I", "EU"): "I EU",
         }
         for chars, vist in sager.items():
             with self.subTest(chars):
@@ -219,11 +228,19 @@ class AfsnitTest(unittest.TestCase):
 
         self.assertIn("<em>mindst en</em> <em>gang om ugen</em>", ud)
         self.assertIn("C<sub>0</sub>", ud)
+        for efter, vist in {
+            "e-fortrængningskrav": "<sub>2</sub>e-fortrængningskrav",
+            "0": "<sub>2</sub>0",
+            "er antallet": "<sub>2</sub> er antallet",
+        }.items():
+            with self.subTest(efter):
+                xml = f'<Linea><Char formaChar="Subscript">2</Char><Char></Char><Char>{efter}</Char></Linea>'
+                self.assertEqual(afsnit(exitus_af(xml)).split("\n\n")[1], vist)
 
     def test_fodnote_beholder_kildens_nummer_naar_det_afviger_fra_det_nye(self) -> None:
         stjerne = f"<Nota><Explicatus>*)</Explicatus>{exitus('Stjerne.')}</Nota>"
         en = f"<Nota><Explicatus>1)</Explicatus>{exitus('Et.')}</Nota>"
-        tre = f"<Nota><Explicatus>3)</Explicatus>{exitus('Tre.')}</Nota>"
+        tre = f"<Nota><Explicatus>(3)</Explicatus>{exitus('Tre.')}</Nota>"
 
         ud = afsnit(exitus_af(f"{linea('A')}{stjerne}{linea(' (se note 1)')}{en}{linea(' B')}{tre}"))
 

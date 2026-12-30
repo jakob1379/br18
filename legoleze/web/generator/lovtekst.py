@@ -40,6 +40,9 @@ PRIVATTEGN = re.compile("[\ue000-\uf8ff\U000f0000-\U0010fffd]")
 # En tom Char mellem to andre står for et tabt mellemrum, undtagen hvor det andet stykke hører sammen med det første.
 HAENGER_PAA_NAESTE = re.compile(r"(\s|[(\[»/]|\S-|\s[”\"])$")
 HAENGER_PAA_FORRIGE = re.compile(r"(\s|[,.;:?!)\]«]|-\w)")
+# Et ord eller symbol, der er delt i to: S|KTST, SO|2, NO|x og d|s (i og å er ord). Efter sænket skrift også CO2|e- og N|0.
+DELT = re.compile(r"^[A-HJ-ZÆØÅ]\n[A-ZÆØÅ]{2,}$|\b[A-Z]{2}\n[x\d]$|(^|\s)[a-hj-zæø]\n[a-hj-zæø]$")
+DELT_EFTER_SAENKET = re.compile(r"[a-z]-|\d+$")
 ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate("første anden tredje fjerde femte sjette syvende ottende niende tiende".split(), 1)}
 
 
@@ -113,6 +116,8 @@ def mangler_mellemrum(foer: ElementTree.Element, efter: ElementTree.Element) -> 
         return False
     if re.search(r"\d\.$", venstre) and hoejre[0].isdigit():
         return False
+    if DELT.search(f"{venstre}\n{hoejre}") or "Subscript" in foer.get("formaChar", "") and DELT_EFTER_SAENKET.match(hoejre):
+        return False
     return not re.search("Superscript|Subscript", efter.get("formaChar", ""))
 
 
@@ -175,7 +180,7 @@ class Omsaetter:
                 return f"<sup>{esc(e.findtext('Explicatus'))}</sup> <small>&#91;{note}&#93;</small>"
             blokke = [blok for barn in indhold for blok in self.blokke(barn, citat=True)]
             kildenummer = ren(e.findtext("Explicatus")).strip()
-            if kildenummer.rstrip(")") != str(len(self.noter) + 1):
+            if kildenummer.strip("()") != str(len(self.noter) + 1):
                 blokke = markeret(linje(esc(kildenummer)), list(filter(None, blokke)))
             self.noter.append(indryk("\n\n".join(filter(None, blokke))))
             return f"[^n{len(self.noter)}]"
