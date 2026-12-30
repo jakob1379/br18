@@ -281,7 +281,8 @@ class OriginFetcher:
         if self.origin is None:
             return {"url": url, "final": url, "status": None, "error": "not in the snapshot", "html": ""}
         rec = self._render(url)
-        if rec["status"] is not None and rec["status"] < 500:
+        front_page = target == cache_file(self.cache_dir, SITE + "/")
+        if rec["status"] == 200 or (rec["status"] is not None and rec["status"] < 500 and not front_page):
             target.parent.mkdir(parents=True, exist_ok=True)
             tmp = target.with_suffix(".tmp")
             tmp.write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
@@ -372,8 +373,8 @@ def crawl(
             continue
         rec = fetcher.get(url)
         if rec["status"] != 200:
-            if in_scope(url):
-                target = errors if rec["status"] is None or rec["status"] >= 500 else origin_broken
+            if url == seed or in_scope(url):
+                target = errors if url == seed or rec["status"] is None or rec["status"] >= 500 else origin_broken
                 target[url] = rec.get("error") or f"HTTP {rec['status']}"
             continue
         final = canonical_page(normalize_url(rec["final"]) or url)
@@ -635,7 +636,9 @@ def main() -> int:
         print("\n".join(sorted(pages)))
         for url, err in sorted(errors.items()):
             print(f"not fetched: {url} ({err})", file=sys.stderr)
-        return 1 if errors else 0
+        if not pages:
+            print("no origin pages found", file=sys.stderr)
+        return 1 if errors or not pages else 0
     try:
         pages, own, redirects, errors, origin_broken, nav_targets = crawl(fetcher, lambda u: section_of(u) in sections, args.max_pages)
     finally:
@@ -664,7 +667,7 @@ def main() -> int:
     for s in sections:
         pages_in = [u for u in results if section_of(u) == s]
         print(f"{s}: pages={len(pages_in)} with_differences={sum(1 for u in pages_in if results[u])}")
-    return 1 if errors or any(results.values()) else 0
+    return 1 if errors or not results or any(results.values()) else 0
 
 
 if __name__ == "__main__":

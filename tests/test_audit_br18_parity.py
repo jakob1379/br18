@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import subprocess
 import sys
 import tempfile
@@ -9,6 +10,9 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 SCRIPT = Path(__file__).resolve().parent.parent / "scripts" / "audit_br18_parity.py"
+
+sys.path.insert(0, str(SCRIPT.parent))
+from audit_br18_parity import SITE, cache_file
 
 
 def origin_page(body: str, links: str = "", title: str = "BR18") -> str:
@@ -579,6 +583,60 @@ item = "Ramper må højst have en hældning på 1:20."
         self.audit(origin)
 
         self.assertEqual(origin.page_requests(), [])
+
+    def snapshot_front_page(self, status: int, html: str = "") -> None:
+        url = f"{SITE}/"
+        path = cache_file(self.tmp / "cache", url)
+        path.parent.mkdir(exist_ok=True)
+        path.write_text(json.dumps({"url": url, "final": url, "status": status, "html": html}), encoding="utf-8")
+
+    def test_front_page_that_cannot_be_read_fails_every_scope(self) -> None:
+        origin = self.serve({})
+        for status, error in ((None, "not in the snapshot"), (403, "HTTP 403"), (404, "HTTP 404")):
+            if status:
+                self.snapshot_front_page(status)
+            for scope in ((), ("--section", "S3")):
+                with self.subTest(status=status, scope=scope):
+                    result = self.audit(origin, "--offline", *scope)
+
+                    self.assertEqual(result.returncode, 1, result.stderr)
+                    self.assertIn(f"## Fetch errors\n\n- {SITE}/: {error}\n", self.report.read_text(encoding="utf-8"))
+            with self.subTest(status=status, scope="--list-pages"):
+                result = self.audit(origin, "--offline", "--list-pages", "vejledninger")
+
+                self.assertEqual(result.returncode, 1, result.stderr)
+                self.assertIn(f"not fetched: {SITE}/ ({error})", result.stderr)
+
+    def test_front_page_without_links_fails_every_scope(self) -> None:
+        origin = self.serve({})
+        self.snapshot_front_page(200, "<html><body><main><p>Siden er under vedligeholdelse.</p></main></body></html>")
+        for scope, pages in (((), 1), (("--section", "S3"), 0)):
+            with self.subTest(scope=scope):
+                result = self.audit(origin, "--offline", *scope)
+
+                self.assertEqual(result.returncode, 1, result.stderr)
+                self.assertIn(f"Origin pages audited: {pages}\n", self.report.read_text(encoding="utf-8"))
+        with self.subTest(scope="--list-pages"):
+            result = self.audit(origin, "--offline", "--list-pages", "vejledninger")
+
+            self.assertEqual(result.returncode, 1, result.stderr)
+            self.assertIn("no origin pages found", result.stderr)
+
+    def test_front_page_answering_404_is_fetched_again_on_the_next_run(self) -> None:
+        origin = self.two_page_site()
+        front_page = origin.pages.pop("/")
+
+        result = self.audit(origin)
+
+        self.assertEqual(result.returncode, 1, result.stderr)
+        self.assertIn(f"- {SITE}/: HTTP 404", self.report.read_text(encoding="utf-8"))
+        origin.pages["/"] = front_page
+
+        self.audit(origin)
+
+        report = self.report.read_text(encoding="utf-8")
+        self.assertIn("Origin pages audited: 3\n", report)
+        self.assertIn("Fetch errors (retried on the next run): 0\n", report)
 
 
 if __name__ == "__main__":
