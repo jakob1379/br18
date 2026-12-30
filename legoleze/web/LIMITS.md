@@ -41,22 +41,36 @@ Full build on the real data, 2026-12-27, 35,162 pages, 345 MB of Markdown, under
 
 - **Per page**: 44 to 57 KB before any content (the table of small pages). For this site that is about 1.9 GB.
 - **Per content**: the other 2.7 GB follows the 345 MB of Markdown, about 8 MB of memory for each MB of Markdown.
-- **Estimate for one build with all harvested texts** (not measured): 564 MB of Markdown (next section) and the two lines above give about 6.3 GB. That is above the 6 GB cap of the low limits in `build.sh` and below the 8 GB cap of the high ones. The line rests on one point.
+- **Estimate for one build with all harvested texts** (not measured): 564 MB of Markdown (next section) and the two lines above give about 6.3 GB. That is above the 6 GB cap of the low limits in `build.sh` and below the 8 GB cap of the high ones. The line rests on one point. The unfinished run in the next section held 6,153 MB of memory and swap before it had written one HTML page, so the peak may be higher than the estimate.
 
-## All harvested texts: the generator is measured, the build is not
+## All harvested texts: one build did not complete in two hours under the low limits
 
-Run once on 2026-12-30, Zensical 0.1.8, cold, on a copy with the 20,030 harvested files that are not on `main` and a new text index (27,314 documents), under the low limits of `build.sh`. **`maal.sh` stopped the build by mistake, so it does not show whether one build is enough.**
+Run twice on 2026-12-30, Zensical 0.1.8, cold, on a copy with the 20,030 harvested files that are not on `main` and a new text index (27,314 documents), under the low limits of `build.sh` (`MemoryHigh=5G`, `MemoryMax=6G`, `MemorySwapMax=1G`). **No whole build is measured. In the second run the limit did not kill the build but slowed it until it almost stood still, and it had written no HTML page when it was stopped after two hours.** The high limits are not tried.
 
-| | |
-|---|---:|
-| Pages | 35,163 |
-| Markdown | 564 MB |
-| Law text in it | 429 MB on 14,515 pages |
-| Generator | about 306 s |
-| Zensical step until it was stopped | about 118 s |
-| Highest memory until then | 4.5 GB |
-| Swap in use when it was stopped | 0.4 GB |
-| Kills by the memory limit | 0 |
+| | First run | Second run |
+|---|---:|---:|
+| Pages | 35,163 | 35,163 |
+| Markdown | 564 MB | 564 MB |
+| Law text in it | 429 MB on 14,515 pages | the same |
+| Generator | about 306 s | about 380 s |
+| Zensical step until it was stopped | about 118 s | about 6,770 s |
+| Highest memory until then (resident) | 4.5 GB | 5.1 GB |
+| Zensical step until it reached `MemoryHigh` | not reached | about 630 s |
+| Swap in use when it was stopped | 0.4 GB | 1.0 GB, all it may use |
+| Kills by the memory limit | 0 | 0 |
+| HTML pages written | not counted | 0 |
+| Stopped by | `maal.sh`, by mistake | the two-hour limit of the agent's shell |
+| Result line of `maal.sh` | `gået i stå` | none, `maal.sh` was stopped with the build |
+| `tests/kontrol.py` | not run | not run, there is no site |
+
+The second run:
+
+- **It went past the point where the kernel slows it, not past the hard cap.** Its own memory and its swap were 6,153 MB together when it was stopped. `MemoryHigh` (5 GB) and `MemorySwapMax` (1 GB) together are 6,144 MB. `MemoryMax` (6 GB of memory) was not reached, and nothing was killed. How much memory a whole build needs is not known.
+- **At `MemoryHigh` the kernel slows the build, it does not kill it.** The swap was full after about 140 s of the Zensical step. In the last 9 minutes, the only stretch where the two were logged apart, Zensical got about 1 s of CPU time for its own work and 214 s went to the kernel, and it read 16 GB from disk. When it was stopped it had read 257 GB in all. The last file it wrote is `search.json`, at 13:25:29.
+- `maal.sh` does not see this state: the kernel's CPU time counts as progress, so its stall clock restarts. The signs in this run: full swap, a rising `high` count in the scope's `memory.events`, and no new file.
+- **One run, on a machine that was not idle.** Memory and swap were 9 MB over what `MemoryHigh` and the swap allowance give together. The memory available fell to 1.0 GB at times, and the swap filled before the build had reached its own `MemoryHigh`. That can change the time, not the sum of 6,153 MB.
+
+The first run:
 
 - **4.5 GB is a lower bound**, not the peak of a whole build.
 - **The verdict `gået i stå` was wrong.** Zensical wrote files to `.cache` until the second it was stopped. `maal.sh` compares the CPU time of the living processes with the highest sum it has seen. When the generator ends, its CPU time (about 300 s here) leaves the sum, and Zensical has 120 s to pass it. With the shorter generator run of 2026-12-27 it did.
