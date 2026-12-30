@@ -84,20 +84,20 @@ class RegenerateTest(unittest.TestCase):
         self.assertFalse((self.docs / "vejledninger/c/index.md").exists())
         self.assertIn("Lokal oversigt.", (self.docs / "vejledninger/oversigt/index.md").read_text(encoding="utf-8"))
 
-    def test_other_spellings_of_a_directory_give_the_same_result(self) -> None:
+    def test_other_spellings_and_overlapping_directories_give_the_same_result(self) -> None:
         self.serve("/vejledninger/a/", "/vejledninger/b/")
         before = self.pages()
         result = self.regenerate()
         self.assertEqual(result.returncode, 0, result.stderr)
         expected = self.pages()
 
-        for spelling in ("./vejledninger", "vejledninger//", "vejledninger/."):
-            with self.subTest(spelling):
+        for arguments in ("./vejledninger", "vejledninger//", "vejledninger/.", "vejledninger ./vejledninger", "vejledninger vejledninger/oversigt"):
+            with self.subTest(arguments):
                 shutil.rmtree(self.docs / "vejledninger")
                 for name, text in before.items():
                     self.doc(str(Path(name).parent.relative_to("docs")), text)
 
-                result = self.regenerate(spelling)
+                result = self.regenerate(*arguments.split())
 
                 self.assertEqual(result.returncode, 0, result.stderr)
                 self.assertEqual(self.pages(), expected)
