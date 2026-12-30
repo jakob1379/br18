@@ -511,7 +511,7 @@ def afloesning(meta: dict, eli: str, foert: dict) -> tuple[dict, dict, dict]:
     og det ældste, når ingen har en dag, der kan læses. Et historisk dokument tæller kun, når et nyere endnu ikke er i kraft, for markeringen
     sættes, når afløseren udstedes. foert er nodens afloeses_af: det prøves igen, også når Retsinformation ikke længere fører til det, og
     står uændret, når det eller en anden kandidat ikke kan læses. En dag, der er ført med en anden kilde end de to dokumenter (en
-    ikrafttrædelsesbekendtgørelse), står ved magt."""
+    ikrafttrædelsesbekendtgørelse), står ved magt. siden følger noden, til den flyttes; så begynder en ny holdning."""
     i_dag, kommende, kandidater = str(datetime.date.today()), {}, afloesere(meta)
     if foert and all(historisk for _, historisk in kandidater):
         kandidater.insert(0, (foert["eli"], False))
@@ -529,6 +529,7 @@ def afloesning(meta: dict, eli: str, foert: dict) -> tuple[dict, dict, dict]:
         andre = [k for k in samme.get("kilder", []) if k not in (ny_eli, eli)] if "dag" in samme else []
         laest = {k: samme[k] for k in ("dag", "citat")} if andre else ikrafttraeden(ny, ny_eli)
         if "grund" not in laest and laest.get("dag", "") <= i_dag:
+            kommende = kommende and {**kommende, "siden": i_dag}
             return {**ny, "eli": ny_eli}, {**laest, "kilder": [ny_eli, *andre], "sikkerhed": "sandsynlig"} if laest else {}, kommende
         if not historisk and ("dag" not in kommende or laest.get("dag", "9") < kommende["dag"]):
             kommende = {"betegnelse": betegnelse(ny), "eli": ny_eli, **laest, "siden": foert.get("siden", i_dag), "kontrolleret": i_dag,
@@ -1448,6 +1449,8 @@ def selftest() -> None:
         assert n["identifikatorer"]["eli"] == nye_ and n["ikraft"]["dag"] == "2020-01-01" and (h["eli"], h["kilder"]) == (tredje, [tredje, nye_]), "det mellemste dokument gælder nu"
         _, h, _ = koer(n, ikr.format(2020))
         assert h["eli"] == tredje, "det kommende dokument på en node, der peger på et gældende, prøves også igen"
+        _, h, _ = koer(aeldre, ikr.format(2020), status="Historic" if hist else "Valid")
+        assert (h["eli"], h["siden"]) == (tredje, i_dag), "en flytning begynder en ny holdning"
     efterfulgt(2, ("/eli/lta/2026/8", "01-08-2026", False), ("/eli/lta/2026/18", "01-12-2026", False))
     uden_dag = "Ministeren fastsætter tidspunktet for bekendtgørelsens ikrafttræden."
     for nyeste, aeldste, naermest in ((ikr.format(2998), ikr.format(2999), tredje), (ikr.format(2999), ikr.format(2998), nye_), (ikr.format(2999), ikr.format(2999), tredje),
