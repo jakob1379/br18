@@ -41761,6 +41761,716 @@
     "holder: 28/12/2026, den anden læser: Sætningen gengiver produktlovens § 41 for lov nr. 155/2013 uden at sige mere end bestemmelsen, ophævelsen følger af § 40, der ved BEK nr. 959/2026 træder i kraft 1/1/2027, og de tre citater står ordret."
    ],
    "lovaendring": "Overgangsreglen i produktlovens § 41 for lov nr. 155/2013"
+  },
+  {
+   "dato": "2028-07-01",
+   "slags": "tekst",
+   "element": "hul: Retsakter i registeret, der er markeret historiske hos Retsinformation",
+   "felt": "beskrivelse",
+   "nu": "Efter skiftet 20/1/2027 er der to grupper tilbage, målt på Retsinformations oplysninger fra 25/12/2026. Lov nr. 1532/2010 om beskikkede bygningssagkyndige m.v. er mærket historisk, men gælder, indtil den ophæves 1/7/2028 ved lov nr. 1273/2026 § 31, jf. § 29, stk. 2. To ændringslove er historiske, fordi de er indarbejdet: LOV 340/2025 i LBK 1108/2025 og LOV 302/2026 i LBK 442/2026 (§ 1) og LBK 681/2026 (§ 2).",
+   "ret_til": "Efter skiftet 1/7/2028 er der én gruppe tilbage, målt på Retsinformations oplysninger fra 25/12/2026. To ændringslove er historiske, fordi de er indarbejdet: LOV 340/2025 i LBK 1108/2025 og LOV 302/2026 i LBK 442/2026 (§ 1) og LBK 681/2026 (§ 2).",
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 31",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31. Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "9c1993d4f25e"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 29, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31 træder i kraft den 1. juli 2028",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "cac38ee64b51"
+     }
+    },
+    {
+     "kilde": "LOV nr. 340 af 03/04/2025, Retsinformations oplysninger om dokumentet",
+     "url": "https://www.retsinformation.dk/eli/lta/2025/340",
+     "citat": "Historic 340 Lovtidende A 2025-04-03 2025-09-19",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "885e7df55a94"
+     }
+    },
+    {
+     "kilde": "LOV nr. 302 af 24/02/2026, Retsinformations oplysninger om dokumentet",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/302",
+     "citat": "Historic 302 Lovtidende A 2026-02-24 2026-08-07",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "5ba620710bd3"
+     }
+    }
+   ],
+   "fra": "JGA-654",
+   "reviewer": [],
+   "bemaerkning": "Føres ind efter de andre poster for 1/7/2028, for teksten forudsætter, at lov nr. 1532/2010 er ophævet i registeret.",
+   "lovaendring": "Hullet om historiske retsakter efter skiftet 1/7/2028"
+  },
+  {
+   "dato": "2028-07-01",
+   "slags": "kilde-skifter",
+   "element": "hul: Retsakter i registeret, der er markeret historiske hos Retsinformation",
+   "felt": "kilder",
+   "nu": [
+    "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "https://www.retsinformation.dk/eli/lta/2010/1532",
+    "https://www.retsinformation.dk/eli/lta/2025/340",
+    "https://www.retsinformation.dk/eli/lta/2026/302",
+    "https://www.retsinformation.dk/eli/lta/2025/1108",
+    "https://www.retsinformation.dk/eli/lta/2026/442",
+    "https://www.retsinformation.dk/eli/lta/2026/681"
+   ],
+   "ret_til": [
+    "https://www.retsinformation.dk/eli/lta/2025/340",
+    "https://www.retsinformation.dk/eli/lta/2026/302",
+    "https://www.retsinformation.dk/eli/lta/2025/1108",
+    "https://www.retsinformation.dk/eli/lta/2026/442",
+    "https://www.retsinformation.dk/eli/lta/2026/681"
+   ],
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 31",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31. Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "9c1993d4f25e"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 29, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31 træder i kraft den 1. juli 2028",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "cac38ee64b51"
+     }
+    },
+    {
+     "kilde": "LOV nr. 340 af 03/04/2025, Retsinformations oplysninger om dokumentet",
+     "url": "https://www.retsinformation.dk/eli/lta/2025/340",
+     "citat": "Historic 340 Lovtidende A 2025-04-03 2025-09-19",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "885e7df55a94"
+     }
+    },
+    {
+     "kilde": "LOV nr. 302 af 24/02/2026, Retsinformations oplysninger om dokumentet",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/302",
+     "citat": "Historic 302 Lovtidende A 2026-02-24 2026-08-07",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "5ba620710bd3"
+     }
+    }
+   ],
+   "fra": "JGA-654",
+   "reviewer": [],
+   "bemaerkning": "Føres ind efter de andre poster for 1/7/2028, for teksten forudsætter, at lov nr. 1532/2010 er ophævet i registeret.",
+   "lovaendring": "Hullet om historiske retsakter efter skiftet 1/7/2028"
+  },
+  {
+   "dato": "2028-07-01",
+   "slags": "tekst",
+   "element": "hul: Retsakter i registeret, der er markeret historiske hos Retsinformation",
+   "felt": "noder",
+   "nu": [
+    "lov-beskikkede-bygningssagkyndige",
+    "lov-340-2025-arbejdsmiljoe-boeder",
+    "lov-302-2026-arbejdsmiljoe-faengsel"
+   ],
+   "ret_til": [
+    "lov-340-2025-arbejdsmiljoe-boeder",
+    "lov-302-2026-arbejdsmiljoe-faengsel"
+   ],
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 31",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31. Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "9c1993d4f25e"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 29, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31 træder i kraft den 1. juli 2028",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "cac38ee64b51"
+     }
+    },
+    {
+     "kilde": "LOV nr. 340 af 03/04/2025, Retsinformations oplysninger om dokumentet",
+     "url": "https://www.retsinformation.dk/eli/lta/2025/340",
+     "citat": "Historic 340 Lovtidende A 2025-04-03 2025-09-19",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "885e7df55a94"
+     }
+    },
+    {
+     "kilde": "LOV nr. 302 af 24/02/2026, Retsinformations oplysninger om dokumentet",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/302",
+     "citat": "Historic 302 Lovtidende A 2026-02-24 2026-08-07",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "5ba620710bd3"
+     }
+    }
+   ],
+   "fra": "JGA-654",
+   "reviewer": [],
+   "bemaerkning": "Føres ind efter de andre poster for 1/7/2028, for teksten forudsætter, at lov nr. 1532/2010 er ophævet i registeret.",
+   "lovaendring": "Hullet om historiske retsakter efter skiftet 1/7/2028"
+  },
+  {
+   "dato": "2028-07-01",
+   "slags": "tekst",
+   "element": "hul: Vejdirektoratets opgaver, masteloven, beskæftigelsesindsatsen, tilbudsloven og bygningssagkyndige: ophævelser i 2027 og 2028",
+   "felt": "beskrivelse",
+   "nu": "Følgende retsakter blev ophævet 1/1/2027, og registeret er ført over på afløserne: BEK nr. 845/2025 om Vejdirektoratets opgaver og beføjelser er afløst af BEK nr. 1181/2026 (§ 40, stk. 2), LBK nr. 420/2021 (masteloven) af lov nr. 1274/2026 (teleinfrastrukturloven, § 51, stk. 2), og LBK nr. 280/2024 (lov om en aktiv beskæftigelsesindsats) og LBK nr. 254/2024 (lov om organisering og understøttelse af beskæftigelsesindsatsen m.v.) af lov nr. 1272/2026 (§ 219, stk. 2 og 3). LBK nr. 1410/2007 (tilbudsloven) blev ophævet 1/7/2027 ved lov nr. 1290/2026 § 3, jf. § 4, stk. 3. Lov nr. 1532/2010 om beskikkede bygningssagkyndige m.v. ophæves først 1/7/2028 ved lov nr. 1273/2026 § 31, jf. § 29, stk. 2, men er allerede mærket historisk hos Retsinformation. Tilbudsloven har ingen afløser med samme emne; den blev ophævet af en ændringslov.",
+   "ret_til": "Følgende retsakter blev ophævet 1/1/2027, og registeret er ført over på afløserne: BEK nr. 845/2025 om Vejdirektoratets opgaver og beføjelser er afløst af BEK nr. 1181/2026 (§ 40, stk. 2), LBK nr. 420/2021 (masteloven) af lov nr. 1274/2026 (teleinfrastrukturloven, § 51, stk. 2), og LBK nr. 280/2024 (lov om en aktiv beskæftigelsesindsats) og LBK nr. 254/2024 (lov om organisering og understøttelse af beskæftigelsesindsatsen m.v.) af lov nr. 1272/2026 (§ 219, stk. 2 og 3). LBK nr. 1410/2007 (tilbudsloven) blev ophævet 1/7/2027 ved lov nr. 1290/2026 § 3, jf. § 4, stk. 3. Lov nr. 1532/2010 om beskikkede bygningssagkyndige m.v. blev ophævet 1/7/2028 ved lov nr. 1273/2026 § 31, jf. § 29, stk. 2. Tilbudsloven har ingen afløser med samme emne; den blev ophævet af en ændringslov.",
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 31",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31. Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "9c1993d4f25e"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 29, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31 træder i kraft den 1. juli 2028",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "cac38ee64b51"
+     }
+    }
+   ],
+   "fra": "JGA-654",
+   "reviewer": [],
+   "bemaerkning": "Føres ind efter de andre poster for 1/7/2028, for teksten forudsætter, at lov nr. 1532/2010 er ophævet i registeret.",
+   "lovaendring": "Hullet om ophævelser i 2027 og 2028 efter 1/7/2028"
+  },
+  {
+   "dato": "2028-07-01",
+   "slags": "tekst",
+   "element": "lov-beskikkede-bygningssagkyndige",
+   "felt": "note",
+   "nu": "Ophæves 1/7/2028 ved § 31 i LOV nr. 1273 af 15/12/2026; resten af den lov trådte i kraft 1/1/2027 (§ 29). Forskrifter udstedt efter loven forbliver derefter i kraft, indtil de ophæves (§ 32).",
+   "ret_til": "Ophævet 1/7/2028 ved § 31 i LOV nr. 1273 af 15/12/2026; resten af den lov trådte i kraft 1/1/2027 (§ 29). Forskrifter udstedt efter loven forbliver i kraft, indtil de ophæves (§ 32).",
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 31",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31. Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "9c1993d4f25e"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 29, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31 træder i kraft den 1. juli 2028",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "cac38ee64b51"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 29",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Loven træder i kraft den 1. januar 2027.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "373015d3afd8"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 32",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Administrative forskrifter, der er fastsat i medfør af lov om beskikkede bygningssagkyndige m.v. forbliver i kraft, indtil de ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "4c5e9ec377b8"
+     }
+    }
+   ],
+   "fra": "JGA-654",
+   "reviewer": []
+  },
+  {
+   "dato": "2028-07-01",
+   "slags": "tekst",
+   "element": "hul: Huseftersynsordningen ved bolighandel",
+   "felt": "beskrivelse",
+   "nu": "Delvist afklaret (pr. 23/12/2026): loven, tilstands- og elinstallationsrapporterne og Disciplinær- og klagenævnet for beskikkede bygningssagkyndige er med i registeret. Ikke afklaret: ressorten for lov-beskikkede-bygningssagkyndige (Erhvervsministeriet) er kun sandsynlig, fordi den hviler på Retsinformations ministeriefelt. En ressortoversigt eller en side hos ministeriet afgør det.",
+   "ret_til": "Delvist afklaret (pr. 23/12/2026): loven, tilstands- og elinstallationsrapporterne og Disciplinær- og klagenævnet for beskikkede bygningssagkyndige er med i registeret. Lov nr. 1532/2010 om beskikkede bygningssagkyndige m.v. blev ophævet 1/7/2028 (§ 31 i lov nr. 1273/2026). Ikke afklaret: lov nr. 1273/2026 har ingen regel om nævnet og afgør ikke, om det fortsætter efter den dag.",
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 31",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31. Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "9c1993d4f25e"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 29, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31 træder i kraft den 1. juli 2028",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "cac38ee64b51"
+     }
+    }
+   ],
+   "fra": "JGA-654",
+   "reviewer": [],
+   "bemaerkning": "Føres ind efter de andre poster for 1/7/2028, for teksten forudsætter, at lov nr. 1532/2010 er ophævet i registeret.",
+   "lovaendring": "Hullet om huseftersynsordningen efter 1/7/2028"
+  },
+  {
+   "dato": "2028-07-01",
+   "slags": "tekst",
+   "element": "dom-domstolene|domstolsproevelse|naevn-bygningssagkyndige",
+   "felt": "beskrivelse",
+   "nu": "Lov om beskikkede bygningssagkyndige m.v. (lov nr. 1532 af 21/12/2010) § 11: nævnets afgørelse efter § 3, stk. 2 (påtale, advarsel, bøde), kan indbringes for retten af den bygningssagkyndige inden 4 uger efter, at afgørelsen er meddelt, ved den ret, i hvis kreds den bygningssagkyndige har forretningssted. § 12: frakendelse efter § 3, stk. 3, kan forlanges indbragt for retten; anmodningen fremsættes over for Erhvervs- og Byggestyrelsen (lovens ordlyd) inden 4 uger, og styrelsen anlægger sagen.",
+   "ret_til": "Den ophævede lov om beskikkede bygningssagkyndige m.v. (lov nr. 1532 af 21/12/2010) § 11: nævnets afgørelse efter § 3, stk. 2 (påtale, advarsel, bøde), kunne indbringes for retten af den bygningssagkyndige inden 4 uger efter, at afgørelsen er meddelt, ved den ret, i hvis kreds den bygningssagkyndige har forretningssted. § 12: frakendelse efter § 3, stk. 3, kunne forlanges indbragt for retten; anmodningen skulle fremsættes over for Erhvervs- og Byggestyrelsen (lovens ordlyd) inden 4 uger, og styrelsen anlagde sagen. Loven blev ophævet 1/7/2028 (§ 31 i lov nr. 1273 af 15/12/2026). For tilstandsrapporter udarbejdet før den dag finder de hidtil gældende regler anvendelse (§ 30, stk. 1), men lov nr. 1273/2026 har ingen regel om domstolsprøvelse af nævnets afgørelser og afgør ikke udtrykkeligt, om §§ 11 og 12 stadig gælder for dem.",
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 31",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31. Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "9c1993d4f25e"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 29, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31 træder i kraft den 1. juli 2028",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "cac38ee64b51"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 30, stk. 1",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Loven finder ikke anvendelse for tilstandsrapporter, der udarbejdes før den 1. juli 2028. For sådanne tilstandsrapporter finder de hidtil gældende regler anvendelse.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "f61c849205a8"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1532 af 21/12/2010, § 11",
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1532",
+     "citat": "Nævnets afgørelse efter § 3, stk. 2, kan indbringes for retten af den bygningssagkyndige.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "b40587758890"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1532 af 21/12/2010, § 12",
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1532",
+     "citat": "Den bygningssagkyndige kan forlange en afgørelse efter § 3, stk. 3, indbragt for retten.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "b08356ba53d7"
+     }
+    }
+   ],
+   "fra": "JGA-654",
+   "reviewer": []
+  },
+  {
+   "dato": "2028-07-01",
+   "slags": "kilde-skifter",
+   "element": "dom-domstolene|domstolsproevelse|naevn-bygningssagkyndige",
+   "felt": "kilder",
+   "nu": [
+    "https://www.retsinformation.dk/eli/lta/2010/1532",
+    "https://www.retsinformation.dk/eli/lta/2011/20"
+   ],
+   "ret_til": [
+    "https://www.retsinformation.dk/eli/lta/2010/1532",
+    "https://www.retsinformation.dk/eli/lta/2011/20",
+    "https://www.retsinformation.dk/eli/lta/2026/1273"
+   ],
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 31",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31. Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "9c1993d4f25e"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 29, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31 træder i kraft den 1. juli 2028",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "cac38ee64b51"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 30, stk. 1",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Loven finder ikke anvendelse for tilstandsrapporter, der udarbejdes før den 1. juli 2028. For sådanne tilstandsrapporter finder de hidtil gældende regler anvendelse.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "f61c849205a8"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1532 af 21/12/2010, § 11",
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1532",
+     "citat": "Nævnets afgørelse efter § 3, stk. 2, kan indbringes for retten af den bygningssagkyndige.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "b40587758890"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1532 af 21/12/2010, § 12",
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1532",
+     "citat": "Den bygningssagkyndige kan forlange en afgørelse efter § 3, stk. 3, indbragt for retten.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "b08356ba53d7"
+     }
+    }
+   ],
+   "fra": "JGA-654",
+   "reviewer": []
+  },
+  {
+   "dato": "2028-07-01",
+   "slags": "tekst",
+   "element": "naevn-bygningssagkyndige",
+   "felt": "hjemmel.tekst",
+   "nu": "BEK 20/2011, ændret ved BEK 211/2011 (§ 1, stk. 2, og § 3, stk. 4). § 1, med hjemmel i § 14 i lov om beskikkede bygningssagkyndige m.v.: nævnet behandler sager om pligtbrud. Klager over tilstandsrapporter, der er udarbejdet før 1/7/2028, behandles siden 1/1/2027 af Klagenævnet for Tilstandsrapporter efter de hidtil gældende regler (§ 30, stk. 3, i lov nr. 1273 af 15/12/2026).",
+   "ret_til": "BEK 20/2011, ændret ved BEK 211/2011 (§ 1, stk. 2, og § 3, stk. 4). § 1, med hjemmel i § 14 i den tidligere lov om beskikkede bygningssagkyndige m.v. (ophævet 1/7/2028 ved § 31 i lov nr. 1273 af 15/12/2026): nævnet behandler sager om pligtbrud. Klager over tilstandsrapporter, der er udarbejdet før 1/7/2028, behandles siden 1/1/2027 af Klagenævnet for Tilstandsrapporter efter de hidtil gældende regler (§ 30, stk. 3, i lov nr. 1273 af 15/12/2026). Forskrifter udstedt efter den ophævede lov forbliver i kraft, indtil de ophæves (§ 32). Lov nr. 1273/2026 har ingen regel om nævnet og afgør ikke, om det fortsætter.",
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 31",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31. Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "9c1993d4f25e"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 29, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31 træder i kraft den 1. juli 2028",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "cac38ee64b51"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 32",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Administrative forskrifter, der er fastsat i medfør af lov om beskikkede bygningssagkyndige m.v. forbliver i kraft, indtil de ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "4c5e9ec377b8"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 30, stk. 3",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Klager over tilstandsrapporter, der er udarbejdet før den 1. juli 2028, skal behandles af Klagenævnet for Tilstandsrapporter efter de hidtil gældende regler.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "de3f2d0557af"
+     }
+    }
+   ],
+   "fra": "JGA-654",
+   "reviewer": []
+  },
+  {
+   "dato": "2028-07-01",
+   "slags": "kilde-skifter",
+   "element": "naevn-bygningssagkyndige",
+   "felt": "hjemmel.kilder",
+   "nu": [
+    "https://www.retsinformation.dk/eli/lta/2011/20",
+    "https://www.retsinformation.dk/eli/lta/2011/211"
+   ],
+   "ret_til": [
+    "https://www.retsinformation.dk/eli/lta/2011/20",
+    "https://www.retsinformation.dk/eli/lta/2011/211",
+    "https://www.retsinformation.dk/eli/lta/2026/1273"
+   ],
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 31",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31. Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "9c1993d4f25e"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 29, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31 træder i kraft den 1. juli 2028",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "cac38ee64b51"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 32",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Administrative forskrifter, der er fastsat i medfør af lov om beskikkede bygningssagkyndige m.v. forbliver i kraft, indtil de ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "4c5e9ec377b8"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 30, stk. 3",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Klager over tilstandsrapporter, der er udarbejdet før den 1. juli 2028, skal behandles af Klagenævnet for Tilstandsrapporter efter de hidtil gældende regler.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "de3f2d0557af"
+     }
+    }
+   ],
+   "fra": "JGA-654",
+   "reviewer": []
+  },
+  {
+   "dato": "2028-07-01",
+   "slags": "tekst",
+   "element": "naevn-bygningssagkyndige",
+   "felt": "note",
+   "nu": "Retsinformation fører loven og bekendtgørelsen under Erhvervsministeriet. Lovens tekst nævner stadig Økonomi- og erhvervsministeren og Erhvervs- og Byggestyrelsen som sekretariat; Nævnenes Hus har portal for nævnet. Sikkerhedsstyrelsen er fra januar 2026 en del af Erhvervsstyrelsen. LOV nr. 1273 af 15/12/2026 ophæver lov om beskikkede bygningssagkyndige m.v. (§ 31, i kraft 1/7/2028); klager over tilstandsrapporter udarbejdet før 1/7/2028 skal efter § 30 behandles af Klagenævnet for Tilstandsrapporter efter de hidtil gældende regler.",
+   "ret_til": "Retsinformation fører loven og bekendtgørelsen under Erhvervsministeriet. Den ophævede lovs tekst nævner Økonomi- og erhvervsministeren og Erhvervs- og Byggestyrelsen som sekretariat; Nævnenes Hus har portal for nævnet. Sikkerhedsstyrelsen er fra januar 2026 en del af Erhvervsstyrelsen. LOV nr. 1273 af 15/12/2026 ophævede lov om beskikkede bygningssagkyndige m.v. 1/7/2028 (§ 31, jf. § 29, stk. 2); klager over tilstandsrapporter udarbejdet før 1/7/2028 skal efter § 30 behandles af Klagenævnet for Tilstandsrapporter efter de hidtil gældende regler. Forskrifter udstedt efter den ophævede lov forbliver i kraft, indtil de ophæves (§ 32). Lov nr. 1273/2026 har ingen regel om nævnet og afgør ikke, om det fortsætter.",
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 31",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31. Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "9c1993d4f25e"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 29, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31 træder i kraft den 1. juli 2028",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "cac38ee64b51"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 30, stk. 3",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Klager over tilstandsrapporter, der er udarbejdet før den 1. juli 2028, skal behandles af Klagenævnet for Tilstandsrapporter efter de hidtil gældende regler.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "de3f2d0557af"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 32",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Administrative forskrifter, der er fastsat i medfør af lov om beskikkede bygningssagkyndige m.v. forbliver i kraft, indtil de ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "4c5e9ec377b8"
+     }
+    }
+   ],
+   "fra": "JGA-654",
+   "reviewer": []
+  },
+  {
+   "dato": "2028-07-01",
+   "slags": "tekst",
+   "element": "min-erhverv|ressortansvar|naevn-bygningssagkyndige",
+   "felt": "beskrivelse",
+   "nu": "Lovens § 14: erhvervsministeren fastsætter regler om nævnets virksomhed (lovteksten bruger det tidligere ministernavn).",
+   "ret_til": "§ 14 i den tidligere lov nr. 1532/2010 lod erhvervsministeren fastsætte regler om nævnets virksomhed (lovteksten bruger det tidligere ministernavn). Loven blev ophævet 1/7/2028 (§ 31 i lov nr. 1273 af 15/12/2026); forskrifter udstedt efter den forbliver i kraft, indtil de ophæves (§ 32). Lov nr. 1273/2026 har ingen regel om nævnet og afgør ikke, om det fortsætter.",
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 31",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31. Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "9c1993d4f25e"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 29, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31 træder i kraft den 1. juli 2028",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "cac38ee64b51"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 32",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Administrative forskrifter, der er fastsat i medfør af lov om beskikkede bygningssagkyndige m.v. forbliver i kraft, indtil de ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "4c5e9ec377b8"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1532 af 21/12/2010, § 14",
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1532",
+     "citat": "Økonomi- og erhvervsministeren fastsætter regler om nævnets virksomhed og sagsbehandling",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "d6f9d34ba90e"
+     }
+    }
+   ],
+   "fra": "JGA-654",
+   "reviewer": []
+  },
+  {
+   "dato": "2028-07-01",
+   "slags": "kilde-skifter",
+   "element": "min-erhverv|ressortansvar|naevn-bygningssagkyndige",
+   "felt": "kilder",
+   "nu": [
+    "https://www.retsinformation.dk/eli/lta/2010/1532",
+    "https://fm.dk/media/rjra0oh5/8-erhvervsministeriet.pdf",
+    "https://www.em.dk/ministeriet/organisation/departementets-organisation"
+   ],
+   "ret_til": [
+    "https://www.retsinformation.dk/eli/lta/2010/1532",
+    "https://fm.dk/media/rjra0oh5/8-erhvervsministeriet.pdf",
+    "https://www.em.dk/ministeriet/organisation/departementets-organisation",
+    "https://www.retsinformation.dk/eli/lta/2026/1273"
+   ],
+   "belaeg": [
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 31",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31. Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "9c1993d4f25e"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 29, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "§ 31 træder i kraft den 1. juli 2028",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "cac38ee64b51"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1273 af 15/12/2026, § 32",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Administrative forskrifter, der er fastsat i medfør af lov om beskikkede bygningssagkyndige m.v. forbliver i kraft, indtil de ophæves.",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "4c5e9ec377b8"
+     }
+    },
+    {
+     "kilde": "LOV nr. 1532 af 21/12/2010, § 14",
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1532",
+     "citat": "Økonomi- og erhvervsministeren fastsætter regler om nævnets virksomhed og sagsbehandling",
+     "opslag": {
+      "genfundet": true,
+      "dag": "2026-12-30",
+      "noegle": "d6f9d34ba90e"
+     }
+    }
+   ],
+   "fra": "JGA-654",
+   "reviewer": []
   }
  ],
  "aabne": [
