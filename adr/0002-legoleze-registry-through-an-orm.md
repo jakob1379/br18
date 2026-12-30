@@ -82,7 +82,7 @@ The first migration after this one adds `ikraft`: the day the act or body that t
 
 ## The worker
 
-What exists today is a smaller nightly check (option B of JGA-668): the workflow `legoleze-forfaldne.yml` runs `pipeline/skift.py forfaldne` and fails when an approved entry is due and not applied. It writes nothing and has no key. The worker described below, which applies entries and opens a pull request (option A), is not decided.
+What exists today is a smaller nightly check (option B of JGA-668): the workflow `legoleze-forfaldne.yml` runs `pipeline/skift.py forfaldne` and fails when an approved entry is due, can be applied and is not applied. It lists the approved entries that are held back, and they do not fail it. It writes nothing and has no key. The worker described below, which applies entries and opens a pull request (option A), is not decided.
 
 One command runs the same way in a checkout and on the runner, every night. It keeps no state of its own. The list of dated changes stays a readable text file in git.
 

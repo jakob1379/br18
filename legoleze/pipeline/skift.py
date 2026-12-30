@@ -7,7 +7,8 @@
                                                         # DATO må ikke ligge efter i dag
     python3 skift.py citater [--kun-cache]              # slå hvert citat i listens skift op på sin side og skriv udfaldet og dagen på citatet i listen;
                                                         # --kun-cache bruger kun de sider, der er hentet inden for 7 dage, og henter intet
-    python3 skift.py forfaldne [DATO]                   # koden er 1, når en godkendt post med dag til og med DATO (i dag) ikke er ført ind. Skriver intet
+    python3 skift.py forfaldne [DATO]                   # koden er 1, når en godkendt post med dag til og med DATO (i dag) kan føres ind og ikke er det;
+                                                        # godkendte poster, der holdes ude, nævnes med deres grund og giver ikke 1. Skriver intet
     python3 skift.py selftest
 
 En post føres ind, når dens dag er kommet, og
@@ -490,11 +491,17 @@ def forfaldne(trin: Trin | None, skift: list[dict], i_dag: str) -> str:
 def tjek_forfaldne(dag: str) -> int:
     reg, liste = R.hent(P.REG), json.loads(P.SKIFTELISTE.read_text(encoding="utf-8"))
     skift = liste["skift"]
-    poster = godkendte_ude(afgoer(reg, liste, dag, foert_ind(skift), False, grupper(skift)))
-    for i in poster:
-        print(f"- {skift[i]['dato']} post {i} {skift[i]['element']} ({skift[i]['felt']})")
-    print(f"{len(poster)} godkendte poster er forfaldne og ikke ført ind pr. {dag}")
-    return 1 if poster else 0
+    a = afgoer(reg, liste, dag, foert_ind(skift), False, grupper(skift))
+    holdt = [i for i in godkendte_ude(a) if i in a.holdt]
+    for overskrift, poster in (("Kan føres ind og er ikke ført ind", a.klar), ("Holdes ude", holdt)):
+        if poster:
+            print(f"### {overskrift}\n")
+            for i in poster:
+                grund = f": {'; '.join(a.holdt[i].values())}" if i in a.holdt else ""
+                print(f"- {skift[i]['dato']} post {i} {skift[i]['element']} ({skift[i]['felt']}){grund}")
+            print()
+    print(f"Pr. {dag}: {len(a.klar)} godkendte poster kan føres ind og er ikke ført ind; {len(holdt)} holdes ude")
+    return 1 if a.klar else 0
 
 
 def proev(dag: str, alle: bool, laeser: bool, i_dag: str) -> int:
@@ -787,7 +794,15 @@ def _selftest_filer(reg: dict, liste: dict, med, drevet: dict, dag: str) -> None
     skriv_liste(liste)
     assert koer(tjek_forfaldne, "2026-12-31")[0] == 0
     kode, ud = koer(tjek_forfaldne, dag)
-    assert kode == 1 and "16 godkendte poster er forfaldne" in ud and filer().keys() == foer.keys(), ud
+    assert kode == 1 and "16 godkendte poster kan føres ind og er ikke ført ind; 0 holdes ude" in ud and filer().keys() == foer.keys(), ud
+    spoergsmaal = [{"emne": "Hvornår?", "element": ["raad-el-og-gasteknisk-sikkerhed"]}]
+    skriv_liste({**liste, "aabne": spoergsmaal})
+    kode, ud = koer(tjek_forfaldne, dag)
+    assert kode == 1 and "8 godkendte poster kan føres ind og er ikke ført ind; 8 holdes ude" in ud, ud
+    skriv_liste({"skift": liste["skift"][:7], "aabne": spoergsmaal})
+    kode, ud = koer(tjek_forfaldne, dag)
+    assert kode == 0 and "0 godkendte poster kan føres ind og er ikke ført ind; 7 holdes ude" in ud, ud
+    assert all(f"post {i} " in ud for i in range(7)) and "rører det åbne spørgsmål »Hvornår?«" in ud, ud
 
     skriv_liste(med(8, reviewer=["forkert: nej"]))
     kode, ud = koer(proev, "2027-01-02", True, False, "2027-01-02")
@@ -808,7 +823,8 @@ def _selftest_filer(reg: dict, liste: dict, med, drevet: dict, dag: str) -> None
     skriv_liste(liste)
     assert koer(anvend, "2027-01-02", False, "2027-01-02")[0] == 0
     helt = R.hent(P.REG)
-    assert koer(tjek_forfaldne, "2027-01-02")[0] == 0
+    kode, ud = koer(tjek_forfaldne, "2027-01-02")
+    assert kode == 0 and "0 godkendte poster kan føres ind og er ikke ført ind; 0 holdes ude" in ud, ud
     ventet = list(forloeb(reg, liste, dag, False, False, set()))[-1].efter
     assert R.raekker({**ventet, "meta": {}}, {**helt, "meta": {}}) == [], "det, der blev holdt ude, føres ind senere, når det er godkendt"
     foer = filer()
@@ -816,6 +832,8 @@ def _selftest_filer(reg: dict, liste: dict, med, drevet: dict, dag: str) -> None
     helt["nodes"] = [{**n, "status": "ukendt"} if n["id"] == "lov-ny" else n for n in helt["nodes"]]
     assert afgoer(helt, liste, dag, foert_ind(liste["skift"]), False, grupper(liste["skift"])).fejl == [], "en ført post må ændres bagefter"
     assert afgoer(helt, liste, dag, set(), False, grupper(liste["skift"])).fejl == [1]
+    P.REG.write_text("# a\n# b\n" + P.yaml.safe_dump(helt, allow_unicode=True, sort_keys=False), encoding="utf-8")
+    assert "; 0 holdes ude" in koer(tjek_forfaldne, "2027-01-02")[1], "en post, en journal nævner, er ikke forfalden"
 
     P.CACHE.mkdir()
     b = [{"kilde": "x", "url": u, "citat": c} for u, c in (("https://a.dk/1", "ordret som det står"), ("https://a.dk/1", "noget andet end siden siger"), ("https://a.dk/2", "ordret"),

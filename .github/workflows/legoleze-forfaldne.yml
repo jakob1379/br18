@@ -3,6 +3,7 @@ name: Legoleze forfaldne
 on:
   schedule:
     - cron: "17 1 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -15,4 +16,5 @@ jobs:
         with:
           persist-credentials: false
       - uses: cachix/install-nix-action@75c75c31ebece974e48ebc36b4ad125bd97bd97b # v31.11.3
-      - run: nix develop -c uv run --project legoleze --locked python legoleze/pipeline/skift.py forfaldne
+      - shell: bash
+        run: nix develop -c uv run --project legoleze --locked python legoleze/pipeline/skift.py forfaldne | tee -a "$GITHUB_STEP_SUMMARY"
