@@ -1,6 +1,22 @@
 # 3. The legoleze site stays one build until a measurement shows that it does not fit
 
-Date: 2026-12-30. Status: proposed.
+Date: 2026-12-30. Status: accepted 2026-12-31, with one build.
+
+## Outcome, 2026-12-31
+
+**One build holds all the harvested texts, under both limit sets of `build.sh`, when the generator writes the law text to snippet files.** Zensical holds the Markdown of a page in memory six times, but not that of a snippet. The site, its addresses, its search and its menu are the same: 0 of 35,178 files differ from the build without snippets.
+
+| Whole `build.sh`, cold, 35,163 pages, 564 MB of Markdown | Law text on the page | Law text as snippets |
+|---|---:|---:|
+| High set (8 GB cap), memory plus swap | 1,039 and 1,088 s, 7.4 to 7.6 GiB | 980 s, 4.6 GiB |
+| Low set (6 GB cap), memory plus swap | no page after 2,149 s, stopped by hand | 1,092 s, 4.6 GiB |
+
+- Measured on 2026-12-31, one run for each time given. The rest of the numbers are in `legoleze/web/LIMITS.md`.
+- **Point 1 of the decision stands, and the split is not needed.** By the wording of point 4 the build without snippets would have gone to the owner: it completes under the high set and stands still under the low one. The snippets remove that case.
+- `--strict` still checks the links in the law text, through an internal module of Zensical that must be tested at each upgrade.
+- The test of another site generator is not part of this outcome, and no report of it is in the repository.
+
+The sections below are as written on 2026-12-30, before these runs, except "Consequences".
 
 ## Context
 
@@ -56,7 +72,8 @@ Nothing of this has been built. A trial on the test fixture, compared page by pa
 
 ## Consequences
 
-- A build with all texts did not complete in two hours under the low limits. It holds the build lock until someone stops it. The harvested texts are not on `main`.
-- The generator takes 306 to 380 s with all texts, against 111 s on 2026-12-23, whatever the number of builds.
-- A split runs the Zensical step twice, needs the same Zensical version in both, and makes the site depend on the format of `search.json`. ADR 0001 avoided that dependency.
-- When a build under the high set is measured, this record is accepted with one build, or rewritten with the split as the decision.
+- The harvested texts fit in one build and no longer wait for a split. They are not on `main` yet.
+- The generator takes about 490 to 510 s with all texts, against 111 s on 2026-12-23. About 190 s of that is the check that the links of the law text survive.
+- Under the low set the margin is thin: the build fills its swap allowance. How much more law text fits is not tested.
+- A split, if the site outgrows one build, runs the Zensical step twice, needs the same Zensical version in both, and makes the site depend on the format of `search.json`. ADR 0001 avoided that dependency.
+- **Reconsider the split** if a cold build no longer completes under the low set, or before the site passes 55,000 pages.
