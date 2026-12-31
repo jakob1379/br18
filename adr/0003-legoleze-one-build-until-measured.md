@@ -18,9 +18,9 @@ Date: 2026-12-30. Status: proposed. The measurement of 2026-12-31 supports one b
 
 | | Time | Memory |
 |---|---:|---:|
-| Hugo 0.160.1, memory limit variables set (one run) | 127 s | 2.30 GB |
-| Hugo 0.160.1, by default | about 130 s | 5.0 to 5.2 GB |
-| Astro 7.5.5, experimental flags | 309 s | 4.58 GB |
+| Hugo, memory limit variables set (one run) | 127 s | 2.30 GB |
+| Hugo, by default | about 130 s | 5.0 to 5.2 GB, plus about 1 GB of swap |
+| Astro, experimental flags | 309 s | 4.6 to 4.8 GB, plus 1.07 GB of swap (its cap) |
 
 After that report the owner decided, the same day, to stay on Zensical, with more resources if it needs them (JGA-702).
 
