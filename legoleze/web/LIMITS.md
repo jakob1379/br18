@@ -28,9 +28,9 @@ Measured 2026-12-27 with `maaling/smaasider.sh`, which builds pages of a dozen l
 
 ## Memory: pages and content both cost
 
-`maaling/maal.sh` gives the highest sum of resident memory over the build's processes, sampled every 2 seconds. It leaves out swap, so it is too low when the build swaps. The cgroup's `memory.peak` is no measure: the file cache fills it up to `MemoryHigh`.
+`maaling/maal.sh` gives the highest sum of resident memory over the build's processes, sampled every 2 seconds. It leaves out swap, so it is too low when the build swaps. The figures below that say memory plus swap come from a separate sampler (every second, not in the repository), so do not compare them with a result line from `maal.sh`. The cgroup's `memory.peak` is no measure: the file cache fills it up to `MemoryHigh`.
 
-The build as it is now, on the data on `main`, 2026-12-31, 35,163 pages, 277 MB of Markdown, of it 143 MB in snippets, Zensical 0.1.8, cold, one run under the low limits that `build.sh` chose itself: 659 s (generator 289 s, Zensical step 364 s), highest memory plus swap 4,049 MiB (4.0 GiB), 0.8 GiB of swap, the limit never reached.
+The build as it is now, on the data on `main`, 2026-12-31, 35,163 pages, 277 MB of Markdown, of it 143 MB in snippets, Zensical 0.1.8, cold, one run under the low limits that `build.sh` chose itself: 659 s (generator 289 s, Zensical step 364 s), highest memory plus swap 4,049 MiB (4.0 GiB), 0.8 GiB of swap, the limit never reached. `maal.sh` gave 3,447 MB for the same run: compare an upgrade with that number.
 
 The two versions compared, 2026-12-27, 35,162 pages, 345 MB of Markdown, under the low limits of `build.sh` (`MemoryHigh=5G`). This is from before the law text moved into snippets, and without swap:
 
@@ -51,7 +51,7 @@ The two versions compared, 2026-12-27, 35,162 pages, 345 MB of Markdown, under t
 
 The generator writes the law text of each document page to `tekst/` in the output folder, and the page fetches it with `--8<--`. The finished site is the same: 0 of 35,178 files differ from the build without snippets.
 
-Whole `build.sh` on 35,163 pages with 564 MB of Markdown, Zensical 0.1.8, 2026-12-31. Memory is resident memory plus swap. Each figure is one run unless a range is given; other programs used the machine at the same time.
+Whole `build.sh` on 35,163 pages with 564 MB of Markdown, Zensical 0.1.8, 2026-12-31. Memory is resident memory plus swap; for the cold run with snippets under 5G/6G/1G `maal.sh` gave 3,979 MB. Each figure is one run unless a range is given; other programs used the machine at the same time.
 
 | Limits (High / Max / Swap) | | Law text on the page | Law text as snippets |
 |---|---|---:|---:|
@@ -64,7 +64,7 @@ Whole `build.sh` on 35,163 pages with 564 MB of Markdown, Zensical 0.1.8, 2026-1
 
 - "First version" is an earlier form of the snippets with a weaker link check. It passed cold under 5G/6G/1G too (952 s, 4.7 GiB).
 - **The margin under the low limits is thin.** In the cold run the swap allowance filled (1 GiB) and the kernel slowed the build 1,023 times (`high` in `memory.events`), with no kill.
-- **The generator takes about 190 s more** (490 to 510 s against 306 to 374 s): it reads every page with Zensical's own link reader. In return the Zensical step is shorter.
+- **The generator takes about 190 s more** (490 to 511 s against 306 to 374 s): it reads every page with Zensical's own link reader. In return the Zensical step is shorter.
 - **A warm build saves nothing on a new day**: the status date changes most pages. Pages with a snippet also skip Zensical's Markdown cache.
 - `build.sh` changes to the output folder before the Zensical step, because Zensical reads `base_path` of the snippets from the working folder and not from the place of `zensical.toml`.
 - 13,528 document pages still say that the text is not fetched. That includes files that hold only metadata. 9 texts are over `MAKS_TEGN` and are not shown.
@@ -79,7 +79,7 @@ Open:
 
 - The first real daily harvest. The next day's data above was made from another branch's data with edits.
 - How much more law text fits under the low limits. An estimate says about 70 MB; not tested.
-- `tests/kontrol.py` gave 6 errors on that next day's data, with and without snippets: Retsinformation writes the two characters `\n` in the place of signature of 6 documents, and the page shows them. The data on `main` does not have them as issuer.
+- `tests/kontrol.py` gave 6 errors on that next day's data, with and without snippets: the issuer name of 6 documents holds the two characters `\n` (for example `P.M.V.\nE.B.` in `retsinfo-2005-9694`), and the page shows them. No issuer name in the catalog on `main` has them (counted 2026-12-31), so the errors come with the harvested data.
 
 ## Search: one entry per document, no law text
 
