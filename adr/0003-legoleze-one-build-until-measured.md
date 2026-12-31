@@ -1,6 +1,6 @@
 # 3. The legoleze site stays one build until a measurement shows that it does not fit
 
-Date: 2026-12-30. Status: accepted, 2026-12-31.
+Date: 2026-12-30. Status: proposed. The measurement of 2026-12-31 supports one build; the owner has not yet accepted this record.
 
 ## Measured 2026-12-31
 
@@ -12,7 +12,7 @@ Date: 2026-12-30. Status: accepted, 2026-12-31.
 | Low set (6 GB cap), memory plus swap | no page after 2,149 s, stopped by hand | 813 s, 4.7 GiB |
 
 - Measured on 2026-12-31, one run for each time given. The snippet run under the high set is of an earlier form with a slower generator. The rest of the numbers are in `legoleze/web/LIMITS.md`.
-- **Accepted: keep one build (point 1 of the decision), without a split.** Point 2 is met: a cold build completes under the low set, so one build is enough.
+- **Proposed: keep one build (point 1 of the decision), without a split.** Point 2 is met: a cold build completes under the low set, so one build is enough.
 - `--strict` checks the links as before: every internal link is on the page, and a law text that would bring one stays there too.
 - **The owner's condition of 2026-12-30 is met** ("Which point the second measurement meets"). The test of another site generator reported that day, for all 35,163 pages without theme, navigation, search interface or link checks:
 
