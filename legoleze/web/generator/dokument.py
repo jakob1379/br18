@@ -28,19 +28,20 @@ AENDRINGSTYPER = {
 }
 
 
-def sider(data: Data) -> Iterator[tuple[str, str]]:
+def sider(data: Data) -> Iterator[tuple[str, str, str]]:
     for dok in data.gaeldende.values():
         if data.har_side(dok):
             sti = data.sti(dok["id"])
-            yield sti, side(data, dok, sti)
+            yield sti, *side(data, dok, sti)
 
 
-def side(data: Data, dok: dict, fra: str) -> str:
+def side(data: Data, dok: dict, fra: str) -> tuple[str, str]:
     titel = md.titel(dok["navn"])
     kaldenavn = data.kaldenavn(dok["id"])
     ministerium = ministerienavn(data, dok)
     tekst = lovtekst.afsnit(data, dok["id"])
     har_tekst = lovtekst.er_vist(tekst)
+    afsnit, uddrag = lovtekst.uddrag(tekst, fra)
     dele = [
         md.forside(f"{kaldenavn} – {titel}" if kaldenavn else titel, data.maerke(dok)),
         lister.typekrummer(data, dok, fra),
@@ -53,10 +54,10 @@ def side(data: Data, dok: dict, fra: str) -> str:
         oplysninger(data, dok, fra),
         "Oplysninger om senere ændringer er ikke fuldstændige.",
         relationer.sektioner(data, dok["id"], fra, relationer.MAKS_AABNE_OVER_TEKST if har_tekst else relationer.MAKS_AABNE_RAEKKER),
-        tekst,
+        afsnit,
         register.fra_registeret(data, data.noder_for(dok["id"]), dok["id"], fra),
     ]
-    return "\n\n".join(filter(None, dele)) + "\n"
+    return "\n\n".join(filter(None, dele)) + "\n", uddrag
 
 
 def ikrafttraeden(dok: dict, tekst: str) -> str:

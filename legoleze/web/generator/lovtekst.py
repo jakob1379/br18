@@ -44,6 +44,8 @@ HAENGER_PAA_FORRIGE = re.compile(r"(\s|[,.;:?!)\]«]|-\w)")
 # Et ord eller symbol, der er delt i to: S|KTST, SO|2, NO|x og d|s (i og å er ord). Efter sænket skrift også CO2|e- og N|0.
 DELT = re.compile(r"^[A-HJ-ZÆØÅ]\n[A-ZÆØÅ]{2,}$|\b[A-Z]{2}\n[x\d]$|(^|\s)[a-hj-zæø]\n[a-hj-zæø]$")
 DELT_EFTER_SAENKET = re.compile(r"[a-z]-|\d+$")
+KENDT_LINK = re.compile(r"\[\^n\d+\]|(?<!!)\[[^\[\]]*\]\(https?://[^\s()<>]*\)")
+MULIGT_LINK = re.compile(r"[\[\]]|<(?!/?(?:br|caption|em|small|span|strong|sub|sup|table|td|th|tr|u)[ >])")
 ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate(["første", "anden", "tredje", "fjerde", "femte", "sjette", "syvende", "ottende", "niende", "tiende"], 1)}
 
 
@@ -77,6 +79,13 @@ def kundgjort(fil: Path) -> tuple[str, str] | None:
     if meta.findtext("Republished") == "Ja" or not 0 <= (date.fromisoformat(dag) - date.fromisoformat(underskrevet)).days <= 30:
         return None
     return dag, tidende
+
+
+def uddrag(afsnit_: str, fra: str) -> tuple[str, str]:
+    """Afsnittet på siden og lovteksten som et uddrag. Zensical holder sidens markdown i hukommelsen seks gange, men ikke et uddrag. Links i et uddrag kontrollerer den ikke, så en tekst med andet end fodnoter og links til http(s) bliver på siden."""
+    if not er_vist(afsnit_) or MULIGT_LINK.search(KENDT_LINK.sub(" ", afsnit_)):
+        return afsnit_, ""
+    return f'{OVERSKRIFT}\n\n--8<-- "{fra}"', afsnit_.removeprefix(f"{OVERSKRIFT}\n\n")
 
 
 def omsaet(fil: Path, id: str, kilde: str) -> str:
