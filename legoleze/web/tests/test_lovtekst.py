@@ -522,7 +522,7 @@ class AfsnitTest(unittest.TestCase):
             ("NO", "x"): "NOx",
             ("dybgang d", "s"): "dybgang ds",
             ("Bilag", "2"): "Bilag 2",
-            ("ARTIKEL", "1"): "ARTIKEL 1",
+            ("ARTIKEL", "1"): "## ARTIKEL 1 { #artikel-1 data-search-exclude }",
             ("§ 4", "a"): "§ 4 a",
             ("§ 10 a", "i"): "§ 10 a i",
             ("I", "EU"): "I EU",

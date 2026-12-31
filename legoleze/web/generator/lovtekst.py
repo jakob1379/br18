@@ -200,8 +200,20 @@ def fed(tekst: str, klasse: str = "") -> list[str]:
     return [f"<strong{f' class="{klasse}"' if klasse else ''}>{tekst}</strong>"] if tekst else []
 
 
+def linjestykker(e: ElementTree.Element) -> Iterator[tuple[str, ElementTree.Element]]:
+    """Stykkerne i en Linea, hver med det mellemrum foran, som en tom Char står for."""
+    forrige, tom = None, False
+    for barn in e:
+        if barn.tag == "Char" and not barn.text:
+            tom = True
+            continue
+        yield " " if tom and forrige is not None and barn.tag == "Char" and mangler_mellemrum(forrige, barn) else "", barn
+        forrige, tom = barn if barn.tag == "Char" else None, False
+
+
 def linjetekst(e: ElementTree.Element) -> str:
-    return ren(" ".join("".join(c.text or "" for c in barn.iter("Char")) for barn in e if barn.tag == "Linea")).strip()
+    linjer = ("".join(rum + "".join(c.text or "" for c in stykke.iter("Char")) for rum, stykke in linjestykker(barn)) for barn in e if barn.tag == "Linea")
+    return ren(" ".join(linjer)).strip()
 
 
 def kun_linjer(e: ElementTree.Element) -> bool:
@@ -489,16 +501,7 @@ class Omsaetter:
         return " ".join(self.inline(barn, raa) for barn in e)
 
     def linea(self, e: ElementTree.Element, raa: bool) -> str:
-        ud, forrige, tom = [], None, False
-        for barn in e:
-            if barn.tag == "Char" and not barn.text:
-                tom = True
-                continue
-            if tom and forrige is not None and barn.tag == "Char" and mangler_mellemrum(forrige, barn):
-                ud.append(" ")
-            ud.append(self.inline(barn, raa))
-            forrige, tom = barn if barn.tag == "Char" else None, False
-        return "".join(ud)
+        return "".join(rum + self.inline(stykke, raa) for rum, stykke in linjestykker(e))
 
     def tabel(self, e: ElementTree.Element) -> str:
         """Tabellen uden tomme rækker, eller intet, når hele tabellen er tom. En række, hvis felter går ned i de næste, bliver stående."""
