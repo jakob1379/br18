@@ -1,0 +1,377 @@
+From ea946a0679aca8389cab1882d2b13e671c57a533 Mon Sep 17 00:00:00 2001
+From: lab <lab@localhost>
+Date: Wed, 30 Dec 2026 20:50:07 +0100
+Subject: [PATCH] perf: don't hold all rendered pages in memory until ownership
+ is settled
+
+`output::setup` resolves page ownership with `reduce_by_key`, which emits at
+the end of the revision. Until then the complete HTML of every page is held in
+memory. For a single build, write the bytes to the temporary file that
+`OutputRoot::write` creates anyway, and only rename it once ownership is
+settled. Serve keeps the bytes in memory, since it can write a page again when
+a competing claim is retracted.
+---
+ .../src/compat/mkdocs/plugin/privacy.rs       | 15 ++--
+ crates/zensical/src/path.rs                   |  2 +-
+ crates/zensical/src/path/root.rs              | 71 ++++++++++++++++---
+ crates/zensical/src/workflow.rs               | 24 +++++--
+ crates/zensical/src/workflow/output.rs        | 62 ++++++++++++++--
+ 5 files changed, 144 insertions(+), 30 deletions(-)
+
+diff --git a/crates/zensical/src/compat/mkdocs/plugin/privacy.rs b/crates/zensical/src/compat/mkdocs/plugin/privacy.rs
+index 4e6be47..e794b2b 100644
+--- a/crates/zensical/src/compat/mkdocs/plugin/privacy.rs
++++ b/crates/zensical/src/compat/mkdocs/plugin/privacy.rs
+@@ -43,7 +43,7 @@ use crate::config::Config;
+ use crate::path::{OutputRoot, SitePath};
+ use crate::structure::page::PageOrigin;
+ use crate::watcher::Source;
+-use crate::workflow::output::{self, Artifact};
++use crate::workflow::output::{self, Artifact, Contents};
+ 
+ use super::minify;
+ 
+@@ -318,10 +318,13 @@ impl Privacy {
+                 optimize.concurrency(),
+                 move |artifact: &Artifact| {
+                     let mut artifact = artifact.clone();
+-                    artifact.contents = optimize.image(
+-                        artifact.destination.as_str(),
+-                        artifact.contents,
+-                    )?;
++                    if let Contents::Memory(contents) = artifact.contents {
++                        artifact.contents =
++                            Contents::Memory(optimize.image(
++                                artifact.destination.as_str(),
++                                contents,
++                            )?);
++                    }
+                     Ok::<_, anyhow::Error>(artifact)
+                 },
+             ))
+@@ -511,7 +514,7 @@ impl Instance {
+                         provenance: None,
+                     },
+                     destination: file.path.clone(),
+-                    contents,
++                    contents: Contents::Memory(contents),
+                 },
+             });
+         }
+diff --git a/crates/zensical/src/path.rs b/crates/zensical/src/path.rs
+index 7077303..a234f73 100644
+--- a/crates/zensical/src/path.rs
++++ b/crates/zensical/src/path.rs
+@@ -36,7 +36,7 @@ mod root;
+ mod site;
+ mod source;
+ 
+-pub use root::{OutputRoot, RootError, SourceRoot};
++pub use root::{OutputRoot, RootError, SourceRoot, StagedFile};
+ pub use site::SitePath;
+ pub use source::SourcePath;
+ 
+diff --git a/crates/zensical/src/path/root.rs b/crates/zensical/src/path/root.rs
+index 6566395..84de5ee 100644
+--- a/crates/zensical/src/path/root.rs
++++ b/crates/zensical/src/path/root.rs
+@@ -66,6 +66,15 @@ pub struct SourceRoot(Arc<Path>);
+ #[derive(Clone, Debug, PartialEq, Eq)]
+ pub struct OutputRoot(Arc<Path>);
+ 
++// ----------------------------------------------------------------------------
++
++/// Temporary file beside its destination, removed unless it is committed.
++#[derive(Debug)]
++pub struct StagedFile {
++    temporary: PathBuf,
++    target: PathBuf,
++}
++
+ // ----------------------------------------------------------------------------
+ // Implementations
+ // ----------------------------------------------------------------------------
+@@ -138,6 +147,14 @@ impl OutputRoot {
+         &self, path: &SitePath,
+         write: impl FnOnce(&mut fs::File) -> io::Result<()>,
+     ) -> io::Result<()> {
++        self.stage_with(path, write)?.commit()
++    }
++
++    /// Writes generated data to a temporary file without publishing it.
++    pub fn stage_with(
++        &self, path: &SitePath,
++        write: impl FnOnce(&mut fs::File) -> io::Result<()>,
++    ) -> io::Result<StagedFile> {
+         static NEXT: AtomicU64 = AtomicU64::new(0);
+ 
+         let parent = self.parent(path, true)?;
+@@ -159,17 +176,9 @@ impl OutputRoot {
+             }
+         };
+ 
+-        let result = write(&mut file).and_then(|()| file.flush());
+-        drop(file);
+-        if let Err(error) = result {
+-            let _ = fs::remove_file(&temporary);
+-            return Err(error);
+-        }
+-        if let Err(error) = fs::rename(&temporary, &target) {
+-            let _ = fs::remove_file(&temporary);
+-            return Err(error);
+-        }
+-        Ok(())
++        let staged = StagedFile { temporary, target };
++        write(&mut file).and_then(|()| file.flush())?;
++        Ok(staged)
+     }
+ 
+     /// Copies a file into the output tree without following output symlinks.
+@@ -249,6 +258,26 @@ impl OutputRoot {
+     }
+ }
+ 
++// ----------------------------------------------------------------------------
++
++impl StagedFile {
++    /// Atomically publishes the file at its destination.
++    pub fn commit(&self) -> io::Result<()> {
++        fs::rename(&self.temporary, &self.target)
++    }
++}
++
++// ----------------------------------------------------------------------------
++// Trait implementations
++// ----------------------------------------------------------------------------
++
++impl Drop for StagedFile {
++    /// Removes the temporary file, which no longer exists after a commit.
++    fn drop(&mut self) {
++        let _ = fs::remove_file(&self.temporary);
++    }
++}
++
+ // ----------------------------------------------------------------------------
+ // Functions
+ // ----------------------------------------------------------------------------
+@@ -273,6 +302,7 @@ fn canonical_directory(path: impl AsRef<Path>) -> io::Result<PathBuf> {
+ #[cfg(test)]
+ mod tests {
+     use std::fs;
++    use std::io::Write;
+     use tempfile::tempdir;
+ 
+     use super::{OutputRoot, RootError, SitePath, SourceRoot};
+@@ -304,6 +334,25 @@ mod tests {
+         ));
+     }
+ 
++    #[test]
++    fn staged_files_are_published_or_removed() {
++        let directory = tempdir().unwrap();
++        let root = OutputRoot::prepare(directory.path()).unwrap();
++        let path = "page.html".parse::<SitePath>().unwrap();
++        let stage = |data: &'static [u8]| {
++            root.stage_with(&path, |file| file.write_all(data)).unwrap()
++        };
++
++        let staged = stage(b"one");
++        assert!(!root.join(&path).exists());
++        staged.commit().unwrap();
++        drop(staged);
++        drop(stage(b"two"));
++
++        assert_eq!(fs::read(root.join(&path)).unwrap(), b"one");
++        assert_eq!(fs::read_dir(directory.path()).unwrap().count(), 1);
++    }
++
+     #[test]
+     fn prepares_one_output_root_for_site_paths() {
+         let directory = tempdir().unwrap();
+diff --git a/crates/zensical/src/workflow.rs b/crates/zensical/src/workflow.rs
+index ab4431e..49cfbd4 100644
+--- a/crates/zensical/src/workflow.rs
++++ b/crates/zensical/src/workflow.rs
+@@ -504,6 +504,7 @@ impl Main {
+             &plugins.meta_descriptions,
+             &sources_ready,
+             self.strict,
++            self.serve,
+         );
+         privacy
+             .setup(&(resource_assets, template_assets, page_assets).coalesce());
+@@ -1333,7 +1334,7 @@ fn render_pages(
+     mkdocstrings: &mkdocstrings::Mkdocstrings,
+     extra: &Stream<Id, output::Artifact>, privacy: &privacy::Privacy,
+     descriptions: &meta_descriptions::MetaDescriptions,
+-    sources_ready: &Stream<Id, SourcesReady>, strict: bool,
++    sources_ready: &Stream<Id, SourcesReady>, strict: bool, serve: bool,
+ ) -> (Stream<Id, UnresolvedAutorefs>, Stream<Id, privacy::Assets>) {
+     let pages = (pages.clone(), social.clone())
+         .join()
+@@ -1363,6 +1364,7 @@ fn render_pages(
+     let minify = minify.clone();
+     let privacy = privacy.clone();
+     let output = config.output_root().clone();
++    let staging = output.clone();
+     let mkdocstrings = mkdocstrings.clone();
+     let config = config.clone();
+     let meta_descriptions = descriptions.clone();
+@@ -1416,12 +1418,22 @@ fn render_pages(
+             &page, &data, input.input.meta_description_generated,
+         );
+ 
++        let owner = page.origin().clone();
++        let destination = page.destination().clone();
++        // Outputs are rewritten from memory when claims change during serve.
++        let artifact = if serve {
++            output::Artifact::page(owner, destination, data.into_bytes())
++        } else {
++            output::Artifact::staged(
++                owner,
++                destination,
++                data.as_bytes(),
++                &staging,
++            )?
++        };
++
+         Ok::<_, anyhow::Error>(RenderedSitePage {
+-            artifact: output::Artifact::page(
+-                page.origin().clone(),
+-                page.destination().clone(),
+-                data.into_bytes(),
+-            ),
++            artifact,
+             unresolved,
+             assets,
+             description,
+diff --git a/crates/zensical/src/workflow/output.rs b/crates/zensical/src/workflow/output.rs
+index 55432e1..22c9a1a 100644
+--- a/crates/zensical/src/workflow/output.rs
++++ b/crates/zensical/src/workflow/output.rs
+@@ -26,6 +26,7 @@
+ //! Page-output ownership and reconciliation.
+ 
+ use anyhow::{anyhow, bail};
++use std::io::Write;
+ use std::sync::Arc;
+ 
+ use zrx::id::Id;
+@@ -36,9 +37,22 @@ use zrx::stream::{Change, Key, Stream, Value};
+ 
+ #[cfg(test)]
+ use crate::path::SourcePath;
+-use crate::path::{OutputRoot, SitePath};
++use crate::path::{OutputRoot, SitePath, StagedFile};
+ use crate::structure::page::PageOrigin;
+ 
++// ----------------------------------------------------------------------------
++// Enums
++// ----------------------------------------------------------------------------
++
++/// Complete rendered bytes of an artifact.
++#[derive(Clone, Debug)]
++pub enum Contents {
++    /// Bytes retained for repeated writes.
++    Memory(Arc<Vec<u8>>),
++    /// Bytes already written beside their destination.
++    Staged(Arc<StagedFile>),
++}
++
+ // ----------------------------------------------------------------------------
+ // Structs
+ // ----------------------------------------------------------------------------
+@@ -49,7 +63,7 @@ pub struct Artifact {
+     /// Site-relative output path.
+     pub destination: SitePath,
+     /// Complete rendered bytes.
+-    pub contents: Arc<Vec<u8>>,
++    pub contents: Contents,
+     /// Logical producer used for arbitration and diagnostics.
+     pub owner: PageOrigin,
+ }
+@@ -72,7 +86,7 @@ impl Artifact {
+     ) -> Self {
+         Self {
+             destination,
+-            contents: Arc::new(contents),
++            contents: Contents::Memory(Arc::new(contents)),
+             owner: PageOrigin::Source(source),
+         }
+     }
+@@ -83,10 +97,27 @@ impl Artifact {
+     ) -> Self {
+         Self {
+             destination,
+-            contents: Arc::new(contents),
++            contents: Contents::Memory(Arc::new(contents)),
+             owner,
+         }
+     }
++
++    /// Creates an artifact whose bytes wait on disk for ownership resolution.
++    ///
++    /// Ownership is only settled after every page has been rendered. A single
++    /// build writes each page once, so its bytes need not be held until then.
++    pub fn staged(
++        owner: PageOrigin, destination: SitePath, contents: &[u8],
++        output: &OutputRoot,
++    ) -> std::io::Result<Self> {
++        let staged =
++            output.stage_with(&destination, |file| file.write_all(contents))?;
++        Ok(Self {
++            destination,
++            contents: Contents::Staged(Arc::new(staged)),
++            owner,
++        })
++    }
+ }
+ 
+ impl Writer {
+@@ -100,7 +131,12 @@ impl Writer {
+ 
+     fn insert(&self, key: &Key<Id>, artifact: &Artifact) -> anyhow::Result<()> {
+         let path = Self::path(key)?;
+-        self.output.write(&path, artifact.contents.as_slice())?;
++        match &artifact.contents {
++            Contents::Memory(contents) => {
++                self.output.write(&path, contents.as_slice())?;
++            }
++            Contents::Staged(staged) => staged.commit()?,
++        }
+         Ok(())
+     }
+ 
+@@ -115,6 +151,20 @@ impl Writer {
+ // Trait implementations
+ // ----------------------------------------------------------------------------
+ 
++impl PartialEq for Contents {
++    fn eq(&self, other: &Self) -> bool {
++        match (self, other) {
++            (Self::Memory(left), Self::Memory(right)) => left == right,
++            (Self::Staged(left), Self::Staged(right)) => {
++                Arc::ptr_eq(left, right)
++            }
++            _ => false,
++        }
++    }
++}
++
++impl Eq for Contents {}
++
+ impl Value for Artifact {}
+ 
+ impl Action<Key<Id>> for Writer {
+@@ -273,7 +323,7 @@ mod tests {
+         let source = source("index.md", "source");
+         let generated = Artifact {
+             destination: "index.html".parse().unwrap(),
+-            contents: std::sync::Arc::default(),
++            contents: super::Contents::Memory(std::sync::Arc::default()),
+             owner: PageOrigin::Generated {
+                 identity: "blog:index".into(),
+                 provenance: None,
+-- 
+2.56.1
+

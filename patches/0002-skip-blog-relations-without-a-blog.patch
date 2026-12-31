@@ -1,0 +1,47 @@
+From 06d62c8999bbad919bbbaa6cba5183ae9b7c7dae Mon Sep 17 00:00:00 2001
+From: lab <lab@localhost>
+Date: Wed, 30 Dec 2026 20:50:06 +0100
+Subject: [PATCH] perf: don't retain source bodies for a blog that isn't
+ configured
+
+`Blog::setup` installs its relations for every project. Without a blog
+instance they have no effect on the output, but a reduction, two selections
+and two coalesces each keep a `DocumentHeader` or `PageDescriptor` per page,
+and both own the complete Markdown body. Map documents to pages directly when
+no blog instance is enabled.
+---
+ .../zensical/src/compat/mkdocs/plugin/blog.rs  | 18 ++++++++++++++++++
+ 1 file changed, 18 insertions(+)
+
+diff --git a/crates/zensical/src/compat/mkdocs/plugin/blog.rs b/crates/zensical/src/compat/mkdocs/plugin/blog.rs
+index 88ea02d..c4b5c31 100644
+--- a/crates/zensical/src/compat/mkdocs/plugin/blog.rs
++++ b/crates/zensical/src/compat/mkdocs/plugin/blog.rs
+@@ -250,6 +250,24 @@ impl Blog {
+ 
+     /// Routes posts before Markdown rendering and preserves ordinary pages.
+     pub fn setup(&self, dependencies: Dependencies<'_>) -> Output {
++        // Without a blog, documents are ordinary pages. The relations below
++        // are skipped, as each of them retains a copy of every source body.
++        // The other streams use `flat_map`, as `filter_map` would send a
++        // removal for each document, which is not free in a `select`.
++        if self.is_empty() {
++            let documents = dependencies.documents;
++            let config = self.config.clone();
++            return Output {
++                pages: documents.map(move |document: &DocumentHeader| {
++                    PageDescriptor::source(&config, document.clone())
++                }),
++                posts: documents.flat_map(|_: &DocumentHeader| Vec::new()),
++                view_pages: documents
++                    .flat_map(|_: &DocumentHeader| Vec::new()),
++                views: documents.flat_map(|_: &DocumentHeader| Vec::new()),
++            };
++        }
++
+         let blog = self.clone();
+         let classified =
+             dependencies
+-- 
+2.56.1
+

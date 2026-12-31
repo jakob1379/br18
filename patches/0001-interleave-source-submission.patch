@@ -1,0 +1,87 @@
+From 2c5cbe2d329806f0efa52a7ff738fb1659196dce Mon Sep 17 00:00:00 2001
+From: lab <lab@localhost>
+Date: Wed, 30 Dec 2026 20:50:06 +0100
+Subject: [PATCH] fix: builds with more than 63,488 files stall forever
+
+The initial scan is delivered as one batch. `run` submits it to the input
+session before it calls `Runner::settle`. The session channel is bounded to 64
+events (zrx-scheduler, `BOOTSTRAP_EVENT_CAPACITY`) of 1,024 changes each
+(`BOOTSTRAP_BATCH_ITEMS`), and it is only drained by `settle`, on the same
+thread. `begin` and `seal` take one event each, so a batch of more than
+62 * 1,024 = 63,488 changes blocks in `send` with nobody left to receive.
+
+Submit one scheduler-native batch at a time with `Revision::emit_from` and
+drive the runner with `Runner::advance` in between, which is the use that both
+methods document. This also bounds the work in flight.
+---
+ crates/zensical/src/lib.rs | 46 +++++++++++++++++++++-----------------
+ 1 file changed, 26 insertions(+), 20 deletions(-)
+
+diff --git a/crates/zensical/src/lib.rs b/crates/zensical/src/lib.rs
+index 370f959..3ee2fee 100644
+--- a/crates/zensical/src/lib.rs
++++ b/crates/zensical/src/lib.rs
+@@ -44,7 +44,7 @@ use std::time::{Duration, Instant};
+ use std::{fs, io, thread};
+ 
+ use zrx::id::Id;
+-use zrx::stream::{Change, Key};
++use zrx::stream::{Advance, Change, Key};
+ 
+ mod compat;
+ mod config;
+@@ -357,26 +357,32 @@ fn run(config_file: &PathBuf, mode: Mode) -> PyResult<bool> {
+                 let mut revision = input
+                     .begin()
+                     .map_err(|err| PyRuntimeError::new_err(err.to_string()))?;
+-                for (key, source) in dependents {
+-                    revision
+-                        .insert(key, Input::new(source, index.clone()))
+-                        .map_err(|err| {
++                let mut pending = dependents
++                    .into_iter()
++                    .map(|(key, source)| Change::Insert(key, source))
++                    .chain(changes)
++                    .map(|change| match change {
++                        Change::Insert(key, source) => Change::Insert(
++                            key,
++                            Input::new(source, index.clone()),
++                        ),
++                        Change::Remove(key) => Change::Remove(key),
++                    });
++
++                // The input channel is bounded and drained by this thread, so
++                // submission is interleaved with execution. Otherwise, sending
++                // blocks forever once a batch exceeds the channel capacity.
++                while revision
++                    .emit_from(&mut pending)
++                    .map_err(|err| PyRuntimeError::new_err(err.to_string()))?
++                    != 0
++                {
++                    while !matches!(
++                        runner.advance().map_err(|err| {
+                             PyRuntimeError::new_err(err.to_string())
+-                        })?;
+-                }
+-                for change in changes {
+-                    match change {
+-                        Change::Insert(key, source) => revision
+-                            .insert(key, Input::new(source, index.clone()))
+-                            .map_err(|err| {
+-                                PyRuntimeError::new_err(err.to_string())
+-                            })?,
+-                        Change::Remove(key) => {
+-                            revision.remove(key).map_err(|err| {
+-                                PyRuntimeError::new_err(err.to_string())
+-                            })?;
+-                        }
+-                    }
++                        })?,
++                        Advance::Idle | Advance::Settled
++                    ) {}
+                 }
+                 input = revision
+                     .seal()
+-- 
+2.56.1
+

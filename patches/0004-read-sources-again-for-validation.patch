@@ -1,0 +1,315 @@
+From 8e71c68c5885f854d69700a78ba04f529ad461b3 Mon Sep 17 00:00:00 2001
+From: lab <lab@localhost>
+Date: Wed, 30 Dec 2026 20:50:08 +0100
+Subject: [PATCH] perf: don't retain every Markdown source for link validation
+
+`References` keeps the complete Markdown of each page until all pages are
+rendered, to resolve spans and to print issues. Keep the source path and a
+hash instead, and read the file again when the spans are resolved. If a file
+has changed in the meantime its links are not checked, and a warning says so.
+---
+ .../src/python/collector/reference.rs         | 94 +++++++++++--------
+ crates/zensical/src/python/issues.rs          | 47 ++++++----
+ crates/zensical/src/workflow.rs               |  3 +-
+ 3 files changed, 86 insertions(+), 58 deletions(-)
+
+diff --git a/crates/zensical/src/python/collector/reference.rs b/crates/zensical/src/python/collector/reference.rs
+index c47b8f1..ad1d44f 100644
+--- a/crates/zensical/src/python/collector/reference.rs
++++ b/crates/zensical/src/python/collector/reference.rs
+@@ -26,15 +26,18 @@
+ //! Reference.
+ 
+ use pyo3::types::PyAnyMethods;
+-use pyo3::{FromPyObject, PyErr, PyResult, Python};
++use pyo3::{FromPyObject, PyResult, Python};
+ use std::fmt::{self, Debug};
++use std::hash::{DefaultHasher, Hash, Hasher};
++use std::io;
+ use std::ops::Deref;
+ use std::slice::Iter;
+-use std::str::FromStr;
+ use std::sync::Arc;
+ 
+ use zrx::stream::Value;
+ 
++use crate::watcher::Source;
++
+ mod footnote;
+ mod link;
+ 
+@@ -74,8 +77,10 @@ pub enum Reference {
+ /// Reference set.
+ #[derive(Clone, Debug, PartialEq, Eq)]
+ pub struct References {
+-    /// Markdown.
+-    markdown: String,
++    /// Source of the Markdown, which is read again when it is needed.
++    source: Source,
++    /// Hash of the Markdown from which the references were extracted.
++    hash: u64,
+     /// Inner set of references.
+     inner: Vec<Reference>,
+ }
+@@ -84,9 +89,8 @@ pub struct References {
+ 
+ /// Shared reference set.
+ ///
+-/// References embed the Markdown they were extracted from, so they're shared
+-/// behind an [`Arc`] to keep a single copy per page alive while joins, site
+-/// snapshots and validation state hold on to them.
++/// References are shared behind an [`Arc`] to keep a single copy per page alive
++/// while joins, site snapshots and validation state hold on to them.
+ #[derive(Clone, Debug, PartialEq, Eq)]
+ pub struct SharedReferences(Arc<References>);
+ 
+@@ -95,10 +99,27 @@ pub struct SharedReferences(Arc<References>);
+ // ----------------------------------------------------------------------------
+ 
+ impl References {
+-    /// Returns the Markdown from which the references were extracted.
+-    #[inline]
+-    pub fn markdown(&self) -> &str {
+-        &self.markdown
++    /// Extracts references without retaining the Markdown they point into.
++    pub fn from_source(source: &Source) -> anyhow::Result<Self> {
++        let markdown = source.read_to_string()?;
++        Ok(Self {
++            source: source.clone(),
++            hash: hash(&markdown),
++            inner: extract(&markdown)?,
++        })
++    }
++
++    /// Reads the Markdown from which the references were extracted.
++    ///
++    /// Spans are only valid for the text they were extracted from, so an error
++    /// is returned if the source has changed since.
++    pub fn markdown(&self) -> io::Result<String> {
++        let markdown = self.source.read_to_string()?;
++        if hash(&markdown) == self.hash {
++            Ok(markdown)
++        } else {
++            Err(io::Error::other("source changed during the build"))
++        }
+     }
+ 
+     /// Returns an iterator over the references.
+@@ -142,32 +163,6 @@ impl Deref for SharedReferences {
+ 
+ // ----------------------------------------------------------------------------
+ 
+-impl FromStr for References {
+-    type Err = PyErr;
+-
+-    /// Parses references from Markdown.
+-    #[inline]
+-    fn from_str(markdown: &str) -> PyResult<Self> {
+-        Python::attach(|py| {
+-            let module = py.import("zensical.collectors")?;
+-
+-            // The references method returns an iterator of references
+-            let iter = module
+-                .call_method1("references", (markdown.as_bytes(),))?
+-                .try_iter()?
+-                .map(|item| item?.extract::<Reference>());
+-
+-            // Collect references into a reference set
+-            Ok(References {
+-                markdown: markdown.to_string(),
+-                inner: iter.collect::<PyResult<_>>()?,
+-            })
+-        })
+-    }
+-}
+-
+-// ----------------------------------------------------------------------------
+-
+ impl<'a> IntoIterator for &'a References {
+     type Item = &'a Reference;
+     type IntoIter = Iter<'a, Reference>;
+@@ -193,3 +188,28 @@ impl Debug for Reference {
+         }
+     }
+ }
++
++// ----------------------------------------------------------------------------
++// Functions
++// ----------------------------------------------------------------------------
++
++/// Extracts references from Markdown.
++fn extract(markdown: &str) -> PyResult<Vec<Reference>> {
++    Python::attach(|py| {
++        let module = py.import("zensical.collectors")?;
++
++        // The references method returns an iterator of references
++        module
++            .call_method1("references", (markdown.as_bytes(),))?
++            .try_iter()?
++            .map(|item| item?.extract::<Reference>())
++            .collect()
++    })
++}
++
++/// Computes the hash that ties spans to the text they were extracted from.
++fn hash(markdown: &str) -> u64 {
++    let mut hasher = DefaultHasher::new();
++    markdown.hash(&mut hasher);
++    hasher.finish()
++}
+diff --git a/crates/zensical/src/python/issues.rs b/crates/zensical/src/python/issues.rs
+index 0909f87..777bc87 100644
+--- a/crates/zensical/src/python/issues.rs
++++ b/crates/zensical/src/python/issues.rs
+@@ -42,7 +42,7 @@ use crate::path::SourcePath;
+ use super::collector::reference::{
+     LinkKind, LinkReference, LinkReferenceKind, Reference,
+ };
+-use super::collector::{Anchors, SharedReferences};
++use super::collector::{Anchors, References, SharedReferences};
+ use super::span::Span;
+ 
+ mod error;
+@@ -129,8 +129,8 @@ pub enum Issue {
+ /// Issues.
+ #[derive(Clone, Debug, PartialEq, Eq)]
+ pub struct Issues<'a> {
+-    /// Markdown contents for printing errors.
+-    contents: HashMap<SourcePath, &'a str>,
++    /// References with access to the Markdown for printing errors.
++    contents: HashMap<SourcePath, &'a References>,
+     /// Inner set of issues.
+     inner: Vec<Issue>,
+ }
+@@ -179,7 +179,8 @@ impl<'a> Issues<'a> {
+     /// Create a new set of issues.
+     ///
+     /// The settled validation relation outlives construction and printing, so
+-    /// source text, anchors and unresolved autorefs remain borrowed. This
++    /// anchors and unresolved autorefs remain borrowed, and the source text of
++    /// a page is only read for the time its references are collected. This
+     /// iterator boundary must not materialize owned values: doing so would
+     /// duplicate the largest validation payloads at peak.
+     ///
+@@ -211,7 +212,7 @@ impl<'a> Issues<'a> {
+                 .expect("provider identity must be a canonical source path");
+ 
+             // Associate anchors with their location for lookup
+-            contents.insert(path.clone(), references.markdown());
++            contents.insert(path.clone(), &**references);
+             anchor_map.insert(
+                 path.as_str().to_string(),
+                 anchors
+@@ -220,6 +221,16 @@ impl<'a> Issues<'a> {
+                     .collect::<HashSet<_>>(),
+             );
+ 
++            // Spans can't be resolved against a source that has changed
++            let markdown = match references.markdown() {
++                Ok(markdown) => markdown,
++                Err(error) => {
++                    eprintln!("WARNING -  Links of {path} not checked: {error}");
++                    continue;
++                }
++            };
++            let markdown = markdown.as_str();
++
+             // Collect all links for each page for cross-page checking later.
+             // Definitions used by an image are validated like inline images.
+             // Shared definitions are also checked as ordinary page links.
+@@ -227,7 +238,6 @@ impl<'a> Issues<'a> {
+             let mut link_defs_used = HashSet::default();
+             for reference in references.iter() {
+                 if let Reference::LinkReference(link) = reference {
+-                    let markdown = references.markdown();
+                     let id = to_id(&markdown[link.id.start..link.id.end]);
+                     match link.kind {
+                         LinkReferenceKind::Image => {
+@@ -243,34 +253,30 @@ impl<'a> Issues<'a> {
+             #[allow(clippy::case_sensitive_file_extension_comparisons)]
+             for reference in references.iter() {
+                 if let Reference::Link(link) = reference {
+-                    let href =
+-                        &references.markdown()[link.href.start..link.href.end];
++                    let href = &markdown[link.href.start..link.href.end];
+                     if !href.starts_with("http://")
+                         && !href.starts_with("https://")
+                     {
+                         mappings.push((
+                             link.href,
+-                            href,
++                            href.to_string(),
+                             link.kind == LinkKind::Image,
+                         ));
+                     }
+                 }
+                 if let Reference::LinkDefinition(link) = reference {
+-                    let href =
+-                        &references.markdown()[link.href.start..link.href.end];
++                    let href = &markdown[link.href.start..link.href.end];
+                     if !href.starts_with("http://")
+                         && !href.starts_with("https://")
+                     {
+-                        let id = to_id(
+-                            &references.markdown()[link.id.start..link.id.end],
+-                        );
++                        let id = to_id(&markdown[link.id.start..link.id.end]);
+                         if image_defs.contains(&id) {
+-                            mappings.push((link.href, href, true));
++                            mappings.push((link.href, href.to_string(), true));
+                         }
+                         if !image_defs.contains(&id)
+                             || link_defs_used.contains(&id)
+                         {
+-                            mappings.push((link.href, href, false));
++                            mappings.push((link.href, href.to_string(), false));
+                         }
+                     }
+                 }
+@@ -282,7 +288,6 @@ impl<'a> Issues<'a> {
+             let mut note_defs = HashMap::default();
+ 
+             // 1st pass - collect link and footnote definitions
+-            let markdown = references.markdown();
+             for reference in references.iter() {
+                 match reference {
+                     Reference::LinkDefinition(link) => {
+@@ -411,6 +416,7 @@ impl<'a> Issues<'a> {
+         for (base, mappings) in link_map {
+             let base_path = Path::new(base.as_str());
+             for (span, href, image) in mappings {
++                let href = href.as_str();
+                 // Network-path references are external URLs. Rooted paths are
+                 // resolved from docs_dir only when the MkDocs setting is enabled.
+                 if href.starts_with("//") {
+@@ -680,8 +686,11 @@ impl<'a> Issues<'a> {
+                 );
+ 
+             // Obtain Markdown source
+-            let source =
+-                self.contents.get(issue.path()).copied().unwrap_or_default();
++            let source = self
++                .contents
++                .get(issue.path())
++                .and_then(|references| references.markdown().ok())
++                .unwrap_or_default();
+ 
+             // Create and print report
+             builder
+diff --git a/crates/zensical/src/workflow.rs b/crates/zensical/src/workflow.rs
+index ab4431e..6afdd4f 100644
+--- a/crates/zensical/src/workflow.rs
++++ b/crates/zensical/src/workflow.rs
+@@ -724,8 +724,7 @@ fn collect_references(
+     files
+         .filter(move |id: &Id| matcher.is_match(id).expect("invariant"))
+         .map(|source: &Input| {
+-            let references: References =
+-                source.source.read_to_string()?.parse()?;
++            let references = References::from_source(&source.source)?;
+             Ok::<_, anyhow::Error>(SharedReferences::from(references))
+         })
+ }
+-- 
+2.56.1
+

@@ -1,0 +1,52 @@
+From 31aa8fc4844ae92c50feab84b826001fcc9c5893 Mon Sep 17 00:00:00 2001
+From: lab <lab@localhost>
+Date: Thu, 31 Dec 2026 01:45:39 +0100
+Subject: [PATCH] perf: do not visit all candidates when an unknown selection
+ is removed
+
+`Select::remove_selection` resolves one pair evaluation per candidate, also if
+the key was never selected. `filter_map` emits a removal for each input that it
+rejects, so a relation of N candidates and N rejected inputs costs N * N key
+concatenations. With 20,000 pages in Zensical this takes minutes.
+---
+ .../zrx-stream/src/stream/operator/select.rs  | 20 +++++++++++--------
+ 1 file changed, 12 insertions(+), 8 deletions(-)
+
+diff --git a/crates/zrx-stream/src/stream/operator/select.rs b/crates/zrx-stream/src/stream/operator/select.rs
+index d291477..887c9a7 100644
+--- a/crates/zrx-stream/src/stream/operator/select.rs
++++ b/crates/zrx-stream/src/stream/operator/select.rs
+@@ -393,18 +393,22 @@ where
+         emit: &mut Emitter<'_, Key<I>, P::Output>,
+     ) {
+         emit.resolve_at::<SelectionEvaluation>(key.clone());
++
++        // Pairs are only evaluated for an accepted selection. Removals of keys
++        // that were never selected are common, as `filter_map` emits them, and
++        // must not visit all candidates.
++        let Some(selection) = self.selections.remove(key) else {
++            self.publication.remove_selection(revision, key, false);
++            return;
++        };
+         for candidate in self.candidates.keys() {
+             emit.resolve_at::<PairEvaluation>(key.concat(candidate));
+         }
+-        let selection = self.selections.remove(key);
+-        if let Some(selection) = &selection {
+-            for candidate in &selection.members {
+-                self.publication
+-                    .remove_member(revision, key, candidate, emit);
+-            }
++        for candidate in &selection.members {
++            self.publication
++                .remove_member(revision, key, candidate, emit);
+         }
+-        self.publication
+-            .remove_selection(revision, key, selection.is_some());
++        self.publication.remove_selection(revision, key, true);
+     }
+ }
+ 
+-- 
+2.56.1
+
