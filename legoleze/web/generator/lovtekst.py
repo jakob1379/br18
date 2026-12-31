@@ -27,8 +27,15 @@ UDEN_MARKERING = {
 }
 NIVEAUER = {"Bog": "bog", "Afsnit": "afs", "Kapitel": "kap", "Bilag": "bilag", "BilagTilBemaerkninger": "bembilag"}
 PARAGRAFFER = {"Paragraf", "IkraftCentreretParagraf", "AendringCentreretParagraf"}
-OVERSKRIFTSFORMAT = re.compile(r"(?:Overskriftstekst|Tekstoverskrift|Afsnitsoverskrift|Kapiteloverskrift)(\d?)")
-NUMMER_UDEN_TITEL = re.compile(r"\W*(?:kapitel|artikel)\s+(?:\d+|[ivxlc]+)\s?[a-z]?\W*", re.IGNORECASE)
+OVERSKRIFTSFORMAT = re.compile(r"(?:Overskriftstekst|Overskriftsnummer|Tekstoverskrift|Afsnitsoverskrift|Kapiteloverskrift)(\d?)")
+# Ordene i den rækkefølge, de indeholder hinanden.
+NUMMERORD = ("del", "afsnit", "kapitel", "afdeling", "underafsnit", "artikel", "article")
+NUMMER_UDEN_TITEL = re.compile(rf"\W*({'|'.join(NUMMERORD)})\s+(?:\d+\s?[a-z]?|[ivxlc]+(?:\s?[a-z])?|[a-z])\W*", re.IGNORECASE)
+PARAGRAF_ALENE = re.compile(r"§\s?\d+\s?[a-zæøå]?\s?\.?")
+# Overskriftsnummer er også brugt til underskrifter, titelblade og hele sætninger.
+IKKE_OVERSKRIFT = re.compile(r"[^\w§]|[a-zæøå](?![).])|§?[\W\d_]*$|(?i:på .* vegne|kopi til:?)$")
+NUMMERERET = re.compile(r"\d|§|[a-z][.)]|[ivx]+\.|(?:nr\.|til|ad) ", re.IGNORECASE)
+SAETNINGSSLUT = re.compile(r"(?<!m\.v)(?<!mv)[.:;,…]$")
 OVERORDNET = re.compile(r"\W*(?:kapitel|artikel|bilag|afsnit|til §)", re.IGNORECASE)
 PUNKTNUMMER = re.compile(r"(\d{1,2}(?:\.\d{1,2})*)\.?(?![\d.])")
 FORMATER = {"Bold": "strong", "Italic": "em", "Underline": "u", "Superscript": "sup", "Subscript": "sub"}
@@ -86,7 +93,8 @@ def kundgjort(fil: Path) -> tuple[str, str] | None:
 
 def omsaet(fil: Path, id: str, kilde: str) -> str:
     rod = ElementTree.fromstring(gzip.decompress(fil.read_bytes()))
-    omsaetter = Omsaetter(numre_til_titler(rod))
+    layoutparagraffer = pak_layouttabeller_ud(rod)
+    omsaetter = Omsaetter(*nummerlinjer(rod), layoutparagraffer | bilagsparagraffer(rod))
     blokke = omsaetter.blokke(rod)
     omsaetter.ukendte |= {barn.tag for blad in rod.iter() if blad.tag in ("Char", "Explicatus") for barn in blad}
     if omsaetter.ukendte:
@@ -136,10 +144,38 @@ def fed(tekst: str, klasse: str = "") -> list[str]:
     return [f"<strong{f' class="{klasse}"' if klasse else ''}>{tekst}</strong>"] if tekst else []
 
 
+def linjetekst(e: ElementTree.Element) -> str:
+    return ren(" ".join("".join(c.text or "" for c in barn.iter("Char")) for barn in e if barn.tag == "Linea")).strip()
+
+
+def kun_linjer(e: ElementTree.Element) -> bool:
+    """Om e kun er løbende tekst, evt. med fodnoter, uden liste, tabel eller figur."""
+    dele = [del_ for barn in e for del_ in (barn if barn.tag == "Linea" else [barn])]
+    return e.tag in ("Exitus", "Rubrica") and {del_.tag for del_ in dele} <= {"Char", "Nota"}
+
+
+def er_paragraflinje(e: ElementTree.Element) -> bool:
+    return kun_linjer(e) and bool(PARAGRAF_ALENE.fullmatch(linjetekst(e)))
+
+
+def i_lister(rod: ElementTree.Element) -> set[ElementTree.Element]:
+    return {e for punkt in rod.iter("Indentatio") for e in punkt.iter("Exitus")}
+
+
 def stil(e: ElementTree.Element) -> int:
     """Overskriftens niveau i kildens eget format, eller 0, når teksten ikke er en overskrift."""
     format_ = OVERSKRIFTSFORMAT.search(e.get("formaForma", ""))
-    return min(int(format_[1] or 1), 3) if format_ else 0
+    if not format_ or format_[0].startswith("Overskriftsnummer") and not er_overskriftsnummer(linjetekst(e)):
+        return 0
+    return min(int(format_[1] or 1), 3)
+
+
+def er_overskriftsnummer(tekst: str) -> bool:
+    if not tekst or IKKE_OVERSKRIFT.match(tekst):
+        return False
+    if not SAETNINGSSLUT.search(tekst):
+        return len(tekst) <= 250
+    return bool(NUMMERERET.match(tekst)) and len(tekst) <= 100
 
 
 def led(e: ElementTree.Element) -> Iterator[ElementTree.Element]:
@@ -149,26 +185,72 @@ def led(e: ElementTree.Element) -> Iterator[ElementTree.Element]:
     if e.tag in ("Meta", "Table", "Nota", "AendringNyTekst"):
         return
     for barn in e:
-        if not (barn.tag == "Linea" and e.tag in ("Exitus", "Rubrica") or barn.tag == "Rubrica" and e.tag in NIVEAUER):
+        if not (barn.tag in ("Linea", "Nota") and e.tag in ("Exitus", "Rubrica") or barn.tag == "Rubrica" and e.tag in NIVEAUER):
             yield from led(barn)
 
 
-def numre_til_titler(rod: ElementTree.Element) -> dict[ElementTree.Element, ElementTree.Element]:
-    """For hver titel, der står lige efter et bart "Kapitel 1" eller "Artikel 1": elementet med nummeret."""
-    ud, forrige = {}, None
+def er_titel(e: ElementTree.Element, tekst: str) -> bool:
+    """Om teksten lige efter et bart nummer er nummerets titel og ikke bestemmelsens første linje."""
+    if PUNKTNUMMER.match(tekst):
+        return False
+    if stil(e) or "Kapitelnummer" in e.get("formaForma", ""):
+        return True
+    return tekst[0].isupper() and not tekst.startswith("Stk") and len(tekst) <= 200 and kun_linjer(e) and not SAETNINGSSLUT.search(tekst)
+
+
+def nummerlinjer(rod: ElementTree.Element) -> tuple[dict[ElementTree.Element, ElementTree.Element], dict[ElementTree.Element, str]]:
+    """Titler, der står lige efter et bart nummer, med elementet med nummeret, og ordet i hver linje som "Kapitel 1" og "Artikel 1".
+
+    Et nummer uden overskriftsformat tæller kun uden for lister og citater, medmindre titlen har et overskriftsformat.
+    """
+    titler, linjer, forrige = {}, {}, None
+    liste = i_lister(rod)
     for e in led(rod):
         if e.tag not in ("Exitus", "Rubrica"):
             forrige = None
             continue
-        tekst = ren(" ".join("".join(c.text or "" for c in barn.iter("Char")) for barn in e if barn.tag == "Linea")).strip()
-        kun_tekst = {barn.tag for barn in e.iter()} <= {e.tag, "Linea", "Char"}
-        if not tekst and kun_tekst:
+        tekst, alene = linjetekst(e), kun_linjer(e)
+        if not tekst and alene:
             continue
-        er_nummer = bool(NUMMER_UDEN_TITEL.fullmatch(tekst))
-        if forrige is not None and tekst and stil(e) and not er_nummer and not PUNKTNUMMER.match(tekst):
-            ud[e] = forrige
-        forrige = e if er_nummer and kun_tekst else None
-    return ud
+        nummer = NUMMER_UDEN_TITEL.fullmatch(tekst)
+        if nummer and (stil(e) or tekst[0].isupper() and tekst[-1] not in ",:" and e not in liste):
+            linjer[e] = nummer[1].lower()
+        elif forrige is not None and tekst and not nummer and er_titel(e, tekst):
+            foer = NUMMER_UDEN_TITEL.fullmatch(linjetekst(forrige))
+            if foer and stil(e):
+                linjer[forrige] = foer[1].lower()
+            if forrige in linjer or not foer:
+                titler[e] = forrige
+        punkt = "Overskriftsnummer" in e.get("formaForma", "") and PUNKTNUMMER.fullmatch(tekst)
+        forrige = e if alene and (nummer or punkt) else None
+    return titler, linjer
+
+
+def bilagsparagraffer(rod: ElementTree.Element) -> set[ElementTree.Element]:
+    """Linjer i bilag, der kun er et paragrafnummer."""
+    return {e for bilag in rod.iter() if bilag.tag.startswith("Bilag") for e in led(bilag) if er_paragraflinje(e)} - i_lister(rod)
+
+
+def pak_layouttabeller_ud(rod: ElementTree.Element) -> set[ElementTree.Element]:
+    """Erstat tabeller med én kolonne, der kun stiller lovens paragraffer op, med deres indhold. Svaret er paragrafnumrene.
+
+    Løber numrene ikke fra § 1 og op, er tabellerne citater i en vejledning, og de bliver stående.
+    """
+    tabeller = {}
+    for tabel in led(rod):
+        if tabel.tag != "Table" or any([felt.tag for felt in tr] != ["Td"] for tr in tabel.iter("Tr")):
+            continue
+        if linjer := [e for e in tabel.iter("Exitus") if er_paragraflinje(e)]:
+            tabeller[tabel] = linjer
+    paragraffer = [e for linjer in tabeller.values() for e in linjer]
+    raekke = [int(re.search(r"\d+", linjetekst(e))[0]) for e in paragraffer]
+    if not raekke or raekke[0] != 1 or raekke != sorted(raekke):
+        return set()
+    for foraelder in list(rod.iter()):
+        for tabel in [barn for barn in foraelder if barn in tabeller]:
+            sted = list(foraelder).index(tabel)
+            foraelder[sted : sted + 1] = [e for barn in tabel for e in (barn[0] if barn.tag == "Tr" else [barn])]
+    return set(paragraffer)
 
 
 def markeret(maerke: str, blokke: list[str]) -> list[str]:
@@ -180,8 +262,15 @@ def markeret(maerke: str, blokke: list[str]) -> list[str]:
 
 
 class Omsaetter:
-    def __init__(self, nummer_til: dict[ElementTree.Element, ElementTree.Element]) -> None:
+    def __init__(
+        self, nummer_til: dict[ElementTree.Element, ElementTree.Element], ord_i: dict[ElementTree.Element, str], paragraflinjer: set[ElementTree.Element]
+    ) -> None:
         self.nummer_til = nummer_til
+        self.ord_i = ord_i
+        self.paragraflinjer = paragraflinjer
+        self.ord_uden_niveau = sorted({ord_ for e, ord_ in ord_i.items() if not stil(e)}, key=NUMMERORD.index)
+        self.ordniveau: dict[str, int] = {}
+        self.bilag = ""
         self.flyttet = set(nummer_til.values())
         self.har_figurer = False
         self.noter: list[str] = []
@@ -192,6 +281,7 @@ class Omsaetter:
         self.grund = 2
         self.punktnumre: dict[str, int] = {}
         self.forskudt = (0, 0)
+        self.til_paragraf = 0
 
     def overskrift(self, niveau: int, titel: str, anker: str = "") -> str:
         """Overskriften på kildens niveau, men aldrig mere end ét niveau under den, den hører til."""
@@ -201,16 +291,25 @@ class Omsaetter:
         self.over.append((niveau, vist))
         return f"{'#' * vist} {titel} {{ {f'#{anker} ' if anker else ''}data-search-exclude }}"
 
+    def er_overskrift(self, e: ElementTree.Element) -> bool:
+        return bool(stil(e)) or e in self.nummer_til or e in self.ord_i or e in self.paragraflinjer
+
     def rubrik(self, e: ElementTree.Element, titel: str) -> str:
         """Overskriften for en Rubrica eller Exitus. Et punktnummer bestemmer niveauet: 1.1 står under 1.
 
         Uden nummer følger overskriften den sidste nummererede i samme eller et højere format.
         """
-        if (nummer := self.nummer_til.pop(e, None)) is not None:
-            tekst = self.inline(nummer).strip()
+        if e in self.paragraflinjer:
+            return self.overskrift(self.paragrafniveau(), titel, self.anker(f"{self.bilag}p{numre(linjetekst(e))[0]}"))
+        nummer = self.nummer_til.pop(e, None)
+        if (linje_ := e if nummer is None else nummer) in self.ord_i:
+            tekst = titel if nummer is None else self.inline(nummer).strip()
             self.forskudt = (0, 0)
-            anker = self.anker("-".join(re.findall(r"\w+", re.sub(r"<[^>]+>", "", tekst).lower())))
-            return self.overskrift(self.grund - 1 + (stil(nummer) or stil(e)), f"{tekst} – {re.sub(r'^[–-] *', '', titel)}", anker)
+            anker = self.anker(self.bilag + "-".join(re.findall(r"\w+", linjetekst(linje_).lower())))
+            samlet = tekst if nummer is None else f"{tekst} – {re.sub(r'^[–-] *', '', titel)}"
+            return self.overskrift(self.nummerniveau(linje_, e), samlet, anker)
+        if nummer is not None:
+            titel = f"{self.inline(nummer).strip()} {titel}"
         niveau = self.grund - 1 + stil(e)
         ren_titel = re.sub(r"<[^>]+>", "", titel)
         if punktnummer := PUNKTNUMMER.match(ren_titel):
@@ -219,11 +318,31 @@ class Omsaetter:
             niveau = self.punktnumre[over] + 1 if over in self.punktnumre else max(niveau, self.grund + dybde)
             self.forskudt = (stil(e), niveau - (self.grund - 1 + stil(e)))
             self.punktnumre[punktnummer[1]] = niveau
-        elif stil(e) < self.forskudt[0] or OVERORDNET.match(ren_titel):
+            return self.overskrift(niveau, titel, self.anker(f"{self.bilag}nr-{punktnummer[1].replace('.', '-')}"))
+        if stil(e) < self.forskudt[0] or OVERORDNET.match(ren_titel):
             self.forskudt = (0, 0)
         else:
             niveau += self.forskudt[1]
+        if til := re.match(r"\W*til (§|nr)", ren_titel, re.IGNORECASE):
+            if til[1] == "§":
+                self.til_paragraf = niveau
+            elif self.til_paragraf:
+                niveau = self.til_paragraf + 1
         return self.overskrift(niveau, titel)
+
+    def nummerniveau(self, nummer: ElementTree.Element, titel: ElementTree.Element) -> int:
+        """Nummerets eget format bestemmer niveauet. Ellers gør ordet: artikler står under kapitler, og alle artikler ens."""
+        ord_ = self.ord_i[nummer]
+        if stil(nummer):
+            niveau = self.grund - 1 + stil(nummer)
+        else:
+            efter_ord = self.grund + self.ord_uden_niveau.index(ord_)
+            niveau = max(efter_ord, self.grund - 1 + stil(titel)) if stil(titel) else self.ordniveau.get(ord_, efter_ord)
+        self.ordniveau[ord_] = niveau
+        return niveau
+
+    def paragrafniveau(self) -> int:
+        return max([self.grund, *(niveau for ord_, niveau in self.ordniveau.items() if ord_ not in ("artikel", "article"))]) + 1
 
     def anker(self, navn: str) -> str:
         self.ankre[navn] += 1
@@ -327,7 +446,7 @@ class Omsaetter:
             return fed(esc(e.text).strip())
         if tag == "Rubrica":
             titel = self.inline(e).strip()
-            if titel and not citat and stil(e):
+            if titel and not citat and self.er_overskrift(e):
                 return [self.rubrik(e, titel)]
             return fed(titel, "" if citat else "mellemrubrik")
         if tag in NIVEAUER:
@@ -340,12 +459,15 @@ class Omsaetter:
                 return [*fed(titel), *boern(uden=uden)]
             anker = self.anker(sti + NIVEAUER[tag] + nummer)
             self.punktnumre.clear()
+            self.ordniveau.clear()
             self.forskudt = (0, 0)
-            grund = self.grund
+            self.til_paragraf = 0
+            grund, bilag = self.grund, self.bilag
             overskrift = self.overskrift(grund, titel, anker)
-            self.grund += tag.startswith("Bilag")
-            blokke = boern(f"{anker}-" if tag == "Bilag" else sti, uden=uden)
-            self.grund = grund
+            if i_bilag := tag.startswith("Bilag"):
+                self.grund, self.bilag = grund + 1, f"{anker}-"
+            blokke = boern(self.bilag if i_bilag else sti, uden=uden)
+            self.grund, self.bilag = grund, bilag
             return [overskrift, *blokke]
         if tag == "Ikraft":
             self.ikraft += 1
@@ -356,7 +478,7 @@ class Omsaetter:
             anker = self.anker(f"{sti}p{nummer}")
             flere = numre(betegnelse)[1:] if betegnelse.startswith("§§") else []
             ekstra = "".join(f'<span id="{self.anker(f"{sti}p{n}")}"></span>' for n in flere)
-            return [self.overskrift(self.grund + 1, esc(betegnelse), anker), ekstra, *boern(anker)]
+            return [self.overskrift(self.paragrafniveau(), esc(betegnelse), anker), ekstra, *boern(anker)]
         if tag == "Stk":
             anker = f"{sti}-stk{nummer or 1}"
             attribut = f' id="{(anker := self.anker(anker))}"' if i_paragraf else ""
@@ -392,7 +514,7 @@ class Omsaetter:
 
         def toem() -> None:
             if tekst := " ".join(loeb).strip():
-                ud.append(self.rubrik(e, tekst) if stil(e) and not citat else linje(tekst))
+                ud.append(self.rubrik(e, tekst) if self.er_overskrift(e) and not citat else linje(tekst))
             loeb.clear()
 
         for barn in e:
