@@ -306,6 +306,8 @@ class AfsnitTest(unittest.TestCase):
         for anker in ("ikraft", "ikraft1-p6", "ikraft2-p13"):
             self.assertIn(f"{{ #{anker} data-search-exclude }}", ud)
         self.assertIn(f"## {love} {{ #ikraft data-search-exclude }}\n\nLov nr. 560", ud)
+        uden_punktum = afsnit(kapitel + ikraft("Lov nr 278 af 6. maj 1993 indeholder:", "§ 3"))
+        self.assertEqual(overskrifter(uden_punktum), [(2, "Kapitel 1"), (3, "§ 11."), (2, love), (3, "§ 3")])
         anordning = afsnit(ikraft("Kongelig anordning nr. 573 af 9. august 1990 indeholder:", "§ 2"))
         self.assertEqual(overskrifter(anordning)[0], (2, "Ikrafttrædelses- og overgangsbestemmelser i ændringsanordninger"))
         self.assertEqual(overskrifter(afsnit(f"<Ikraft>{exitus('1) Matrikul træder i Kraft den 1. Jan. 1844.')}</Ikraft>")), [])

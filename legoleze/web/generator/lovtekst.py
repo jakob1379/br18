@@ -598,7 +598,7 @@ class Omsaetter:
     def ikraftoverskrift(self, e: ElementTree.Element) -> list[str]:
         """Overskriften over den første bestemmelse, der nævner sin ændringslov ved nummer. Forordninger fra 1800-tallet gør ikke."""
         tekst = ren("".join(e.itertext())).strip()
-        if "ikraft" in self.ankre or not re.search(r"\bnr\. ?\d", tekst):
+        if "ikraft" in self.ankre or not re.search(r"\bnr\.? ?\d", tekst):
             return []
         forskrifter = "ændringsanordninger" if re.match(r"(kongelig )?anordning\b", tekst, re.IGNORECASE) else "ændringslove"
         return [self.overskrift(2, f"Ikrafttrædelses- og overgangsbestemmelser i {forskrifter}", self.anker("ikraft"))]
