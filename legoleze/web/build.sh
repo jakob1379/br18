@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-# Zensical holder omkring 4,8 GB plus filcache på de rigtige data; uden loft sender det maskinen i swap. Er under 9 GB ledige, bruges det lave loft, som byggeriet lige netop kan være i. Uden systemd (CI) bygges der uden loft.
+# Uden loft sender byggeriet maskinen i swap. Er under 9 GB ledige, bruges det lave loft; målingerne står i LIMITS.md. Uden systemd (CI) bygges der uden loft.
 if [[ -z ${LEGOLEZE_BUILD_LOFT:-} ]]; then
   graenser=(-p MemoryHigh=7G -p MemoryMax=8G -p MemorySwapMax=2G)
   ledig=$(awk '/^MemAvailable:/ {print $2}' /proc/meminfo 2>/dev/null || true)
