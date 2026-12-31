@@ -219,9 +219,16 @@ class AfsnitTest(unittest.TestCase):
         }.items():
             with self.subTest(navn):
                 self.assertNotIn("{ #", afsnit(xml).removeprefix(OVERSKRIFT))
-        for tekst_ in ("Den gælder.", "1. Den gælder", "Stk. 2. …", "I denne aftale forstås ved:"):
+        for tekst_ in (
+            "Den gælder.", "1. Den gælder", "Stk. 2. …", "I denne aftale forstås ved:", "I dette direktiv forstås ved", "Unionen er en juridisk person.«",
+            "De kontraherende stater kan tiltræde denne overenskomst ved", "De kompetente myndigheder i de to stater skal", "Denne konvention finder anvendelse",
+            "Med henblik på anvendelsen af denne konvention", "Det i henhold til artikel 52 nedsatte udvalg har ligeledes til opgave",
+        ):
             with self.subTest(tekst_):
                 self.assertEqual(overskrifter(afsnit(exitus("Artikel 5", ex="Center") + exitus(tekst_, ex="Center"))), [(2, "Artikel 5")])
+        for titel in ("Den lovgivning som overenskomsten finder anvendelse på", "Den valuta, som anvendes", "Generelle kriterier for CIU'er", "Borgeren skal medvirke"):
+            with self.subTest(titel):
+                self.assertEqual(overskrifter(afsnit(exitus("Artikel 5", ex="Center") + exitus(titel, ex="Center"))), [(2, f"Artikel 5 – {titel}")])
 
     def test_overskriftsnummer_er_en_overskrift_undtagen_underskrift_titelblad_og_saetninger(self) -> None:
         under = exitus("1.", "Overskriftsnummer1").replace("</Linea>", f"</Linea>{linea('Forhold')}")
@@ -232,9 +239,14 @@ class AfsnitTest(unittest.TestCase):
         self.assertIn("## 1. Forhold { #nr-1 data-search-exclude }", ud)
         self.assertIn("### 1.1. Prøvetid { #nr-1-1 data-search-exclude }", ud)
         for tekst_ in ("…", "[navn udeladt]", "(modul G)", "af 6. maj 2024", "På klagenævnets vegne", "Kopi til:", "Redegørelsen skal indeholde:",
-                       "»§ 7. Arbejdstid", "4.2", "1.3. " + "Alle journaler skal være læselige. " * 4):
+                       "»§ 7. Arbejdstid", "4.2", "1.3. " + "Alle journaler skal være læselige. " * 4,
+                       "8.2. De tekniske krav, der indgår i den danske Radiogrænseflade nr. 00 032, skal overholdes.",
+                       "1. A 16,1 som midlertidig tavle skal se ud som vist i figur 1."):
             with self.subTest(tekst_):
                 self.assertEqual(overskrifter(afsnit(exitus(tekst_, "Overskriftsnummer1") + exitus("Brødtekst."))), [])
+        for tekst_ in ("5.1 Markedsføring skal være saglig.", "7. Markedsføring på internettet.", "4.1 Hændelser, der skal indberettes:"):
+            with self.subTest(tekst_):
+                self.assertEqual(overskrifter(afsnit(exitus(tekst_, "Overskriftsnummer1") + exitus("Brødtekst."))), [(3 if "." in tekst_.split()[0][:-1] else 2, tekst_)])
         for forma in ("TabelOverskrift", "Kapitelnummer"):
             self.assertEqual(overskrifter(afsnit(exitus("§ 33, stk. 1:", forma))), [])
 

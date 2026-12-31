@@ -29,14 +29,17 @@ UDEN_MARKERING = {
 NIVEAUER = {"Bog": "bog", "Afsnit": "afs", "Kapitel": "kap", "Bilag": "bilag", "BilagTilBemaerkninger": "bembilag"}
 PARAGRAFFER = {"Paragraf", "IkraftCentreretParagraf", "AendringCentreretParagraf"}
 OVERSKRIFTSFORMAT = re.compile(r"(?:Overskriftstekst|Overskriftsnummer|Tekstoverskrift|Afsnitsoverskrift|Kapiteloverskrift)(\d?)")
-# Ordene i den rækkefølge, de indeholder hinanden.
 NUMMERORD = ("del", "afsnit", "kapitel", "afdeling", "underafsnit", "artikel", "article")
 NUMMER_UDEN_TITEL = re.compile(rf"\W*({'|'.join(NUMMERORD)})\s+(?:\d+\s?[a-z]?|[ivxlc]+(?:\s?[a-z])?|[a-z])\W*", re.IGNORECASE)
 PARAGRAF_ALENE = re.compile(r"§\s?\d+\s?[a-zæøå]?\s?\.?")
-# Overskriftsnummer er også brugt til underskrifter, titelblade og hele sætninger.
 IKKE_OVERSKRIFT = re.compile(r"[^\w§]|[a-zæøå](?![).])|§?[\W\d_]*$|(?i:på .* vegne|kopi til:?)$")
 NUMMERERET = re.compile(r"\d|§|[a-z][.)]|[ivx]+\.|(?:nr\.|til|ad) ", re.IGNORECASE)
-SAETNINGSSLUT = re.compile(r"(?<!m\.v)(?<!mv)[.:;,…]$")
+SAETNINGSSLUT = re.compile(r"(?<!m\.v)(?<!mv)[.:;,…][«”]?$")
+PLIGT = re.compile(r"\bskal\b(?! være\b).*\.$")
+INDLEDNING = re.compile(
+    r"(?:Med henblik på|(?:De|Den|Det|Denne|Dette|Medlemsstaterne)\b(?:(?!\b(?:der|som)\b)[^,])*\b(?:er|finder|har|kan|skal))\b"
+    r"|.*(?<!['’])\b(?:at|er|især|skal|som|udtrykket|ved)$"
+)
 OVERORDNET = re.compile(r"\W*(?:kapitel|artikel|bilag|afsnit|til §)", re.IGNORECASE)
 PUNKTNUMMER = re.compile(r"(\d{1,2}(?:\.\d{1,2})*)\.?(?![\d.])")
 FORMATER = {"Bold": "strong", "Italic": "em", "Underline": "u", "Superscript": "sup", "Subscript": "sub"}
@@ -53,11 +56,9 @@ HAENGER_PAA_NAESTE = re.compile(r"(\s|[(\[»/]|\S-|\s[”\"])$")
 HAENGER_PAA_FORRIGE = re.compile(r"(\s|[,.;:?!)\]«]|-\w)")
 DELT = re.compile(r"^[A-HJ-ZÆØÅ]\n[A-ZÆØÅ]{2,}$|\b[A-Z]{2}\n[x\d]$|(^|\s)[a-hj-zæø]\n[a-hj-zæø]$")
 DELT_EFTER_SAENKET = re.compile(r"[a-z]-|\d+$")
-# ¬ er et orddelingstegn mellem to små bogstaver, undtagen hvor det ene stykke er et helt ord, og ellers et linjeskift.
 MELLEM_HELE_ORD = re.compile(r"(?<=\bnye)¬+(?=[a-zæøå])|(?<=\bog)¬+(?=[a-zæøå])|(?<=\bskal)¬+(?=[a-zæøå])|(?<=[a-zæøå])¬+(?=(?:den|derfor|efter|for|i|og|som|til)\b|[a-z]\))")
 ORDDELING = re.compile(r"(?<=[a-zæøå])¬+(?=[a-zæøå])")
 MELLEMRUM_EFTER_NOTE = re.compile(r"((?:\[\^n\d+\]|</small>)(?:<\w+>)*) +(?=(?:<\w+>)*(?:[.,;:!?)«]|&#93;)(?!\.\.))")
-# En titel, der er brudt over flere linjer: AFTALE | MELLEM | DANMARKS REGERING OG | GEORGIENS REGERING.
 BINDEORD = r"(?:af|angående|for|med|mellem|og|om|samt|til|ved|vedrørende)"
 FORTSAETTELSE = re.compile(rf"(?:{BINDEORD}|{BINDEORD.upper()})\b")
 UAFSLUTTET = re.compile(rf"^{BINDEORD}$|\b(?:mellem|og)$", re.IGNORECASE)
@@ -221,7 +222,11 @@ def stil(e: ElementTree.Element) -> int:
 
 
 def er_overskriftsnummer(tekst: str) -> bool:
-    if not tekst or IKKE_OVERSKRIFT.match(tekst):
+    """Overskriftsnummer er også brugt til underskrifter, titelblade og hele sætninger.
+
+    "8.2. De tekniske krav skal overholdes." er en bestemmelse, men "5.1 Markedsføring skal være saglig." er en overskrift.
+    """
+    if not tekst or IKKE_OVERSKRIFT.match(tekst) or PLIGT.search(tekst):
         return False
     if not SAETNINGSSLUT.search(tekst):
         return len(tekst) <= 250
@@ -240,12 +245,17 @@ def led(e: ElementTree.Element) -> Iterator[ElementTree.Element]:
 
 
 def er_titel(e: ElementTree.Element, tekst: str) -> bool:
-    """Om teksten lige efter et bart nummer er nummerets titel og ikke bestemmelsens første linje."""
+    """Om teksten lige efter et bart nummer er nummerets titel og ikke bestemmelsens første linje.
+
+    INDLEDNING er en sætning, der fortsætter i en liste: "De kontraherende stater kan tiltræde denne overenskomst ved".
+    """
     if PUNKTNUMMER.match(tekst):
         return False
     if stil(e) or "Kapitelnummer" in e.get("formaForma", ""):
         return True
-    return tekst[0].isupper() and not tekst.startswith("Stk") and len(tekst) <= 200 and kun_linjer(e) and not SAETNINGSSLUT.search(tekst)
+    if SAETNINGSSLUT.search(tekst) or INDLEDNING.match(tekst):
+        return False
+    return tekst[0].isupper() and not tekst.startswith("Stk") and len(tekst) <= 200 and kun_linjer(e)
 
 
 def nummerlinjer(rod: ElementTree.Element) -> tuple[dict[ElementTree.Element, ElementTree.Element], dict[ElementTree.Element, str]]:
@@ -277,7 +287,7 @@ def nummerlinjer(rod: ElementTree.Element) -> tuple[dict[ElementTree.Element, El
 
 
 def titelblade(rod: ElementTree.Element, nummererede: set[ElementTree.Element]) -> dict[ElementTree.Element, list[ElementTree.Element]]:
-    """Overskrifter, hvis titel fortsætter i de overskrifter, der følger lige efter."""
+    """Overskrifter, hvis titel fortsætter i de overskrifter, der følger lige efter: AFTALE | MELLEM | DANMARKS REGERING OG | GEORGIENS REGERING."""
     fortsat, foerste, forrige = {}, None, ""
     for e in led(rod):
         tekst = linjetekst(e) if e.tag in ("Exitus", "Rubrica") else ""
@@ -406,7 +416,10 @@ class Omsaetter:
         return self.overskrift(niveau, titel)
 
     def nummerniveau(self, nummer: ElementTree.Element, titel: ElementTree.Element) -> int:
-        """Nummerets eget format bestemmer niveauet. Ellers gør ordet: artikler står under kapitler, og alle artikler ens."""
+        """Nummerets eget format bestemmer niveauet. Ellers gør ordet: artikler står under kapitler, og alle artikler ens.
+
+        NUMMERORD har ordene i den rækkefølge, de indeholder hinanden.
+        """
         ord_ = self.ord_i[nummer]
         if stil(nummer):
             niveau = self.grund - 1 + stil(nummer)
@@ -424,9 +437,13 @@ class Omsaetter:
         return navn if self.ankre[navn] == 1 else f"{navn}-x{self.ankre[navn]}"
 
     def inline(self, e: ElementTree.Element, raa: bool = False) -> str:
+        """Teksten med formater. raa er teksten i en tabel, hvor ¬ altid er et linjeskift.
+
+        Ellers er ¬ et orddelingstegn mellem to små bogstaver, undtagen hvor det ene stykke er et helt ord.
+        """
         if e.tag == "Char":
             tekst = esc(e.text)
-            if not raa:  # i tabeller er ¬ altid et linjeskift
+            if not raa:
                 tekst = ORDDELING.sub("", MELLEM_HELE_ORD.sub(" ", tekst))
             tekst = tekst.replace("¬", "<br>")
             for format_, tag in FORMATER.items():
