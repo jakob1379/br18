@@ -11,6 +11,7 @@ from xml.etree import ElementTree
 
 import md
 from data import Data
+from lister import MAANEDER
 
 MAKS_TEGN = 2_000_000
 OVERSKRIFT = "## Tekst { #tekst data-search-exclude }"
@@ -56,6 +57,14 @@ HAENGER_PAA_FORRIGE = re.compile(r"(\s|[,.;:?!)\]«]|-\w)")
 # Et ord eller symbol, der er delt i to: S|KTST, SO|2, NO|x og d|s (i og å er ord). Efter sænket skrift også CO2|e- og N|0.
 DELT = re.compile(r"^[A-HJ-ZÆØÅ]\n[A-ZÆØÅ]{2,}$|\b[A-Z]{2}\n[x\d]$|(^|\s)[a-hj-zæø]\n[a-hj-zæø]$")
 DELT_EFTER_SAENKET = re.compile(r"[a-z]-|\d+$")
+# ¬ er et orddelingstegn mellem to små bogstaver, undtagen hvor det ene stykke er et helt ord, og ellers et linjeskift.
+MELLEM_HELE_ORD = re.compile(r"(?<=\bnye)¬+(?=[a-zæøå])|(?<=\bog)¬+(?=[a-zæøå])|(?<=\bskal)¬+(?=[a-zæøå])|(?<=[a-zæøå])¬+(?=(?:den|derfor|efter|for|i|og|som|til)\b|[a-z]\))")
+ORDDELING = re.compile(r"(?<=[a-zæøå])¬+(?=[a-zæøå])")
+MELLEMRUM_EFTER_NOTE = re.compile(r"((?:\[\^n\d+\]|</small>)(?:<\w+>)*) +(?=(?:<\w+>)*(?:[.,;:!?)«]|&#93;)(?!\.\.))")
+# En titel, der er brudt over flere linjer: AFTALE | MELLEM | DANMARKS REGERING OG | GEORGIENS REGERING.
+BINDEORD = r"(?:af|angående|for|med|mellem|og|om|samt|til|ved|vedrørende)"
+FORTSAETTELSE = re.compile(rf"(?:{BINDEORD}|{BINDEORD.upper()})\b")
+UAFSLUTTET = re.compile(rf"^{BINDEORD}$|\b(?:mellem|og)$", re.IGNORECASE)
 ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate(["første", "anden", "tredje", "fjerde", "femte", "sjette", "syvende", "ottende", "niende", "tiende"], 1)}
 
 
@@ -94,7 +103,8 @@ def kundgjort(fil: Path) -> tuple[str, str] | None:
 def omsaet(fil: Path, id: str, kilde: str) -> str:
     rod = ElementTree.fromstring(gzip.decompress(fil.read_bytes()))
     layoutparagraffer = pak_layouttabeller_ud(rod)
-    omsaetter = Omsaetter(*nummerlinjer(rod), layoutparagraffer | bilagsparagraffer(rod))
+    titler, linjer = nummerlinjer(rod)
+    omsaetter = Omsaetter(titler, linjer, layoutparagraffer | bilagsparagraffer(rod), titelblade(rod, {*titler, *linjer}), underskrift(rod))
     blokke = omsaetter.blokke(rod)
     omsaetter.ukendte |= {barn.tag for blad in rod.iter() if blad.tag in ("Char", "Explicatus") for barn in blad}
     if omsaetter.ukendte:
@@ -102,9 +112,24 @@ def omsaet(fil: Path, id: str, kilde: str) -> str:
     noter = [f"[^n{nummer}]: {note}" for nummer, note in enumerate(omsaetter.noter, 1)]
     figurer = [f"Figurer er ikke medtaget. Se dem på {md.kilde(kilde, 'Retsinformation')}."] if omsaetter.har_figurer else []
     ud = "\n\n".join([*figurer, *filter(None, blokke), *([FODNOTER_HER] if noter else []), *noter])
+    ud = MELLEMRUM_EFTER_NOTE.sub(r"\1", ud)
     if ukendte := sorted(set(PRIVATTEGN.findall(ud))):
         raise SystemExit(f"Ukendt privattegn i lovteksten: {', '.join(f'U+{ord(t):04X}' for t in ukendte)} i dokumentet {id}")
     return ud
+
+
+def underskrift(rod: ElementTree.Element) -> tuple[str, list[str]]:
+    """Sted og dag, og underskriverne. De står kun i Meta, hvor \\n er et linjeskift og x står for et navn, der mangler."""
+    def linjer(e: ElementTree.Element) -> str:
+        dele = [del_ for del_ in map(str.strip, re.split(r"\\+n?", e.text or "")) if del_.lower() not in ("", "x", "xx")]
+        return linje("<br>".join(map(esc, dele)))
+
+    sted = next(map(linjer, rod.iterfind("Meta/PlaceOfSignature")), "")
+    aar, maaned, dag = map(int, (rod.findtext("Meta/DiesSigni") or "0-0-0").split("-"))
+    dato = f"den {dag}. {MAANEDER[maaned - 1]} {aar}" if dag else ""
+    sted_dato = sted if dato in sted else f"{sted}, {dato}" if sted else dato.capitalize()
+    navne = [linjer(e) for ref in ("sign", "subsign") for e in rod.iterfind(f"Meta/Signature[@REFid='{ref}']")]
+    return sted_dato, navne
 
 
 def ren(tekst: str | None) -> str:
@@ -115,8 +140,19 @@ def esc(tekst: str | None) -> str:
     return ren(tekst).translate(TEGN)
 
 
+def raekkespaend(felt: ElementTree.Element, nr: int, tomme: set[int]) -> int:
+    """Feltets rowspan uden de tomme rækker, der udelades."""
+    spaend = int(felt.get("rowspan") or 1)
+    return spaend - len(tomme.intersection(range(nr + 1, nr + spaend)))
+
+
+def er_tom(markup: str) -> bool:
+    return not re.sub(r"<[^>]+>", "", markup).strip()
+
+
 def linje(tekst: str) -> str:
-    tekst = re.sub(r"^[-+=!?]", lambda m: f"&#{ord(m[0])};", tekst.strip())
+    tekst = re.sub(r"^(?:<br>\s*)+|(?:\s*<br>)+$", "", tekst.strip())
+    tekst = re.sub(r"^[-+=!?]", lambda m: f"&#{ord(m[0])};", tekst)
     return re.sub(r"^(\d+)\.", r"\1&#46;", tekst)
 
 
@@ -226,6 +262,23 @@ def nummerlinjer(rod: ElementTree.Element) -> tuple[dict[ElementTree.Element, El
     return titler, linjer
 
 
+def titelblade(rod: ElementTree.Element, nummererede: set[ElementTree.Element]) -> dict[ElementTree.Element, list[ElementTree.Element]]:
+    """Overskrifter, hvis titel fortsætter i de overskrifter, der følger lige efter."""
+    fortsat, foerste, forrige = {}, None, ""
+    for e in led(rod):
+        tekst = linjetekst(e) if e.tag in ("Exitus", "Rubrica") else ""
+        if e.tag == "Exitus" and not tekst and kun_linjer(e):
+            continue
+        if not tekst or not kun_linjer(e) or not stil(e) or e in nummererede:
+            foerste = None
+        elif foerste is not None and stil(e) == stil(foerste) and (FORTSAETTELSE.match(tekst) or UAFSLUTTET.search(forrige)):
+            fortsat.setdefault(foerste, []).append(e)
+        else:
+            foerste = e
+        forrige = tekst
+    return fortsat
+
+
 def bilagsparagraffer(rod: ElementTree.Element) -> set[ElementTree.Element]:
     """Linjer i bilag, der kun er et paragrafnummer."""
     return {e for bilag in rod.iter() if bilag.tag.startswith("Bilag") for e in led(bilag) if er_paragraflinje(e)} - i_lister(rod)
@@ -263,7 +316,12 @@ def markeret(maerke: str, blokke: list[str]) -> list[str]:
 
 class Omsaetter:
     def __init__(
-        self, nummer_til: dict[ElementTree.Element, ElementTree.Element], ord_i: dict[ElementTree.Element, str], paragraflinjer: set[ElementTree.Element]
+        self,
+        nummer_til: dict[ElementTree.Element, ElementTree.Element],
+        ord_i: dict[ElementTree.Element, str],
+        paragraflinjer: set[ElementTree.Element],
+        fortsat: dict[ElementTree.Element, list[ElementTree.Element]],
+        underskrift: tuple[str, list[str]],
     ) -> None:
         self.nummer_til = nummer_til
         self.ord_i = ord_i
@@ -271,7 +329,9 @@ class Omsaetter:
         self.ord_uden_niveau = sorted({ord_ for e, ord_ in ord_i.items() if not stil(e)}, key=NUMMERORD.index)
         self.ordniveau: dict[str, int] = {}
         self.bilag = ""
-        self.flyttet = set(nummer_til.values())
+        self.fortsat = fortsat
+        self.underskrift = underskrift
+        self.flyttet = {*nummer_til.values(), *(e for rubrikker in fortsat.values() for e in rubrikker)}
         self.har_figurer = False
         self.noter: list[str] = []
         self.ankre: Counter[str] = Counter()
@@ -289,7 +349,7 @@ class Omsaetter:
             self.over.pop()
         vist = min(niveau, self.over[-1][1] + 1, 6)
         self.over.append((niveau, vist))
-        return f"{'#' * vist} {titel} {{ {f'#{anker} ' if anker else ''}data-search-exclude }}"
+        return f"{'#' * vist} {titel.replace('<br>', ' ')} {{ {f'#{anker} ' if anker else ''}data-search-exclude }}"
 
     def er_overskrift(self, e: ElementTree.Element) -> bool:
         return bool(stil(e)) or e in self.nummer_til or e in self.ord_i or e in self.paragraflinjer
@@ -299,6 +359,7 @@ class Omsaetter:
 
         Uden nummer følger overskriften den sidste nummererede i samme eller et højere format.
         """
+        titel = " ".join([titel, *(self.inline(resten).strip() for resten in self.fortsat.get(e, []))])
         if e in self.paragraflinjer:
             return self.overskrift(self.paragrafniveau(), titel, self.anker(f"{self.bilag}p{numre(linjetekst(e))[0]}"))
         nummer = self.nummer_til.pop(e, None)
@@ -351,8 +412,9 @@ class Omsaetter:
     def inline(self, e: ElementTree.Element, raa: bool = False) -> str:
         if e.tag == "Char":
             tekst = esc(e.text)
-            if raa:  # ¬ er et linjeskift i tabeller; i brødtekst er det ofte et orddelingstegn og står urørt
-                tekst = tekst.replace("¬", "<br>")
+            if not raa:  # i tabeller er ¬ altid et linjeskift
+                tekst = ORDDELING.sub("", MELLEM_HELE_ORD.sub(" ", tekst))
+            tekst = tekst.replace("¬", "<br>")
             for format_, tag in FORMATER.items():
                 if tekst.strip() and format_ in e.get("formaChar", ""):
                     tekst = f"<{tag}>{tekst}</{tag}>"
@@ -392,32 +454,47 @@ class Omsaetter:
         return "".join(ud)
 
     def tabel(self, e: ElementTree.Element) -> str:
+        """Tabellen uden tomme rækker, eller intet, når hele tabellen er tom. En række, hvis felter går ned i de næste, bliver stående."""
         titler, raekker = [], []
-        kolonner = max((sum(int(felt.get("colspan", 1)) for felt in tr) for tr in e.findall("Tr")), default=1)
+        kilderaekker = e.findall("Tr")
+        kolonner = max((sum(int(felt.get("colspan", 1)) for felt in tr) for tr in kilderaekker), default=1)
+        indhold = {felt: "<br>".join(map(self.celle, felt)) for tr in kilderaekker for felt in tr}
+        tomme: set[int] = set()
+        for nr, tr in reversed(list(enumerate(kilderaekker))):
+            if all(er_tom(indhold[felt]) and raekkespaend(felt, nr, tomme) < 2 for felt in tr):
+                tomme.add(nr)
+        nr = -1
         for barn in e:
             if barn.tag == "Rubrica":
                 titler.append(self.inline(barn, raa=True))
             elif barn.tag == "Tr":
-                raekker.append(f"<tr>{''.join(map(self.felt, barn))}</tr>")
+                nr += 1
+                if nr not in tomme:
+                    raekker.append(f"<tr>{''.join(self.felt(felt, indhold[felt], nr, tomme) for felt in barn)}</tr>")
             elif barn.tag == "Exitus":  # tabelfod uden egen række
                 raekker.append(f'<tr><td colspan="{kolonner}">{self.celle(barn)}</td></tr>')
             else:
                 self.ukendte.add(barn.tag)
         titel = f"<caption>{'<br>'.join(titler)}</caption>" if titler else ""
-        return f"<table>{titel}{''.join(raekker)}</table>"
+        tabel = f"<table>{titel}{''.join(raekker)}</table>"
+        return "" if er_tom(tabel) else tabel
 
-    def felt(self, e: ElementTree.Element) -> str:
+    def felt(self, e: ElementTree.Element, indhold: str, nr: int, tomme: set[int]) -> str:
         if e.tag not in ("Td", "Th"):
             self.ukendte.add(e.tag)
         tag = e.tag.lower()
-        spaend = "".join(f' {navn}="{html.escape(e.get(navn))}"' for navn in ("colspan", "rowspan") if e.get(navn))
-        return f"<{tag}{spaend}>{'<br>'.join(map(self.celle, e))}</{tag}>"
+        spaend = {navn: e.get(navn) for navn in ("colspan", "rowspan") if e.get(navn)}
+        if "rowspan" in spaend:
+            spaend["rowspan"] = str(raekkespaend(e, nr, tomme))
+        return f"<{tag}{''.join(f' {navn}="{html.escape(vaerdi)}"' for navn, vaerdi in spaend.items())}>{indhold}</{tag}>"
 
     def celle(self, e: ElementTree.Element) -> str:
         if e.tag == "Table":
             return self.tabel(e)
-        if e.tag in ("Index", "Indentatio"):
+        if e.tag == "Index":
             return "<br>".join(map(self.celle, e))
+        if e.tag == "Indentatio":
+            return f"{esc(e.findtext('Explicatus'))} {'<br>'.join(filter(None, (self.celle(barn) for barn in e if barn.tag != 'Explicatus')))}".strip()
         if e.tag == "Explicatus":
             return esc(e.text)
         if e.tag != "Exitus":
@@ -439,7 +516,10 @@ class Omsaetter:
         if tag in ("Linea", "Char", "Nota", "Image"):
             return [linje(self.inline(e))]
         if tag == "Table":
-            return [self.tabel(e)]
+            return list(filter(None, [self.tabel(e)]))
+        if tag == "UnderskriftGruppe" and not citat:
+            sted_dato, navne = self.underskrift
+            return [sted_dato, *boern(uden=()), *navne]
         if tag == "Titel":
             return fed(self.inline(e).strip())
         if tag == "Explicatus":

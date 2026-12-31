@@ -326,16 +326,83 @@ class AfsnitTest(unittest.TestCase):
         ud = afsnit(f"<Exitus><Table><Tr>{hoved}</Tr>{liste}</Table></Exitus>")
 
         self.assertIn(
-            "<table><tr><td>VOC <sup>&#42;)</sup> <small>&#91;1)<br>et&#93;</small></td></tr>"
-            '<tr><td colspan="1">1)<br>et</td></tr></table>',
+            "<table><tr><td>VOC <sup>&#42;)</sup> <small>&#91;1) et&#93;</small></td></tr>"
+            '<tr><td colspan="1">1) et</td></tr></table>',
             ud,
         )
 
-    def test_linjeskifttegn_bryder_linjen_i_tabeller_men_ikke_i_broedteksten(self) -> None:
-        ud = afsnit(exitus("syg¬dom") + f"<Exitus><Table><Tr>{celle(exitus('75¬400'))}</Tr></Table></Exitus>")
+    def test_linjeskifttegn_er_orddeling_mellem_smaa_bogstaver_og_ellers_et_linjeskift(self) -> None:
+        sager = {
+            "opholdskom¬mune": "opholdskommune",
+            "epi¬¬genetisk syg¬dom¬men": "epigenetisk sygdommen",
+            "påvirkes på¬den baggrund": "påvirkes på den baggrund",
+            "de nye¬skærpede regler": "de nye skærpede regler",
+            "m.v.¬¬Stk. 2.": "m.v.<br><br>Stk. 2.",
+            "¬Hvis": "Hvis",
+        }
+        for tekst_, vist in sager.items():
+            with self.subTest(tekst_):
+                self.assertEqual(afsnit(exitus(tekst_)).split("\n\n")[1], vist)
+        self.assertIn("<td>75<br>400</td>", afsnit(f"<Exitus><Table><Tr>{celle(exitus('75¬400'))}</Tr></Table></Exitus>"))
+        self.assertEqual(overskrifter(afsnit(rubrica("Ad nr. 4¬Forslaget"))), [(2, "Ad nr. 4 Forslaget")])
 
-        self.assertIn("syg¬dom", ud)
-        self.assertIn("<td>75<br>400</td>", ud)
+    def test_intet_mellemrum_foer_tegn_efter_et_notetegn(self) -> None:
+        note = f"<Nota><Explicatus>1)</Explicatus>{exitus('Note.')}</Nota>"
+        kursiv = '<Linea><Char formaChar="Italic">, som</Char></Linea>'
+        for efter, vist in {linea("."): ".", linea(" ), og"): "), og", linea("] a"): "&#93; a", kursiv: "<em>, som</em>", linea("som"): " som", linea("..."): " ..."}.items():
+            with self.subTest(efter):
+                self.assertEqual(afsnit(exitus_af(linea("Loven") + note + efter)).split("\n\n")[1], f"Loven[^n1]{vist}")
+        i_tabel = afsnit(f"<Table><Tr>{celle(exitus_af(linea('Loven') + note + linea('.')))}</Tr></Table>")
+        self.assertIn("<small>&#91;Note.&#93;</small>.</td>", i_tabel)
+
+    def test_tomme_tabeller_og_raekker_udelades_og_rowspan_foelger_med(self) -> None:
+        tom, spaend = celle(exitus("")), 'rowspan="3"'
+        tabel = f"<Table><Tr>{tom}{tom}</Tr><Tr>{celle(exitus('a'), attributter=spaend)}{celle(exitus('b'))}</Tr><Tr>{tom}</Tr><Tr>{celle(exitus('c'))}</Tr></Table>"
+
+        self.assertEqual(afsnit(tabel).split("\n\n")[1], '<table><tr><td rowspan="2">a</td><td>b</td></tr><tr><td>c</td></tr></table>')
+        self.assertEqual(afsnit(exitus("a") + f"<Table><Tr>{tom}</Tr></Table><Exitus><Table><Tr><Td {spaend}/></Tr></Table></Exitus>" + exitus("b")).split("\n\n")[1:], ["a", "b"])
+        tom_med_spaend = f"<Table><Tr><Td {spaend}/><Td/></Tr><Tr>{celle(exitus('b'))}</Tr></Table>"
+        self.assertIn('<tr><td rowspan="3"></td><td></td></tr><tr><td>b</td></tr>', afsnit(tom_med_spaend))
+        tom_til_sidst = f"<Table><Tr>{celle(exitus('a'))}</Tr><Tr><Td {spaend}/></Tr><Tr><Td/></Tr><Tr><Td/></Tr></Table>"
+        self.assertEqual(afsnit(tom_til_sidst).split("\n\n")[1], "<table><tr><td>a</td></tr></table>")
+        figur = f"<Table><Tr>{celle('<Exitus><Image/></Exitus>')}</Tr></Table>"
+        self.assertIn("<table><tr><td><em>&#91;Figur", afsnit(figur))
+
+    def test_listemaerke_i_en_celle_staar_paa_linje_med_sin_tekst(self) -> None:
+        under = f"<Exitus><Index>{punkt('i)', exitus('dybt'))}</Index></Exitus>"
+        liste = f"<Exitus><Index>{punkt('a)', exitus('et'), under)}{punkt('b)', exitus(''), exitus('to'))}</Index></Exitus>"
+
+        self.assertIn("<td>a) et<br>i) dybt<br>b) to</td>", afsnit(f"<Table><Tr>{celle(liste)}</Tr></Table>"))
+
+    def test_titelblad_i_flere_rubrikker_bliver_en_overskrift(self) -> None:
+        titelblad = ["AFTALE", "MELLEM", "KONGERIGET DANMARKS REGERING OG", "GEORGIENS REGERING", "TIL UNDGÅELSE AF DOBBELTBESKATNING"]
+
+        self.assertEqual(overskrifter(afsnit("".join(map(rubrica, titelblad)) + rubrica("Præambel"))), [(2, " ".join(titelblad)), (2, "Præambel")])
+        self.assertEqual(overskrifter(afsnit(rubrica("KONVENTION") + rubrica("om et råd."))), [(2, "KONVENTION om et råd.")])
+        self.assertEqual(overskrifter(afsnit(exitus("DIREKTIV", "Overskriftstekst1") + exitus("af 20. maj 1975", "Overskriftstekst1"))), [(2, "DIREKTIV af 20. maj 1975")])
+        for linjer in (["For Danmarks regering", "Kristian Jensen", "For Georgiens regering"], ["Hvad loven lægger op til", "Introduktion"],
+                       ["Instrumenter", "instrumenter, som opfylder kriterierne"]):
+            with self.subTest(linjer):
+                self.assertEqual(overskrifter(afsnit("".join(map(rubrica, linjer)))), [(2, linje) for linje in linjer])
+        self.assertEqual(len(overskrifter(afsnit(rubrica("AFTALE") + exitus("Brødtekst.") + rubrica("om et råd")))), 2)
+
+    def test_underskrifter_fra_metadata_staar_foer_bilagene(self) -> None:
+        def dokument(meta: str, foer: str = "") -> list[str]:
+            gruppe = f"<UnderskriftGruppe><UnderskriftStedDato/><Segl>{linea('Under Vor Kongelige Hånd og Segl')}</Segl><Underskriver/></UnderskriftGruppe>"
+            xml = f"<Dokument><Meta><DiesSigni>2022-10-09</DiesSigni>{meta}</Meta><DokumentIndhold>{exitus('Loven.')}{foer}</DokumentIndhold>{gruppe}{bilag('Bilag 1')}</Dokument>"
+            return afsnit_af(xml).split("\n\n")[2:]
+
+        segl, bilag_1 = "Under Vor Kongelige Hånd og Segl", "## Bilag 1 { #bilag1 data-search-exclude }"
+        sign, subsign = '<Signature REFid="sign">{}</Signature>', '<Signature REFid="subsign">{}</Signature>'
+        sted = "<PlaceOfSignature>Givet på Amalienborg</PlaceOfSignature>"
+
+        self.assertEqual(
+            dokument(subsign.format("P.M.V.\\nE.B.\\nJens *Møller*\\Kontorchef") + sign.format("MARGRETHE R.") + sted),
+            ["Givet på Amalienborg, den 9. oktober 2022", segl, "MARGRETHE R.", "P.M.V.<br>E.B.<br>Jens &#42;Møller&#42;<br>Kontorchef", bilag_1],
+        )
+        self.assertEqual(dokument(sign.format("x") + subsign.format(" ") + "<PlaceOfSignature>x</PlaceOfSignature>"), ["Den 9. oktober 2022", segl, bilag_1])
+        ny = f"<Aendring><AendringNyTekst><UnderskriftGruppe>{exitus('Ny tekst')}</UnderskriftGruppe></AendringNyTekst></Aendring>"
+        self.assertEqual(dokument(sign.format("Bo Bo"), ny), ["> Ny tekst", "Den 9. oktober 2022", segl, "Bo Bo", bilag_1])
 
     def test_figurer_der_mangler_henviser_til_retsinformation_en_gang(self) -> None:
         figur = '<Image src="CK808_1_0.jpg"/>'
