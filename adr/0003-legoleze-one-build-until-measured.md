@@ -1,6 +1,6 @@
 # 3. The legoleze site stays one build until a measurement shows that it does not fit
 
-Date: 2026-12-30. Status: proposed. The measurement of 2026-12-31 supports one build; the owner has not yet accepted it.
+Date: 2026-12-30. Status: accepted, 2026-12-31.
 
 ## Measured 2026-12-31
 
@@ -9,14 +9,22 @@ Date: 2026-12-30. Status: proposed. The measurement of 2026-12-31 supports one b
 | Whole `build.sh`, cold, 35,163 pages, 564 MB of Markdown | Law text on the page | Law text as snippets |
 |---|---:|---:|
 | High set (8 GB cap), memory plus swap | 1,039 and 1,088 s, 7.4 to 7.6 GiB | 980 s, 4.6 GiB |
-| Low set (6 GB cap), memory plus swap | no page after 2,149 s, stopped by hand | 1,092 s, 4.6 GiB |
+| Low set (6 GB cap), memory plus swap | no page after 2,149 s, stopped by hand | 813 s, 4.7 GiB |
 
-- Measured on 2026-12-31, one run for each time given. The rest of the numbers are in `legoleze/web/LIMITS.md`.
-- **Proposed: keep one build (point 1 of the decision), without a split.** By the wording of point 4 the build without snippets would have gone to the owner: it completes under the high set and stands still under the low one. The snippets remove that case.
-- `--strict` still checks the links in the law text, through an internal module of Zensical that must be tested at each upgrade.
-- **The owner's decision of 2026-12-30 still holds** ("Which point the second measurement meets"): the harvested texts are not merged into `main` before the test of another site generator reports. No report of it is in the repository. The owner decides whether this measurement replaces that test.
+- Measured on 2026-12-31, one run for each time given. The snippet run under the high set is of an earlier form with a slower generator. The rest of the numbers are in `legoleze/web/LIMITS.md`.
+- **Accepted: keep one build (point 1 of the decision), without a split.** Point 2 is met: a cold build completes under the low set, so one build is enough.
+- `--strict` checks the links as before: every internal link is on the page, and a law text that would bring one stays there too.
+- **The owner's condition of 2026-12-30 is met** ("Which point the second measurement meets"). The test of another site generator reported that day, for all 35,163 pages without theme, navigation, search interface or link checks:
 
-The sections below are as written on 2026-12-30, before these runs, except "Consequences". What they cite from `legoleze/web/LIMITS.md` (the two unfinished runs, the rule of 8 MB for each MB of Markdown and the estimate of 6.3 GB) is in that file as of commit 8a09b050f. The measurements above replaced it.
+| | Time | Memory |
+|---|---:|---:|
+| Hugo 0.160.1, memory limit variables set (one run) | 127 s | 2.30 GB |
+| Hugo 0.160.1, by default | about 130 s | 5.0 to 5.2 GB |
+| Astro 7.5.5, experimental flags | 309 s | 4.58 GB |
+
+After that report the owner decided, the same day, to stay on Zensical, with more resources if it needs them (JGA-702).
+
+The sections below are as written on 2026-12-30, before these runs, except "Consequences" and the outcome of the generator test. What they cite from `legoleze/web/LIMITS.md` (the two unfinished runs, the rule of 8 MB for each MB of Markdown and the estimate of 6.3 GB) is in that file as of commit 8a09b050f. The measurements above replaced it.
 
 ## Context
 
@@ -35,7 +43,7 @@ The harvest of law texts is finished. With all of them the site has the same pag
 
 None as it is worded. Point 2 is not met: the build did not complete. Points 3 and 4 speak of a build that is killed, and this one was slowed, not killed. In effect the build did not complete under the low set in two hours, which is close to the first half of points 3 and 4. The other half, a build under the high set, is not measured: the owner allowed that run only after a kill, and only with 9 GB available.
 
-**The owner decided on 2026-12-30** to test another site generator first: a simple build of this corpus with Astro or another framework suited to its size. No build under the high set and no split is started before that test reports. Until then point 1 stands, and the harvested texts are not merged into `main`.
+**The owner decided on 2026-12-30** to test another site generator first: a simple build of this corpus with Astro or another framework suited to its size. No build under the high set and no split was to start before that test reported, and the harvested texts were not to be merged into `main`. The test has reported; see "Measured 2026-12-31".
 
 ## The split, if it is needed
 
@@ -72,8 +80,8 @@ Nothing of this has been built. A trial on the test fixture, compared page by pa
 
 ## Consequences
 
-- The harvested texts fit in one build. They are not on `main`, and wait for the owner's decision.
-- The generator takes about 490 to 511 s with all texts, against 111 s on 2026-12-23. About 190 s of that is the check that the links of the law text survive.
-- Under the low set the margin is thin: the build fills its swap allowance. How much more law text fits is not tested.
+- The harvested texts fit in one build. They are not on `main` yet.
+- The generator takes 312 s with all texts, against 111 s on 2026-12-23.
+- Under the low set the margin is thin: the kernel slows the build at `MemoryHigh`. How much more law text fits is not tested.
 - A split, if the site outgrows one build, runs the Zensical step twice, needs the same Zensical version in both, and makes the site depend on the format of `search.json`. ADR 0001 avoided that dependency.
 - **Reconsider the split** if a cold build no longer completes under the low set, or before the site passes 55,000 pages.
