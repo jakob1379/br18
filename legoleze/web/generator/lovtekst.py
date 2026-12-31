@@ -588,7 +588,7 @@ class Omsaetter:
             return [overskrift, *blokke]
         if tag == "Ikraft":
             self.ikraft += 1
-            return [*self.ikraftoverskrift(e), *boern(f"ikraft{self.ikraft}-")]
+            return [*([] if citat else self.ikraftoverskrift(e)), *boern(f"ikraft{self.ikraft}-")]
         if tag in PARAGRAFFER:
             if citat or not nummer:
                 return [*fed(esc(betegnelse)), *boern()]

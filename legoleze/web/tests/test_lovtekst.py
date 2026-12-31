@@ -325,6 +325,10 @@ class AfsnitTest(unittest.TestCase):
         anordning = afsnit(ikraft("Kongelig anordning nr. 573 af 9. august 1990 indeholder:", "§ 2"))
         self.assertEqual(overskrifter(anordning)[0], (2, "Ikrafttrædelses- og overgangsbestemmelser i ændringsanordninger"))
         self.assertEqual(overskrifter(afsnit(f"<Ikraft>{exitus('1) Matrikul træder i Kraft den 1. Jan. 1844.')}</Ikraft>")), [])
+        ny = f"<Aendring><AendringNyTekst>{ikraft('Lov nr. 5 indeholder:', '§ 2')}</AendringNyTekst></Aendring>"
+        efter_citat = afsnit(ny + ikraft("Lov nr. 6 indeholder:", "§ 3"))
+        self.assertIn(f"\n## {love} {{ #ikraft data-search-exclude }}\n\nLov nr. 6", efter_citat)
+        self.assertNotIn("> #", efter_citat)
 
     def test_mellemrubrik_kan_kendes_fra_anden_fed_tekst(self) -> None:
         ud = afsnit(f"<ParagrafGruppe><Rubrica>{linea('Formål')}</Rubrica>{paragraf('§ 1.')}</ParagrafGruppe>")
