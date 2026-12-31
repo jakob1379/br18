@@ -272,6 +272,16 @@ class ConvertTest(unittest.TestCase):
         self.assertNotIn("#", markdown)
         self.assertIn("- For byggeri omfattet af byggelovens § 25\n  A. Læs mere her.\n- Erklæring\n", markdown)
 
+    def test_other_line_breaks_in_a_list_item_start_a_new_paragraph(self) -> None:
+        for first, second in [
+            ("Krav efter § 25", "Læs mere her."),
+            ("Krav efter § 25", "1. Læs mere her."),
+            ("Krav til byggeri", "A. Læs mere her."),
+            ("§ 25", "A. Læs mere her."),
+        ]:
+            with self.subTest(first=first, second=second):
+                self.assertIn(f"- {first}\n\n  {second}\n", self.convert(f"<ul><li>{first}<br>{second}</li></ul>"))
+
     def test_paragraph_holding_only_a_link_to_a_range_of_paragraphs_is_kept(self) -> None:
         markdown = self.convert('<p>Se</p><p><a href="https://example.com/krav">§ 8 - § 10</a></p><p>Tekst</p>')
 

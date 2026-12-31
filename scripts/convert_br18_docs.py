@@ -407,8 +407,8 @@ def normalize_markdown_linebreak_artifacts(markdown: str) -> str:
         if raw.endswith("\\") and not raw.lstrip().startswith("|"):
             raw = raw[:-1].rstrip()
             normalized_lines.append(raw)
-            mid_sentence = TRAILING_REFERENCE_RE.search(raw) and LIST_ITEM_TEXT_RE.match(following)
-            if normalized_lines[-1] != "" and not mid_sentence:
+            split_reference = TRAILING_REFERENCE_RE.search(raw) and SPLIT_OFF_LETTER_RE.match(following)
+            if normalized_lines[-1] != "" and not split_reference:
                 normalized_lines.append("")
             continue
         normalized_lines.append(raw)
@@ -463,7 +463,7 @@ def escape_unresolved_reference_labels(markdown: str) -> str:
 LEGAL_PARAGRAPH = r"§\s*\d+(?:\s*[a-zæøå](?![a-zæøå]))?"
 LEGAL_PARAGRAPH_RE = re.compile(rf"^(?P<label>{LEGAL_PARAGRAPH})(?P<rest>.*)$", re.IGNORECASE)
 TRAILING_REFERENCE_RE = re.compile(rf"[a-zæøå][^a-zæøå]*{LEGAL_PARAGRAPH}$", re.IGNORECASE)
-LIST_ITEM_TEXT_RE = re.compile(r" \s+(?:[^\W\d]|\[)")
+SPLIT_OFF_LETTER_RE = re.compile(r" \s+[A-ZÆØÅ]\.\s")
 HEADING_LINE_RE = re.compile(r"^(?P<marks>#{1,6})\s+(?P<title>.*?)(?:\s+\{(?P<attrs>[^}]*)\})?\s*$")
 
 
