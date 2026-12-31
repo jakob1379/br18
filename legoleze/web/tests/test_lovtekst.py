@@ -41,6 +41,10 @@ def exitus(tekst_: str, forma: str = "") -> str:
     return f'<Exitus formaForma="{forma}">{linea(tekst_)}</Exitus>'
 
 
+def exitus_af(indhold: str) -> str:
+    return f"<Exitus>{indhold}</Exitus>"
+
+
 def paragraf(nummer: str, *indhold: str) -> str:
     return f"<Paragraf><Explicatus>{nummer}</Explicatus>{''.join(indhold)}</Paragraf>"
 
@@ -59,16 +63,44 @@ def celle(*indhold: str, attributter: str = "") -> str:
 
 
 def afsnit(indhold: str, bilag: str = "") -> str:
-    xml = f"<Dokument><Meta><Year>2000</Year></Meta><DokumentIndhold>{indhold}</DokumentIndhold>{bilag}</Dokument>"
+    return afsnit_af(f"<Dokument><Meta><Year>2000</Year></Meta><DokumentIndhold>{indhold}</DokumentIndhold>{bilag}</Dokument>")
+
+
+def afsnit_af(xml: str | None) -> str:
     with tempfile.TemporaryDirectory() as mappe:
-        (Path(mappe) / "t.xml.gz").write_bytes(gzip.compress(xml.encode()))
+        (Path(mappe) / "t.xml.gz").write_bytes(gzip.compress((xml or "").encode()))
         dok = {"id": ID, "status": {"vaerdi": "gældende"}, "kilder": [f"{URL}/xml"]}
-        katalog = {"docs": [dok], "edges": [], "eu": [], "tekst": [{"id": ID, "xml": "t.xml.gz"}]}
+        katalog = {"docs": [dok], "edges": [], "eu": [], "tekst": [] if xml is None else [{"id": ID, "xml": "t.xml.gz"}]}
         data = Data(Path(mappe), {"nodes": [], "edges": [], "huller": []}, katalog, {}, [])
         return lovtekst.afsnit(data, ID)
 
 
 class AfsnitTest(unittest.TestCase):
+    def test_symboltegn_oversaettes_i_broedtekst_haevet_skrift_og_tabel(self) -> None:
+        haevet = '<Exitus><Linea><Char>3,3\uf0b410</Char><Char formaChar="Superscript">\uf02a\uf01e</Char></Linea></Exitus>'
+        tabel = f"<Table><Tr>{celle(exitus(chr(0xF0A8) + ' Ja'))}</Tr></Table>"
+
+        ud = afsnit(exitus("139\uf0b0C og \uf0a3 1/3, L \uf01e≥ 37 m") + haevet + f"<Exitus>{tabel}</Exitus>")
+
+        self.assertIn("139°C og ≤ 1/3, L ≥ 37 m", ud)
+        self.assertIn("3,3×10<sup>∗</sup>", ud)
+        self.assertIn("<td>☐ Ja</td>", ud)
+
+    def test_ukendt_privattegn_stopper_bygningen(self) -> None:
+        with self.assertRaisesRegex(SystemExit, r"U\+F0AA.*lta-2000-1"):
+            afsnit(exitus("a \uf0aa b"))
+
+    def test_symboler_mellemrum_og_kildenumre_holder_ikke_teksten_paa_siden(self) -> None:
+        note = f"<Nota><Explicatus>[11]</Explicatus>{exitus('note')}</Nota>"
+        symboler = "".join(map(chr, lovtekst.SYMBOLER))
+        tabel = f"<Table><Tr>{celle(exitus(symboler))}</Tr></Table>"
+
+        paa_siden, uddrag = lovtekst.uddrag(afsnit(f"<Exitus>{linea(symboler, '', 'ord')}{note}{tabel}</Exitus>"), "dok/x.md")
+
+        self.assertEqual(paa_siden, f'{OVERSKRIFT}\n\n--8<-- "dok/x.md"')
+        self.assertIn("[^n1]: &#91;11&#93; note", uddrag)
+        self.assertIn("☐ ord", uddrag)
+
     def test_kapitel_paragraf_og_stk_faar_overskrifter_og_ankre(self) -> None:
         kapitel = f"<Kapitel><Explicatus>Kapitel 1</Explicatus><Rubrica>{linea('Formål')}</Rubrica>{{}}</Kapitel>"
 
@@ -188,6 +220,57 @@ class AfsnitTest(unittest.TestCase):
         self.assertIn("Loven.[^n1] Mere.[^n2]", ud)
         self.assertTrue(ud.endswith("[^n1]: Gennemfører direktivet.\n\n[^n2]: <table><tr><td>celle</td></tr></table>"), ud)
 
+    def test_tom_char_giver_et_mellemrum_mellem_ord_men_deler_ikke_ord(self) -> None:
+        kursiv = '<Char formaChar="Italic">mindst en</Char><Char></Char><Char formaChar="Italic">gang om ugen</Char>'
+        sager = {
+            ("område", "inden for"): "område inden for",
+            ("for ", "tiden"): "for tiden",
+            ("for", " tiden"): "for tiden",
+            ("stk. 4,", "2. pkt."): "stk. 4, 2. pkt.",
+            ("ij", ", som"): "ij, som",
+            ("(", "tal)"): "(tal)",
+            ("udgår: »", "efter«"): "udgår: »efter«",
+            ("kolonnen ”", "Prøvning”"): "kolonnen ”Prøvning”",
+            ("sektoren", "«."): "sektoren«.",
+            ("infundibul-i-", "formis"): "infundibul-i-formis",
+            ("afvikling -", "kapitel"): "afvikling - kapitel",
+            ("Claw back", "-klausul"): "Claw back-klausul",
+            ("SKM2017.", "437."): "SKM2017.437.",
+            ("S", "KTST"): "SKTST",
+            ("SO", "2"): "SO2",
+            ("NO", "x"): "NOx",
+            ("dybgang d", "s"): "dybgang ds",
+            ("Bilag", "2"): "Bilag 2",
+            ("ARTIKEL", "1"): "ARTIKEL 1",
+            ("§ 4", "a"): "§ 4 a",
+            ("§ 10 a", "i"): "§ 10 a i",
+            ("I", "EU"): "I EU",
+        }
+        for chars, vist in sager.items():
+            with self.subTest(chars):
+                self.assertEqual(afsnit(exitus_af(linea(chars[0], "", chars[1]))).split("\n\n")[1], vist)
+        ud = afsnit(exitus_af(f"<Linea>{kursiv}</Linea>") + exitus_af('<Linea><Char>C</Char><Char></Char><Char formaChar="Subscript">0</Char></Linea>'))
+
+        self.assertIn("<em>mindst en</em> <em>gang om ugen</em>", ud)
+        self.assertIn("C<sub>0</sub>", ud)
+        for efter, vist in {
+            "e-fortrængningskrav": "<sub>2</sub>e-fortrængningskrav",
+            "0": "<sub>2</sub>0",
+            "er antallet": "<sub>2</sub> er antallet",
+        }.items():
+            with self.subTest(efter):
+                xml = f'<Linea><Char formaChar="Subscript">2</Char><Char></Char><Char>{efter}</Char></Linea>'
+                self.assertEqual(afsnit(exitus_af(xml)).split("\n\n")[1], vist)
+
+    def test_fodnote_beholder_kildens_nummer_naar_det_afviger_fra_det_nye(self) -> None:
+        stjerne = f"<Nota><Explicatus>*)</Explicatus>{exitus('Stjerne.')}</Nota>"
+        en = f"<Nota><Explicatus>1)</Explicatus>{exitus('Et.')}</Nota>"
+        tre = f"<Nota><Explicatus>(3)</Explicatus>{exitus('Tre.')}</Nota>"
+
+        ud = afsnit(exitus_af(f"{linea('A')}{stjerne}{linea(' (se note 1)')}{en}{linea(' B')}{tre}"))
+
+        self.assertTrue(ud.endswith("[^n1]: &#42;) Stjerne.\n\n[^n2]: 1) Et.\n\n[^n3]: Tre."), ud)
+
     def test_bilag_med_gentagne_paragraffer_faar_entydige_ankre(self) -> None:
         indhold = paragraf("§ 1.", stk("", exitus("a"))) + paragraf("§ 1.", stk("", exitus("b")))
         bilag = f"<Bilag><Explicatus>Bilag 1</Explicatus><BilagIndhold>{indhold}</BilagIndhold></Bilag>"
@@ -232,10 +315,49 @@ class AfsnitTest(unittest.TestCase):
             self.assertIn(ID, str(fejl.exception))
 
     def test_uden_tekst_og_for_lang_tekst_henviser_til_retsinformation(self) -> None:
-        link = f"Læs den på [Retsinformation]({URL})."
+        link = f"[Retsinformation]({URL})."
+        sager = {
+            f"Retsinformations XML har ingen tekst. Se dokumentet på {link}": afsnit_af("<Dokument><Meta/></Dokument>"),
+            f"Teksten er ikke hentet. Læs den på {link}": afsnit_af(None),
+            f"Teksten er for lang til at blive vist her. Læs den på {link}": afsnit(exitus("x" * 2_000_001)),
+        }
 
-        self.assertEqual(afsnit(""), f"{OVERSKRIFT}\n\nTeksten er ikke hentet. {link}")
-        self.assertEqual(afsnit(exitus("x" * 2_000_001)), f"{OVERSKRIFT}\n\nTeksten er for lang til at blive vist her. {link}")
+        for besked, ud in sager.items():
+            with self.subTest(besked):
+                self.assertEqual(ud, f"{OVERSKRIFT}\n\n{besked}")
+                self.assertFalse(lovtekst.er_vist(ud))
+
+
+def kundgjort(**meta: str) -> tuple[str, str] | None:
+    felter = {"AnnouncedIn": "Lovtidende A", "DiesSigni": "2023-03-07", "DiesEdicti": "2023-03-08", "Republished": "Nej", **meta}
+    xml = f"<Dokument><Meta>{''.join(f'<{tag}>{v}</{tag}>' for tag, v in felter.items() if v)}</Meta></Dokument>"
+    with tempfile.TemporaryDirectory() as mappe:
+        fil = Path(mappe) / "t.xml.gz"
+        fil.write_bytes(gzip.compress(xml.encode()))
+        return lovtekst.kundgjort(fil)
+
+
+class KundgjortTest(unittest.TestCase):
+    def test_kundgoerelsesdagen_og_hvor(self) -> None:
+        self.assertEqual(kundgjort(), ("2023-03-08", "Lovtidende A"))
+        self.assertEqual(kundgjort(AnnouncedIn="Ministerialtidende", DiesEdicti="2023-03-07"), ("2023-03-07", "Ministerialtidende"))
+        self.assertEqual(kundgjort(DiesEdicti="2023-04-06", Republished=""), ("2023-04-06", "Lovtidende A"))
+
+    def test_upaalidelig_dag_vises_ikke(self) -> None:
+        sager = [
+            {"DiesSigni": "1967-05-18", "DiesEdicti": "2015-03-04"},
+            {"DiesEdicti": "2023-03-06"},
+            {"DiesEdicti": "2023-04-07"},
+            {"Republished": "Ja"},
+            {"AnnouncedIn": "Retsinformation"},
+            {"AnnouncedIn": ""},
+            {"DiesSigni": ""},
+            {"DiesEdicti": ""},
+        ]
+
+        for meta in sager:
+            with self.subTest(meta):
+                self.assertIsNone(kundgjort(**meta))
 
 
 def lovtekstdel(id: str) -> str:
@@ -254,6 +376,10 @@ class BygningTest(unittest.TestCase):
         html = side(bygget(), "dok/lta-2022-341")
         menu = html[html.index("md-sidebar--secondary") : html.index("<article")]
         self.assertEqual([a for a in overskrifter if a.startswith("kap")], re.findall(r'href="#(kap[^"]+)"', menu))
+
+    def test_faktaboksen_viser_kundgoerelsesdagen_naar_den_er_paalidelig(self) -> None:
+        self.assertRegex(tekst(artikel(bygget(), "dok/lta-2014-1249")), r"Udstedt 25-11-2014 Kundgjort 28-11-2014 i Lovtidende A ")
+        self.assertNotIn("Kundgjort", tekst(artikel(bygget(), "dok/lta-2022-341")))
 
     def test_anker_aabner_paragraffen(self) -> None:
         self.assertRegex(lovtekstdel("lta-2022-341"), r'<h3 id="p2">§ 2\.')
@@ -274,10 +400,14 @@ class BygningTest(unittest.TestCase):
         self.assertNotRegex("".join(citater), r"<h\d|id=\"p\d")
 
     def test_side_uden_tekst_siger_det(self) -> None:
-        for id in ("lta-1938-247", "lta-2013-1604"):
+        sager = {
+            "lta-1938-247": "Retsinformations XML har ingen tekst. Se dokumentet på Retsinformation",
+            "lta-2013-1604": "Teksten er ikke hentet. Læs den på Retsinformation",
+        }
+        for id, besked in sager.items():
             with self.subTest(id):
                 html = lovtekstdel(id)
-                self.assertIn("Teksten er ikke hentet. Læs den på Retsinformation", tekst(html))
+                self.assertIn(besked, tekst(html))
                 self.assertIn(f'href="{dokumenter()[id]["kilder"][0].removesuffix("/xml")}"', html)
 
     def test_lovteksten_vises_bogstaveligt_og_er_ikke_i_soegeindekset(self) -> None:
