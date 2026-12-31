@@ -76,6 +76,9 @@ toggle.name = "Skift til lyst tema"
 BACKLINK_TITLE = "Tilbage til note {} i teksten"
 [project.markdown_extensions.md_in_html]
 [project.markdown_extensions.pymdownx.details]
+[project.markdown_extensions.pymdownx.snippets]
+base_path = ["tekst"]
+check_paths = true
 [project.markdown_extensions.tables]
 [project.markdown_extensions.toc]
 permalink = true
