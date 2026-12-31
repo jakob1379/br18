@@ -43,18 +43,14 @@ FORMATER = {"Bold": "strong", "Italic": "em", "Underline": "u", "Superscript": "
 # Entiteter, fordi en tabel i en liste eller et citat ikke læses som rå HTML, men som markdown.
 TEGN = str.maketrans({**{t: f"&#{ord(t)};" for t in "\\`*_[]{}#|~^"}, "&": "&amp;", "<": "&lt;", ">": "&gt;"})
 USYNLIG = re.compile("[\u00ad\u200b-\u200d\u2060\ufeff]")
-# Word gemmer tegn fra Symbol- og Wingdings-skrifterne som U+F0xx, som almindelige skrifter ikke kan vise. XML'en nævner ikke
-# skriften: F061, F03F og F106 er afkrydsningsfelter i de tekster, der har dem, og F01E er et løst tegn foran "≥".
 SYMBOLER = str.maketrans({
     "\uf01e": "", "\uf020": " ", "\uf02a": "∗", "\uf02b": "+", "\uf031": "1", "\uf03f": "☐", "\uf053": "Σ", "\uf059": "Ψ",
     "\uf05d": "]", "\uf061": "☐", "\uf063": "χ", "\uf068": "η", "\uf06f": "☐", "\uf0a3": "≤", "\uf0a8": "☐", "\uf0b0": "°",
     "\uf0b3": "≥", "\uf0b4": "×", "\uf0b7": "•", "\uf0b8": "÷", "\uf0e0": "→", "\uf0f2": "∫", "\uf0fc": "✓", "\uf106": "☐",
 })
 PRIVATTEGN = re.compile("[\ue000-\uf8ff\U000f0000-\U0010fffd]")
-# En tom Char mellem to andre står for et tabt mellemrum, undtagen hvor det andet stykke hører sammen med det første.
 HAENGER_PAA_NAESTE = re.compile(r"(\s|[(\[»/]|\S-|\s[”\"])$")
 HAENGER_PAA_FORRIGE = re.compile(r"(\s|[,.;:?!)\]«]|-\w)")
-# Et ord eller symbol, der er delt i to: S|KTST, SO|2, NO|x og d|s (i og å er ord). Efter sænket skrift også CO2|e- og N|0.
 DELT = re.compile(r"^[A-HJ-ZÆØÅ]\n[A-ZÆØÅ]{2,}$|\b[A-Z]{2}\n[x\d]$|(^|\s)[a-hj-zæø]\n[a-hj-zæø]$")
 DELT_EFTER_SAENKET = re.compile(r"[a-z]-|\d+$")
 # ¬ er et orddelingstegn mellem to små bogstaver, undtagen hvor det ene stykke er et helt ord, og ellers et linjeskift.
@@ -65,6 +61,8 @@ MELLEMRUM_EFTER_NOTE = re.compile(r"((?:\[\^n\d+\]|</small>)(?:<\w+>)*) +(?=(?:<
 BINDEORD = r"(?:af|angående|for|med|mellem|og|om|samt|til|ved|vedrørende)"
 FORTSAETTELSE = re.compile(rf"(?:{BINDEORD}|{BINDEORD.upper()})\b")
 UAFSLUTTET = re.compile(rf"^{BINDEORD}$|\b(?:mellem|og)$", re.IGNORECASE)
+KENDT_LINK = re.compile(r"\[\^n\d+\]|(?<!!)\[[^\[\]]*\]\(https?://[^\s()<>]*\)")
+MULIGT_LINK = re.compile(r"[\[\]]|<(?!/?(?:br|caption|em|small|span|strong|sub|sup|table|td|th|tr|u)[ >])")
 ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate(["første", "anden", "tredje", "fjerde", "femte", "sjette", "syvende", "ottende", "niende", "tiende"], 1)}
 
 
@@ -100,6 +98,13 @@ def kundgjort(fil: Path) -> tuple[str, str] | None:
     return dag, tidende
 
 
+def uddrag(afsnit_: str, fra: str) -> tuple[str, str]:
+    """Afsnittet på siden og lovteksten som et uddrag. Zensical holder sidens markdown i hukommelsen seks gange, men ikke et uddrag. Links i et uddrag kontrollerer den ikke, så en tekst med andet end fodnoter og links til http(s) bliver på siden."""
+    if not er_vist(afsnit_) or MULIGT_LINK.search(KENDT_LINK.sub(" ", afsnit_)):
+        return afsnit_, ""
+    return f'{OVERSKRIFT}\n\n--8<-- "{fra}"', afsnit_.removeprefix(f"{OVERSKRIFT}\n\n")
+
+
 def omsaet(fil: Path, id: str, kilde: str) -> str:
     rod = ElementTree.fromstring(gzip.decompress(fil.read_bytes()))
     layoutparagraffer = pak_layouttabeller_ud(rod)
@@ -133,6 +138,11 @@ def underskrift(rod: ElementTree.Element) -> tuple[str, list[str]]:
 
 
 def ren(tekst: str | None) -> str:
+    """Tekst uden usynlige tegn og med SYMBOLER oversat.
+
+    Word gemmer tegn fra Symbol- og Wingdings-skrifterne som U+F0xx, som almindelige skrifter ikke kan vise. XML'en nævner ikke
+    skriften: F061, F03F og F106 er afkrydsningsfelter i de tekster, der har dem, og F01E er et løst tegn foran "≥".
+    """
     return re.sub(r"\s+", " ", USYNLIG.sub("", (tekst or "").translate(SYMBOLER)))
 
 
@@ -161,6 +171,10 @@ def indryk(tekst: str) -> str:
 
 
 def mangler_mellemrum(foer: ElementTree.Element, efter: ElementTree.Element) -> bool:
+    """En tom Char mellem to andre står for et tabt mellemrum, undtagen hvor det andet stykke hører sammen med det første.
+
+    DELT er et ord eller symbol, der er delt i to: S|KTST, SO|2, NO|x og d|s (i og å er ord). Efter sænket skrift også CO2|e- og N|0.
+    """
     venstre, hoejre = ren(foer.text), ren(efter.text)
     if not venstre or not hoejre or HAENGER_PAA_NAESTE.search(venstre) or HAENGER_PAA_FORRIGE.match(hoejre):
         return False

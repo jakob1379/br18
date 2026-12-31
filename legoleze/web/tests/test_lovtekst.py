@@ -2,19 +2,33 @@ from __future__ import annotations
 
 import gzip
 import re
+import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
 
-from byg import WEB, artikel, byg_aendret, bygget, dokumenter, side, soegeindeks, tekst
+from byg import (
+    FIXTURE,
+    WEB,
+    artikel,
+    byg_aendret,
+    bygget,
+    dokumenter,
+    ny_mappe,
+    side,
+    soegeindeks,
+    tekst,
+)
 
 sys.path.insert(0, str(WEB / "generator"))
 
+import generate
 import lovtekst
-from data import Data
+from data import Data, indlaes
 
 ID = "lta-2000-1"
+LEJELOVEN = "lta-2022-341"
 URL = "https://www.retsinformation.dk/eli/lta/2000/1"
 OVERSKRIFT = "## Tekst { #tekst data-search-exclude }"
 
@@ -88,6 +102,17 @@ class AfsnitTest(unittest.TestCase):
     def test_ukendt_privattegn_stopper_bygningen(self) -> None:
         with self.assertRaisesRegex(SystemExit, r"U\+F0AA.*lta-2000-1"):
             afsnit(exitus("a \uf0aa b"))
+
+    def test_symboler_mellemrum_og_kildenumre_holder_ikke_teksten_paa_siden(self) -> None:
+        note = f"<Nota><Explicatus>[11]</Explicatus>{exitus('note')}</Nota>"
+        symboler = "".join(map(chr, lovtekst.SYMBOLER))
+        tabel = f"<Table><Tr>{celle(exitus(symboler))}</Tr></Table>"
+
+        paa_siden, uddrag = lovtekst.uddrag(afsnit(f"<Exitus>{linea(symboler, '', 'ord')}{note}{tabel}</Exitus>"), "dok/x.md")
+
+        self.assertEqual(paa_siden, f'{OVERSKRIFT}\n\n--8<-- "dok/x.md"')
+        self.assertIn("[^n1]: &#91;11&#93; note", uddrag)
+        self.assertIn("☐ ord", uddrag)
 
     def test_kapitel_paragraf_og_stk_faar_overskrifter_og_ankre(self) -> None:
         kapitel = f"<Kapitel><Explicatus>Kapitel 1</Explicatus><Rubrica>{linea('Formål')}</Rubrica>{{}}</Kapitel>"
@@ -664,6 +689,53 @@ class BygningTest(unittest.TestCase):
         self.assertNotRegex(html, r"<script|<pre|<code")
         self.assertEqual(html.count("<table"), 3)
         self.assertNotIn("qzxord", str(soegeindeks(ud)))
+
+    def test_strict_melder_links_ved_og_i_lovteksten_uanset_formen(self) -> None:
+        former = {
+            "link": "[x](link-vaek.md)",
+            "anker": "[x](link.md#anker-vaek)",
+            "definition": "[x][a^b]\n\n[a^b]: definition-vaek.md",
+            "html": 'ord <a href="html-vaek.md">x</a>',
+            "mellemrum": "[x](<mellemrum vaek.md>)",
+            "billede": "![x](billede-vaek.png)",
+            "ydre": "[a [x](https://eksempel.dk) b](ydre-vaek.md)",
+            "note": "ord[^n1]\n\n[^n1]: [x](note-vaek.md)",
+        }
+        sider, uddrag = generate.saml(indlaes(FIXTURE))
+        lov = f"dok/{LEJELOVEN}.md"
+        sider[lov] = sider[lov].replace("## Fra registeret", "[x](register-vaek.md)\n\n## Fra registeret")
+        for navn, form in former.items():
+            sti = f"dok/{navn}.md"
+            afsnit_, uddrag[sti] = lovtekst.uddrag(f"{OVERSKRIFT}\n\n{form}", sti)
+            sider[sti] = f"# {navn}\n\n{afsnit_}\n"
+
+        resultat, _ = self.byg_sider(sider, uddrag)
+
+        self.assertNotEqual(resultat.returncode, 0)
+        meldt = re.sub(r"\x1b\[[\d;]*m", "", resultat.stdout + resultat.stderr)
+        self.assertIn("register-vaek.md", meldt)
+        for navn in former:
+            with self.subTest(navn):
+                self.assertIn(f"dok/{navn}.md:", meldt)
+
+    def test_to_sider_med_samme_filnavn_viser_hver_sin_lovtekst(self) -> None:
+        sider, uddrag = generate.saml(indlaes(FIXTURE))
+        for mappe in ("dok", "om"):
+            sti = f"{mappe}/ens.md"
+            afsnit_, uddrag[sti] = lovtekst.uddrag(f"{OVERSKRIFT}\n\nTeksten fra {mappe}.", sti)
+            sider[sti] = f"# Ens\n\n{afsnit_}\n"
+
+        resultat, ud = self.byg_sider(sider, uddrag)
+
+        self.assertEqual(resultat.returncode, 0, resultat.stdout + resultat.stderr)
+        for mappe in ("dok", "om"):
+            self.assertIn(f"Teksten fra {mappe}.", tekst(artikel(ud, f"{mappe}/ens")))
+
+    def byg_sider(self, sider: dict[str, str], uddrag: dict[str, str]) -> tuple[subprocess.CompletedProcess[str], Path]:
+        ud = ny_mappe()
+        generate.skriv(ud, sider, uddrag)
+        kommando = [sys.executable, "-m", "zensical", "build", "--strict", "-f", str(ud / "zensical.toml")]
+        return subprocess.run(kommando, check=False, cwd=ud, capture_output=True, text=True, timeout=120), ud
 
 
 if __name__ == "__main__":
