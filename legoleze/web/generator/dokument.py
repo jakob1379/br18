@@ -116,6 +116,9 @@ def oplysninger(data: Data, dok: dict, fra: str) -> str:
     ]
     if myndighed := dok.get("administrerende_myndighed"):
         raekker.insert(4, ("Administrerende myndighed", md.esc(myndighed)))
+    if (post := data.tekst.get(dok["id"])) and (kundgjort := lovtekst.kundgjort(data.rod / post["xml"])):
+        dag, tidende = kundgjort
+        raekker.insert(2, ("Kundgjort", f"{md.dato(dag)} i {md.esc(tidende)}"))
     if dok["territorium"] != "DK":
         raekker.append(("Område", etiket("territorium", dok["territorium"])))
     if ikraft := [d for d, metode in data.aendret_af(dok["id"]) if relationer.saetter_i_kraft(d, metode)]:

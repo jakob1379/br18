@@ -12,7 +12,20 @@ from itertools import pairwise
 from urllib.parse import urljoin, urlsplit
 
 import yaml
-from byg import FIXTURE, artikel, byg_aendret, bygget, dokumenter, element, ny_mappe, ret_dokument, side, soegeindeks, tekst, uden_foldede
+from byg import (
+    FIXTURE,
+    artikel,
+    byg_aendret,
+    bygget,
+    dokumenter,
+    element,
+    ny_mappe,
+    ret_dokument,
+    side,
+    soegeindeks,
+    tekst,
+    uden_foldede,
+)
 from test_register import kendetegn, sted, uden_mellemrum
 
 SITE = "https://site/"
@@ -156,7 +169,8 @@ class VisueltTest(unittest.TestCase):
         self.assertEqual(set(genveje.values()), {True, False})
         for sti, genvej in genveje.items():
             with self.subTest(sti):
-                self.assertEqual(genvej, "Teksten er ikke hentet." not in tekst(artikel(bygget(), sti)))
+                indhold = tekst(artikel(bygget(), sti))
+                self.assertEqual(genvej, not any(b in indhold for b in ("Teksten er ikke hentet.", "Retsinformations XML har ingen tekst.")))
 
     def test_myndighed_og_eu_viser_relationer_foer_registerets_oplysninger(self) -> None:
         proevet = 0

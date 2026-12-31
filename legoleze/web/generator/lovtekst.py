@@ -4,6 +4,7 @@ import gzip
 import html
 import re
 from collections import Counter
+from datetime import date
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -13,23 +14,35 @@ from data import Data
 MAKS_TEGN = 2_000_000
 OVERSKRIFT = "## Tekst { #tekst data-search-exclude }"
 IKKE_HENTET = "Teksten er ikke hentet."
+INGEN_TEKST = "Retsinformations XML har ingen tekst."
 FOR_LANG = "Teksten er for lang til at blive vist her."
 FODNOTER_HER = "///Footnotes Go Here///"
-UDEN_MARKERING = set(
-    "Dokument DokumentIndhold TitelGruppe ParagrafGruppe TekstGruppe BilagIndhold Indledning Resume Hymne Praeambel Index "
-    "Aendring AendringAktion AendringDefinition Bemaerkninger BemaerkningIndhold AlmindeligeBemaerkninger "
-    "BemaerkningerTilForslagetsEnkelteBestemmelser BemaerkningerTilParagraf DokumentHoved UnderTitel TitelPrefiks "
-    "UnderskriftGruppe UnderskriftStedDato Underskriver Segl Rykningsklausul Traktat TraktatTabel Afslutning".split()
-)
+UDEN_MARKERING = {
+    "Dokument", "DokumentIndhold", "TitelGruppe", "ParagrafGruppe", "TekstGruppe", "BilagIndhold", "Indledning", "Resume",
+    "Hymne", "Praeambel", "Index", "Aendring", "AendringAktion", "AendringDefinition", "Bemaerkninger",
+    "BemaerkningIndhold", "AlmindeligeBemaerkninger", "BemaerkningerTilForslagetsEnkelteBestemmelser",
+    "BemaerkningerTilParagraf", "DokumentHoved", "UnderTitel", "TitelPrefiks", "UnderskriftGruppe", "UnderskriftStedDato",
+    "Underskriver", "Segl", "Rykningsklausul", "Traktat", "TraktatTabel", "Afslutning",
+}
 NIVEAUER = {"Bog": "bog", "Afsnit": "afs", "Kapitel": "kap", "Bilag": "bilag", "BilagTilBemaerkninger": "bembilag"}
 PARAGRAFFER = {"Paragraf", "IkraftCentreretParagraf", "AendringCentreretParagraf"}
 FORMATER = {"Bold": "strong", "Italic": "em", "Underline": "u", "Superscript": "sup", "Subscript": "sub"}
 # Entiteter, fordi en tabel i en liste eller et citat ikke læses som rå HTML, men som markdown.
 TEGN = str.maketrans({**{t: f"&#{ord(t)};" for t in "\\`*_[]{}#|~^"}, "&": "&amp;", "<": "&lt;", ">": "&gt;"})
 USYNLIG = re.compile("[\u00ad\u200b-\u200d\u2060\ufeff]")
+SYMBOLER = str.maketrans({
+    "\uf01e": "", "\uf020": " ", "\uf02a": "∗", "\uf02b": "+", "\uf031": "1", "\uf03f": "☐", "\uf053": "Σ", "\uf059": "Ψ",
+    "\uf05d": "]", "\uf061": "☐", "\uf063": "χ", "\uf068": "η", "\uf06f": "☐", "\uf0a3": "≤", "\uf0a8": "☐", "\uf0b0": "°",
+    "\uf0b3": "≥", "\uf0b4": "×", "\uf0b7": "•", "\uf0b8": "÷", "\uf0e0": "→", "\uf0f2": "∫", "\uf0fc": "✓", "\uf106": "☐",
+})
+PRIVATTEGN = re.compile("[\ue000-\uf8ff\U000f0000-\U0010fffd]")
+HAENGER_PAA_NAESTE = re.compile(r"(\s|[(\[»/]|\S-|\s[”\"])$")
+HAENGER_PAA_FORRIGE = re.compile(r"(\s|[,.;:?!)\]«]|-\w)")
+DELT = re.compile(r"^[A-HJ-ZÆØÅ]\n[A-ZÆØÅ]{2,}$|\b[A-Z]{2}\n[x\d]$|(^|\s)[a-hj-zæø]\n[a-hj-zæø]$")
+DELT_EFTER_SAENKET = re.compile(r"[a-z]-|\d+$")
 KENDT_LINK = re.compile(r"\[\^n\d+\]|(?<!!)\[[^\[\]]*\]\(https?://[^\s()<>]*\)")
 MULIGT_LINK = re.compile(r"[\[\]]|<(?!/?(?:br|caption|em|small|span|strong|sub|sup|table|td|th|tr|u)[ >])")
-ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate("første anden tredje fjerde femte sjette syvende ottende niende tiende".split(), 1)}
+ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate(["første", "anden", "tredje", "fjerde", "femte", "sjette", "syvende", "ottende", "niende", "tiende"], 1)}
 
 
 def afsnit(data: Data, id: str) -> str:
@@ -38,12 +51,30 @@ def afsnit(data: Data, id: str) -> str:
     tekst = omsaet(data.rod / post["xml"], id, kilde) if post else ""
     if tekst and len(tekst) <= MAKS_TEGN:
         return f"{OVERSKRIFT}\n\n{tekst}"
-    grund = FOR_LANG if tekst else IKKE_HENTET
-    return f"{OVERSKRIFT}\n\n{grund} Læs den på {md.kilde(kilde, 'Retsinformation')}."
+    grund = FOR_LANG if tekst else INGEN_TEKST if post else IKKE_HENTET
+    henvisning = "Se dokumentet på" if grund == INGEN_TEKST else "Læs den på"
+    return f"{OVERSKRIFT}\n\n{grund} {henvisning} {md.kilde(kilde, 'Retsinformation')}."
 
 
 def er_vist(afsnit_: str) -> bool:
-    return not afsnit_.startswith((f"{OVERSKRIFT}\n\n{IKKE_HENTET}", f"{OVERSKRIFT}\n\n{FOR_LANG}"))
+    return not afsnit_.startswith(tuple(f"{OVERSKRIFT}\n\n{grund}" for grund in (IKKE_HENTET, INGEN_TEKST, FOR_LANG)))
+
+
+def kundgjort(fil: Path) -> tuple[str, str] | None:
+    """Dag og tidende for kundgørelsen. DiesEdicti kan også være dagen for en genudgivelse eller en senere registrering.
+
+    Er der mere end 30 dage fra underskriften, ligger dagen i Lovtidende A oftest længe efter nabonumrenes, så den vises ikke.
+    """
+    with gzip.open(fil) as fh:
+        meta = next((e for _, e in ElementTree.iterparse(fh) if e.tag == "Meta"), None)
+    if meta is None:
+        return None
+    tidende, underskrevet, dag = (meta.findtext(tag, "").strip() for tag in ("AnnouncedIn", "DiesSigni", "DiesEdicti"))
+    if not (tidende.startswith("Lovtidende") or tidende == "Ministerialtidende") or not (underskrevet and dag):
+        return None
+    if meta.findtext("Republished") == "Ja" or not 0 <= (date.fromisoformat(dag) - date.fromisoformat(underskrevet)).days <= 30:
+        return None
+    return dag, tidende
 
 
 def uddrag(afsnit_: str, fra: str) -> tuple[str, str]:
@@ -62,11 +93,19 @@ def omsaet(fil: Path, id: str, kilde: str) -> str:
         raise SystemExit(f"Ukendt element i lovteksten: {', '.join(sorted(omsaetter.ukendte))} i dokumentet {id}")
     noter = [f"[^n{nummer}]: {note}" for nummer, note in enumerate(omsaetter.noter, 1)]
     figurer = [f"Figurer er ikke medtaget. Se dem på {md.kilde(kilde, 'Retsinformation')}."] if omsaetter.har_figurer else []
-    return "\n\n".join([*figurer, *filter(None, blokke), *([FODNOTER_HER] if noter else []), *noter])
+    ud = "\n\n".join([*figurer, *filter(None, blokke), *([FODNOTER_HER] if noter else []), *noter])
+    if ukendte := sorted(set(PRIVATTEGN.findall(ud))):
+        raise SystemExit(f"Ukendt privattegn i lovteksten: {', '.join(f'U+{ord(t):04X}' for t in ukendte)} i dokumentet {id}")
+    return ud
 
 
 def ren(tekst: str | None) -> str:
-    return re.sub(r"\s+", " ", USYNLIG.sub("", tekst or ""))
+    """Tekst uden usynlige tegn og med SYMBOLER oversat.
+
+    Word gemmer tegn fra Symbol- og Wingdings-skrifterne som U+F0xx, som almindelige skrifter ikke kan vise. XML'en nævner ikke
+    skriften: F061, F03F og F106 er afkrydsningsfelter i de tekster, der har dem, og F01E er et løst tegn foran "≥".
+    """
+    return re.sub(r"\s+", " ", USYNLIG.sub("", (tekst or "").translate(SYMBOLER)))
 
 
 def esc(tekst: str | None) -> str:
@@ -80,6 +119,21 @@ def linje(tekst: str) -> str:
 
 def indryk(tekst: str) -> str:
     return re.sub(r"\n(?=.)", "\n    ", tekst)
+
+
+def mangler_mellemrum(foer: ElementTree.Element, efter: ElementTree.Element) -> bool:
+    """En tom Char mellem to andre står for et tabt mellemrum, undtagen hvor det andet stykke hører sammen med det første.
+
+    DELT er et ord eller symbol, der er delt i to: S|KTST, SO|2, NO|x og d|s (i og å er ord). Efter sænket skrift også CO2|e- og N|0.
+    """
+    venstre, hoejre = ren(foer.text), ren(efter.text)
+    if not venstre or not hoejre or HAENGER_PAA_NAESTE.search(venstre) or HAENGER_PAA_FORRIGE.match(hoejre):
+        return False
+    if re.search(r"\d\.$", venstre) and hoejre[0].isdigit():
+        return False
+    if DELT.search(f"{venstre}\n{hoejre}") or "Subscript" in foer.get("formaChar", "") and DELT_EFTER_SAENKET.match(hoejre):
+        return False
+    return not re.search("Superscript|Subscript", efter.get("formaChar", ""))
 
 
 def numre(betegnelse: str) -> list[str]:
@@ -140,11 +194,28 @@ class Omsaetter:
                 note = " ".join(map(self.celle, indhold))
                 return f"<sup>{esc(e.findtext('Explicatus'))}</sup> <small>&#91;{note}&#93;</small>"
             blokke = [blok for barn in indhold for blok in self.blokke(barn, citat=True)]
+            kildenummer = ren(e.findtext("Explicatus")).strip()
+            if kildenummer.strip("()") != str(len(self.noter) + 1):
+                blokke = markeret(linje(esc(kildenummer)), list(filter(None, blokke)))
             self.noter.append(indryk("\n\n".join(filter(None, blokke))))
             return f"[^n{len(self.noter)}]"
         if e.tag not in ("Linea", "Rubrica", "Titel", "Exitus"):
             self.ukendte.add(e.tag)
-        return ("" if e.tag == "Linea" else " ").join(self.inline(barn, raa) for barn in e)
+        if e.tag == "Linea":
+            return self.linea(e, raa)
+        return " ".join(self.inline(barn, raa) for barn in e)
+
+    def linea(self, e: ElementTree.Element, raa: bool) -> str:
+        ud, forrige, tom = [], None, False
+        for barn in e:
+            if barn.tag == "Char" and not barn.text:
+                tom = True
+                continue
+            if tom and forrige is not None and barn.tag == "Char" and mangler_mellemrum(forrige, barn):
+                ud.append(" ")
+            ud.append(self.inline(barn, raa))
+            forrige, tom = barn if barn.tag == "Char" else None, False
+        return "".join(ud)
 
     def tabel(self, e: ElementTree.Element) -> str:
         titler, raekker = [], []
