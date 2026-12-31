@@ -19,4 +19,5 @@ data=$(realpath "${1:-$web/..}")
 ud=$(realpath -m "${2:-$web/build}")
 uv run --project "$web" --locked python "$web/generator/generate.py" "$data" "$ud"
 [[ $ud/.cache -nt $web/uv.lock ]] || rm -rf "$ud/.cache"
-uv run --project "$web" --locked zensical build --strict -f "$ud/zensical.toml"
+cd "$ud"
+MALLOC_ARENA_MAX=1 MALLOC_MMAP_THRESHOLD_=65536 MALLOC_TRIM_THRESHOLD_=65536 uv run --project "$web" --locked zensical build --strict -f "$ud/zensical.toml"

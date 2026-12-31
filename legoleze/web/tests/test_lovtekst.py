@@ -2,15 +2,27 @@ from __future__ import annotations
 
 import gzip
 import re
+import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
 
-from byg import WEB, artikel, byg_aendret, bygget, dokumenter, side, soegeindeks, tekst
+from byg import (
+    WEB,
+    artikel,
+    byg_aendret,
+    bygget,
+    dokumenter,
+    ny_mappe,
+    side,
+    soegeindeks,
+    tekst,
+)
 
 sys.path.insert(0, str(WEB / "generator"))
 
+import generate
 import lovtekst
 from data import Data
 
@@ -287,6 +299,29 @@ class BygningTest(unittest.TestCase):
         self.assertNotRegex(html, r"<script|<pre|<code")
         self.assertEqual(html.count("<table"), 3)
         self.assertNotIn("qzxord", str(soegeindeks(ud)))
+
+    def test_strict_melder_links_i_lovteksten_uanset_formen(self) -> None:
+        former = {
+            "link": ("[x](link-vaek.md)", True),
+            "anker": ("[x](link.md#anker-vaek)", True),
+            "hat": ("[x][a^b]\n\n[a^b]: hat-vaek.md", True),
+            "klamme": ("[x][a\\]b]\n\n[a\\]b]: klamme-vaek.md", True),
+            "html": ('ord <a href="html-vaek.md">x</a>', True),
+            "mellemrum": ("[x](<mellemrum vaek.md>)", False),
+            "billede": ("![x](billede-vaek.png)", False),
+        }
+        ud = ny_mappe()
+        generate.skriv(ud, {"index.md": "# Forside\n"} | {f"dok/{navn}.md": f"# {navn}\n\n{OVERSKRIFT}\n\nOrd {tekst_}\n" for navn, (tekst_, _) in former.items()})
+
+        kommando = [sys.executable, "-m", "zensical", "build", "--strict", "-f", str(ud / "zensical.toml")]
+        resultat = subprocess.run(kommando, check=False, cwd=ud, capture_output=True, text=True, timeout=120)
+
+        self.assertNotEqual(resultat.returncode, 0)
+        meldt = resultat.stdout + resultat.stderr
+        for navn, (_, som_uddrag) in former.items():
+            with self.subTest(navn):
+                self.assertIn(f"dok/{navn}.md:", meldt)
+                self.assertEqual("\nOrd" not in (ud / f"docs/dok/{navn}.md").read_text(encoding="utf-8"), som_uddrag)
 
 
 if __name__ == "__main__":
