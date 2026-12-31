@@ -283,7 +283,8 @@ class AfsnitTest(unittest.TestCase):
         ])
         to_kolonner = f"<Exitus><Table><Tr>{celle(exitus('§ 1.'))}{celle(exitus('Bøde'))}</Tr></Table></Exitus>"
         liste = tabel(f"<Exitus><Index>{punkt('1)', exitus('§ 1.'))}</Index></Exitus>")
-        for navn, xml in {"to kolonner": to_kolonner, "citat i en vejledning": tabel(exitus("§ 5"), exitus("Personer kan.")), "liste": liste}.items():
+        note = tabel(exitus_af(f"{linea('§ 7, stk. 1')}<Nota><Explicatus>1)</Explicatus>{exitus('§ 1.')}</Nota>") + exitus("Bøde"))
+        for navn, xml in {"to kolonner": to_kolonner, "citat i en vejledning": tabel(exitus("§ 5"), exitus("Personer kan.")), "liste": liste, "note": note}.items():
             with self.subTest(navn):
                 ud = afsnit(xml)
                 self.assertRegex(ud, r"<table><tr><td>(1\) )?§ ")

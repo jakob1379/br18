@@ -335,11 +335,11 @@ def pak_layouttabeller_ud(rod: ElementTree.Element) -> set[ElementTree.Element]:
     Løber numrene ikke fra § 1 og op, er tabellerne citater i en vejledning, og de bliver stående.
     """
     tabeller = {}
-    liste = i_lister(rod)
+    udeladt = i_lister(rod).union(*(note.iter() for note in rod.iter("Nota")))
     for tabel in led(rod):
         if tabel.tag != "Table" or any([felt.tag for felt in tr] != ["Td"] for tr in tabel.iter("Tr")):
             continue
-        if linjer := [e for e in tabel.iter("Exitus") if er_paragraflinje(e) and e not in liste]:
+        if linjer := [e for e in tabel.iter("Exitus") if er_paragraflinje(e) and e not in udeladt]:
             tabeller[tabel] = linjer
     paragraffer = [e for linjer in tabeller.values() for e in linjer]
     raekke = [int(re.search(r"\d+", linjetekst(e))[0]) for e in paragraffer]
