@@ -47,6 +47,8 @@ Each script lists its commands in its docstring and has a `selftest` command. Ne
 
 An approved entry that waits only for an open question in `aabne`, or for another entry, is listed under `Holdes ude` and does not fail the job. The other entry can be one that no reader has approved; the job does not list unapproved entries. A person has to settle these, and a green job does not remind anyone.
 
+If the command refuses its input or stops with a traceback, the job also fails, and the reason is only in the job log, not in the job summary.
+
 It runs from the repo root like `register.py`. `nix develop` gives each command a new `TMPDIR`, and with it an empty page cache and another fetch lock, so set it back:
 
     nix develop -c env TMPDIR="${TMPDIR:-/tmp}" uv run -q --project legoleze --locked python legoleze/pipeline/skift.py proev --alle
