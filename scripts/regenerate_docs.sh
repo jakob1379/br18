@@ -24,6 +24,12 @@ done
 [[ $# -gt 0 ]] || usage
 
 docs="$project/docs"
+relative="$(cd "$docs" && realpath -m --relative-to=. -- "$@")"
+mapfile -t dirs <<<"$relative"
+for dir in "${dirs[@]}"; do
+  case "$dir" in . | .. | ../*) usage ;; esac
+done
+set -- "${dirs[@]}"
 py=(uv run --project "$repo" python)
 stage="$(mktemp -d)"
 work="$(mktemp -d)"
@@ -40,7 +46,7 @@ mapfile -t urls <"$work/urls"
 "${py[@]}" "$repo/scripts/convert_br18_docs.py" --docs-root "$stage"
 
 (cd "$stage" && find . -name index.md | sed 's|^\./||'; grep -v '^#' "$project/local-pages.txt") | sort -u >"$work/keep"
-(cd "$docs" && find "$@" -name index.md 2>/dev/null | sort || true) | comm -23 - "$work/keep" >"$work/gone"
+(cd "$docs" && find "$@" -name index.md 2>/dev/null | sort -u || true) | comm -23 - "$work/keep" >"$work/gone"
 while read -r page; do rm "$docs/$page"; done <"$work/gone"
 
 cp -r "$stage/." "$docs/"
