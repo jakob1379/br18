@@ -27,6 +27,8 @@ FORMATER = {"Bold": "strong", "Italic": "em", "Underline": "u", "Superscript": "
 # Entiteter, fordi en tabel i en liste eller et citat ikke læses som rå HTML, men som markdown.
 TEGN = str.maketrans({**{t: f"&#{ord(t)};" for t in "\\`*_[]{}#|~^"}, "&": "&amp;", "<": "&lt;", ">": "&gt;"})
 USYNLIG = re.compile("[\u00ad\u200b-\u200d\u2060\ufeff]")
+KENDT_LINK = re.compile(r"\[\^n\d+\]|(?<!!)\[[^\[\]]*\]\(https?://[^\s()<>]*\)")
+MULIGT_LINK = re.compile(r"[\[\]]|<(?!/?(?:br|caption|em|small|span|strong|sub|sup|table|td|th|tr|u)[ >])")
 ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate("første anden tredje fjerde femte sjette syvende ottende niende tiende".split(), 1)}
 
 
@@ -42,6 +44,13 @@ def afsnit(data: Data, id: str) -> str:
 
 def er_vist(afsnit_: str) -> bool:
     return not afsnit_.startswith((f"{OVERSKRIFT}\n\n{IKKE_HENTET}", f"{OVERSKRIFT}\n\n{FOR_LANG}"))
+
+
+def uddrag(afsnit_: str, fra: str) -> tuple[str, str]:
+    """Afsnittet på siden og lovteksten som et uddrag. Zensical holder sidens markdown i hukommelsen seks gange, men ikke et uddrag. Links i et uddrag kontrollerer den ikke, så en tekst med andet end fodnoter og links til http(s) bliver på siden."""
+    if not er_vist(afsnit_) or MULIGT_LINK.search(KENDT_LINK.sub(" ", afsnit_)):
+        return afsnit_, ""
+    return f'{OVERSKRIFT}\n\n--8<-- "{fra}"', afsnit_.removeprefix(f"{OVERSKRIFT}\n\n")
 
 
 def omsaet(fil: Path, id: str, kilde: str) -> str:
