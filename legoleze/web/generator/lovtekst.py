@@ -114,7 +114,8 @@ def omsaet(fil: Path, id: str, kilde: str) -> str:
     rod = ElementTree.fromstring(gzip.decompress(fil.read_bytes()))
     layoutparagraffer = pak_layouttabeller_ud(rod)
     titler, linjer = nummerlinjer(rod)
-    omsaetter = Omsaetter(titler, linjer, layoutparagraffer | bilagsparagraffer(rod), titelblade(rod, {*titler, *linjer}), underskrift(rod))
+    paragraflinjer = layoutparagraffer | bilagsparagraffer(rod)
+    omsaetter = Omsaetter(titler, linjer, linjer.keys() & elementer_i_bilag(rod), paragraflinjer, titelblade(rod, {*titler, *linjer}), underskrift(rod))
     blokke = omsaetter.blokke(rod)
     omsaetter.ukendte |= {barn.tag for blad in rod.iter() if blad.tag in ("Char", "Explicatus") for barn in blad}
     if omsaetter.ukendte:
@@ -215,6 +216,10 @@ def er_paragraflinje(e: ElementTree.Element) -> bool:
 
 def i_lister(rod: ElementTree.Element) -> set[ElementTree.Element]:
     return {e for punkt in rod.iter("Indentatio") for e in punkt.iter() if e.tag in ("Exitus", "Rubrica")}
+
+
+def elementer_i_bilag(rod: ElementTree.Element) -> set[ElementTree.Element]:
+    return {e for bilag in rod.iter() if bilag.tag.startswith("Bilag") for e in bilag.iter()}
 
 
 def stil(e: ElementTree.Element) -> int:
@@ -348,6 +353,7 @@ class Omsaetter:
         self,
         nummer_til: dict[ElementTree.Element, ElementTree.Element],
         ord_i: dict[ElementTree.Element, str],
+        bilagslinjer: set[ElementTree.Element],
         paragraflinjer: set[ElementTree.Element],
         fortsat: dict[ElementTree.Element, list[ElementTree.Element]],
         underskrift: tuple[str, list[str]],
@@ -355,7 +361,9 @@ class Omsaetter:
         self.nummer_til = nummer_til
         self.ord_i = ord_i
         self.paragraflinjer = paragraflinjer
+        self.bilagslinjer = bilagslinjer
         self.ord_uden_niveau = sorted({ord_ for e, ord_ in ord_i.items() if not stil(e)}, key=NUMMERORD.index)
+        self.kroppens_ord = sorted({ord_ for e, ord_ in ord_i.items() if not stil(e) and e not in bilagslinjer}, key=NUMMERORD.index)
         self.ordniveau: dict[str, int] = {}
         self.bilag = ""
         self.fortsat = fortsat
@@ -423,13 +431,14 @@ class Omsaetter:
     def nummerniveau(self, nummer: ElementTree.Element, titel: ElementTree.Element) -> int:
         """Nummerets eget format bestemmer niveauet. Ellers gør ordet: artikler står under kapitler, og alle artikler ens.
 
-        NUMMERORD har ordene i den rækkefølge, de indeholder hinanden.
+        NUMMERORD har ordene i den rækkefølge, de indeholder hinanden. Et ord, der kun står i et bilag, flytter ikke lovens egne.
         """
         ord_ = self.ord_i[nummer]
         if stil(nummer):
             niveau = self.grund - 1 + stil(nummer)
         else:
-            efter_ord = self.grund + self.ord_uden_niveau.index(ord_)
+            raekke = self.ord_uden_niveau if nummer in self.bilagslinjer else self.kroppens_ord
+            efter_ord = self.grund + raekke.index(ord_)
             niveau = max(efter_ord, self.grund - 1 + stil(titel)) if stil(titel) else self.ordniveau.get(ord_, efter_ord)
         self.ordniveau[ord_] = niveau
         return niveau

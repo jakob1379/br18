@@ -202,8 +202,8 @@ class AfsnitTest(unittest.TestCase):
 
         ud = afsnit(exitus("Artikel 1"), bilag("Bilag 1", indhold) + bilag("Bilag 2", exitus("Artikel 1")))
 
-        self.assertEqual(overskrifter(ud)[1:8], [
-            (2, "Bilag 1"), (3, "AFSNIT I"), (4, "KAPITEL 1"), (5, "Artikel 1"), (5, "Artikel 2"), (4, "KAPITEL 2"), (5, "Artikel 3"),
+        self.assertEqual(overskrifter(ud)[:8], [
+            (2, "Artikel 1"), (2, "Bilag 1"), (3, "AFSNIT I"), (4, "KAPITEL 1"), (5, "Artikel 1"), (5, "Artikel 2"), (4, "KAPITEL 2"), (5, "Artikel 3"),
         ])
         for anker in ("artikel-1", "bilag1-artikel-1", "bilag1-kapitel-2", "bilag2-artikel-1"):
             self.assertIn(f"{{ #{anker} data-search-exclude }}", ud)
