@@ -56,7 +56,11 @@ HAENGER_PAA_NAESTE = re.compile(r"(\s|[(\[»/]|\S-|\s[”\"])$")
 HAENGER_PAA_FORRIGE = re.compile(r"(\s|[,.;:?!)\]«]|-\w)")
 DELT = re.compile(r"^[A-HJ-ZÆØÅ]\n[A-ZÆØÅ]{2,}$|\b[A-Z]{2}\n[x\d]$|(^|\s)[a-hj-zæø]\n[a-hj-zæø]$")
 DELT_EFTER_SAENKET = re.compile(r"[a-z]-|\d+$")
-MELLEM_HELE_ORD = re.compile(r"(?<=\bnye)¬+(?=[a-zæøå])|(?<=\bog)¬+(?=[a-zæøå])|(?<=\bskal)¬+(?=[a-zæøå])|(?<=[a-zæøå])¬+(?=(?:den|derfor|efter|for|i|og|som|til)\b|[a-z]\))")
+HELE_ORD = (
+    "ansatte og", "bør derfor", "brug for", "dag i", "eller efter", "erstatningsansvar som", "foder til", "for datacentrets",
+    "med forkastelseskriterier", "nye skærpede", "og stålfittings", "på den", "skal fastlægges",
+)
+MELLEM_HELE_ORD = re.compile("|".join([*(rf"(?<=\b{v})¬+(?={h}\b)" for v, h in map(str.split, HELE_ORD)), r"(?<=[a-zæøå])¬+(?=[a-z]\))"]))
 ORDDELING = re.compile(r"(?<=[a-zæøå])¬+(?=[a-zæøå])")
 MELLEMRUM_EFTER_NOTE = re.compile(r"((?:\[\^n\d+\]|</small>)(?:<\w+>)*) +(?=(?:<\w+>)*(?:[.,;:!?)«]|&#93;)(?!\.\.))")
 BINDEORD = r"(?:af|angående|for|med|mellem|og|om|samt|til|ved|vedrørende)"
@@ -210,7 +214,7 @@ def er_paragraflinje(e: ElementTree.Element) -> bool:
 
 
 def i_lister(rod: ElementTree.Element) -> set[ElementTree.Element]:
-    return {e for punkt in rod.iter("Indentatio") for e in punkt.iter("Exitus")}
+    return {e for punkt in rod.iter("Indentatio") for e in punkt.iter() if e.tag in ("Exitus", "Rubrica")}
 
 
 def stil(e: ElementTree.Element) -> int:
@@ -314,10 +318,11 @@ def pak_layouttabeller_ud(rod: ElementTree.Element) -> set[ElementTree.Element]:
     Løber numrene ikke fra § 1 og op, er tabellerne citater i en vejledning, og de bliver stående.
     """
     tabeller = {}
+    liste = i_lister(rod)
     for tabel in led(rod):
         if tabel.tag != "Table" or any([felt.tag for felt in tr] != ["Td"] for tr in tabel.iter("Tr")):
             continue
-        if linjer := [e for e in tabel.iter("Exitus") if er_paragraflinje(e)]:
+        if linjer := [e for e in tabel.iter("Exitus") if er_paragraflinje(e) and e not in liste]:
             tabeller[tabel] = linjer
     paragraffer = [e for linjer in tabeller.values() for e in linjer]
     raekke = [int(re.search(r"\d+", linjetekst(e))[0]) for e in paragraffer]
@@ -439,7 +444,9 @@ class Omsaetter:
     def inline(self, e: ElementTree.Element, raa: bool = False) -> str:
         """Teksten med formater. raa er teksten i en tabel, hvor ¬ altid er et linjeskift.
 
-        Ellers er ¬ et orddelingstegn mellem to små bogstaver, undtagen hvor det ene stykke er et helt ord.
+        Ellers er ¬ et orddelingstegn mellem to små bogstaver, undtagen mellem ordparrene i HELE_ORD og før et listemærke som d).
+
+        HELE_ORD er alle de par, de hentede tekster har. Et ukendt par samles: "for hold" for "forhold" ville ændre meningen ubemærket.
         """
         if e.tag == "Char":
             tekst = esc(e.text)
@@ -490,6 +497,7 @@ class Omsaetter:
         kilderaekker = e.findall("Tr")
         kolonner = max((sum(int(felt.get("colspan", 1)) for felt in tr) for tr in kilderaekker), default=1)
         indhold = {felt: "<br>".join(map(self.celle, felt)) for tr in kilderaekker for felt in tr}
+        self.ukendte |= {felt.tag for felt in indhold} - {"Td", "Th"}
         tomme: set[int] = set()
         for nr, tr in reversed(list(enumerate(kilderaekker))):
             if all(er_tom(indhold[felt]) and raekkespaend(felt, nr, tomme) < 2 for felt in tr):
@@ -511,8 +519,6 @@ class Omsaetter:
         return "" if er_tom(tabel) else tabel
 
     def felt(self, e: ElementTree.Element, indhold: str, nr: int, tomme: set[int]) -> str:
-        if e.tag not in ("Td", "Th"):
-            self.ukendte.add(e.tag)
         tag = e.tag.lower()
         spaend = {navn: e.get(navn) for navn in ("colspan", "rowspan") if e.get(navn)}
         if "rowspan" in spaend:

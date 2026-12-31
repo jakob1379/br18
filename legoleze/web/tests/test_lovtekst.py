@@ -212,6 +212,7 @@ class AfsnitTest(unittest.TestCase):
         ny = f"<Aendring><AendringNyTekst>{exitus('Artikel 5', 'Overskriftsnummer2', 'Center')}</AendringNyTekst></Aendring>"
         for navn, xml in {
             "liste": f"<Index>{punkt('1)', exitus('Artikel 5.'))}{punkt('2)', exitus('Artikel 6.'))}</Index>",
+            "rubrica i en liste": f"<Index>{punkt('1)', rubrica('Artikel 5.', ''))}</Index>",
             "ny tekst": ny,
             "anførselstegn": exitus("»Artikel 5", ex="Center"),
             "del af en sætning": exitus("artikel 14") + exitus("Artikel 15,"),
@@ -281,10 +282,11 @@ class AfsnitTest(unittest.TestCase):
             "### § 2. { #p2 data-search-exclude }",
         ])
         to_kolonner = f"<Exitus><Table><Tr>{celle(exitus('§ 1.'))}{celle(exitus('Bøde'))}</Tr></Table></Exitus>"
-        for navn, xml in {"to kolonner": to_kolonner, "citat i en vejledning": tabel(exitus("§ 5"), exitus("Personer kan."))}.items():
+        liste = tabel(f"<Exitus><Index>{punkt('1)', exitus('§ 1.'))}</Index></Exitus>")
+        for navn, xml in {"to kolonner": to_kolonner, "citat i en vejledning": tabel(exitus("§ 5"), exitus("Personer kan.")), "liste": liste}.items():
             with self.subTest(navn):
                 ud = afsnit(xml)
-                self.assertIn("<table><tr><td>§ ", ud)
+                self.assertRegex(ud, r"<table><tr><td>(1\) )?§ ")
                 self.assertEqual(overskrifter(ud), [])
 
     def test_nummeret_bestemmer_niveauet_uanset_rubrica_eller_exitus(self) -> None:
@@ -376,6 +378,9 @@ class AfsnitTest(unittest.TestCase):
             "epi¬¬genetisk syg¬dom¬men": "epigenetisk sygdommen",
             "påvirkes på¬den baggrund": "påvirkes på den baggrund",
             "de nye¬skærpede regler": "de nye skærpede regler",
+            "etagearealet for¬datacentrets computerrum": "etagearealet for datacentrets computerrum",
+            "og¬så der¬for efter¬som uden¬for lige¬som in¬den si¬den": "også derfor eftersom udenfor ligesom inden siden",
+            "nye¬ste skal¬len for¬hold": "nyeste skallen forhold",
             "m.v.¬¬Stk. 2.": "m.v.<br><br>Stk. 2.",
             "¬Hvis": "Hvis",
         }
@@ -580,7 +585,8 @@ class AfsnitTest(unittest.TestCase):
     def test_ukendt_element_stopper_med_navn_og_dokument(self) -> None:
         ukendt = "<Trylleformular>bare tekst</Trylleformular>"
         i_felt = f"<Exitus><Table><Tr>{celle(ukendt)}</Tr></Table></Exitus>"
-        for xml in (ukendt, f"<Exitus>{ukendt}</Exitus>", f"<Table>{ukendt}</Table>", i_felt, f"<Exitus><Linea><Char>{ukendt}</Char></Linea></Exitus>"):
+        tom_raekke = f"<Table><Tr><Trylleformular/></Tr><Tr>{celle(exitus('b'))}</Tr></Table>"
+        for xml in (ukendt, f"<Exitus>{ukendt}</Exitus>", f"<Table>{ukendt}</Table>", i_felt, tom_raekke, f"<Exitus><Linea><Char>{ukendt}</Char></Linea></Exitus>"):
             with self.subTest(xml), self.assertRaises(SystemExit) as fejl:
                 afsnit(xml)
             self.assertIn("Trylleformular", str(fejl.exception))
