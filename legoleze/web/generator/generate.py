@@ -12,17 +12,10 @@ import dokument
 import emner
 import eu
 import lister
-import lovtekst
 import om
 import register
 import relationer
 from data import Data, indlaes
-from zensical.collectors.references import (
-    Link,
-    LinkDefinition,
-    LinkReference,
-    references,
-)
 
 WEB = Path(__file__).resolve().parents[1]
 MODULER = (om, emner, lister, dokument, relationer, register, eu)
@@ -30,17 +23,20 @@ MAERKEFIL = ".legoleze-web"
 MAKS_SIDER = 55_000  # zensical går i stå uden besked ved omkring 63.500 sider, se LIMITS.md
 
 
-def saml(data: Data) -> dict[str, str]:
-    sider = {}
+def saml(data: Data) -> tuple[dict[str, str], dict[str, str]]:
+    """Siderne og de uddrag, nogle af dem henter. Et uddrag har sidens sti, så to uddrag kan ikke få samme fil."""
+    sider, uddrag = {}, {}
     set_foer = {}
     for modul in MODULER:
-        for sti, tekst in modul.sider(data):
+        for sti, tekst, *rest in modul.sider(data):
             noegle = unicodedata.normalize("NFC", sti).casefold()
             if noegle in set_foer:
                 raise SystemExit(f"To sider har samme sti: {set_foer[noegle]} og {sti}")
             set_foer[noegle] = sti
             sider[sti] = tekst
-    return sider
+            if any(rest):
+                uddrag[sti] = rest[0]
+    return sider, uddrag
 
 
 def kontroller(data: Data, sider: dict[str, str]) -> None:
@@ -62,7 +58,7 @@ def nav_stier(punkt) -> list[str]:
     return [sti for barn in (punkt.values() if isinstance(punkt, dict) else punkt) for sti in nav_stier(barn)]
 
 
-def skriv(ud: Path, sider: dict[str, str]) -> None:
+def skriv(ud: Path, sider: dict[str, str], uddrag: dict[str, str]) -> None:
     if ud.exists() and any(ud.iterdir()) and not (ud / MAERKEFIL).is_file():
         raise SystemExit(f"{ud} er ikke tom og har ikke filen {MAERKEFIL}, så den bliver ikke overskrevet")
     ud.mkdir(parents=True, exist_ok=True)
@@ -72,46 +68,12 @@ def skriv(ud: Path, sider: dict[str, str]) -> None:
         if mappe.exists():
             shutil.rmtree(mappe)
     shutil.copytree(WEB / "assets", docs)
-    tekster.mkdir()
-    for sti, tekst in sider.items():
-        fil = docs / sti
-        fil.parent.mkdir(parents=True, exist_ok=True)
-        tekst, lovteksten = uddrag(fil.name, tekst)
-        if lovteksten:
-            (tekster / fil.name).write_text(lovteksten, encoding="utf-8")
-        fil.write_text(tekst, encoding="utf-8")
+    for mappe, filer in ((docs, sider), (tekster, uddrag)):
+        for sti, tekst in filer.items():
+            fil = mappe / sti
+            fil.parent.mkdir(parents=True, exist_ok=True)
+            fil.write_text(tekst, encoding="utf-8")
     shutil.copy(WEB / "zensical.toml", ud)
-
-
-def uddrag(navn: str, side: str) -> tuple[str, str]:
-    """Siden med lovteksten som et uddrag, og uddraget. Zensical holder sidens markdown i hukommelsen seks gange, men ikke et uddrag. Linkene i et uddrag kontrollerer den ikke, så siden får dem også som ubrugte linkdefinitioner. Kan de ikke gengives præcist, bliver teksten på siden."""
-    hoved, overskrift, tekst = side.partition(f"\n{lovtekst.OVERSKRIFT}\n")
-    if not overskrift:
-        return side, ""
-    kort = f'{hoved}{overskrift}\n--8<-- "{navn}"\n'
-    alle, har = linkmaal(side), linkmaal(kort)
-    adresser = [adresse for er_billede, adresse in alle if (er_billede, adresse) not in har]
-    if adresser:
-        kort += "\n" + "".join(f"[lt-{n}]: {adresse}\n" for n, adresse in enumerate(adresser, 1))
-        har = linkmaal(kort)
-    if har != alle or any(re.search(r"[\s<>]", adresse) for adresse in adresser):
-        return side, ""
-    return kort, tekst
-
-
-def linkmaal(side: str) -> dict[tuple[bool, str], None]:
-    """De interne adresser, som zensical build --strict kontrollerer på siden, og om de er billeder. Fundet med Zensicals egen læser, som ikke er en offentlig del af den."""
-    kilde = side.encode()
-    fundne = list(references(kilde))
-    billeder = {kilde[f.id.start : f.id.end].lower() for f in fundne if isinstance(f, LinkReference) and f.kind == "image"}
-    maal = {}
-    for f in fundne:
-        if isinstance(f, (Link, LinkDefinition)):
-            adresse = kilde[f.href.start : f.href.end].decode()
-            er_billede = f.kind == "image" if isinstance(f, Link) else kilde[f.id.start : f.id.end].lower() in billeder
-            if not adresse.startswith(("http://", "https://")):
-                maal[er_billede, adresse] = None
-    return maal
 
 
 def sidetype(sti: str) -> str:
@@ -125,9 +87,9 @@ def sidetype(sti: str) -> str:
 
 def main(data_mappe: str, ud: str) -> None:
     data = indlaes(Path(data_mappe))
-    sider = saml(data)
+    sider, uddrag = saml(data)
     kontroller(data, sider)
-    skriv(Path(ud), sider)
+    skriv(Path(ud), sider, uddrag)
     for type_, antal in sorted(Counter(sidetype(sti) for sti in sider).items()):
         print(f"{type_}: {antal}")
     print(f"I alt: {len(sider)} sider")

@@ -9,6 +9,7 @@ import unittest
 from pathlib import Path
 
 from byg import (
+    FIXTURE,
     WEB,
     artikel,
     byg_aendret,
@@ -24,9 +25,10 @@ sys.path.insert(0, str(WEB / "generator"))
 
 import generate
 import lovtekst
-from data import Data
+from data import Data, indlaes
 
 ID = "lta-2000-1"
+LEJELOVEN = "lta-2022-341"
 URL = "https://www.retsinformation.dk/eli/lta/2000/1"
 OVERSKRIFT = "## Tekst { #tekst data-search-exclude }"
 
@@ -300,28 +302,52 @@ class BygningTest(unittest.TestCase):
         self.assertEqual(html.count("<table"), 3)
         self.assertNotIn("qzxord", str(soegeindeks(ud)))
 
-    def test_strict_melder_links_i_lovteksten_uanset_formen(self) -> None:
+    def test_strict_melder_links_ved_og_i_lovteksten_uanset_formen(self) -> None:
         former = {
-            "link": ("[x](link-vaek.md)", True),
-            "anker": ("[x](link.md#anker-vaek)", True),
-            "hat": ("[x][a^b]\n\n[a^b]: hat-vaek.md", True),
-            "klamme": ("[x][a\\]b]\n\n[a\\]b]: klamme-vaek.md", True),
-            "html": ('ord <a href="html-vaek.md">x</a>', True),
-            "mellemrum": ("[x](<mellemrum vaek.md>)", False),
-            "billede": ("![x](billede-vaek.png)", False),
+            "link": "[x](link-vaek.md)",
+            "anker": "[x](link.md#anker-vaek)",
+            "definition": "[x][a^b]\n\n[a^b]: definition-vaek.md",
+            "html": 'ord <a href="html-vaek.md">x</a>',
+            "mellemrum": "[x](<mellemrum vaek.md>)",
+            "billede": "![x](billede-vaek.png)",
+            "ydre": "[a [x](https://eksempel.dk) b](ydre-vaek.md)",
+            "note": "ord[^n1]\n\n[^n1]: [x](note-vaek.md)",
         }
-        ud = ny_mappe()
-        generate.skriv(ud, {"index.md": "# Forside\n"} | {f"dok/{navn}.md": f"# {navn}\n\n{OVERSKRIFT}\n\nOrd {tekst_}\n" for navn, (tekst_, _) in former.items()})
+        sider, uddrag = generate.saml(indlaes(FIXTURE))
+        lov = f"dok/{LEJELOVEN}.md"
+        sider[lov] = sider[lov].replace("## Fra registeret", "[x](register-vaek.md)\n\n## Fra registeret")
+        for navn, form in former.items():
+            sti = f"dok/{navn}.md"
+            afsnit_, uddrag[sti] = lovtekst.uddrag(f"{OVERSKRIFT}\n\n{form}", sti)
+            sider[sti] = f"# {navn}\n\n{afsnit_}\n"
 
-        kommando = [sys.executable, "-m", "zensical", "build", "--strict", "-f", str(ud / "zensical.toml")]
-        resultat = subprocess.run(kommando, check=False, cwd=ud, capture_output=True, text=True, timeout=120)
+        resultat, _ = self.byg_sider(sider, uddrag)
 
         self.assertNotEqual(resultat.returncode, 0)
-        meldt = resultat.stdout + resultat.stderr
-        for navn, (_, som_uddrag) in former.items():
+        meldt = re.sub(r"\x1b\[[\d;]*m", "", resultat.stdout + resultat.stderr)
+        self.assertIn("register-vaek.md", meldt)
+        for navn in former:
             with self.subTest(navn):
                 self.assertIn(f"dok/{navn}.md:", meldt)
-                self.assertEqual("\nOrd" not in (ud / f"docs/dok/{navn}.md").read_text(encoding="utf-8"), som_uddrag)
+
+    def test_to_sider_med_samme_filnavn_viser_hver_sin_lovtekst(self) -> None:
+        sider, uddrag = generate.saml(indlaes(FIXTURE))
+        for mappe in ("dok", "om"):
+            sti = f"{mappe}/ens.md"
+            afsnit_, uddrag[sti] = lovtekst.uddrag(f"{OVERSKRIFT}\n\nTeksten fra {mappe}.", sti)
+            sider[sti] = f"# Ens\n\n{afsnit_}\n"
+
+        resultat, ud = self.byg_sider(sider, uddrag)
+
+        self.assertEqual(resultat.returncode, 0, resultat.stdout + resultat.stderr)
+        for mappe in ("dok", "om"):
+            self.assertIn(f"Teksten fra {mappe}.", tekst(artikel(ud, f"{mappe}/ens")))
+
+    def byg_sider(self, sider: dict[str, str], uddrag: dict[str, str]) -> tuple[subprocess.CompletedProcess[str], Path]:
+        ud = ny_mappe()
+        generate.skriv(ud, sider, uddrag)
+        kommando = [sys.executable, "-m", "zensical", "build", "--strict", "-f", str(ud / "zensical.toml")]
+        return subprocess.run(kommando, check=False, cwd=ud, capture_output=True, text=True, timeout=120), ud
 
 
 if __name__ == "__main__":
