@@ -267,10 +267,10 @@ class ConvertTest(unittest.TestCase):
         self.assertIn("*Stk. 2.* Det fulde brandforløb.\n\n### § 101 {#paragraf-101}\n\n§ 100 kan fraviges", markdown)
 
     def test_paragraph_reference_before_a_line_break_stays_in_its_sentence(self) -> None:
-        markdown = self.convert("<ul><li>For byggeri omfattet af byggelovens § 25<br>A. Læs mere her.</li></ul>")
+        markdown = self.convert("<ul><li>For byggeri omfattet af byggelovens § 25<br>A. Læs mere her.</li><li>Erklæring</li></ul>")
 
         self.assertNotIn("#", markdown)
-        self.assertIn("byggelovens § 25", markdown)
+        self.assertIn("- For byggeri omfattet af byggelovens § 25\n  A. Læs mere her.\n- Erklæring\n", markdown)
 
     def test_paragraph_holding_only_a_link_to_a_range_of_paragraphs_is_kept(self) -> None:
         markdown = self.convert('<p>Se</p><p><a href="https://example.com/krav">§ 8 - § 10</a></p><p>Tekst</p>')
