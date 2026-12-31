@@ -178,7 +178,10 @@ class BygTest(unittest.TestCase):
         ud = ny_mappe()
         self.assertEqual(byg(FIXTURE, ud).returncode, 0)
 
-        self.assertEqual(filer(ud / "docs"), filer(bygget() / "docs"))
+        for mappe in ("docs", "tekst"):
+            with self.subTest(mappe):
+                self.assertTrue(filer(ud / mappe))
+                self.assertEqual(filer(ud / mappe), filer(bygget() / mappe))
 
     def test_cachen_gemmes_men_ikke_naar_laasefilen_er_nyere(self) -> None:
         ud = ny_mappe()
