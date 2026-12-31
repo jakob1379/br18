@@ -30,7 +30,7 @@ Measured 2026-12-27 with `maaling/smaasider.sh`, which builds pages of a dozen l
 
 `maaling/maal.sh` gives the highest sum of resident memory over the build's processes, sampled every 2 seconds. It leaves out swap, so it is too low when the build swaps. The figures below that say memory plus swap come from a separate sampler (every second, not in the repository), so do not compare them with a result line from `maal.sh`. The cgroup's `memory.peak` is no measure: the file cache fills it up to `MemoryHigh`.
 
-The build as it is now, on the data on `main`, 2026-12-31, 35,163 pages, 277 MB of Markdown, of it 143 MB in snippets, Zensical 0.1.8, cold, one run under the low limits that `build.sh` chose itself: 659 s (generator 289 s, Zensical step 364 s), highest memory plus swap 4,049 MiB (4.0 GiB), 0.8 GiB of swap, the limit never reached. `maal.sh` gave 3,447 MB for the same run: compare an upgrade with that number.
+The data on `main`, 2026-12-31, with an earlier form of the snippets whose generator step was slower: 35,163 pages, 277 MB of Markdown, of it 143 MB in snippets, Zensical 0.1.8, cold, one run under the low limits that `build.sh` chose itself: 659 s (generator 289 s, Zensical step 364 s), highest memory plus swap 4,049 MiB (4.0 GiB), 0.8 GiB of swap, the limit never reached. `maal.sh` gave 3,447 MB for the same run: compare an upgrade on this data with that number.
 
 The two versions compared, 2026-12-27, 35,162 pages, 345 MB of Markdown, under the low limits of `build.sh` (`MemoryHigh=5G`). This is from before the law text moved into snippets, and without swap:
 
@@ -49,22 +49,22 @@ The two versions compared, 2026-12-27, 35,162 pages, 345 MB of Markdown, under t
 
 ## All harvested texts: one build holds them, with the law text as snippets
 
-The generator writes the law text of each document page to `tekst/` in the output folder, and the page fetches it with `--8<--`. The finished site is the same: 0 of 35,178 files differ from the build without snippets.
+The generator writes the law text of a document page to `tekst/` in the output folder, under the path of the page, and the page fetches it with `--8<--`. The rest of the page, also the section "Fra registeret" after the law text, stays on the page. The finished site is the same: 0 of 35,178 files differ from the build without snippets.
 
-Whole `build.sh` on 35,163 pages with 564 MB of Markdown, Zensical 0.1.8, 2026-12-31. Memory is resident memory plus swap; for the cold run with snippets under 5G/6G/1G `maal.sh` gave 3,979 MB. Each figure is one run unless a range is given; other programs used the machine at the same time.
+**Whole `build.sh`, cold, under 5G/6G/1G, 2026-12-31: 813 s** (generator 312 s, Zensical step 496 s), highest memory plus swap 4,837 MiB (4.7 GiB), of it at most 250 MiB of swap. One run on 35,163 pages with 564 MB of Markdown, of it 425 MB in 14,515 snippets, Zensical 0.1.8. `maal.sh` gave 4,656 MB for the same run.
 
-| Limits (High / Max / Swap) | | Law text on the page | Law text as snippets |
+The other runs of 2026-12-31 on the same number of pages, memory plus swap. The snippet runs are of earlier forms, which also moved the section "Fra registeret" into the snippet. Each figure is one run unless a range is given; other programs used the machine at the same time.
+
+| Limits (High / Max / Swap) | | Law text on the page | Snippets, earlier forms |
 |---|---|---:|---:|
 | 7G / 8G / 2G | cold | 1,039 and 1,088 s, 7.4 to 7.6 GiB | 980 s, 4.6 GiB |
-| 7G / 8G / 2G | warm, same data | 570 s, 7.1 GiB | 735 s, 4.7 GiB (first version) |
+| 7G / 8G / 2G | warm, same data | 570 s, 7.1 GiB | 735 s, 4.7 GiB |
 | 7G / 8G / 2G | the next day's data, cold | 926 s, 7.6 GiB | not run |
 | 7G / 8G / 2G | the next day's data, on the first day's `.cache` | not run | 993 s, 4.8 GiB |
-| 5G / 6G / 1G | cold | **no page after 2,149 s**, stopped by hand | 1,092 s, 4.6 GiB |
-| 5G / 6G / 1G | warm, same data | not run | 819 s, 4.7 GiB (first version) |
+| 5G / 6G / 1G | cold | **no page after 2,149 s**, stopped by hand | 952 and 1,092 s, 4.6 to 4.7 GiB |
+| 5G / 6G / 1G | warm, same data | not run | 819 s, 4.7 GiB |
 
-- "First version" is an earlier form of the snippets with a weaker link check. It passed cold under 5G/6G/1G too (952 s, 4.7 GiB).
-- **The margin under the low limits is thin.** In the cold run the swap allowance filled (1 GiB) and the kernel slowed the build 1,023 times (`high` in `memory.events`), with no kill.
-- **The generator takes about 190 s more** (490 to 511 s against 306 to 374 s): it reads every page with Zensical's own link reader. In return the Zensical step is shorter.
+- **The margin under the low limits is thin.** The kernel slowed the build 8,219 times (`high` in `memory.events`), with no kill. In a run of an earlier form the swap allowance filled (1 GiB).
 - **A warm build saves nothing on a new day**: the status date changes most pages. Pages with a snippet also skip Zensical's Markdown cache.
 - `build.sh` changes to the output folder before the Zensical step, because Zensical reads `base_path` of the snippets from the working folder and not from the place of `zensical.toml`.
 - 13,528 document pages still say that the text is not fetched. That includes files that hold only metadata. 9 texts are over `MAKS_TEGN` and are not shown.
@@ -94,9 +94,8 @@ Counted in the build of 2026-12-27: 108,015 entries, 39 MB, 4.6 MB gzipped. The 
 Counted in the generated Markdown of 2026-12-27: about 552,000 links between pages, 240,000 of them to an anchor. 336,000 run between `dok/` and the other folders. Of the 76,000 links from one document page to another, 85% stay inside one collection and 16% inside one year.
 
 - `zensical build --strict` checks a link and its anchor only between Markdown files of the same build. It does not check a link inside a snippet.
-- The generator therefore puts each internal link of the law text on the page as an unused link definition (`[lt-1]: address`), and `--strict` checks those. If the definitions do not give exactly the same addresses as the text, or an address has a space (Python-Markdown would show the definition as text), the law text stays on the page. Today no page needs that.
-- With planted faults, `--strict` reports the same 73 faults with and without snippets. Two things differ: the same bad address twice on a page is reported once, and the warning points to the end of the page.
-- **The links are found with `zensical.collectors.references`, an internal module of Zensical.** It can change in any version, so the tests must pass at each upgrade; `test_strict_melder_links_i_lovteksten_uanset_formen` covers it.
+- The law text has no internal links: `generator/lovtekst.py` escapes the text and writes only footnotes and links to `http(s)`. `uddrag()` there checks each text, and one with anything else that Markdown can read as a link stays on the page, where `--strict` checks it. No text needed that on 2026-12-31. If the law text gets internal links, those pages lose the memory saving.
+- With planted faults in 1,555 pages, `--strict` gives the same 75 warnings with and without snippets.
 - `tests/kontrol.py` finds a link to a missing page in the built site. It does not check the anchor of a link.
 - A split that takes links out of Zensical's check needs the owner's yes first.
 
@@ -114,7 +113,7 @@ Read in Zensical's documentation and roadmap on 2026-12-27.
 Run from the repo root, each command inside `nix develop -c`, outside the command sandbox. `maal.sh` and `smaasider.sh` take the build lock themselves.
 
 1. Set the pin in `pyproject.toml` and run `uv lock --project legoleze/web`. Done when `uv.lock` names the new version.
-2. Run the fixture tests (the command is in `../AGENTS.md`). Done when every test passes. An import error or a fault in `linkmaal` means that Zensical changed its internal link reader.
+2. Run the fixture tests (the command is in `../AGENTS.md`). Done when every test passes.
 3. Build the real data from cold: `legoleze/web/maaling/maal.sh fuld legoleze/web/build.sh`. Done when the log has `No issues found`, the result line says `ok`, and `tests/kontrol.py` prints `OK`.
 4. Run the same command again for the warm numbers.
 5. Probe the page count: `legoleze/web/maaling/smaasider.sh N` for the highest count that builds and the lowest that stalls in the table above. Done when you know whether the stall moved. Delete the patch in `maaling/` when it is gone.
