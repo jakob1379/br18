@@ -99,7 +99,7 @@ class AfsnitTest(unittest.TestCase):
 
         self.assertEqual(paa_siden, f'{OVERSKRIFT}\n\n--8<-- "dok/x.md"')
         self.assertIn("[^n1]: &#91;11&#93; note", uddrag)
-        self.assertIn("☐", uddrag)
+        self.assertIn("☐ ord", uddrag)
 
     def test_kapitel_paragraf_og_stk_faar_overskrifter_og_ankre(self) -> None:
         kapitel = f"<Kapitel><Explicatus>Kapitel 1</Explicatus><Rubrica>{linea('Formål')}</Rubrica>{{}}</Kapitel>"
