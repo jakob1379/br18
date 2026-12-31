@@ -90,6 +90,17 @@ class AfsnitTest(unittest.TestCase):
         with self.assertRaisesRegex(SystemExit, r"U\+F0AA.*lta-2000-1"):
             afsnit(exitus("a \uf0aa b"))
 
+    def test_symboler_mellemrum_og_kildenumre_holder_ikke_teksten_paa_siden(self) -> None:
+        note = f"<Nota><Explicatus>[11]</Explicatus>{exitus('note')}</Nota>"
+        symboler = "".join(map(chr, lovtekst.SYMBOLER))
+        tabel = f"<Table><Tr>{celle(exitus(symboler))}</Tr></Table>"
+
+        paa_siden, uddrag = lovtekst.uddrag(afsnit(f"<Exitus>{linea(symboler, '', 'ord')}{note}{tabel}</Exitus>"), "dok/x.md")
+
+        self.assertEqual(paa_siden, f'{OVERSKRIFT}\n\n--8<-- "dok/x.md"')
+        self.assertIn("[^n1]: &#91;11&#93; note", uddrag)
+        self.assertIn("☐", uddrag)
+
     def test_kapitel_paragraf_og_stk_faar_overskrifter_og_ankre(self) -> None:
         kapitel = f"<Kapitel><Explicatus>Kapitel 1</Explicatus><Rubrica>{linea('Formål')}</Rubrica>{{}}</Kapitel>"
 
