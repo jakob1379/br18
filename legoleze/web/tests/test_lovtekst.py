@@ -770,24 +770,29 @@ class BygningTest(unittest.TestCase):
             with self.subTest(navn):
                 self.assertIn(f"dok/{navn}.md:", meldt)
 
-    def test_strict_kender_ankrene_i_et_uddrag(self) -> None:
-        sider, uddrag = generate.saml(indlaes(FIXTURE))
-        lov = f"dok/{LEJELOVEN}.md"
-        self.assertNotIn("#p2 ", sider[lov])
-        sider["om/link.md"] = f"# Link\n\n[paragraf](../{lov}#p2) [stykke](../{lov}#p2-stk1)\n"
+    def test_build_sh_kender_ankrene_i_et_uddrag_og_stopper_ved_et_doedt_link(self) -> None:
+        rod = ny_mappe()
+        web, ud, lov = rod / "web", rod / "ud", f"dok/{LEJELOVEN}.md"
+        shutil.copytree(WEB, web, ignore=shutil.ignore_patterns(".venv", "build", "tests"))
+        (web / ".venv").symlink_to(WEB / ".venv")
+        (rod / "dk-regulering").symlink_to(WEB.parent / "dk-regulering")
+        link = web / "assets/link.md"
+        link.write_text(f"# Link\n\n[paragraf]({lov}#p2) [stykke]({lov}#p2-stk1)\n", encoding="utf-8")
 
-        resultat, ud = self.byg_sider(sider, uddrag)
+        resultat = byg(FIXTURE, ud, web)
 
         self.assertEqual(resultat.returncode, 0, resultat.stdout + resultat.stderr)
+        self.assertNotIn("#p2 ", (ud / "docs" / lov).read_text(encoding="utf-8"))
         for anker in ("p2", "p2-stk1"):
             self.assertIn(f'id="{anker}"', side(ud, f"dok/{LEJELOVEN}"))
-            self.assertIn(f'href="../../dok/{LEJELOVEN}/#{anker}"', artikel(ud, "om/link"))
+            self.assertIn(f'href="../dok/{LEJELOVEN}/#{anker}"', artikel(ud, "link"))
 
-        sider["om/link.md"] += f"\n[væk](../{lov}#p2-vaek)\n"
-        resultat, _ = self.byg_sider(sider, uddrag)
+        with link.open("a", encoding="utf-8") as fh:
+            fh.write(f"\n[væk]({lov}#p2-vaek)\n")
+        resultat = byg(FIXTURE, ud, web)
 
         self.assertNotEqual(resultat.returncode, 0)
-        self.assertRegex(re.sub(r"\x1b\[[\d;]*m", "", resultat.stdout + resultat.stderr), r"om/link\.md:5:")
+        self.assertRegex(re.sub(r"\x1b\[[\d;]*m", "", resultat.stdout + resultat.stderr), r"link\.md:5:")
 
     def test_ny_lovtekst_vises_naar_der_bygges_igen_med_cachen(self) -> None:
         rod = ny_mappe()
