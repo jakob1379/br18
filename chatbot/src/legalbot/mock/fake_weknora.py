@@ -1303,6 +1303,17 @@ def _register_admin_routes(app: FastAPI, fake: FakeWeKnora) -> None:
         fake.models[model["id"]] = model
         return _ok(model, 201)
 
+    @app.put(f"{API}/models/{{model_id}}")
+    async def update_model(model_id: str, request: Request) -> JSONResponse:
+        model = _require(fake.models, model_id, "model")
+        model.update(await _json_body(request))
+        return _ok(model)
+
+    @app.put(f"{API}/models/{{model_id}}/credentials")
+    async def set_model_credentials(model_id: str, request: Request) -> JSONResponse:
+        _require(fake.models, model_id, "model")["parameters"].update(await _json_body(request))
+        return _ok({})
+
     @app.get(f"{API}/knowledge-bases")
     async def list_kbs() -> JSONResponse:
         return _ok(list(fake.kbs.values()))
