@@ -17,6 +17,10 @@ Per page (CONTRACT §1/§2, RESEARCH §1):
   adopted when its upload metadata carries the same sha256;
 * pages gone from the map → their knowledge is retired and batch-deleted.
 
+Pages go in batches: each batch is uploaded, waited for (``--poll-timeout`` counts per batch)
+and written to the store before the next one starts, so a stopped run resumes where it was.
+Old versions are retired at the very end. WeKnora's summary model call per document is off.
+
 Retired ids stay in the store (``"retired": true``) so old citations still resolve.
 Upload ``metadata`` and ``custom_metadata`` reach anonymous users through chat
 references (RESEARCH §0.1), so only public page facts go there.
@@ -61,6 +65,10 @@ _FRONT_MATTER_KEYS: Final[dict[str, tuple[str, ...]]] = {
     "language": ("language", "lang"),
 }
 _MAX_META_VALUE: Final = 1000  # service/knowledge.go:891
+#: Per-document switch (types/knowledge_process.go:6, service/knowledge_post_process.go:216).
+_PROCESS_CONFIG: Final = {"summary_enabled": False}
+#: Statuses with which WeKnora refuses one file for good; anything else stops the run.
+_REJECTED: Final = frozenset({400, 413, 415, 422})
 
 Sleep = Callable[[float], Awaitable[None]]
 
@@ -178,6 +186,8 @@ class Ingestor:
         *,
         docs_dir: Path | None = None,
         poll_timeout: float = 900.0,
+        batch_size: int = 10,
+        checkpoint: Callable[[dict[str, Any]], None] = lambda store: None,
         sleep: Sleep = asyncio.sleep,
         clock: Callable[[], float] = time.monotonic,
     ) -> None:
@@ -185,6 +195,8 @@ class Ingestor:
         self._kb_id = kb_id
         self._docs_dir = docs_dir
         self._poll_timeout = poll_timeout
+        self._batch_size = batch_size
+        self._checkpoint = checkpoint
         self._sleep = sleep
         self._clock = clock
 
@@ -194,59 +206,68 @@ class Ingestor:
         site_url = str(anchor_map.get("site_url", ""))
         map_ver = str(anchor_map.get("built_at") or anchor_map.get("version", ""))
         pages = self._pages(anchor_map)
-        knowledge, active = self._carry_over(previous)
+        knowledge, active, superseded = self._carry_over(previous)
         report = IngestReport()
 
         if await self._client.get_kb(self._kb_id) is None:
             raise IngestError(f"knowledge base {self._kb_id} not found or not accessible")
 
-        assigned: dict[str, str] = {}  # src -> knowledge id for this run
-        replaced: dict[str, str] = {}  # src -> old knowledge id to retire on success
-        fresh: set[str] = set()  # ids uploaded/adopted in this run (locators to verify)
-        for page in pages.values():
-            old = active.get(page.src)
-            if old and knowledge[old]["sha256"] == page.sha256 and await self._usable(old):
-                assigned[page.src] = old
-                report.reused.append(page.src)
-                continue
-            kid = await self._upload(page, site_url, map_ver, report)
-            if old and old != kid:
-                replaced[page.src] = old
-            assigned[page.src] = kid
-            fresh.add(kid)
+        def store() -> dict[str, Any]:
+            return {
+                "version": STORE_VERSION,
+                "site_url": site_url,
+                "kb_id": self._kb_id,
+                "knowledge": knowledge,
+                "pages": self._store_pages(pages, knowledge, previous),
+            }
 
-        if len(set(assigned.values())) != len(assigned):
-            raise IngestError("two pages map to one knowledge (identical text); make them differ")
-        statuses = await self._wait(fresh)
-        to_retire: set[str] = {kid for src, kid in active.items() if src not in pages}
+        to_retire = superseded | {kid for src, kid in active.items() if src not in pages}
         in_use: set[str] = set()  # ids a page is searchable through after this run
-        for src, kid in assigned.items():
-            # Reused ids were checked by ``_usable``; a fresh id never polled is unknown.
-            status = statuses.get(kid, "unknown" if kid in fresh else _DONE)
-            if status not in _SEARCHABLE:
-                report.failed[src] = f"parse_status={status}"
-                if status in _FAILED:
-                    await self._client.delete_knowledge(kid)
-                continue  # the previous version (if any) stays active
-            in_use.add(kid)
-            knowledge[kid] = {"src": src, "sha256": pages[src].sha256}
-            if src in replaced:
-                to_retire.add(replaced[src])
-            await self._apply_metadata(kid, pages[src], status, report)
-            if kid in fresh and not await self._has_locators(kid):
-                report.missing_locators.append(src)
+        todo = list(pages.values())
+        for first in range(0, len(todo), self._batch_size):
+            batch = todo[first : first + self._batch_size]
+            assigned: dict[str, str] = {}  # src -> knowledge id for this batch
+            fresh: set[str] = set()  # ids uploaded/adopted in this batch (locators to verify)
+            for page in batch:
+                old = active.get(page.src)
+                if old and knowledge[old]["sha256"] == page.sha256 and await self._usable(old):
+                    assigned[page.src] = old
+                    report.reused.append(page.src)
+                    continue
+                try:
+                    kid = await self._upload(page, site_url, map_ver, report)
+                except UpstreamError as exc:
+                    if exc.status not in _REJECTED:
+                        raise
+                    report.failed[page.src] = f"upload refused: {exc}"
+                    continue
+                assigned[page.src] = kid
+                fresh.add(kid)
+
+            statuses = await self._wait(fresh)
+            for src, kid in assigned.items():
+                # Reused ids were checked by ``_usable``; a fresh id never polled is unknown.
+                status = statuses.get(kid, "unknown" if kid in fresh else _DONE)
+                if status not in _SEARCHABLE:
+                    report.failed[src] = f"parse_status={status}"
+                    if status in _FAILED:
+                        await self._client.delete_knowledge(kid)
+                    continue  # the previous version (if any) stays active
+                in_use.add(kid)
+                knowledge[kid] = {"src": src, "sha256": pages[src].sha256}
+                if src in active and active[src] != kid:
+                    to_retire.add(active[src])
+                await self._apply_metadata(kid, pages[src], status, report)
+                if kid in fresh and not await self._has_locators(kid):
+                    report.missing_locators.append(src)
+            if fresh:
+                self._checkpoint(store())
+                log.info("%d of %d pages done", first + len(batch), len(todo))
 
         # A renamed page adopts its old id (409 duplicate_file) and swapped pages adopt
         # each other's: an id some page now uses is never retired.
         await self._retire(to_retire - in_use, knowledge, report)
-        store = {
-            "version": STORE_VERSION,
-            "site_url": site_url,
-            "kb_id": self._kb_id,
-            "knowledge": knowledge,
-            "pages": self._store_pages(pages, knowledge, previous),
-        }
-        return store, report
+        return store(), report
 
     @staticmethod
     def _store_pages(
@@ -278,35 +299,44 @@ class Ingestor:
     @staticmethod
     def _pages(anchor_map: Mapping[str, Any]) -> dict[str, Page]:
         pages: dict[str, Page] = {}
+        by_sha: dict[str, str] = {}
         for raw in anchor_map.get("pages", []):
             page = Page.from_map(raw)
             if page.src in pages:
                 raise IngestError(f"duplicate page {page.src} in anchor map")
+            if (twin := by_sha.setdefault(page.sha256, page.src)) != page.src:
+                raise IngestError(f"{page.src} and {twin} have identical text; make them differ")
             pages[page.src] = page
         return pages
 
     def _carry_over(
         self, previous: Mapping[str, Any] | None
-    ) -> tuple[dict[str, dict[str, Any]], dict[str, str]]:
+    ) -> tuple[dict[str, dict[str, Any]], dict[str, str], set[str]]:
         """Previous knowledge entries, plus ``src -> id`` of those still active in this KB.
+
+        The third value holds older ids of a ``src`` that a stopped run had already replaced
+        but not yet retired.
 
         Entries from a different KB are kept as retired (history) but never touched.
         """
         if not previous:
-            return {}, {}
+            return {}, {}, set()
         same_kb = previous.get("kb_id") == self._kb_id
         if not same_kb:
             log.warning("previous store is for another KB; its entries are kept as retired only")
         knowledge: dict[str, dict[str, Any]] = {}
         active: dict[str, str] = {}
+        superseded: set[str] = set()
         for kid, entry in dict(previous.get("knowledge", {})).items():
             entry = dict(entry)
             if not same_kb:
                 entry["retired"] = True
             knowledge[kid] = entry
             if not entry.get("retired"):
+                if entry["src"] in active:
+                    superseded.add(active[entry["src"]])
                 active[entry["src"]] = kid
-        return knowledge, active
+        return knowledge, active, superseded
 
     async def _usable(self, kid: str) -> bool:
         found = await self._client.get_knowledge(kid)
@@ -323,7 +353,9 @@ class Ingestor:
     ) -> str:
         metadata = page_metadata(page, site_url, map_ver)
         try:
-            created = await self._client.upload_markdown(self._kb_id, page.upload_name, page.text, metadata)
+            created = await self._client.upload_markdown(
+                self._kb_id, page.upload_name, page.text, metadata, _PROCESS_CONFIG
+            )
         except DuplicateKnowledgeError as dup:
             kid = self._adopt(page, dup.existing)
             report.adopted.append(page.src)
@@ -406,7 +438,7 @@ class Ingestor:
             description=description.strip()[:_MAX_META_VALUE]
             if isinstance(description, str) and description.strip()
             else None,
-            custom_metadata=custom_metadata(front),
+            custom_metadata=custom_metadata(front) | dict(page.raw.get("act") or {}),
         )
 
     def _front_matter(self, page: Page) -> dict[str, Any]:
@@ -479,7 +511,8 @@ def _parser() -> argparse.ArgumentParser:
     parser.add_argument("--store", type=Path, required=True)
     parser.add_argument("--kb", required=True, help="WeKnora knowledge base id")
     parser.add_argument("--docs", type=Path, default=None, help="docs_dir, for front matter")
-    parser.add_argument("--poll-timeout", type=float, default=900.0)
+    parser.add_argument("--poll-timeout", type=float, default=900.0, help="seconds per batch")
+    parser.add_argument("--batch-size", type=int, default=10, help="pages uploaded and waited for at a time")
     parser.add_argument("--base-url", default=os.environ.get("WEKNORA_BASE_URL", ""))
     return parser
 
@@ -491,7 +524,12 @@ async def _main_async(args: argparse.Namespace, api_key: str) -> IngestReport:
     previous = load_json(args.store)
     async with WeKnoraClient(args.base_url, api_key) as client:
         store, report = await Ingestor(
-            client, args.kb, docs_dir=args.docs, poll_timeout=args.poll_timeout
+            client,
+            args.kb,
+            docs_dir=args.docs,
+            poll_timeout=args.poll_timeout,
+            batch_size=args.batch_size,
+            checkpoint=lambda store: write_json_atomic(args.store, store),
         ).run(anchor_map, previous)
     write_json_atomic(args.store, store)
     return report

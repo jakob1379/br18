@@ -598,27 +598,37 @@ class WeKnoraClient(_HTTPBase):
     # -- knowledge (routes_knowledge.go:67-163) -------------------------------------
 
     async def upload_markdown(
-        self, kb_id: str, upload_name: str, text: str, metadata: Mapping[str, str]
+        self,
+        kb_id: str,
+        upload_name: str,
+        text: str,
+        metadata: Mapping[str, str],
+        process_config: Mapping[str, Any] | None = None,
     ) -> dict[str, Any]:
         """Multipart ``POST /knowledge-bases/:id/knowledge/file`` (handler/knowledge.go:358-509).
 
         ``fileName`` keeps the folder path (types.SplitKnowledgeRelativePath); ``metadata``
-        must be a string→string map (parsed into ``map[string]string`` at :424). Raises
-        :class:`DuplicateKnowledgeError` on 409 ``duplicate_file``.
+        must be a string→string map (parsed into ``map[string]string`` at :424).
+        ``process_config`` holds per-document parse settings (types.KnowledgeProcessOverrides,
+        types/knowledge_process.go). Raises :class:`DuplicateKnowledgeError` on 409
+        ``duplicate_file``.
         """
         if not upload_name.endswith((".md", ".markdown")):
             raise ValueError("upload_name must be a Markdown file name")
         if not all(isinstance(k, str) and isinstance(v, str) for k, v in metadata.items()):
             raise ValueError("metadata must map str to str")
+        fields = {
+            "fileName": upload_name,
+            "metadata": json.dumps(dict(metadata), ensure_ascii=False, separators=(",", ":")),
+            "channel": "api",
+        }
+        if process_config is not None:
+            fields["process_config"] = json.dumps(dict(process_config))
         response = await self._send(
             "POST",
             f"{API_PREFIX}/knowledge-bases/{_seg(kb_id)}/knowledge/file",
             files={"file": (upload_name.rsplit("/", 1)[-1], text.encode("utf-8"), "text/markdown")},
-            data={
-                "fileName": upload_name,
-                "metadata": json.dumps(dict(metadata), ensure_ascii=False, separators=(",", ":")),
-                "channel": "api",
-            },
+            data=fields,
         )
         if response.status_code == 409:
             body = _safe_json(response)

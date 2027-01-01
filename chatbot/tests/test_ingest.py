@@ -17,7 +17,7 @@ import pytest
 from legalbot import ingest
 from legalbot.anchors import AnchorStore
 from legalbot.ingest import IngestError, Ingestor, IngestReport, custom_metadata, read_front_matter
-from legalbot.weknora import WeKnoraClient
+from legalbot.weknora import UpstreamError, WeKnoraClient
 
 SITE = "https://docs.example/"
 KB = "kb-1"
@@ -65,6 +65,7 @@ class FakeWeKnora:
         self.polls_until_done = polls_until_done
         self.locators = locators
         self.fail_parse: set[str] = set()  # upload names whose parse fails
+        self.refuse: dict[str, int] = {}  # upload name -> HTTP status of the upload
         self._ids = (f"k{i}" for i in itertools.count(1))
         self._polls: dict[str, int] = {}
 
@@ -113,7 +114,10 @@ class FakeWeKnora:
                     },
                 )
         assert form["channel"][1] == b"api"
+        assert json.loads(form["process_config"][1]) == {"summary_enabled": False}
         name = form["fileName"][1].decode()
+        if name in self.refuse:
+            return httpx.Response(self.refuse[name], json={"success": False})
         kid = next(self._ids)
         self.knowledge[kid] = {
             "id": kid,
@@ -363,6 +367,73 @@ class TestIngest:
         assert store2["knowledge"] == {old_id: {"src": MSA["src"], "sha256": MSA["sha256"]}}
         assert old_id in fake.knowledge
         assert not any(method == "PUT" for method, _ in fake.calls[-3:])
+
+    async def test_stopped_run_resumes_after_the_last_finished_batch(self) -> None:
+        fake = FakeWeKnora()
+        old, _ = await run(fake, anchor_map(make_page("p0.md", "# P0\n\nold\n")))
+        (old_id,) = old["knowledge"]
+        pages = [make_page(f"p{i}.md", f"# P{i}\n\ntext {i}\n") for i in range(5)]
+        fake.refuse["p4.md"] = 503
+        saved: list[str] = []
+
+        def ingestor(client: WeKnoraClient) -> Ingestor:
+            return Ingestor(
+                client,
+                KB,
+                batch_size=2,
+                checkpoint=lambda store: saved.append(json.dumps(store, sort_keys=True)),
+                sleep=no_sleep,
+            )
+
+        async with WeKnoraClient(
+            "http://weknora:8080", "ingest-key", transport=httpx.MockTransport(fake)
+        ) as client:
+            with pytest.raises(UpstreamError):
+                await ingestor(client).run(anchor_map(*pages), old)
+            assert len(saved) == 2 and old_id in fake.knowledge
+            fake.refuse.clear()
+            fake.calls.clear()
+            store, report = await ingestor(client).run(anchor_map(*pages), json.loads(saved[-1]))
+        assert report.ok and report.uploaded == ["p4.md"]
+        assert len(report.reused) + len(report.adopted) == 4
+        assert old_id not in fake.knowledge and store["knowledge"][old_id]["retired"] is True
+        assert len(fake.knowledge) == 5
+
+    async def test_poll_timeout_counts_per_batch(self) -> None:
+        fake = FakeWeKnora(polls_until_done=4)
+        pages = [make_page(f"p{i}.md", f"# P{i}\n\ntext {i}\n") for i in range(6)]
+        clock = [0.0]
+
+        async def advance(delay: float) -> None:
+            clock[0] += delay
+
+        async with WeKnoraClient(
+            "http://weknora:8080", "ingest-key", transport=httpx.MockTransport(fake)
+        ) as client:
+            _, report = await Ingestor(
+                client, KB, batch_size=2, poll_timeout=10, sleep=advance, clock=lambda: clock[0]
+            ).run(anchor_map(*pages), None)
+        assert report.ok and len(report.uploaded) == 6 and clock[0] > 10
+
+    async def test_refused_file_is_reported_and_the_rest_goes_on(self) -> None:
+        fake = FakeWeKnora()
+        fake.refuse[MSA["upload_name"]] = 400
+        store, report = await run(fake, anchor_map(MSA, NDA))
+        assert list(report.failed) == [MSA["src"]] and report.uploaded == [NDA["src"]]
+        assert [entry["src"] for entry in store["knowledge"].values()] == [NDA["src"]]
+
+    async def test_identical_texts_are_refused_before_any_upload(self) -> None:
+        fake = FakeWeKnora()
+        with pytest.raises(IngestError, match="identical text"):
+            await run(fake, anchor_map(MSA, make_page("copy.md", MSA["text"])))
+        assert fake.calls == []
+
+    async def test_act_of_a_law_text_is_model_visible(self) -> None:
+        fake = FakeWeKnora()
+        act = {"short_title": "Forvaltningsloven", "number": "LBK nr. 433", "date": "2014-04-22"}
+        await run(fake, anchor_map({**MSA, "act": act}))
+        (knowledge,) = fake.knowledge.values()
+        assert knowledge["custom_metadata"] == act
 
     async def test_missing_locators_are_reported(self) -> None:
         _, report = await run(FakeWeKnora(locators=False), anchor_map(MSA))
