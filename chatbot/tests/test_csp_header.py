@@ -96,6 +96,9 @@ def test_connect_src_accepts_only_https_origins() -> None:
     assert "connect-src 'self' https://bff.example;" in csp.build_policy(
         set(), set(), ["https://bff.example/"]
     )
+    assert "connect-src 'self' http://127.0.0.1:8787;" in csp.build_policy(
+        set(), set(), ["http://127.0.0.1:8787"]
+    )
     for bad in ("http://bff.example", "https://bff.example/api", "*"):
         with pytest.raises(ValueError):
             csp.build_policy(set(), set(), [bad])

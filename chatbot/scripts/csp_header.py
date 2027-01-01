@@ -17,6 +17,8 @@ Usage::
 
     python scripts/csp_header.py --site docs-site/site --out build/caddy/csp.caddy \\
         [--connect-src https://bff.example]   # only if the BFF is on another origin
+
+Plain ``http`` is accepted in ``--connect-src`` for loopback only (the local demo).
 """
 
 from __future__ import annotations
@@ -32,6 +34,7 @@ from urllib.parse import urlsplit
 
 __all__ = ["InlineCollector", "UnhashableInline", "build_policy", "bundle_styles", "collect", "main"]
 
+_LOOPBACK = frozenset({"127.0.0.1", "localhost"})
 _NON_EXECUTED_TYPES = frozenset({"application/json", "application/ld+json", "text/template"})
 # Theme bundle: ``H("style",{},NAME.toString())`` appends <style>NAME</style> to a shadow root.
 _STYLE_INJECTION = re.compile(r'\(\s*"style"\s*,\s*\{\}\s*,\s*([A-Za-z_$][\w$]*)\.toString\(\)\s*\)')
@@ -129,9 +132,10 @@ def collect(site_dir: Path) -> InlineCollector:
 
 def _origin(value: str) -> str:
     parts = urlsplit(value)
-    if parts.scheme != "https" or not parts.hostname or parts.path not in ("", "/") or parts.query:
+    secure = parts.scheme == "https" or (parts.scheme == "http" and parts.hostname in _LOOPBACK)
+    if not secure or not parts.hostname or parts.path not in ("", "/") or parts.query:
         raise ValueError(f"--connect-src {value!r} must be an https origin")
-    return f"https://{parts.netloc}"
+    return f"{parts.scheme}://{parts.netloc}"
 
 
 def build_policy(scripts: set[str], styles: set[str], connect_src: list[str]) -> str:
