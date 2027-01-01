@@ -235,19 +235,24 @@ class AfsnitTest(unittest.TestCase):
             with self.subTest(titel):
                 self.assertEqual(overskrifter(afsnit(exitus("Artikel 5", ex="Center") + exitus(titel, ex="Center"))), [(2, f"Artikel 5 – {titel}")])
 
-    def test_fed_eller_kursiv_linje_med_punktum_er_nummerets_titel(self) -> None:
+    def test_hel_linje_i_fed_eller_kursiv_er_nummerets_titel_trods_punktum_citat_og_laengde(self) -> None:
         def char(tekst_: str, format_: str) -> str:
             return f'<Char formaChar="{format_}">{tekst_}</Char>'
 
-        kursiv, fed = char("Forbud mod forskelsbehandling.", "Italic"), char("For alle virksomheder:", "Bold")
-        for titel, vist in {kursiv: "<em>Forbud mod forskelsbehandling.</em>", fed: "<strong>For alle virksomheder:</strong>"}.items():
-            with self.subTest(vist):
-                self.assertEqual(overskrifter(afsnit(exitus("Artikel 8.") + exitus_af(f"<Linea>{titel}</Linea>"))), [(2, f"Artikel 8. – {vist}")])
+        langt = "Foranstaltninger" + " og tilsyn" * 20
+        for titel, format_, tag in (
+            ("Forbud mod forskelsbehandling.", "Italic", "em"), ("For alle virksomheder:", "Bold", "strong"), ("»Caching«", "Bold", "strong"), (langt, "Italic", "em"),
+        ):
+            with self.subTest(titel):
+                ud = afsnit(exitus("Artikel 8.") + exitus_af(f"<Linea>{char(titel, format_)}</Linea>"))
+                self.assertEqual(overskrifter(ud), [(2, f"Artikel 8. – <{tag}>{titel}</{tag}>")])
         for navn, linje in {
             "kun første ord": char("Forbud", "Italic") + char(" gælder ikke.", ""),
             "fed og kursiv hver for sig": char("Forbud", "Italic") + char(" gælder ikke.", "Bold"),
             "enhed": char("RM.", "Italic"),
             "fortsætter": char("PLACERING AF MATERIEL,", "Bold"),
+            "citat": char("»Caching«", ""),
+            "lang": char(langt, ""),
         }.items():
             with self.subTest(navn):
                 self.assertEqual(overskrifter(afsnit(exitus("Artikel 8.") + exitus_af(f"<Linea>{linje}</Linea>"))), [(2, "Artikel 8.")])

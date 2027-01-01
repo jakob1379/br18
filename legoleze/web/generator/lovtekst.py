@@ -295,15 +295,17 @@ def er_titel(e: ElementTree.Element, tekst: str) -> bool:
     """Om teksten lige efter et bart nummer er nummerets titel og ikke bestemmelsens første linje.
 
     INDLEDNING er en sætning, der fortsætter i en liste: "De kontraherende stater kan tiltræde denne overenskomst ved".
-    Sluttegnet fra en sætning er tilladt, når hele linjen er fremhævet: "Forbud mod forskelsbehandling." i kursiv.
+    Sluttegnet fra en sætning, et citat forrest og mere end 200 tegn er tilladt, når hele linjen er fremhævet: "Forbud mod forskelsbehandling." i kursiv.
     """
     if PUNKTNUMMER.match(tekst):
         return False
     if stil(e) or "Kapitelnummer" in e.get("formaForma", ""):
         return True
-    if INDLEDNING.match(tekst) or SAETNINGSSLUT.search(tekst) and not (tekst[-1] in ".:" and fremhaevet(e)):
+    hel = fremhaevet(e)
+    if INDLEDNING.match(tekst) or SAETNINGSSLUT.search(tekst) and not (hel and tekst[-1] in ".:"):
         return False
-    return tekst[0].isupper() and not tekst.startswith("Stk") and len(tekst) <= 200 and kun_linjer(e)
+    stort = tekst[0].isupper() or hel and tekst[0] == "»"
+    return stort and not tekst.startswith("Stk") and (hel or len(tekst) <= 200) and kun_linjer(e)
 
 
 def nummerlinjer(rod: ElementTree.Element) -> tuple[dict[ElementTree.Element, ElementTree.Element], dict[ElementTree.Element, str]]:
