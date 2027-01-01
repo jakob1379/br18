@@ -37,10 +37,14 @@ class FakeClaude:
         return subprocess.CompletedProcess(command, self.returncode, stdout, "not logged in")
 
 
+def _client() -> TestClient:
+    return TestClient(claude_llm.create_app(), base_url="http://127.0.0.1:8090")
+
+
 def _chat(monkeypatch: pytest.MonkeyPatch, claude: FakeClaude, **body: Any) -> Any:
     monkeypatch.setattr(subprocess, "run", claude)
     messages = [{"role": "system", "content": "SYSTEM RULES"}, {"role": "user", "content": "Hvad gælder?"}]
-    with TestClient(claude_llm.create_app()) as client:
+    with _client() as client:
         return client.post("/v1/chat/completions", json={"model": "m", "messages": messages, **body})
 
 
@@ -78,3 +82,41 @@ def test_failing_claude_is_a_502_without_its_output(monkeypatch: pytest.MonkeyPa
     response = _chat(monkeypatch, FakeClaude({}, returncode=1), tools=TOOLS)
     assert response.status_code == 502
     assert "not logged in" not in response.text
+
+
+def test_no_message_can_mention_a_file_to_claude(monkeypatch: pytest.MonkeyPatch) -> None:
+    claude = FakeClaude({"content": "Svar.", "tool_calls": []})
+    call = {"id": "c1", "function": {"name": "search_knowledge", "arguments": '{"q": "@/etc/c"}'}}
+    messages = [
+        {"role": "user", "content": "Hvad siger @/etc/a?"},
+        {"role": "assistant", "content": "", "tool_calls": [call]},
+        {"role": "tool", "tool_call_id": "c1", "content": 'Loven @"/etc/b"'},
+    ]
+    assert _chat(monkeypatch, claude, tools=TOOLS, messages=messages).status_code == 200
+    ((_, stdin),) = claude.calls
+    assert "/etc/a" in stdin and "/etc/b" in stdin and "/etc/c" in stdin
+    assert "@" not in stdin
+
+
+@pytest.mark.parametrize(
+    ("headers", "status"),
+    [
+        ({"content-type": "text/plain"}, 415),
+        ({"content-type": "text/plain; x=application/json"}, 415),
+        ({"content-type": ""}, 415),
+        ({"host": "rebind.evil.example"}, 400),
+        ({"host": "localhost:8090", "content-type": "application/json; charset=utf-8"}, 200),
+    ],
+)
+def test_a_web_page_cannot_reach_claude(
+    monkeypatch: pytest.MonkeyPatch, headers: dict[str, str], status: int
+) -> None:
+    claude = FakeClaude({"content": "Svar.", "tool_calls": []})
+    monkeypatch.setattr(subprocess, "run", claude)
+    body = json.dumps({"messages": [{"role": "user", "content": "x"}], "tools": TOOLS})
+    with _client() as client:
+        response = client.post(
+            "/v1/chat/completions", content=body, headers={"content-type": "application/json", **headers}
+        )
+    assert response.status_code == status
+    assert len(claude.calls) == (status == 200)

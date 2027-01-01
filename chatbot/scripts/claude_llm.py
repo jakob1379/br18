@@ -1,8 +1,9 @@
 """Chat stand-in that answers through the local Claude login. Everything else is the fake LLM.
 
 WARNING: for one person on one machine. Anyone who can reach this port spends the owner's Claude
-quota, and there is no authentication and no limit. It binds to 127.0.0.1 only. Never put it
-behind a proxy, a tunnel or any address other people can reach.
+quota, and there is no authentication and no limit. It binds to 127.0.0.1 only and refuses what a
+web page in the owner's browser can send. Never put it behind a proxy, a tunnel or any address
+other people can reach.
 
 Usage (from ``chatbot``)::
 
@@ -25,6 +26,7 @@ from typing import Any
 import uvicorn
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse, StreamingResponse
+from starlette.middleware.trustedhost import TrustedHostMiddleware
 
 from legalbot.mock import fake_llm
 
@@ -44,7 +46,8 @@ def transcript(messages: list[dict[str, Any]]) -> str:
             )
         source = f" for={m['tool_call_id']}" if m.get("tool_call_id") else ""
         parts.append(f"<turn role={m['role']}{source}>\n{text}\n</turn>")
-    return "\n\n".join(parts)
+    # ``claude -p`` replaces "@/path" on stdin by that file's content, even without tools
+    return "\n\n".join(parts).replace("@", "(at)")
 
 
 def ask_claude(body: dict[str, Any]) -> fake_llm.Reply:
@@ -88,10 +91,14 @@ def ask_claude(body: dict[str, Any]) -> fake_llm.Reply:
 
 def create_app() -> FastAPI:
     app = fake_llm.create_app()
+    app.add_middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost"])
     app.router.routes = [r for r in app.router.routes if getattr(r, "path", "") != "/v1/chat/completions"]
 
     @app.post("/v1/chat/completions", response_model=None)
     async def chat(request: Request) -> JSONResponse | StreamingResponse:
+        # a browser sends this type to another origin only after a preflight, which fails here
+        if request.headers.get("content-type", "").partition(";")[0].strip().lower() != "application/json":
+            return JSONResponse({"error": {"message": "send application/json"}}, status_code=415)
         try:
             body = await request.json()
             real = body.get("tools") or fake_llm.retrieved_chunks(body["messages"])
