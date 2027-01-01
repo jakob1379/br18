@@ -653,7 +653,7 @@ class KundgjortTest(unittest.TestCase):
     def test_kundgoerelsesdagen_og_hvor(self) -> None:
         self.assertEqual(kundgjort(), ("2023-03-08", "Lovtidende A"))
         self.assertEqual(kundgjort(AnnouncedIn="Ministerialtidende", DiesEdicti="2023-03-07"), ("2023-03-07", "Ministerialtidende"))
-        self.assertEqual(kundgjort(DiesEdicti="2023-03-06", Republished=""), ("2023-03-06", "Lovtidende A"))
+        self.assertEqual(kundgjort(DiesSigni="2023-03-06", DiesEdicti="2023-03-06", Republished=""), ("2023-03-06", "Lovtidende A"))
         self.assertEqual(kundgjort(bekendtgjort="20100322", DiesSigni="2009-09-07", DiesEdicti="2010-03-21"), ("2010-03-21", "Lovtidende A"))
         self.assertEqual(kundgjort(DiesSigni=""), ("2023-03-08", "Lovtidende A"))
 
@@ -665,6 +665,7 @@ class KundgjortTest(unittest.TestCase):
             {"bekendtgjort": "abc"},
             {"bekendtgjort": "20230399"},
             {"bekendtgjort": 20230308},
+            {"DiesEdicti": "2023-03-06"},
             {"DiesEdicti": "2023-03-05"},
             {"DiesEdicti": "2023-03-09"},
             {"DiesEdicti": "2023-03-10"},
