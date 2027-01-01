@@ -129,15 +129,17 @@ def indlaes(rod: Path) -> Data:
     if fejl:
         raise SystemExit("\n".join([f"Data er ugyldige ({len(fejl)} fejl):", *(f"  - {f}" for f in fejl)]))
 
-    kaldenavne = {}
+    kaldenavne, bekendtgjort = {}, {}
     for fil in eksport:
         with fil.open(encoding="utf-8") as fh:
             for linje in fh:
-                if '"PopulærTitel"' in linje:
+                if '"PopulærTitel"' in linje or '"BekendtgørelsesDato"' in linje:
                     post = json.loads(linje)
-                    if post["PopulærTitel"].strip():
+                    if post.get("PopulærTitel", "").strip():
                         kaldenavne[post["ACCN"]] = md.titel(post["PopulærTitel"])
-    data = Data(rod, register, katalog, kaldenavne, json.loads(omraader.read_text(encoding="utf-8")))
+                    if dag := post.get("BekendtgørelsesDato"):
+                        bekendtgjort[post["ACCN"]] = dag
+    data = Data(rod, register, katalog, kaldenavne, bekendtgjort, json.loads(omraader.read_text(encoding="utf-8")))
     for post in [*register["nodes"], *register["edges"], *register["huller"]]:
         for domaene in post.get("domaener") or []:
             emner_af_domaene(domaene, data.emner)
@@ -145,7 +147,7 @@ def indlaes(rod: Path) -> Data:
 
 
 class Data:
-    def __init__(self, rod: Path, register: dict, katalog: dict, kaldenavne: dict, omraader: list[dict]):
+    def __init__(self, rod: Path, register: dict, katalog: dict, kaldenavne: dict, bekendtgjort: dict, omraader: list[dict]):
         self.rod = rod
         self.register = register
         self.dokumenter = {d["id"]: d for d in katalog["docs"]}
@@ -156,6 +158,7 @@ class Data:
         self.emner = {o["omraade"]: o for o in omraader}
         self.ukendte_par: dict[str, list[str]] = {}
         self._kaldenavne = kaldenavne
+        self._bekendtgjort = bekendtgjort
         self._katalogkanter = katalog["edges"]
         # katalog_id på en ophævet retskilde kan pege på afløseren, som er en anden lov.
         self._dokument_for = {
@@ -218,6 +221,10 @@ class Data:
         dok = self.dokumenter.get(id)
         kaldenavn = self._kaldenavne.get(dok["identifikatorer"].get("accession"), "") if dok else ""
         return "" if kaldenavn.casefold() == self.navn(id).casefold() else kaldenavn
+
+    def bekendtgjort(self, dok: dict) -> str:
+        """Dagen for den første kundgørelse i Retsinformations eksport (ÅÅÅÅMMDD)."""
+        return self._bekendtgjort.get(dok["identifikatorer"].get("accession"), "")
 
     def emne(self, slug: str) -> str:
         if slug not in self.emner:

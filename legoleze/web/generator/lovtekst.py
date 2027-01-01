@@ -101,19 +101,25 @@ def er_vist(afsnit_: str) -> bool:
     return not afsnit_.startswith(tuple(f"{OVERSKRIFT}\n\n{grund}" for grund in (IKKE_HENTET, INGEN_TEKST, FOR_LANG)))
 
 
-def kundgjort(fil: Path) -> tuple[str, str] | None:
-    """Dag og tidende for kundgørelsen. DiesEdicti kan også være dagen for en genudgivelse eller en senere registrering.
+def kundgjort(fil: Path, bekendtgjort: str) -> tuple[str, str] | None:
+    """Dag og tidende for kundgørelsen. DiesEdicti følger den seneste udgivelse, så den vises kun, når eksportens første dag er den samme.
 
-    Er der mere end 30 dage fra underskriften, ligger dagen i Lovtidende A oftest længe efter nabonumrenes, så den vises ikke.
+    Fra 2021 er eksportens dag oftest dagen efter DiesEdicti. Derfor må den ligge op til 2 dage efter, og derfor vises DiesEdicti. Ligger den før, er DiesEdicti dagen for en senere udgivelse. Mere end et år efter underskriften er begge dage dagen for den elektroniske registrering (ltc-1984-17), og en dag før underskriften er en fejl.
     """
+    try:
+        foerste = date.fromisoformat(bekendtgjort)
+    except (TypeError, ValueError):
+        return None
     with gzip.open(fil) as fh:
         meta = next((e for _, e in ElementTree.iterparse(fh) if e.tag == "Meta"), None)
     if meta is None:
         return None
-    tidende, underskrevet, dag = (meta.findtext(tag, "").strip() for tag in ("AnnouncedIn", "DiesSigni", "DiesEdicti"))
-    if not (tidende.startswith("Lovtidende") or tidende == "Ministerialtidende") or not (underskrevet and dag):
+    tidende, dag, underskrevet = (meta.findtext(tag, "").strip() for tag in ("AnnouncedIn", "DiesEdicti", "DiesSigni"))
+    if not (tidende.startswith("Lovtidende") or tidende == "Ministerialtidende") or not dag:
         return None
-    if meta.findtext("Republished") == "Ja" or not 0 <= (date.fromisoformat(dag) - date.fromisoformat(underskrevet)).days <= 30:
+    if meta.findtext("Republished") == "Ja" or not 0 <= (foerste - date.fromisoformat(dag)).days <= 2:
+        return None
+    if underskrevet and not 0 <= (date.fromisoformat(dag) - date.fromisoformat(underskrevet)).days <= 365:
         return None
     return dag, tidende
 
