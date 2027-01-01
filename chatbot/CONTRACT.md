@@ -19,6 +19,8 @@ chatbot/
   ui/                                      [widget] the chat window (Vite, React, shadcn/ui), its loader and tests
   src/legalbot/chat_ui.py                  [widget] the BFF plus the built window under /chat/
   src/legalbot/anchors.py                  [anchors]
+  src/legalbot/legoleze.py                 [anchors]  CLI: python -m legalbot.legoleze, the map of the law texts
+  corpus/                                  [anchors]  lists of legoleze texts to ingest
   src/legalbot/resolver.py                 [bff]
   src/legalbot/sse.py                      [bff]
   src/legalbot/weknora.py                  [weknora]  async httpx client (API-key + embed modes)
@@ -28,6 +30,10 @@ chatbot/
   src/legalbot/bff/app.py (+ modules)      [bff]      FastAPI public gateway
   src/legalbot/mock/fake_weknora.py        [mock]     FastAPI fake of WeKnora endpoints used here
   src/legalbot/mock/fake_llm.py            [mock]     OpenAI-compatible fake LLM + embeddings
+  scripts/demo_legoleze.sh                 [integrator] the whole stack over the legoleze texts (README)
+  scripts/serve_static.py, csp_header.py   [integrator] the built site with the loader tag and its CSP
+  eval/                                    [integrator] questions, runner (`POST /api/chat`), grader, search check
+                                                      (`POST /api/v1/knowledge-search`, `retrieve` key)
   deploy/compose.yaml, deploy/Caddyfile, deploy/env.example  [integrator]
   tests/test_*.py                          [each owner tests their module]
 ```
@@ -96,7 +102,7 @@ Old knowledge_ids are kept (marked `"retired": true`) so historical citations st
 - `agent_chat(session_id, payload: dict) -> AsyncIterator[dict]` — yields parsed StreamResponse JSON objects (one per SSE `data:`), line buffer ≥ 4 MiB, ignores heartbeats.
 - `get_chunk(chunk_id) -> dict|None` (`GET /api/v1/chunks/by-id/:id`)
 - `load_messages(session_id, limit=5) -> list[dict]`
-- ingest/admin: `list_models`, `create_model`, `create_kb`, `get_kb`, `upload_markdown(kb_id, upload_name, text, metadata: dict[str,str]) -> knowledge`, `get_knowledge`, `delete_knowledge`, `create_agent`, `update_agent`, `create_embed_channel`, …
+- ingest/admin: `list_models`, `create_model`, `update_model`, `set_model_api_key`, `create_kb`, `get_kb`, `upload_markdown(kb_id, upload_name, text, metadata: dict[str,str], process_config=None) -> knowledge`, `get_knowledge`, `delete_knowledge`, `create_agent`, `update_agent`, `create_embed_channel`, …
 `class EmbedClient(base_url, channel_id, publish_token, origin)` — same chat surface over
 `/api/v1/embed/:channel_id/...`: `exchange()`, `create_session() -> (id, sig)`,
 `agent_chat(session_id, sig, payload, client_ip)`, `get_chunk(chunk_id, ...)`, `load_messages(...)`.

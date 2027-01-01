@@ -1,8 +1,9 @@
 # Legal chatbot PoC: WeKnora answers, Zensical deep links
 
-A **public** chatbot over a (fictional) corpus of contracts and policies. Every answer cites its
-sources, and **every citation opens the exact clause**: the published Zensical page, scrolled to the
-cited heading (`https://docs.example/contracts/msa/#s9-2`), with the section highlighted.
+A chatbot over the Danish law texts of the legoleze site (200 texts, `corpus/legoleze-200.tsv`). Every
+answer cites its sources, and **every citation opens the exact provision**: the site's page, scrolled
+to the cited subsection (`/dok/lta-2014-433/#p23-stk1`), highlighted. The PoC began on a small
+fictional corpus of contracts (`docs-site/`), which the tests and some examples below still use.
 
 - **Zensical** builds and publishes the documents (static site, stable explicit heading ids).
 - **Tencent WeKnora v0.9.1** is the knowledge and reasoning engine. It runs a hardened
@@ -26,9 +27,9 @@ also unsafe (§ Security).
 ```mermaid
 flowchart LR
   subgraph build["Build / CI"]
-    MD["docs-site/docs/*.md<br/>explicit heading ids"] --> ZB["zensical build --strict"]
-    ZB --> SITE["site/ + search.json"]
-    MD --> AM["legalbot.anchors<br/>build/anchor_map.json"]
+    MD["law text snippets<br/>(or docs-site/docs/*.md)"] --> ZB["zensical build"]
+    ZB --> SITE["built site"]
+    MD --> AM["legalbot.legoleze<br/>(or legalbot.anchors)<br/>anchor_map.json"]
     SITE -- "every page#id must exist" --> AM
     SITE --> CSP["scripts/csp_header.py<br/>build/caddy/csp.caddy"]
     AM --> ING["legalbot.ingest"]
@@ -60,12 +61,15 @@ flowchart LR
 | Path | What |
 |---|---|
 | `docs-site/` | Zensical config + fictional corpus (MSA, DPA, NDA, SLA, amendment, Danish terms) |
+| `corpus/` | Lists of 200, 20 and 1 legoleze texts |
+| `src/legalbot/legoleze.py` | Anchor map of the law texts, validated against the built HTML |
 | `src/legalbot/anchors.py` | Heading → rune-offset → URL-fragment map, validated against `search.json` |
 | `src/legalbot/weknora.py`, `ingest.py`, `bootstrap.py` | WeKnora client (API-key + embed), idempotent ingest and provisioning |
 | `src/legalbot/resolver.py`, `sse.py`, `bff/` | Citation resolution/rewrite, public SSE API (`app.py`, `turn.py`), OpenAI-compatible façade (`openai_compat.py`) with its link-safe markdown rewrite (`markdown.py`) |
 | `src/legalbot/mock/` | Fake WeKnora (same wire shapes) and fake OpenAI-compatible LLM, for offline runs |
 | `ui/`, `src/legalbot/chat_ui.py` | The chat window with its loader and tests, and the app that serves it next to the BFF |
-| `scripts/` | Offline and live (WeKnora Lite) end-to-end demos, stream checker, golden-set runner, CSP generator, demo static server (`serve_static.py`) |
+| `eval/` | 50 questions on the law texts, the runner, the grader and a check of the search alone (§ Evaluate) |
+| `scripts/` | `demo_legoleze.sh` (§ Run it), the demos on the fictional corpus, Claude stand-in, stream checker, golden-set runner, CSP generator, static server (`serve_static.py`) |
 | `deploy/` | `compose.yaml`, `Caddyfile`, `Dockerfile.bff`, `env.example` |
 | `tests/fixtures/` | Real WeKnora Lite v0.9.1 captures (agent stream, chunks, persisted messages) |
 
@@ -79,6 +83,7 @@ You need:
 
 - a legoleze build folder (`legoleze/web/build`, with `site/search.json`). It is only read;
 - a WeKnora Lite v0.9.1 binary with `config/` and `migrations/sqlite/` next to it;
+- the built chat window: `npm ci && npm run build` in `chatbot/ui`;
 - a user systemd with the slice `app-t3code-agents.slice` (each process runs in its own scope,
   capped at 6 GB).
 
@@ -113,10 +118,8 @@ creates expire after 7 days; `stop` and `start` again.
 | `WEKNORA_LITE_BIN` | `--weknora-lite` | none | WeKnora Lite binary (`start`) |
 | `CHAT_STANDIN` | | `fake` | `fake` or `claude` (below) |
 | `CLAUDE_MODEL` | | `claude-sonnet-5-6` | model of the Claude stand-in |
-| `CHAT_TAG` | | none | loader `<script>` tag added to every page; without it there is no chat window |
-| `CHAT_UI_DIR` | | none | built chat window, served under `/chat/` |
+| `CHAT_UI_DIST` | | `chatbot/ui/dist` | built chat window, served by the BFF under `/chat/` |
 | `SITE_PORT`, `BFF_PORT`, `WEKNORA_PORT`, `MODEL_PORT` | | `8000`, `8787`, `8080`, `8090` | all on `127.0.0.1`; use the same values for every step |
-| `ANCHORS_MODULE` | | `legalbot.legoleze_anchors` | anchor-map command, run with `--build --corpus --site-url --out` |
 | `INGEST_TIMEOUT_S` | | `3600` | how long `ingest` waits for WeKnora to parse |
 | `KB_NAME`, `KB_LANGUAGES` | | `legoleze-law`, `da` | knowledge base |
 | `RATE_PER_MIN`, `RATE_PER_DAY`, `MAX_STREAMS_PER_IP` | | `30`, `500`, `4` | BFF limits |
@@ -124,8 +127,8 @@ creates expire after 7 days; `stop` and `start` again.
 The model variables are in [MODELS.md](MODELS.md). The other BFF variables of `deploy/env.example`
 are passed through. The script sets the WeKnora and BFF addresses, keys and secrets itself.
 
-The chat window's tag must load a file from the site itself, such as
-`<script src="/chat/LOADER.js" defer></script>`: the CSP blocks inline and third-party scripts.
+The static server adds the window's loader, `<script src="http://127.0.0.1:8787/chat/legalbot.js" defer>`,
+to every page on its way out; the site's files are not changed. The CSP allows the BFF's origin.
 
 ### Claude stand-in
 
@@ -134,6 +137,21 @@ The chat window's tag must load a file from the site itself, such as
 > a tunnel or any address other people can reach.
 
 Questions and the retrieved law text are sent to Anthropic. Embeddings and rerank stay fake.
+
+### Evaluate
+
+With the demo running, from `chatbot/` inside `nix develop` (`<data>` is `DATA_DIR`).
+
+```bash
+# search alone, no chat model: is the expected paragraph among the top 5 and top 20 hits?
+WEKNORA_BASE_URL=http://127.0.0.1:8080 WEKNORA_API_KEY="$(<"<data>/secrets/chat.key")" \
+  uv run python eval/search_check.py --anchor-store <data>/anchor_store.json
+# the 50 questions through the BFF, then the grade
+BFF_URL=http://127.0.0.1:8787 uv run python eval/run.py --out build/eval/results.json
+uv run python eval/grade.py --results build/eval/results.json --anchor-map <data>/anchor_map.json
+```
+
+The grade checks the cited provision, refusals, links and length, not the wording of the answer.
 
 ### Tests
 
@@ -144,7 +162,7 @@ uv sync
 uv run pytest -q                          # Python (see § Test matrix), incl. the browser smoke test
 (cd ui && npm ci && npm run build && npm test)   # the chat window: build, then unit tests
 uv run pytest tests/test_ui_smoke.py      # just the browser smoke test (needs CHROMIUM_PATH and the build, else skips; LEGALBOT_REQUIRE_SMOKE=1 makes that a failure)
-uv run ruff check src scripts tests && uv run ruff format --check src scripts tests
+uv run ruff check . && uv run ruff format --check .
 uv run mypy
 ```
 
@@ -153,6 +171,9 @@ explain themselves in their headers: `scripts/demo_offline.sh` (fake WeKnora) an
 `scripts/demo_live_lite.sh` (real WeKnora Lite, fake model).
 
 ### Real WeKnora (production-like, `deploy/`)
+
+These steps publish the fictional corpus; `deploy/` has not been adapted to legoleze. Build the chat
+window first (`ui/dist` is mounted into Caddy).
 
 Prerequisites: Docker with Compose ≥ 2.20, a DNS name for the site, and an OpenAI-compatible LLM and
 embedding API.
@@ -194,6 +215,10 @@ ingest is incremental: unchanged pages are reused, changed pages are re-uploaded
 `knowledge_id`), and deleted pages are retired but kept, so old conversations still resolve.
 
 ## Anchor pipeline: from chunk to `page#anchor`
+
+The table describes `legalbot.anchors` on the fictional corpus. `legalbot.legoleze` writes the same map
+for the law texts, down to subsection, number and letter, and checks it against the built HTML
+(CONTRACT § 1). Steps 3 to 7 are shared.
 
 Each step exists because a simpler approach was verified to fail in the WeKnora/Zensical source:
 
@@ -303,7 +328,9 @@ container, and `env.example` holds no secrets.
 
 Points that are easy to get wrong:
 
-- `WEKNORA_LANGUAGE=en-US`: unset, WeKnora's default prompts make the model answer in Chinese.
+- `WEKNORA_LANGUAGE`: `en-US` in `deploy/`, `Danish` in `demo_legoleze.sh` (WeKnora has no Danish
+  locale and puts an unknown value into its prompts as written). Unset, WeKnora's default prompts make
+  the model answer in Chinese.
 - `RERANK_BASE_URL`/`RERANK_MODEL` are required (§ Live run findings).
 - API keys: use the create response's `data.token`; `data.api_key` (`enc:…`) gets a 401.
 - `DISCLAIMER` blank means the built-in "not legal advice" text, never an empty disclaimer.
@@ -348,7 +375,7 @@ Points that are easy to get wrong:
 
 ## Test matrix
 
-Counts as of the last full run: `uv run pytest -q` → **975 passed** (including the browser smoke
+Counts as of the last full run: `uv run pytest -q` → **1034 passed** (including the browser smoke
 test); `npm test` in `ui/` → **34 passed**. `ruff check`, `ruff format --check` and `mypy --strict` are clean
 on src, scripts and tests.
 
@@ -356,25 +383,31 @@ on src, scripts and tests.
 |---|---:|---|
 | `test_precision_real.py` | 472 | Real WeKnora v0.9.1 MSA chunks (expected anchors by hand) + property tests on random pages |
 | `test_bff.py` | 161 | BFF in-process: event translation, citations, abuse limits, tokens, headers, `/v1` |
-| `test_resolver.py` | 75 | Tag scanning, resolution order, streaming rewrite |
+| `test_resolver.py` | 93 | Tag scanning, resolution order, streaming rewrite |
 | `test_markdown.py` | 62 | Link-safe streaming markdown rewrite: only docs links survive, none split across frames |
 | `test_anchors.py` | 52 | Real Zensical build of the corpus, heading scanner |
 | `test_weknora.py` | 36 | SSE parsing, envelopes, API-key and embed clients (`httpx.MockTransport`) |
 | `test_mock.py` | 28 | Fake WeKnora and fake LLM through the real clients |
-| `test_ingest.py` | 26 | Incremental ingest: reuse, rename, swap, retire, failed parse |
-| `test_bootstrap.py` | 14 | Provisioning, idempotence, hardened agent, prompt rules |
+| `test_ingest.py` | 31 | Incremental ingest: reuse, rename, swap, retire, failed parse |
+| `test_bootstrap.py` | 19 | Provisioning, idempotence, hardened agent, prompt rules |
 | `test_check_stream.py` | 14 | The demos' stream checker |
 | `test_csp_header.py` | 9 | CSP hash generation |
 | `test_live_fixtures.py` | 8 | Byte-for-byte WeKnora Lite captures replayed through the BFF (incl. the rerank error) |
 | `test_deploy.py` | 4 | `env.example` ↔ `compose.yaml` ↔ `legalbot.settings` |
 | `test_chat_ui.py` | 4 | The window under `/chat/`: headers, framing, and every other path still the BFF's |
-| `test_serve_static.py` | 6 | The demo file server's CORS paths match Caddy's `@modules` matcher |
+| `test_serve_static.py` | 9 | The file server: loader tag once per page, CSP, nothing outside the site |
+| `test_legoleze.py` | 16 | Anchor map of real law texts against their built pages |
+| `test_claude_llm.py` | 4 | Claude stand-in, with the `claude` call replaced |
+| `test_eval.py` | 8 | Grader, search check and runner against the mock stack |
 | `test_ui_smoke.py` | 1 | Runs `ui/tests/smoke.mjs` (22 checks) in Chromium against the strict build with the production CSP and the BFF (`UPSTREAM_MODE=mock`), site and window on two origins: streaming, stop, citations, instant navigation and highlight, kept conversation, failures, injected XSS, theme, 360 px. Skips without Node, `CHROMIUM_PATH` or the built window unless `LEGALBOT_REQUIRE_SMOKE=1` |
 | `test_golden.py` | 3 | Golden-set anchors exist; runner |
 | `ui/src/**/*.test.*` | 34 | SSE parser, event handling, link rule, rendering of answers and citations against hostile text (vitest, no browser) |
 
-End to end (both pass):
+End to end:
 
+- `scripts/demo_legoleze.sh --steps ingest,serve` on one law text with the fake WeKnora: a question in the
+  window, and its citation lands on the cited subsection. `--steps start` with a real WeKnora Lite has
+  not been run.
 - `scripts/demo_offline.sh`: fake WeKnora, 7 pages / 88 sections ingested; two chained SSE answers
   and one `/v1` answer pass `check_stream.py` (`OK (sse): citation=3 …`, `OK (openai): links=2`).
 - `scripts/demo_live_lite.sh` (WeKnora Lite `cf7befb` + fake LLM): bootstrap twice (second creates
@@ -410,10 +443,10 @@ End to end (both pass):
   Danish disclaimer instead of `DISCLAIMER`, and only the site in `DOCS_SITE_URL` can embed it. The first
   open loads about 180 KB (gzip). No CI job runs the smoke test.
 - **Answer quality is unmeasured.** The demos check structure (events, links, anchors), not legal
-  correctness. `scripts/eval_golden.py` has not been run against a real model.
-- **Citation presentation gaps**: no document date or version on citations (the front matter now
-  carries them), no range label for clause-level links (e.g. "§§ 3–7"), no `lang="da"` on Danish
-  content, no table rendering (the prompt forbids tables), and links or images the model writes itself
+  correctness. Neither `eval/` nor `scripts/eval_golden.py` has been run against a real model.
+- **Later amendments are not mentioned.** Some law pages say that the text is as issued and has been
+  amended since. Neither the model nor the citation gets that warning.
+- **Citation presentation gaps**: no range label for clause-level links (e.g. "§§ 3–7"), no table rendering (the prompt forbids tables), and links or images the model writes itself
   show as plain text.
 
 ## Remaining unknowns (from RESEARCH §6)
