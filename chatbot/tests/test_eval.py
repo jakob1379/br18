@@ -226,6 +226,11 @@ def test_a_hit_covers_the_parent_text_it_returns(tmp_path: Path) -> None:
     assert search_check.covers(store, hit, "lta-1-1", "p1")
 
 
+def test_a_source_mark_does_not_hide_the_end_of_the_first_sentence() -> None:
+    answer = "Fristen er fire uger. [1] Jeg kan ikke bekræfte, at det stadig gælder."
+    assert not _grade(ANSWERABLE, _record("q", answer))["refused"]
+
+
 async def test_a_question_over_the_time_limit_is_recorded(monkeypatch: pytest.MonkeyPatch) -> None:
     app = FastAPI()
 

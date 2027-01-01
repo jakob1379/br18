@@ -61,7 +61,7 @@ def first_paragraph(answer: str) -> str:
 
 def refuses(answer: str) -> bool:
     """The answer opens with a refusal; one that comes after a claim does not take the claim back."""
-    opening = OPENER.sub("", first_paragraph(answer).strip())
+    opening = OPENER.sub("", re.sub(r"\s*\[\d+\]", "", first_paragraph(answer)).strip())
     return bool(REFUSAL.search(SENTENCE_END.split(opening)[0]))
 
 
