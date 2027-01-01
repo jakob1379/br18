@@ -15,11 +15,9 @@ chatbot/
   pyproject.toml, README.md                [integrator]
   docs-site/zensical.toml                  [docs]
   docs-site/docs/**.md                     [docs]   fictional legal corpus, explicit {#ids}
-  docs-site/zensical.toml extra_css|js     [widget] loads config + loader + :target highlight CSS on every page
-  docs-site/docs/assets/legalbot-*.js|mjs  [widget] loader, Deep Chat glue, pure render helpers (only copy)
-  docs-site/docs/assets/vendor/deep-chat/  [widget] vendored deep-chat 2.5.1 bundle + LICENSE + VERSION.json
-  widget/demo.html                         [widget] third-party demo page (embeds the docs-site script)
-  tests/widget/                            [widget] node unit tests, Playwright smoke test + mock stack
+  docs-site/zensical.toml extra_javascript [widget] loads the chat window's loader from the BFF on every page
+  ui/                                      [widget] the chat window (Vite, React, shadcn/ui), its loader and tests
+  src/legalbot/chat_ui.py                  [widget] the BFF plus the built window under /chat/
   src/legalbot/anchors.py                  [anchors]
   src/legalbot/resolver.py                 [bff]
   src/legalbot/sse.py                      [bff]
@@ -134,19 +132,21 @@ announced live and becomes `[source unavailable]` in `done.answer`.
   + conversation mapping from `user` field or `X-Conversation` header. Citations appended as a
   "Sources" list of markdown links.
 - `GET /healthz`, `GET /api/config` (public: disclaimer, docs site_url, max message length).
-- **Client (the widget).** `legalbot-widget.js` (classic loader) imports `legalbot-chat.mjs` on
-  first open; the glue drives `<deep-chat>` (vendored Deep Chat 2.5.1) through `connect.handler`
-  and keeps this dialect unchanged: it sends `{message, conversation}` with `Content-Type:
-  application/json`, `Accept: text/event-stream`, `credentials: "omit"` and, when the page config
-  has `getTurnstileToken`, `X-Turnstile-Token` on every turn; it stores `meta.conversation` in
-  `sessionStorage`, announces `status` stages, collects `citation` events, re-renders on each
-  `delta`, swaps in `done.answer` + `done.citations`, and shows `error` / non-SSE refusals
-  (`{message, retry_after}`, `Retry-After`) as a text bubble, honouring `retry_after` by disabling
-  sending. Rendering contract: Deep Chat only ever receives `{text}` built by
-  `legalbot-render.mjs` - all model text escaped (`\ [ ] < > ! & |`), links only from citation
-  URLs under `site_url` - never `{html}`, never `remarkable.html`. Consequence for answer
-  authors (the prompt): markdown links, images, HTML, blockquotes and tables written by the model
-  show as plain text; emphasis, lists and headings render.
+- **Client (the chat window, `ui/`).** `legalbot.chat_ui:app` is this BFF plus `ui/dist` under
+  `/chat/`. A site loads the classic script `/chat/legalbot.js`; it draws the launcher, opens
+  `/chat/` in an iframe on first open, and takes the BFF address from its own `src`. The window
+  calls `/api/*` on its own origin, so `ALLOWED_ORIGINS` must contain **the BFF's public origin**;
+  only the origin of `DOCS_SITE_URL` may frame the window or exchange messages with it.
+  - Requests: `{message, conversation}`, `credentials: "omit"`, no `X-Turnstile-Token` (Turnstile is
+    not supported). `meta.conversation` and the turns live in the tab's `sessionStorage`.
+    `done.answer` + `done.citations` replace what was streamed. Refusals (`{message, retry_after}`,
+    `Retry-After`) show as a note; sending is blocked until `retry_after` has passed.
+  - Messages: window to site `ready`, `close`, `navigate {url}`; site to window `theme {dark}`,
+    `focus`. Both sides check origin and source; the site follows only URLs on its own origin.
+  - Rendering: React elements from a markdown subset (paragraphs, lists, bold, inline code;
+    headings as bold-weight paragraphs), never HTML. A link exists only for a `[n]` with a
+    `citation` whose URL is under `site_url`; links, images, tables and HTML from the model show as
+    plain text. `quote` shows when a citation is hovered or focused.
 - Conversation token: HMAC-SHA256 signed (BFF_SECRET) id; server-side map id → UpstreamConv (in-memory LRU with TTL; pluggable).
 - Abuse controls: CORS exact allowlist, Origin check on /api/*, per-client-IP token bucket
   (`RATE_PER_MIN`, `RATE_PER_DAY`; IPv6 per /64, with shared caps per /56 and /48), global daily
