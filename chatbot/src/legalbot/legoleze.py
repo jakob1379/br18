@@ -71,6 +71,8 @@ _SUPERSCRIPT = str.maketrans("0123456789+-−", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺�
 _TAG_RE = re.compile(r"</?[A-Za-z][^<>]*>")
 
 _ACT_LINE_RE = re.compile(r"^(\S+ nr\. \S+) af (\d\d)/(\d\d)/(\d{4}) · ([^·\n]+?)(?: ·.*)?$", re.MULTILINE)
+_WARNING_RE = re.compile(r'^(?:!!!|\?\?\?\+?) warning "(.+?)\.?"$', re.MULTILINE)
+_AMENDED_RE = re.compile(r"Ændret af (.+)\. Teksten er som udstedt")
 _AMENDING_ACT_RE = re.compile(r"\b(?:lov|bekendtgørelse) nr\. \d+ af \d+\.? \w+ \d{4}", re.IGNORECASE)
 _PART_RE = re.compile(r"(stk|nr|lit)(\w+)")
 _PART_WORD = {"stk": "stk. ", "nr": "nr. ", "lit": "litra "}
@@ -351,9 +353,10 @@ def _validate(page: Page, source: str) -> list[str]:
 
 
 def _act(page_source: Path) -> Act:
-    """Short title, type, number and date as the page's head shows them."""
+    """Short title, type, number, date and warnings as the page's head shows them."""
     title = str(read_front_matter(page_source).get("title") or "")
-    found = _ACT_LINE_RE.search(page_source.read_text(encoding="utf-8"))
+    source = page_source.read_text(encoding="utf-8")
+    found = _ACT_LINE_RE.search(source)
     if not title or not found:
         raise AnchorMismatch(["the page lacks a title or a line with number, date and type"])
     number, day, month, year, document_type = found.groups()
@@ -361,9 +364,16 @@ def _act(page_source: Path) -> Act:
     if not dash and document_type == "Lovbekendtgørelse":
         short_title = short_title.removeprefix("Bekendtgørelse af ")
         short_title = short_title[:1].upper() + short_title[1:]
-    return Act(
+    act = Act(
         short_title=short_title, document_type=document_type, number=number, date=f"{year}-{month}-{day}"
     )
+    if warnings := _WARNING_RE.findall(source):
+        act["status"] = " ".join(
+            _AMENDED_RE.sub(r"Teksten er som udstedt og er ændret af \1, som ikke er indarbejdet", warning)
+            + "."
+            for warning in warnings
+        )
+    return act
 
 
 def build_law_page(build_dir: Path, id: str) -> Page:
@@ -441,6 +451,7 @@ def _summary(anchor_map: Mapping[str, Any]) -> Iterator[str]:
     sections = [section for page in pages for section in page["sections"]]
     subsections = sum(1 for s in sections if re.search(r"-(?:stk|nr|lit)\w+(?:-x\d+)?$", s["id"]))
     yield f"texts ok: {len(pages)}, failed: {len(anchor_map['failed'])}"
+    yield f"texts with a status: {sum(1 for page in pages if 'status' in page.get('act', {}))}"
     yield f"sections: {len(sections)}, of these sub-sections: {subsections}"
     yield f"ids validated against the built HTML: {sum(1 for s in sections if s['id'])}"
     yield f"characters: {sum(len(page['text']) for page in pages)}"

@@ -18,6 +18,7 @@ const CITATION = {
   page_title: "Funktionærloven",
   section_title: "§ 2, stk. 2",
   quote: "Opsigelse fra arbejdsgiverens side",
+  status: "Teksten er som udstedt.",
 }
 const TURN: Turn = {
   id: "t",

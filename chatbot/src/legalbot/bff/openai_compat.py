@@ -122,7 +122,8 @@ def sources_markdown(citations: list[dict[str, Any]], disclaimer: str = "") -> s
             if c["section_title"] in ("", c["page_title"])
             else f"{c['page_title']} - {c['section_title']}"
         )
-        lines.append(f"{c['n']}. [{label.translate(_MD_SPECIAL)}]({_md_url(c['url'])})")
+        status = f" – {c['status'].translate(_MD_SPECIAL)}" if c["status"] else ""
+        lines.append(f"{c['n']}. [{label.translate(_MD_SPECIAL)}]({_md_url(c['url'])}){status}")
     footer = f"\n\n_{disclaimer.translate(_MD_SPECIAL)}_" if disclaimer else ""
     return "\n".join(lines) + footer
 

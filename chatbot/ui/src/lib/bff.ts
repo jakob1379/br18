@@ -12,6 +12,7 @@ export type Citation = {
   page_title: string
   section_title: string
   quote: string
+  status: string
 }
 
 export type Turn = {
@@ -51,6 +52,7 @@ export function parseCitation(value: unknown): Citation | null {
     page_title: text("page_title", 300),
     section_title: text("section_title", 300),
     quote: text("quote", 600),
+    status: text("status", 300),
   }
 }
 

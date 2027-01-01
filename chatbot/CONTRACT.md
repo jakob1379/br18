@@ -84,7 +84,10 @@ build/anchor_map.json [--site-url URL] [--max-failed 0.02]` writes the same sche
 - Text after a list of numbers that is not part of the list is a second section with the `id` and `title`
   of the provision that holds the list, one level below it. So `id` is not unique within a page.
 - `pages[].act` is `{"short_title", "document_type", "number", "date"}`; ingest also sends it as
-  model-visible `custom_metadata`.
+  model-visible `custom_metadata`. `status` is there only when the page has warning boxes above the text:
+  "Teksten er som udstedt og er ændret af 2 senere ændringslove, som ikke er indarbejdet." Any other
+  warning ("Ophæves 01-07-2027") is passed on in its own words. `status` is not part of `text`. Without it
+  the text is not proven up to date: the site's list of later amendments is not complete.
 - `failed` maps each text left out to its reasons. Ids and texts are checked against the built HTML,
   not against `search.json`.
 
@@ -121,7 +124,7 @@ class CitationResolver:
     def __init__(self, store: AnchorStore, site_url: str): ...
     def add_refs(self, refs: list[dict]) -> None          # SearchResult dicts or tool_result rows
     async def resolve(self, chunk_id, kb_doc_title, fetch_chunk, claim="") -> Citation | None
-@dataclass Citation: n:int, url:str, page_title:str, section_title:str, section_id:str, quote:str, knowledge_id:str, chunk_id:str
+@dataclass Citation: n:int, url:str, page_title:str, section_title:str, section_id:str, quote:str, status:str, knowledge_id:str, chunk_id:str
 class CitationRewriter:  # streaming: feed answer deltas, get safe text out
     def feed(self, delta:str) -> list[Event]   # holds back partial "<kb" / "<web" tags across deltas
     def flush(self) -> list[Event]
@@ -149,13 +152,14 @@ announced live and becomes `[kilde ikke tilgængelig]` in `done.answer`.
   - `meta` `{"conversation": "<opaque signed token>", "disclaimer": "..."}`
   - `status` `{"stage": "searching"|"reading"|"reasoning"|"writing"}` (no tool args, no thinking text)
   - `delta` `{"text": "..."}` (markdown with `[n]` markers; no `<kb>` tags ever)
-  - `citation` `{"n":1,"url":"https://docs.example/contracts/msa/#s9-2","page_title":"...","section_title":"...","quote":"..."}`
+  - `citation` `{"n":1,"url":"https://docs.example/contracts/msa/#s9-2","page_title":"...","section_title":"...","quote":"...","status":""}`;
+    `status` is the act's warning (§ 1) or `""`
   - `done` `{"answer": "<full markdown>", "citations": [...]}`
   - `error` `{"message": "...", "retry_after": int|null}`
 - `POST /v1/chat/completions` (OpenAI-compatible, stream and non-stream; requires `Authorization: Bearer <BFF_SERVER_KEYS>`;
   for server-side chat UIs such as LibreChat). Uses last user message only
   + conversation mapping from `user` field or `X-Conversation` header. Citations appended as a
-  "Kilder" list of markdown links.
+  "Kilder" list of markdown links, each followed by its `status`.
 - `GET /healthz`, `GET /api/config` (public: disclaimer, docs site_url, max message length).
 - **Client (the chat window, `ui/`).** `legalbot.chat_ui:app` is this BFF plus `ui/dist` under
   `/chat/`. A site loads the classic script `/chat/legalbot.js`; it draws the launcher, opens
@@ -171,7 +175,8 @@ announced live and becomes `[kilde ikke tilgængelig]` in `done.answer`.
   - Rendering: React elements from a markdown subset (paragraphs, lists, bold, inline code;
     headings as bold-weight paragraphs), never HTML. A link exists only for a `[n]` with a
     `citation` whose URL is under `site_url`; links, images, tables and HTML from the model show as
-    plain text. `quote` shows when a citation is hovered or focused.
+    plain text. `quote` shows when a citation is hovered or focused;
+    `status` shows there and in the source list, with a warning mark.
 - Conversation token: HMAC-SHA256 signed (BFF_SECRET) id; server-side map id → UpstreamConv (in-memory LRU with TTL; pluggable).
 - Abuse controls: CORS exact allowlist, Origin check on /api/*, per-client-IP token bucket
   (`RATE_PER_MIN`, `RATE_PER_DAY`; IPv6 per /64, with shared caps per /56 and /48), global daily

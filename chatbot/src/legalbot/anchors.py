@@ -80,6 +80,7 @@ class Act(TypedDict):
     document_type: str
     number: str
     date: str
+    status: NotRequired[str]
 
 
 class Page(TypedDict):

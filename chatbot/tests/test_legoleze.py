@@ -19,6 +19,7 @@ from legalbot.weknora import WeKnoraClient
 
 BUILD = Path(__file__).parent / "fixtures" / "legoleze"
 CORPUS = BUILD / "corpus.tsv"
+AMENDED = "Teksten er som udstedt og er ændret"
 
 
 def section(page: Page, id: str) -> Section:
@@ -53,6 +54,35 @@ class TestPage:
     def test_act_without_a_short_title_drops_the_consolidation_prefix(self) -> None:
         act = build_law_page(BUILD, "lta-2024-1043").get("act")
         assert act and act["short_title"].startswith("Lov om infrastruktur")
+
+    @pytest.mark.parametrize(
+        ("boxes", "status"),
+        [
+            ("", None),
+            (
+                '!!! warning "Ændret af 1 senere ændringslov. Teksten er som udstedt."',
+                f"{AMENDED} af 1 senere ændringslov, som ikke er indarbejdet.",
+            ),
+            (
+                '??? warning "Ændret af 2 senere ændringslove og 1 senere lov. Teksten er som udstedt."',
+                f"{AMENDED} af 2 senere ændringslove og 1 senere lov, som ikke er indarbejdet.",
+            ),
+            (
+                '!!! warning "Ændret af 1 senere lov. Teksten er som udstedt."\n\n!!! warning "Ophæves 01-07-2027"',
+                f"{AMENDED} af 1 senere lov, som ikke er indarbejdet. Ophæves 01-07-2027.",
+            ),
+        ],
+    )
+    def test_warnings_above_the_text_become_the_status(
+        self, build: Path, boxes: str, status: str | None
+    ) -> None:
+        source = build / "docs/dok/lta-2014-433.md"
+        content = source.read_text(encoding="utf-8")
+        source.write_text(content.replace("## Tekst {", f"{boxes}\n\n## Tekst {{"), encoding="utf-8")
+        page = build_law_page(build, "lta-2014-433")
+        assert page["act"].get("status") == status
+        plain = build_law_page(BUILD, "lta-2014-433")
+        assert (page["text"], page["sections"]) == (plain["text"], plain["sections"])
 
     def test_text_is_plain_and_sections_cover_it(self) -> None:
         for id in ("lta-2011-903", "lta-2014-433", "lta-2017-980", "lta-2024-1043"):
@@ -197,8 +227,13 @@ class TestCommand:
             assert report.ok and len(report.uploaded) == 4 and not report.missing_locators
             by_src = {entry["src"]: kid for kid, entry in store["knowledge"].items()}
             knowledge = await client.get_knowledge(by_src["dok/lta-2014-433.md"])
+            amended = await client.get_knowledge(by_src["dok/lta-2011-903.md"])
             chunks = await client.list_chunks(by_src["dok/lta-2014-433.md"], page_size=100)
         assert knowledge and knowledge["custom_metadata"]["number"] == "LBK nr. 433"
+        assert "status" not in knowledge["custom_metadata"]
+        assert amended and amended["custom_metadata"]["status"] == (
+            "Teksten er som udstedt og er ændret af 3 senere ændringslove, som ikke er indarbejdet."
+        )
         loaded = AnchorStore(store["site_url"], store["kb_id"], store["knowledge"], store["pages"])
         page = loaded.page_for_knowledge(by_src["dok/lta-2014-433.md"])
         assert page

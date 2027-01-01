@@ -280,7 +280,7 @@ Layers:
 | **Data exfiltration across KBs/tenants** | Dedicated tenant. Agent `kb_selection_mode:selected` closes WeKnora's tenant-wide embed chunk read (`chunkAllowedForEmbed`). The API-key mode key has `chat`+`retrieve` only, scoped to the KB, with an expiry. WeKnora has no published ports; `backend` is an internal network. Registration and self-service tenants are disabled. | An admin key exists during bootstrap: revoke it afterwards. |
 | **Citation spoofing / open redirect** | Citation URLs are built only from the anchor store: `site_url + page_url + #id`. The model never supplies one. Forged `<kb>` tags are stripped by WeKnora, and unresolvable ids get no link. `page_url` fallbacks reject schemes, a leading `/` and `..`. URLs outside `DOCS_SITE_URL` are dropped. The chat window links only citations, and only under the docs base (no userinfo, no `//host` tricks). No redirect endpoint exists. | None known. |
 | **XSS via the chat window** | Model text becomes React elements from a small markdown subset (`react-markdown` with an element allowlist), never HTML; there is no `dangerouslySetInnerHTML` in the app. Links, images and HTML in model text show as plain text. The window's own CSP: `default-src 'none'`, `script-src`, `style-src` and `connect-src 'self'`, `frame-ancestors` the docs site only. The site's CSP (`scripts/csp_header.py`, which fails closed on inline handlers) hashes inline scripts and allows only the BFF's origin besides itself. Messages between site and window are checked for origin and source on both sides, and the site follows only URLs on its own origin. The smoke test streams `javascript:`/`data:`/off-site links, `<img onerror>` and `<script>` and asserts that nothing runs or links, with zero CSP violations. BFF responses carry `default-src 'none'` and `nosniff`. | The site runs the loader script from the BFF's origin, so whoever controls the BFF controls the page. |
-| **Leaking internal metadata** | `thinking`, `reflection`, `tool_call` and `tool_result` frames are dropped; only coarse `status` stages go out. Public citation events carry only `n, url, page_title, section_title, quote`, and the quote is the published page's own text. Upstream errors become generic messages. Upload `metadata` holds only public values (WeKnora passes it to anonymous embed clients). Logs carry HMAC-hashed client IPs and no message content by default (`LOG_MESSAGE_CONTENT=false`). `Server` headers are removed. | Caddy's own access log contains client IPs: set retention accordingly. |
+| **Leaking internal metadata** | `thinking`, `reflection`, `tool_call` and `tool_result` frames are dropped; only coarse `status` stages go out. Public citation events carry only `n, url, page_title, section_title, quote, status`; the quote is the published page's own text and the status its warning. Upstream errors become generic messages. Upload `metadata` holds only public values (WeKnora passes it to anonymous embed clients). Logs carry HMAC-hashed client IPs and no message content by default (`LOG_MESSAGE_CONTENT=false`). `Server` headers are removed. | Caddy's own access log contains client IPs: set retention accordingly. |
 | **Conversation hijack** | The conversation token is an HMAC-signed opaque id that maps server-side to the WeKnora session and signature. Its expiry is fixed when the conversation starts (re-issued tokens keep it). `/v1` conversation scopes are bound to the calling server key. | Tokens are bearer tokens until that expiry (`CONVERSATION_TTL_S` after the first turn), and are not bound to the client address, so mobile clients can roam. |
 
 ## Chat window
@@ -382,15 +382,15 @@ Points that are easy to get wrong:
 
 ## Test matrix
 
-Counts as of the last full run: `uv run pytest -q` → **1065 passed** (including the browser smoke
-test); `npm test` in `ui/` → **34 passed**. `ruff check`, `ruff format --check` and `mypy --strict` are clean
+Counts as of the last full run: `uv run pytest -q` → **1072 passed** (including the browser smoke
+test); `npm test` in `ui/` → **35 passed**. `ruff check`, `ruff format --check` and `mypy --strict` are clean
 on src, scripts and tests.
 
 | Suite | Tests | Against |
 |---|---:|---|
 | `test_precision_real.py` | 472 | Real WeKnora v0.9.1 MSA chunks (expected anchors by hand) + property tests on random pages |
-| `test_bff.py` | 161 | BFF in-process: event translation, citations, abuse limits, tokens, headers, `/v1` |
-| `test_resolver.py` | 93 | Tag scanning, resolution order, streaming rewrite |
+| `test_bff.py` | 162 | BFF in-process: event translation, citations, abuse limits, tokens, headers, `/v1` |
+| `test_resolver.py` | 95 | Tag scanning, resolution order, streaming rewrite |
 | `test_markdown.py` | 62 | Link-safe streaming markdown rewrite: only docs links survive, none split across frames |
 | `test_anchors.py` | 52 | Real Zensical build of the corpus, heading scanner |
 | `test_weknora.py` | 36 | SSE parsing, envelopes, API-key and embed clients (`httpx.MockTransport`) |
@@ -403,12 +403,12 @@ on src, scripts and tests.
 | `test_deploy.py` | 4 | `env.example` ↔ `compose.yaml` ↔ `legalbot.settings` |
 | `test_chat_ui.py` | 4 | The window under `/chat/`: headers, framing, and every other path still the BFF's |
 | `test_serve_static.py` | 9 | The file server: loader tag once per page, CSP, nothing outside the site |
-| `test_legoleze.py` | 19 | Anchor map of real law texts against their built pages |
+| `test_legoleze.py` | 23 | Anchor map of real law texts against their built pages |
 | `test_claude_llm.py` | 10 | Claude stand-in, with the `claude` call replaced |
 | `test_eval.py` | 30 | Grader, search check and runner against the mock stack |
 | `test_ui_smoke.py` | 1 | Runs `ui/tests/smoke.mjs` (22 checks) in Chromium against the strict build with the production CSP and the BFF (`UPSTREAM_MODE=mock`), site and window on two origins: streaming, stop, citations, instant navigation and highlight, kept conversation, failures, injected XSS, theme, 360 px. Skips without Node, `CHROMIUM_PATH` or the built window unless `LEGALBOT_REQUIRE_SMOKE=1` |
 | `test_golden.py` | 3 | Golden-set anchors exist; runner |
-| `ui/src/**/*.test.*` | 34 | SSE parser, event handling, link rule, rendering of answers and citations against hostile text (vitest, no browser) |
+| `ui/src/**/*.test.*` | 35 | SSE parser, event handling, link rule, rendering of answers and citations against hostile text (vitest, no browser) |
 
 End to end:
 
@@ -451,8 +451,10 @@ End to end:
   open loads about 180 KB (gzip). No CI job runs the smoke test.
 - **Answer quality is unmeasured.** The demos check structure (events, links, anchors), not legal
   correctness. Neither `eval/` nor `scripts/eval_golden.py` has been run against a real model.
-- **Later amendments are not mentioned.** Some law pages say that the text is as issued and has been
-  amended since. Neither the model nor the citation gets that warning.
+- **Later amendments are named, not worked in.** 104 of the 200 texts are as issued and amended since. The
+  model and the source list get that sentence, but not what the amendments changed. The site's list of
+  amendments is not complete, so a text without the sentence can be amended too. A commencement date after
+  the build date is only in the text itself (9 texts, of these 1 with a date after 2027-01-01).
 - **Citation presentation gaps**: no range label for clause-level links (e.g. "§§ 3–7"), no table rendering (the prompt forbids tables), and links or images the model writes itself
   show as plain text.
 

@@ -24,7 +24,7 @@ from legalbot.anchors import AnchorStore, Page, SiteConfig, build_page
 from legalbot.bff.app import create_app
 from legalbot.bff.limits import DailyBudget, Limited, RateLimiter
 from legalbot.bff.middleware import SECURITY_HEADERS
-from legalbot.bff.openai_compat import CommonMarkSafe
+from legalbot.bff.openai_compat import CommonMarkSafe, sources_markdown
 from legalbot.bff.runtime import Runtime
 from legalbot.bff.security import (
     ConversationTokens,
@@ -290,6 +290,7 @@ class TestChatStream:
             "page_title": "Master Services Agreement",
             "section_title": "§ 9.2 Cap on Liability",
             "quote": "The aggregate liability of each party",
+            "status": "",
         }
         streamed = "".join(d["text"] for k, d in events if k == "delta")
         done = events[-1][1]
@@ -316,7 +317,7 @@ class TestChatStream:
             "meta": {"conversation", "disclaimer"},
             "status": {"stage"},
             "delta": {"text"},
-            "citation": {"n", "url", "page_title", "section_title", "quote"},
+            "citation": {"n", "url", "page_title", "section_title", "quote", "status"},
             "done": {"answer", "citations"},
         }
         for kind, data in parse_sse(raw):
@@ -903,6 +904,13 @@ class TestOpenAICompat:
         )
         assert upstream.queries == ["What is the cap?"]
         assert "SECRET" not in response.text
+
+    def test_source_line_ends_with_the_status(self) -> None:
+        citation = {"n": 1, "url": SITE, "page_title": "Lov", "section_title": "§ 1", "quote": ""}
+        status = "Teksten er som udstedt."
+        assert sources_markdown([citation | {"status": status}]).endswith(
+            f"1. [Lov - § 1]({SITE}) – {status}"
+        )
 
     async def test_stream_format(self) -> None:
         async with client(app_for(FakeUpstream())) as c:

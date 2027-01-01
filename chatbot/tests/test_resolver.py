@@ -6,7 +6,7 @@ from typing import Any
 
 import pytest
 
-from legalbot.anchors import AnchorStore, Page, Section, SiteConfig, build_page
+from legalbot.anchors import Act, AnchorStore, Page, Section, SiteConfig, build_page
 from legalbot.resolver import (
     MAX_TAG_CHARS,
     UNLINKED_MARKER,
@@ -241,6 +241,18 @@ class TestResolver:
             "Master Services Agreement",
         )
         assert citation.quote.startswith("Neither party is liable")
+
+    @pytest.mark.parametrize("sha256", [PAGE["sha256"], "older-version"])
+    async def test_citation_carries_the_status_of_the_act(self, sha256: str) -> None:
+        act = Act(short_title="MSA", document_type="Lov", number="LOV nr. 1", date="2020-01-01")
+        act["status"] = "Teksten er som udstedt."
+        page = PAGE.copy()
+        page["act"] = act
+        store = AnchorStore(SITE, KB, {"k-msa": {"src": page["src"], "sha256": sha256}}, {page["src"]: page})
+        resolver = CitationResolver(store, SITE)
+        resolver.add_refs([ref("c-1", "Neither party is liable for indirect")])
+        citation = await resolver.resolve("c-1", "MSA", FetchRecorder())
+        assert citation and citation.public()["status"] == "Teksten er som udstedt."
 
     async def test_sub_chunk_id_member_is_fetched_for_its_own_span(self) -> None:
         group = exact("lead", "Neither party is liable", "twelve months preceding the claim.")
@@ -605,7 +617,7 @@ class TestRewriter:
         events = await self.feed_all(rewriter, [text])
         citations = [e.data for e in events if e.type == "citation"]
         assert [c["n"] for c in citations] == [1, 2]
-        assert set(citations[0]) == {"n", "url", "page_title", "section_title", "quote"}
+        assert set(citations[0]) == {"n", "url", "page_title", "section_title", "quote", "status"}
         assert texts(events) == "A[1] B[2] C[1] D[1]"
         assert rewriter.answer == "A[1] B[2] C[1] D[1]"
         assert [c["n"] for c in rewriter.citations()] == [1, 2]

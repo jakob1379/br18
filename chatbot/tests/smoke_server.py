@@ -73,6 +73,7 @@ HOSTILE_CITATIONS = [
         "section_title": "",
     },
 ]
+STATUS = "Teksten er som udstedt og er ændret af 2 senere ændringslove, som ikke er indarbejdet."
 SPAN_PAGE = "da/saerlige-vilkaar"
 SPAN_PARAGRAPH = '\n\n<span id="p5-stk2"><em>Stk. 2.</em></span> Et afsnit med sit anker inde i teksten, som på legoleze.\n'
 
@@ -108,6 +109,7 @@ def prepare(workdir: Path, site_url: str, bff_origin: str) -> tuple[Path, Path]:
     site = src / "site"
     anchor_map = build_anchor_map(src / "docs", site, site_url, src / "zensical.toml")
     pages = {p["src"]: p for p in anchor_map["pages"]}
+    pages["contracts/msa.md"]["act"] = {"status": STATUS}
     knowledge = {f"k-{i}": {"src": s, "sha256": p["sha256"]} for i, (s, p) in enumerate(pages.items())}
     store_path = workdir / "anchor_store.json"
     AnchorStore(site_url, "kb-smoke", knowledge, pages).save(store_path)  # type: ignore[arg-type]

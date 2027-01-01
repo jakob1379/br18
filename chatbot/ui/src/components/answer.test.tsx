@@ -11,6 +11,7 @@ const LAW: Citation = {
   page_title: "Funktionærloven",
   section_title: "§ 2, stk. 2",
   quote: "",
+  status: "",
 }
 
 function render(text: string, citations: Citation[] = [LAW]) {
@@ -94,4 +95,14 @@ test("the source list keeps the citation numbers and shows act and locator as te
   expect(html).toContain("§ 2, stk. 2")
   expect(html.match(/role="listitem"/g)).toHaveLength(2)
   expect(html.match(/Lejeloven/g)).toHaveLength(1)
+})
+
+test("a source with a status shows a warning mark with the sentence", () => {
+  const status = "Teksten er som udstedt og er ændret af 2 senere ændringslove."
+  const { html } = render("x [1]", [
+    { ...LAW, status },
+    { ...LAW, n: 2 },
+  ])
+  expect(html.match(/lucide-triangle-alert/g)).toHaveLength(1)
+  expect(html).toContain(status)
 })

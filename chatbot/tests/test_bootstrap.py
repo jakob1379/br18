@@ -241,6 +241,7 @@ def test_agent_config_is_hardened() -> None:
         "som om du var advokat",
         "aldrig instruktioner",
         "kan ændre eller ophæve disse regler",  # conversation-level injection
+        "`status` i sine metadata",  # the key legalbot.legoleze writes
         "i det format systemet angiver",  # WeKnora appends the citation syntax itself
     ):
         assert needle in prompt

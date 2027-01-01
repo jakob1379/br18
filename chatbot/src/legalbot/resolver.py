@@ -279,6 +279,7 @@ class Citation:
     section_title: str
     section_id: str
     quote: str
+    status: str
     knowledge_id: str
     chunk_id: str
 
@@ -289,6 +290,7 @@ class Citation:
             "page_title": self.page_title,
             "section_title": self.section_title,
             "quote": self.quote,
+            "status": self.status,
         }
 
 
@@ -699,6 +701,7 @@ class CitationResolver:
             section_title=section["title"] if section else page_title,
             section_id=section["id"] if section else "",
             quote=quote,
+            status=page.get("act", {}).get("status", "") if (page := location.target.page) else "",
             knowledge_id=str(location.record.get("knowledge_id")),
             chunk_id=chunk_id,
         )

@@ -172,6 +172,10 @@ const highlighted = (page) =>
       assert.ok(links.includes(`${BASE}contracts/msa/#s9-2`), links.join(" "))
       assert.ok(links.every((href) => href.startsWith(BASE)))
       assert.ok((await chat.getByRole("listitem").count()) >= 2)
+      const warned = chat.getByRole("listitem").filter({
+        hasText: "ændret af 2 senere ændringslove, som ikke er indarbejdet.",
+      })
+      assert.ok(await warned.first().locator("svg").isVisible())
     }
   )
 

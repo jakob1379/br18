@@ -259,7 +259,7 @@ async def test_real_turn_streams_deep_linked_citations(store: AnchorStore, mode:
         (2, f"{SITE}contracts/msa/#s9-4"),
     ]
     assert citations[0]["section_title"] == "§ 9.2 Cap on Liability"
-    assert set(citations[0]) == {"n", "url", "page_title", "section_title", "quote"}
+    assert set(citations[0]) == {"n", "url", "page_title", "section_title", "quote", "status"}
     done = events[-1][1]
     streamed = "".join(data["text"] for kind, data in events if kind == "delta")
     assert streamed == done["answer"]

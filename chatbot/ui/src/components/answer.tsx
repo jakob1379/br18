@@ -1,5 +1,5 @@
 import { Children, type MouseEvent, type ReactNode } from "react"
-import { BookOpenTextIcon } from "lucide-react"
+import { BookOpenTextIcon, TriangleAlertIcon } from "lucide-react"
 import Markdown, { type Components } from "react-markdown"
 
 import { buttonVariants } from "@/components/ui/button"
@@ -36,6 +36,18 @@ function locator({ page_title, section_title }: Citation) {
 
 function label(citation: Citation) {
   return [citation.page_title, locator(citation)].filter(Boolean).join(", ")
+}
+
+function Status({ children }: { children: string }) {
+  return (
+    <span className="flex gap-1.5 text-foreground">
+      <TriangleAlertIcon
+        aria-hidden
+        className="mt-0.5 size-4 shrink-0 text-destructive"
+      />
+      {children}
+    </span>
+  )
 }
 
 /** A plain click moves the site's page; a modified click keeps its browser meaning. */
@@ -88,6 +100,7 @@ function InlineCitation({
         {citation.quote && (
           <p className="line-clamp-5 text-muted-foreground">{citation.quote}</p>
         )}
+        {citation.status && <Status>{citation.status}</Status>}
       </HoverCardContent>
     </HoverCard>
   )
@@ -124,6 +137,7 @@ function Sources({ citations, siteUrl, onOpen }: Omit<Props, "text">) {
                       {citation.page_title}
                     </TraceTitle>
                     {locator(citation) && <span>{locator(citation)}</span>}
+                    {citation.status && <Status>{citation.status}</Status>}
                   </span>
                 </TraceLine>
               )
