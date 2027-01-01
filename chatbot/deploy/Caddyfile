@@ -81,8 +81,6 @@
 		# Missing file = Caddy refuses to start (fail closed).
 		import /etc/caddy/csp.caddy
 		header Cache-Control "public, max-age=300"
-		@modules path /assets/*.mjs /assets/vendor/*
-		header @modules Access-Control-Allow-Origin "*"
 		encode zstd gzip
 		file_server
 	}
