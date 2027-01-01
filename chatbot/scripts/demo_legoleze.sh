@@ -138,6 +138,10 @@ step_start() {
   lite_dir="$(dirname "$LITE_BIN")"
   [[ -d $lite_dir/config && -d $lite_dir/migrations/sqlite ]] \
     || die "$lite_dir needs config/ and migrations/sqlite/ next to the binary"
+  # WeKnora reads both from its working folder and may write there
+  mkdir -p "$DATA/weknora"
+  ln -sfn "$lite_dir/config" "$DATA/weknora/config"
+  ln -sfn "$lite_dir/migrations" "$DATA/weknora/migrations"
   require_free_port "$WEKNORA_PORT"
   secret jwt 32 >/dev/null && secret aes 16 >/dev/null && secret signing 32 >/dev/null
 
@@ -161,11 +165,11 @@ step_start() {
     SERVER_HOST=127.0.0.1 SERVER_PORT="$WEKNORA_PORT" GIN_MODE=release LOG_LEVEL=info ENV_FILE=/dev/null \
     WEKNORA_LANGUAGE=Danish JWT_SECRET="$(secret jwt 32)" SYSTEM_AES_KEY="$(secret aes 16)" \
     SYSTEM_SIGNING_KEY="$(secret signing 32)" SSRF_WHITELIST="$(model_hosts)" \
-    launch weknora env -C "$lite_dir" "$LITE_BIN"
+    launch weknora env -C "$DATA/weknora" "$LITE_BIN"
   wait_http "$WEKNORA_URL/health" weknora 180
 
   log "Admin account and bootstrap key"
-  secret password 24 >/dev/null
+  secret password 16 >/dev/null # WeKnora takes 8-32 characters
   py - "$WEKNORA_URL" "$SECRETS" <<'PY'
 import json, sys, urllib.error, urllib.request
 
