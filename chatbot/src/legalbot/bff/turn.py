@@ -28,10 +28,10 @@ Stage = Literal["searching", "reading", "reasoning", "writing"]
 T = TypeVar("T")
 
 ERROR_MESSAGES: Final = {
-    "upstream": "The assistant is unavailable right now. Please try again in a moment.",
-    "timeout": "The answer took too long. Please try again, perhaps with a narrower question.",
-    "busy": "The assistant is busy. Please wait a moment and try again.",
-    "no_answer": "No answer could be produced for this question. Please rephrase it.",
+    "upstream": "Assistenten er ikke tilgængelig lige nu. Prøv igen om lidt.",
+    "timeout": "Svaret tog for lang tid. Prøv igen, eventuelt med et mere afgrænset spørgsmål.",
+    "busy": "Assistenten har travlt. Vent lidt, og prøv igen.",
+    "no_answer": "Der kunne ikke gives et svar på spørgsmålet. Prøv at formulere det anderledes.",
 }
 _TOOL_STAGES: Final[dict[str, Stage]] = {
     "search_knowledge": "searching",

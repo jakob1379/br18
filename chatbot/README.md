@@ -224,7 +224,7 @@ Each step exists because a simpler approach was verified to fail in the WeKnora/
    dominates.
 5. Within the located span, the section holding the *claim* (the sentence before the tag) wins when
    it matches distinctively (IDF-weighted word overlap with a margin); otherwise rule 4 applies.
-6. A tag that resolves nowhere gets no link and becomes `[source unavailable]` in `done.answer`.
+6. A tag that resolves nowhere gets no link and becomes `[kilde ikke tilgængelig]` in `done.answer`.
 
 The docs site's `assets/legalbot.css` highlights the `:target` heading and its content up to the next
 heading. The widget loader (on load, on `hashchange` and on citation click) extends the highlight to the next
@@ -316,7 +316,7 @@ link check, the test fails so the glue can be re-evaluated.
   `Authorization: Bearer <one of BFF_SERVER_KEYS>`. The endpoint uses only the last user message;
   WeKnora keeps the history. Continuity comes from an `X-Conversation` header, or else the `user`
   field (printable ASCII, at most 256 characters). Without either, each request is a fresh session.
-  Citations arrive as a markdown **Sources** list of deep links. Answer text is filtered for markdown
+  Citations arrive as a markdown **Kilder** list of deep links. Answer text is filtered for markdown
   renderers: links survive only under `DOCS_SITE_URL`, never as images, and `<` is escaped, so
   injected text cannot plant autolinks, raw HTML or zero-click image beacons. Each key is limited as
   a whole (`SERVER_KEY_RATE_PER_MIN`, `SERVER_KEY_RATE_PER_DAY`, `SERVER_KEY_MAX_STREAMS`), and each

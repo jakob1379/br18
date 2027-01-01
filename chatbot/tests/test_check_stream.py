@@ -110,7 +110,7 @@ def test_structural_problems_fail(site: Any) -> None:
 
 
 def test_openai_body(site: Any) -> None:
-    content = "Capped [1].\n\n**Sources**\n\n1. [MSA - Cap](http://localhost:8000/contracts/msa/#s9-2)"
+    content = "Capped [1].\n\n**Kilder**\n\n1. [MSA - Cap](http://localhost:8000/contracts/msa/#s9-2)"
     body = json.dumps({"choices": [{"message": {"role": "assistant", "content": content}}]})
     assert cs.check_openai(body, site) == {"links": 1}
     with pytest.raises(cs.CheckFailed, match="not an id"):

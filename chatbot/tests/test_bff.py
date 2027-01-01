@@ -404,7 +404,7 @@ class TestChatStream:
         upstream = FakeUpstream(frames)
         async with client(app_for(upstream, turn_timeout_s=0.2)) as c:
             events = parse_sse((await ask(c)).text)
-        assert events[-1][0] == "error" and "too long" in events[-1][1]["message"]
+        assert events[-1][0] == "error" and "for lang tid" in events[-1][1]["message"]
         assert upstream.streams_closed == 1
 
     async def test_messages_load_fallback_resolves_unknown_chunk(self) -> None:
@@ -548,7 +548,7 @@ class TestAbuseControls:
         async with client(app_for(FakeUpstream(), global_daily_turns=1)) as c:
             assert (await ask(c)).status_code == 200
             response = await ask(c)
-        assert response.status_code == 429 and "daily limit" in response.json()["message"]
+        assert response.status_code == 429 and "daglige grænse" in response.json()["message"]
 
     async def test_concurrent_stream_cap_and_release(self) -> None:
         app = app_for(FakeUpstream(), max_streams_per_ip=1)
@@ -672,7 +672,7 @@ class TestAbuseControls:
             busy = await ask(second)
             await held
             after = await ask(second)
-        assert busy.status_code == 429 and "busy" in busy.json()["message"]
+        assert busy.status_code == 429 and "travlt" in busy.json()["message"]
         assert after.status_code == 200 and len(upstream.queries) == 2
 
     async def test_requests_refused_by_a_concurrency_cap_spend_no_budget(self) -> None:
@@ -854,7 +854,7 @@ def completions_body(stream: bool = False, **extra: Any) -> dict[str, Any]:
 
 AUTH = {"authorization": f"Bearer {SERVER_KEY}"}
 SOURCES = (
-    f"\n\n**Sources**\n\n1. [Master Services Agreement - § 9.2 Cap on Liability]({SITE}contracts/msa/#s9-2)"
+    f"\n\n**Kilder**\n\n1. [Master Services Agreement - § 9.2 Cap on Liability]({SITE}contracts/msa/#s9-2)"
 )
 #: Chat UIs get no separate disclaimer, so every /v1 answer ends with it.
 FOOTER = SOURCES + f"\n\n_{DEFAULT_DISCLAIMER}_"

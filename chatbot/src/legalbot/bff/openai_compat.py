@@ -4,7 +4,7 @@
 requiring ``Authorization: Bearer <one of BFF_SERVER_KEYS>``. Only the last user message
 is used; conversation continuity comes from the ``X-Conversation`` header or the
 ``user`` field, scoped to the calling key. Citations are appended as a markdown
-"Sources" list. Client-supplied model, temperature, tools, etc. are ignored.
+"Kilder" list. Client-supplied model, temperature, tools, etc. are ignored.
 
 Each key is limited as a whole (``SERVER_KEY_RATE_PER_MIN``/``_PER_DAY`` and
 ``SERVER_KEY_MAX_STREAMS``) and each of its scopes like one public client, so new scopes
@@ -54,7 +54,7 @@ def _error(
 
 
 def _unauthorized() -> JSONResponse:
-    response = _error(401, "Invalid API key.", "invalid_request_error", "invalid_api_key")
+    response = _error(401, "Ugyldig API-nøgle.", "invalid_request_error", "invalid_api_key")
     response.headers["www-authenticate"] = "Bearer"
     return response
 
@@ -110,12 +110,12 @@ def _md_url(url: str) -> str:
 
 
 def sources_markdown(citations: list[dict[str, Any]], disclaimer: str = "") -> str:
-    """``**Sources**`` list of markdown links, one per citation number, then ``disclaimer``.
+    """``**Kilder**`` list of markdown links, one per citation number, then ``disclaimer``.
 
     Chat UIs show only the answer, so the disclaimer the native widget shows separately
     ends every answer here.
     """
-    lines = ["", "", "**Sources**", ""] if citations else []
+    lines = ["", "", "**Kilder**", ""] if citations else []
     for c in citations:
         label = (
             c["page_title"]
@@ -148,15 +148,15 @@ async def chat_completions(request: Request) -> Response:
     body = await read_json_object(request)
     text = _last_user_text(body.get("messages")) if body else None
     if text is None:
-        return _error(400, "messages must contain a user message.", "invalid_request_error")
+        return _error(400, "Forespørgslen mangler en brugerbesked.", "invalid_request_error")
     try:
         query = sanitize_message(text, runtime.settings.max_message_chars)
     except InvalidMessage:
         limit = runtime.settings.max_message_chars
-        return _error(400, f"The user message must be 1 to {limit} characters.", "invalid_request_error")
+        return _error(400, f"Beskeden skal være på 1 til {limit} tegn.", "invalid_request_error")
     scope = request.headers.get("x-conversation") or (body or {}).get("user")
     if not isinstance(scope, str | None) or (scope and not _SCOPE.fullmatch(scope)):
-        return _error(400, "Invalid conversation scope.", "invalid_request_error")
+        return _error(400, "Ugyldigt samtale-id.", "invalid_request_error")
 
     conversation = _conversation(runtime, key_index, scope)
     key = f"key:{key_index}"
@@ -166,7 +166,13 @@ async def chat_completions(request: Request) -> Response:
         runtime.key_limiter.hit(key)
         releases = runtime.admit(conversation.id, runtime.key_streams, ((key, 1),))
     except Limited as exc:
-        return _error(429, "Rate limit exceeded.", "rate_limit_error", exc.reason, exc.retry_after)
+        return _error(
+            429,
+            "Du har sendt for mange forespørgsler. Vent lidt, og prøv igen.",
+            "rate_limit_error",
+            exc.reason,
+            exc.retry_after,
+        )
 
     events = runtime.chat_events(conversation, query, runtime.client_ip(request), with_meta=False)
     completion_id = f"chatcmpl-{secrets.token_hex(12)}"
@@ -241,4 +247,4 @@ async def _complete(
                 retry_after = event.data["retry_after"]
                 status = 429 if retry_after is not None else 502
                 return _error(status, event.data["message"], "server_error", retry_after=retry_after)
-    return _error(502, "No answer was produced.", "server_error")
+    return _error(502, "Der kom intet svar. Prøv igen.", "server_error")

@@ -36,8 +36,8 @@ UpstreamMode = Literal["embed", "apikey", "mock"]
 IPNetwork = ipaddress.IPv4Network | ipaddress.IPv6Network
 
 DEFAULT_DISCLAIMER: Final = (
-    "This assistant answers questions about the published documents only. "
-    "It is not legal advice; always read the cited sections and consult a qualified lawyer."
+    "Assistenten svarer kun ud fra de offentliggjorte tekster. "
+    "Svaret er ikke juridisk rådgivning; læs de citerede bestemmelser, og spørg en advokat ved tvivl."
 )
 _MIN_SECRET_LEN: Final = 32
 _MIN_SERVER_KEY_LEN: Final = 24
