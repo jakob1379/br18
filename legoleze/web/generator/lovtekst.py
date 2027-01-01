@@ -285,16 +285,23 @@ def led(e: ElementTree.Element) -> Iterator[ElementTree.Element]:
             yield from led(barn)
 
 
+def fremhaevet(e: ElementTree.Element) -> bool:
+    """Om hele linjen er fed eller hele linjen er kursiv og har et ord. "RM." i kursiv er en enhed over et beløb."""
+    formater = [c.get("formaChar", "") for barn in e if barn.tag == "Linea" for c in barn if c.tag == "Char" and ren(c.text).strip()]
+    return bool(re.search(r"[^\W\d_]{3}", linjetekst(e))) and any(all(navn in format_ for format_ in formater) for navn in ("Bold", "Italic"))
+
+
 def er_titel(e: ElementTree.Element, tekst: str) -> bool:
     """Om teksten lige efter et bart nummer er nummerets titel og ikke bestemmelsens første linje.
 
     INDLEDNING er en sætning, der fortsætter i en liste: "De kontraherende stater kan tiltræde denne overenskomst ved".
+    Sluttegnet fra en sætning er tilladt, når hele linjen er fremhævet: "Forbud mod forskelsbehandling." i kursiv.
     """
     if PUNKTNUMMER.match(tekst):
         return False
     if stil(e) or "Kapitelnummer" in e.get("formaForma", ""):
         return True
-    if SAETNINGSSLUT.search(tekst) or INDLEDNING.match(tekst):
+    if INDLEDNING.match(tekst) or SAETNINGSSLUT.search(tekst) and not (tekst[-1] in ".:" and fremhaevet(e)):
         return False
     return tekst[0].isupper() and not tekst.startswith("Stk") and len(tekst) <= 200 and kun_linjer(e)
 

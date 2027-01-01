@@ -234,6 +234,23 @@ class AfsnitTest(unittest.TestCase):
             with self.subTest(titel):
                 self.assertEqual(overskrifter(afsnit(exitus("Artikel 5", ex="Center") + exitus(titel, ex="Center"))), [(2, f"Artikel 5 – {titel}")])
 
+    def test_fed_eller_kursiv_linje_med_punktum_er_nummerets_titel(self) -> None:
+        def char(tekst_: str, format_: str) -> str:
+            return f'<Char formaChar="{format_}">{tekst_}</Char>'
+
+        kursiv, fed = char("Forbud mod forskelsbehandling.", "Italic"), char("For alle virksomheder:", "Bold")
+        for titel, vist in {kursiv: "<em>Forbud mod forskelsbehandling.</em>", fed: "<strong>For alle virksomheder:</strong>"}.items():
+            with self.subTest(vist):
+                self.assertEqual(overskrifter(afsnit(exitus("Artikel 8.") + exitus_af(f"<Linea>{titel}</Linea>"))), [(2, f"Artikel 8. – {vist}")])
+        for navn, linje in {
+            "kun første ord": char("Forbud", "Italic") + char(" gælder ikke.", ""),
+            "fed og kursiv hver for sig": char("Forbud", "Italic") + char(" gælder ikke.", "Bold"),
+            "enhed": char("RM.", "Italic"),
+            "fortsætter": char("PLACERING AF MATERIEL,", "Bold"),
+        }.items():
+            with self.subTest(navn):
+                self.assertEqual(overskrifter(afsnit(exitus("Artikel 8.") + exitus_af(f"<Linea>{linje}</Linea>"))), [(2, "Artikel 8.")])
+
     def test_overskriftsnummer_er_en_overskrift_undtagen_underskrift_titelblad_og_saetninger(self) -> None:
         under = exitus("1.", "Overskriftsnummer1").replace("</Linea>", f"</Linea>{linea('Forhold')}")
 
