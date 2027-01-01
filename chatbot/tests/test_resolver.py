@@ -729,3 +729,91 @@ def test_excerpt_cuts_at_words_and_centres_on_the_claim() -> None:
 )
 def test_claim_before(text: str, claim: str) -> None:
     assert claim_before(text) == claim
+
+
+@pytest.mark.parametrize(
+    "sentence",
+    [
+        (
+            "I medfør af § 56, stk. 1, jf. § 48, stk. 2, i lov om arbejdsskadesikring, jf. lovbekendtgørelse"
+            " nr. 154 af 7. marts 2006 som ændret bl.a. ved lov nr. 1538 af 20. december 2006, fastsættes:"
+        ),
+        "Bekendtgørelsen træder i kraft den 1. januar 2008.",
+        (
+            "Ved fravigelser i henhold til § 65d, stk. 3, i lov om arbejdsskadesikring finder kravet om"
+            " noteoplysning i denne lovs § 65b, stk. 3, 2. pkt., anvendelse."
+        ),
+        (
+            "Opfyldning på søterritoriet kræver Kystdirektoratets tilladelse efter kystbeskyttelsesloven"
+            " (lbk. nr. 78 af 19/01/2017 af lov om kystbeskyttelse)."
+        ),
+        "Dette direktiv respekterer de principper, som anerkendes i bl.a. Den Europæiske Unions charter.",
+        "Det er ikke muligt; sådan at forstå at f.eks. UN 2810 ikke kun er kræftfremkaldende.",
+        "Formanden kan dog bestemme, at mundtlig forhandling skal finde sted, jf. kap. 5.",
+        "Jf. § 2, stk. 1, i lov om landbrugsejendomme.",
+        "Se art. 3 og pkt. 1 i bilaget, dvs. Kommissionens liste i kap. IV.",
+    ],
+)
+def test_claim_is_the_whole_danish_sentence(sentence: str) -> None:
+    assert claim_before(f"Reglen gælder. {sentence} ") == sentence
+
+
+@pytest.mark.parametrize(
+    "previous",
+    [
+        "Stk. 1-4 gælder tilsvarende for skattepligtige omfattet af § 2, stk. 1, litra a.",
+        "Afgørelsen træffes efter § 6, stk. 5, nr. 1.",
+        "Der gælder en undtagelse, jf. § 65b, stk. 3, 2. pkt.",
+        "Beløbet er højst 500 kr.",
+        "Loven gælder for anlæg m.v.",
+        "Fristen løber fra den 1. januar 2009.",
+    ],
+)
+def test_claim_ends_at_a_danish_sentence_end(previous: str) -> None:
+    assert claim_before(f"{previous} Administrator kan indhente oplysninger.") == (
+        "Administrator kan indhente oplysninger."
+    )
+
+
+def test_excerpt_does_not_start_inside_a_danish_abbreviation() -> None:
+    text = "Indledning om noget andet. " * 5 + "Efter § 8, stk. 3, nr. 1, gælder kravet om sikkerhed."
+    text += " Mere tekst følger her." * 5
+    assert excerpt(text, ("kravet", "om"), 80).startswith("…Efter § 8, stk. 3, nr. 1, gælder kravet")
+
+
+ANKE = """# Bekendtgørelse om ankenævnet
+
+## § 11 {#p11}
+
+Sagsforberedelse og votering ved ankenævnet er skriftlig.
+
+## § 12 {#p12}
+
+Et medlem, der har været fraværende fra nævnets møder i over 6 måneder, skal udtræde af nævnet.
+
+## § 13 {#p13}
+
+Formanden kan undtagelsesvist bestemme, at mundtlig forhandling skal finde sted, jf. kap. 5.
+"""
+
+
+async def test_danish_answer_cites_the_provision_its_sentence_rests_on() -> None:
+    page = make_page("anke.md", ANKE)
+    store = AnchorStore(SITE, KB, {"k": {"src": "anke.md", "sha256": page["sha256"]}}, {"anke.md": page})
+    resolver = CitationResolver(store, SITE)
+    start, end = page["text"].index("Sagsforberedelse"), len(page["text"].rstrip())
+    resolver.add_refs(
+        [
+            {
+                "id": "anke",
+                "knowledge_id": "k",
+                "start_at": start,
+                "end_at": end,
+                "content": page["text"][start:end],
+            }
+        ]
+    )
+    rewriter = CitationRewriter(resolver, FetchRecorder())
+    answer = f"Formanden kan bestemme mundtlig forhandling, jf. § 13 og kap. 5{kb('anke')}."
+    events = await rewriter.feed(answer) + await rewriter.flush()
+    assert [e.data["url"] for e in events if e.type == "citation"] == [f"{SITE}anke/#p13"]

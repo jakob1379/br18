@@ -97,7 +97,16 @@ _LINE_MARKER_RE: Final = re.compile(r"^[ \t]*(?:>[ \t]?)*(?:[-*+][ \t]+)?", re.M
 _EMPHASIS_RE: Final = re.compile(r"(?<!\w)(\*{1,3}|_{1,3})(?=\S)(.+?)(?<=\S)\1(?!\w)")
 _WORD_RE: Final = re.compile(r"\w+")
 #: Sentence ends and line breaks: a citation tag supports the sentence or line it ends.
-_CLAIM_SPLIT_RE: Final = re.compile(r"(?<=[.!?])\s+|\n+")
+#: The period of a Danish legal abbreviation ("stk. 2", "2. pkt. 1", "bl.a. EU") or ordinal
+#: ("1. januar") ends no sentence.
+_CLAIM_SPLIT_RE: Final = re.compile(
+    r"(?<=[.!?])"
+    r"(?i:(?<!\bstk\.)(?<!\bnr\.)(?<!\bjf\.)(?<!\bjfr\.)(?<!\blbk\.)(?<!\bbl\.a\.)(?<!\bf\.eks\.)"
+    r"(?<!\bdvs\.)(?<!\bca\.)(?<!\bevt\.)(?<!\bvedr\.)(?<!\bhhv\.)(?<!\binkl\.)(?<!\bekskl\.))"
+    r"\s+(?![a-zæøå\s])"
+    r"(?!(?<=(?i:pkt|art|afd)\.\s)\d)(?!(?<=(?i:kap)\.\s)(?:\d|[IVX]+\b))"
+    r"|\n+"
+)
 #: Answer characters before a tag searched for its claim, and claim words compared.
 _CLAIM_TAIL_CHARS: Final = 600
 _CLAIM_WORDS: Final = 60
@@ -542,8 +551,12 @@ def excerpt(text: str, focus: Sequence[str] = (), limit: int = _QUOTE_CHARS) -> 
     if end > limit:
         found = re.search(r"\W+".join(map(re.escape, focus)), text, re.IGNORECASE) if focus else None
         if found:
-            boundary = text.rfind(". ", max(0, found.start() - limit // 2), found.start())
-            start = boundary + 2 if boundary >= 0 else max(0, found.start() - limit // 4)
+            ends = [
+                m.end()
+                for m in _CLAIM_SPLIT_RE.finditer(text, max(0, found.start() - limit // 2))
+                if m.end() <= found.start()
+            ]
+            start = ends[-1] if ends else max(0, found.start() - limit // 4)
             start = min(start, end - limit)
         end = start + limit
         if start > 0 and not text[start - 1].isspace():
@@ -828,7 +841,7 @@ class CitationResolver:
 
 #: Shown in the final answer where the model cited a source that could not be linked,
 #: so the claim does not read as uncited.
-UNLINKED_MARKER: Final = "[source unavailable]"
+UNLINKED_MARKER: Final = "[kilde ikke tilgængelig]"
 
 
 @dataclass(slots=True)
