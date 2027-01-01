@@ -161,7 +161,7 @@ uv run python eval/grade.py --results build/eval/results.json --anchor-map <data
 The grade checks the cited provision, refusals, links and length, not the wording of the answer. An
 answer counts as a refusal when its first sentence is one; where a refusal is expected, it must also
 state no figure that the question does not hold. Read the answers to those nine questions yourself: a
-claim in words after the refusal is not caught.
+claim in words after the refusal is not caught. Results of the first real run: [eval/RUN-2027-01-01.md](eval/RUN-2027-01-01.md).
 
 ### Tests
 
