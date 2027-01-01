@@ -10,10 +10,9 @@ cited heading (`https://docs.example/contracts/msa/#s9-2`), with the section hig
 - **The BFF** (backend-for-frontend, FastAPI) is the only public API. It enforces abuse limits,
   drops reasoning and tool frames, and rewrites WeKnora's inline `<kb chunk_id=…/>` citation tags
   into `[n]` markers with verified deep links.
-- **The widget** is [Deep Chat](https://github.com/OvidijusParsiunas/deep-chat) 2.5.1 (MIT,
-  vendored, no build step) behind a small loader and a glue module that speaks the BFF's SSE
-  dialect and makes model output link-safe. It is loaded on first open and runs under a strict CSP
-  on the docs site and on third-party pages (§ Chat widget).
+- **The chat window** (`ui/`) is a small React app built from [shadcn/ui](https://ui.shadcn.com)
+  components. The BFF serves it in an iframe, with a strict CSP of its own, and the site embeds it
+  with one script (§ Chat window).
 - **One more front door** shares the same turn pipeline: an OpenAI-compatible endpoint (`/v1`,
   internal, bearer key).
 
@@ -36,7 +35,7 @@ flowchart LR
     ING --> STORE["build/anchor_store.json<br/>knowledge_id to page sections"]
   end
   subgraph public["Internet"]
-    U["Browser: docs site + widget"]
+    U["Browser: docs site + chat window"]
   end
   subgraph edge["edge network"]
     C["Caddy: static site, CSP, HSTS"]
@@ -60,14 +59,13 @@ flowchart LR
 
 | Path | What |
 |---|---|
-| `docs-site/` | Zensical config + fictional corpus (MSA, DPA, NDA, SLA, amendment, Danish terms); `docs/assets/` holds the chat widget (loader, Deep Chat glue, vendored Deep Chat) and page-level highlight CSS, their only copy |
+| `docs-site/` | Zensical config + fictional corpus (MSA, DPA, NDA, SLA, amendment, Danish terms) |
 | `src/legalbot/anchors.py` | Heading → rune-offset → URL-fragment map, validated against `search.json` |
 | `src/legalbot/weknora.py`, `ingest.py`, `bootstrap.py` | WeKnora client (API-key + embed), idempotent ingest and provisioning |
 | `src/legalbot/resolver.py`, `sse.py`, `bff/` | Citation resolution/rewrite, public SSE API (`app.py`, `turn.py`), OpenAI-compatible façade (`openai_compat.py`) with its link-safe markdown rewrite (`markdown.py`) |
 | `src/legalbot/mock/` | Fake WeKnora (same wire shapes) and fake OpenAI-compatible LLM, for offline runs |
-| `widget/` | Third-party demo page (`demo.html`), which embeds the widget from the docs site |
-| `tests/widget/` | Node unit tests of the link-safe rendering, and the Playwright smoke test with its mock stack |
-| `scripts/` | Offline and live (WeKnora Lite) end-to-end demos, stream checker, golden-set runner, CSP generator, demo static server (`serve_static.py`), Deep Chat updater (`update_deepchat.sh`) |
+| `ui/`, `src/legalbot/chat_ui.py` | The chat window with its loader and tests, and the app that serves it next to the BFF |
+| `scripts/` | Offline and live (WeKnora Lite) end-to-end demos, stream checker, golden-set runner, CSP generator, demo static server (`serve_static.py`) |
 | `deploy/` | `compose.yaml`, `Caddyfile`, `Dockerfile.bff`, `env.example` |
 | `tests/fixtures/` | Real WeKnora Lite v0.9.1 captures (agent stream, chunks, persisted messages) |
 
@@ -143,14 +141,57 @@ From `chatbot/`, inside `nix develop`:
 
 ```bash
 uv sync
-uv run pytest -q                          # Python (see § Test matrix); no model is called
-node --test tests/widget/*.test.mjs       # PoC widget unit tests
+uv run pytest -q                          # Python (see § Test matrix), incl. the browser smoke test
+(cd ui && npm ci && npm run build && npm test)   # the chat window: build, then unit tests
+uv run pytest tests/test_ui_smoke.py      # just the browser smoke test (needs CHROMIUM_PATH and the build, else skips; LEGALBOT_REQUIRE_SMOKE=1 makes that a failure)
 uv run ruff check src scripts tests && uv run ruff format --check src scripts tests
 uv run mypy
 ```
 
-`scripts/demo_offline.sh` and `scripts/demo_live_lite.sh` run the PoC on its fictional corpus
-(`docs-site/`). The sections below on the corpus and the Deep Chat widget describe that PoC.
+The PoC's fictional corpus (`docs-site/`) is still there, with two scripted end-to-end checks that
+explain themselves in their headers: `scripts/demo_offline.sh` (fake WeKnora) and
+`scripts/demo_live_lite.sh` (real WeKnora Lite, fake model).
+
+### Real WeKnora (production-like, `deploy/`)
+
+Prerequisites: Docker with Compose ≥ 2.20, a DNS name for the site, and an OpenAI-compatible LLM and
+embedding API.
+
+```bash
+# 0. configuration (§ Configuration reference)
+cp deploy/env.example deploy/.env && chmod 600 deploy/.env   # then fill in every CHANGE-ME
+# 1. publish the docs: set site_url in docs-site/zensical.toml = DOCS_SITE_URL, then
+(cd docs-site && uv run zensical build --clean --strict)
+uv run python -m legalbot.anchors --docs docs-site/docs --site docs-site/site \
+  --config docs-site/zensical.toml --out build/anchor_map.json
+uv run python scripts/csp_header.py --site docs-site/site --out build/caddy/csp.caddy
+sudo chown -R 10001:10001 build          # the ops containers run as uid 10001
+
+# 2. WeKnora only. First boot with registration open, so the admin can sign up. The app has no
+#    published ports, so only someone with shell access to the host can register.
+DISABLE_REGISTRATION=false docker compose -f deploy/compose.yaml up -d app
+docker compose -f deploy/compose.yaml exec app curl -sf -X POST http://localhost:8080/api/v1/auth/register \
+  -H 'Content-Type: application/json' \
+  -d '{"username":"admin","email":"<WEKNORA_BOOTSTRAP_SYSTEM_ADMIN_EMAIL>","password":"<strong password>"}'
+docker compose -f deploy/compose.yaml up -d app   # recreate: registration closed (invite-only) from now on
+#    Then log in (POST /api/v1/auth/login) and create scoped keys in that account's tenant
+#    (POST /api/v1/tenants/:id/api-keys): an admin key for bootstrap and an ingest key
+#    (plus a chat+retrieve key for apikey mode). The usable key is the response's data.token
+#    (sk-…), shown once. data.api_key is the stored, encrypted form ("enc:…") and gets a 401.
+
+# 3. provision models, KB, hardened agent, embed channel (idempotent; prints the publish token once)
+docker compose -f deploy/compose.yaml --profile ops run --rm bootstrap
+#    copy ids from build/weknora.env + the token into deploy/.env; create an ingest key
+docker compose -f deploy/compose.yaml --profile ops run --rm ingest
+
+# 4. everything
+docker compose -f deploy/compose.yaml up -d --build
+```
+
+After each docs change, repeat step 1 and the ingest step, then `docker compose restart bff caddy`.
+The BFF reads the anchor store at start-up, and Caddy reads the CSP snippet at start-up. Re-running
+ingest is incremental: unchanged pages are reused, changed pages are re-uploaded (a new
+`knowledge_id`), and deleted pages are retired but kept, so old conversations still resolve.
 
 ## Anchor pipeline: from chunk to `page#anchor`
 
@@ -164,7 +205,7 @@ Each step exists because a simpler approach was verified to fail in the WeKnora/
 | 4. Key by knowledge id | `anchor_store.json` maps `knowledge_id → page`. Retired ids are kept. Upload `metadata` carries `page_url`, `src` and `sha256` as a fallback. | `knowledge_filename` is only the base name (every `index.md` collides). A re-upload creates a new id while old sessions still cite the old one. |
 | 5. Chunk → span → section | Locate the chunk's text in the page (the precision rule below), then map the span to one heading section (`section_for_spans`). | Locators are *whole paragraph* spans (not clipped to the chunk), and with `chunk_overlap` a chunk starts inside the previous section. "Section containing `min(start)`" therefore cites the wrong clause. |
 | 6. Sub-chunks | Resolve `<kb chunk_id>` via `refs[].id` → `refs[].sub_chunk_id[]` → `GET chunks/by-id` (or the embed equivalent), capped at 24 fetches per turn. | With parent/child chunking the model cites a child chunk that is in no reference list. The child's own locators are the most precise. |
-| 7. Deep link | `site_url + page_url + "#" + id` (bare page URL for the H1, fragment percent-encoded if non-ASCII). Only URLs under `DOCS_SITE_URL` are emitted. The widget re-checks. | Citation spoofing is impossible by construction: the model never supplies a URL (§ Security). |
+| 7. Deep link | `site_url + page_url + "#" + id` (bare page URL for the H1, fragment percent-encoded if non-ASCII). Only URLs under `DOCS_SITE_URL` are emitted. The chat window re-checks. | Citation spoofing is impossible by construction: the model never supplies a URL (§ Security). |
 
 **Precision rule** (`resolver.record_spans`, `anchors.section_for_spans`; CONTRACT §4):
 
@@ -183,10 +224,8 @@ Each step exists because a simpler approach was verified to fail in the WeKnora/
    it matches distinctively (IDF-weighted word overlap with a margin); otherwise rule 4 applies.
 6. A tag that resolves nowhere gets no link and becomes `[kilde ikke tilgængelig]` in `done.answer`.
 
-The docs site's `assets/legalbot.css` highlights the `:target` heading and its content up to the next
-heading. The widget loader (on load, on `hashchange` and on citation click) extends the highlight to the next
-heading of the same or a higher level, so a cited clause shows with its subsections (the span
-`anchors.section_extent` computes from the anchor map).
+The chat window's loader highlights the cited section: a heading with its content up to the next
+heading of the same or a higher level, or the one paragraph that holds a `<span id>`.
 
 ## Security model
 
@@ -199,70 +238,29 @@ Layers:
 1. **Caddy**: TLS, HSTS, a hash-based CSP, 16 KB bodies, and only `/api/chat` and `/api/config` routed.
 2. **BFF**: Origin and CORS checks, limits, and turn rewriting. It never forwards client fields upstream.
 3. **WeKnora**: a dedicated tenant, an embed channel or scoped API key, and a read-only agent bound to one KB.
-4. **Widget**: escapes all model text before Deep Chat's markdown renderer sees it, and creates links only
-   from citation URLs under the docs URL (§ Chat widget).
+4. **Chat window**: runs on the BFF's origin in an iframe, renders model text as React elements, and
+   creates links only from citation URLs under the docs URL (§ Chat window).
 
 | Threat | Mitigations | Residual risk |
 |---|---|---|
 | **Prompt injection** (in the question, or planted in a document) | The BFF hard-codes the chat body: agent, KB, `web_search_enabled:false`, no `reasoning_effort`. The embed channel forces agent and KB. Agent (bootstrap): `access_level:read_only`, allowed tools `thinking, todo_write, search_knowledge, read_document, list_documents` (no `ask_user`, MCP, skills, web or memory), positive `max_iterations` and `max_completion_tokens`. Injected text can only change *answer wording*. It cannot reach tools, other KBs, links (step 7) or markup (XSS row). | The model can still be talked into a misleading answer. Hence the disclaimer, and every claim links to the source text. |
 | **Cost / DoS** | Per-IP token buckets (`RATE_PER_MIN`, `RATE_PER_DAY`), at most `MAX_STREAMS_PER_IP` concurrent streams, one turn at a time per conversation, at most `MAX_CONCURRENT_TURNS` turns in flight (kept below the upstream connection pool), a global `GLOBAL_DAILY_TURNS` budget (charged only once a turn holds all its slots, so refused requests cost nothing), a 2000-char message cap, 16 KB bodies (Caddy + BFF), `TURN_TIMEOUT_S`, plus WeKnora's own channel limits in embed mode. IPv6 clients are limited per /64, and their /56 and /48 share 4x and 16x those limits, so one delegated prefix cannot multiply its quota. Optional Turnstile: a solve covers `TURNSTILE_TURNS_PER_SOLVE` turns of one conversation; a conversation the BFF no longer holds (evicted, expired, restarted) needs a new solve, and conversations end `CONVERSATION_TTL_S` after they start. `/v1` keys have their own per-key rate and stream limits. Client IPs come only from the proxy chain (Caddy → BFF → WeKnora each trusts exactly one address). Spoofed `X-Forwarded-For` was verified not to bypass the limit. | Limits count turns, not tokens (WeKnora has no token quota). State is in-process (single worker). Set provider-side spend caps. |
 | **Data exfiltration across KBs/tenants** | Dedicated tenant. Agent `kb_selection_mode:selected` closes WeKnora's tenant-wide embed chunk read (`chunkAllowedForEmbed`). The API-key mode key has `chat`+`retrieve` only, scoped to the KB, with an expiry. WeKnora has no published ports; `backend` is an internal network. Registration and self-service tenants are disabled. | An admin key exists during bootstrap: revoke it afterwards. |
-| **Citation spoofing / open redirect** | Citation URLs are built only from the anchor store: `site_url + page_url + #id`. The model never supplies one. Forged `<kb>` tags are stripped by WeKnora, and unresolvable ids get no link. `page_url` fallbacks reject schemes, a leading `/` and `..`. URLs outside `DOCS_SITE_URL` are dropped. The widget renders links (citations *and* markdown links in answers) only under the docs base (no userinfo, no `//host` tricks). No redirect endpoint exists. | None known. |
-| **XSS via the widget** | Deep Chat renders markdown and accepts *every* link URL (it overrides remarkable's check with `validateLink=()=>!0`), so the glue never passes it model text as markdown: `escapeMd` backslash-escapes `\ [ ] < > ! & \|` (no link, image, autolink, reference definition, raw HTML, entity or table can form), then `renderAnswer` inserts the only links, built from citation URLs that pass `safeHref` (http(s), docs origin and path, no credentials). The visitor's own message is escaped the same way: the glue takes over Deep Chat's submit gestures and hands the text over through `submitUserMessage()`, never rewriting the input box. Never `{html}`, never `remarkable.html`; `tests/test_vendor.py` and `render.test.mjs` guard both. Docs site CSP as a second layer: `default-src 'none'`, scripts by hash only (`scripts/csp_header.py`, which fails closed on inline handlers or unhashable injected styles), `connect-src 'self'`, `frame-ancestors 'none'`; Deep Chat styles itself through CSSOM, so no CSP change was needed. The Playwright smoke test injects `javascript:`/`data:`/off-site links, `<img onerror>`, `<script>` and reference definitions into a live stream and asserts nothing executes or links, with zero CSP violations. BFF responses carry `default-src 'none'` and `nosniff`. SSE payloads are JSON with escaped newlines, so no frame injection. | Safety rests on the glue (Deep Chat is XSS-unsafe by default); an upgrade must keep the tests green. Third-party embedders must allow the BFF origin in their own `connect-src`. |
+| **Citation spoofing / open redirect** | Citation URLs are built only from the anchor store: `site_url + page_url + #id`. The model never supplies one. Forged `<kb>` tags are stripped by WeKnora, and unresolvable ids get no link. `page_url` fallbacks reject schemes, a leading `/` and `..`. URLs outside `DOCS_SITE_URL` are dropped. The chat window links only citations, and only under the docs base (no userinfo, no `//host` tricks). No redirect endpoint exists. | None known. |
+| **XSS via the chat window** | Model text becomes React elements from a small markdown subset (`react-markdown` with an element allowlist), never HTML; there is no `dangerouslySetInnerHTML` in the app. Links, images and HTML in model text show as plain text. The window's own CSP: `default-src 'none'`, `script-src`, `style-src` and `connect-src 'self'`, `frame-ancestors` the docs site only. The site's CSP (`scripts/csp_header.py`, which fails closed on inline handlers) hashes inline scripts and allows only the BFF's origin besides itself. Messages between site and window are checked for origin and source on both sides, and the site follows only URLs on its own origin. The smoke test streams `javascript:`/`data:`/off-site links, `<img onerror>` and `<script>` and asserts that nothing runs or links, with zero CSP violations. BFF responses carry `default-src 'none'` and `nosniff`. | The site runs the loader script from the BFF's origin, so whoever controls the BFF controls the page. |
 | **Leaking internal metadata** | `thinking`, `reflection`, `tool_call` and `tool_result` frames are dropped; only coarse `status` stages go out. Public citation events carry only `n, url, page_title, section_title, quote`, and the quote is the published page's own text. Upstream errors become generic messages. Upload `metadata` holds only public values (WeKnora passes it to anonymous embed clients). Logs carry HMAC-hashed client IPs and no message content by default (`LOG_MESSAGE_CONTENT=false`). `Server` headers are removed. | Caddy's own access log contains client IPs: set retention accordingly. |
 | **Conversation hijack** | The conversation token is an HMAC-signed opaque id that maps server-side to the WeKnora session and signature. Its expiry is fixed when the conversation starts (re-issued tokens keep it). `/v1` conversation scopes are bound to the calling server key. | Tokens are bearer tokens until that expiry (`CONVERSATION_TTL_S` after the first turn), and are not bound to the client address, so mobile clients can roam. |
 
-## Chat widget (Deep Chat)
+## Chat window
 
-The widget's files under `docs-site/docs/assets/` (their only copy, published with the site) and
-the vendored bundle; no build step, no npm at runtime:
-
-| File | Role |
-|---|---|
-| `legalbot-widget.js` | Classic-script loader, the one `<script>` to embed. Reads the config (`window.LegalBotConfig`, then `data-*` attributes), draws the launcher and panel in a Shadow DOM (constructable stylesheet; English or Danish strings; a dark fallback palette for pages without Material colour variables), holds focus on the panel while the chat loads, tints cited sections on the docs site (`:target` + subclauses, flash on same-page clicks), and imports `legalbot-chat.mjs` on first open, so page views without a chat never load the 387 KB (107 KB gzip) bundle. |
-| `legalbot-chat.mjs` | Glue: creates `<deep-chat>` with `connect.handler`, posts `{message, conversation}` to `/api/chat` with `X-Turnstile-Token` (from `getTurnstileToken`, every turn), reads the SSE stream, and renders each update with `renderAnswer`. Also: `retry_after` cooldown that disables sending, HTTP-status messages, stop, new chat, same-page citation scroll, the visitor's own message sent escaped through `submitUserMessage()` (Deep Chat renders it as markdown too), and accessibility patches on Deep Chat's shadow DOM: names for the send/stop control and for `[n]` citation markers ("Source 2: Master Services Agreement › § 9.2 …"), the transcript as a `role="log"` region (`aria-busy` while streaming), a visible focus ring on the question box, `rel="noopener noreferrer"` on new-tab links, plus a polite status region ("Answering…", stages, "Answer ready with 3 sources.", errors). |
-| `legalbot-render.mjs` | Pure helpers shared with the unit tests: `escapeMd`, `renderAnswer`, `safeHref`, the SSE parser, HTTP error mapping. |
-| `legalbot-config.js` | Docs-site config (BFF endpoint, `sameSite`). |
-| `legalbot.css` | The page-level section highlight (`:target` tint, flash). |
-| `vendor/deep-chat/` | `deepChat.bundle.mjs` (npm `deep-chat@2.5.1` `dist/deepChat.bundle.js`, byte-identical), `LICENSE` (third-party notices: deep-chat, and the inlined remarkable, @microsoft/fetch-event-source and speech-to-element, all MIT; the a11y-dark highlight.js theme CSS), `VERSION.json` (registry sha512 integrity, file sha256, dates, upstream). |
-
-Behaviour kept from the previous hand-written widget: same request body and headers, the
-conversation token in `sessionStorage`, `/api/config` (disclaimer, `site_url`, length cap), the
-disclaimer (also taken from each stream's `meta` event and kept for the tab, so it shows when
-`/api/config` fails), new-conversation button (also mid-answer: the old answer is dropped),
-citations as deep links (same page: scroll + flash; other page: navigate, and the chat reopens
-there from `sessionStorage`; third-party pages: new tab, `rel="noopener noreferrer"`), the progress
-stage shown in the answer bubble until the first words arrive, Sources as a list, Escape closes
-and returns focus to the launcher. Instead of the old per-answer Retry button, a failed question
-(403, 429, 5xx, network, interrupted stream) is put back into the empty input box: Enter re-sends
-it (after the cooldown, for 429). Messages are kept only in this tab's
-`sessionStorage` (raw text, re-escaped on restore); Deep Chat's `localStorage` history is off.
-`chatStyle.fontFamily` is always set, otherwise the bundle fetches Inter from Google Fonts.
-Deep Chat 2.5.1 leaves its loading dots up when `{error}` arrives before the first token, so every
-failure (403 Turnstile, 429 with cooldown, 5xx, network, mid-stream `error`, cut stream) is an
-ordinary text bubble followed by `onClose()`.
-
-**Updating Deep Chat**: `scripts/update_deepchat.sh [VERSION]` runs `npm pack` (no install, no
-lifecycle scripts) in a temp directory, checks the tarball against the registry's `dist.integrity`,
-copies the bundle and prints its sha256. Then update `VERSION.json`, `LICENSE` (if the inlined
-dependencies changed) and the pin in `tests/test_vendor.py`, and run the unit and smoke tests. The
-vendor test also asserts that `validateLink=()=>!0` is still in the bundle: if upstream fixes its
-link check, the test fails so the glue can be re-evaluated.
+`ui/README.md` says how to build it and how a site loads it; `CONTRACT.md` § 5 has the requests, the
+messages and the rendering rules. The window keeps the conversation in the tab's `sessionStorage`, so it
+survives a page change. A click on a citation moves the site's page, through `navigation.instant` when
+the site has it, and highlights the target. Nothing but the loader (2 KB gzip) is fetched before the
+first open. A failed question goes back into the input box.
 
 ## Plugging in other frontends
 
-- **The widget on any page** (unchanged one-line embed):
-
-  ```html
-  <script src="https://docs.example/assets/legalbot-widget.js"
-          data-endpoint="https://docs.example" data-docs-url="https://docs.example/"></script>
-  ```
-
-  Add the page's origin to `ALLOWED_ORIGINS`, `https://docs.example/assets/` to the page's CSP
-  `script-src` (the loader imports the chat modules from there on first open) and the BFF origin to
-  its `connect-src`. The modules are fetched in CORS mode, so the docs site sends
-  `Access-Control-Allow-Origin: *` for `/assets/*.mjs` and `/assets/vendor/*` (`deploy/Caddyfile`).
-  See `widget/demo.html` (strict CSP, links open in a new tab).
 - **Custom UIs**: `POST /api/chat` with `{"message": str, "conversation": token|null}`. The response is
   SSE with `meta`, `status`, `delta`, `citation`, `done` and `error` events. Swap in `done.answer` at
   the end; it is authoritative. Refusals before streaming are JSON `{message, retry_after}` with
@@ -291,7 +289,7 @@ link check, the test fails so the glue can be re-evaluated.
   ```
 
 - *Removed 2026-12-19:* the LibreBot hosted-widget adapter (`/librebot/api/*`); only a chat
-  component was needed, and the widget (Deep Chat + glue) is one.
+  component was needed, and the chat window is one.
 
 ## Configuration reference
 
@@ -350,8 +348,8 @@ Points that are easy to get wrong:
 
 ## Test matrix
 
-Counts as of the last full run: `uv run pytest -q` → **978 passed** (including the browser smoke
-test); `node --test tests/widget/*.test.mjs` → **19 passed**. `ruff check`, `ruff format --check` and `mypy --strict` are clean
+Counts as of the last full run: `uv run pytest -q` → **975 passed** (including the browser smoke
+test); `npm test` in `ui/` → **34 passed**. `ruff check`, `ruff format --check` and `mypy --strict` are clean
 on src, scripts and tests.
 
 | Suite | Tests | Against |
@@ -369,11 +367,11 @@ on src, scripts and tests.
 | `test_csp_header.py` | 9 | CSP hash generation |
 | `test_live_fixtures.py` | 8 | Byte-for-byte WeKnora Lite captures replayed through the BFF (incl. the rerank error) |
 | `test_deploy.py` | 4 | `env.example` ↔ `compose.yaml` ↔ `legalbot.settings` |
-| `test_vendor.py` | 7 | Deep Chat bundle sha256 pin, VERSION.json/LICENSE (incl. the full highlight.js BSD-3 text), `validateLink=()=>!0` still present, dynamic-code sinks pinned (no `eval`, exactly one `new Function`, the attribute parser's) and the glue sets no attributes on `<deep-chat>` but `aria-label`, glue sets `fontFamily`, files not git-ignored |
+| `test_chat_ui.py` | 4 | The window under `/chat/`: headers, framing, and every other path still the BFF's |
 | `test_serve_static.py` | 6 | The demo file server's CORS paths match Caddy's `@modules` matcher |
-| `test_widget_smoke.py` | 1 | Runs `tests/widget/smoke.mjs` (31 checks) in Chromium against the strict build + production CSP + BFF (`UPSTREAM_MODE=mock`): lazy load, progressive streaming, allowlisted clickable citations (same page: scroll + flash; cross page: navigation with chat restored), conversation + Turnstile token per turn, stop, new chat, 403/429 cooldown/5xx/network/mid-stream/cut errors with no stuck loader, injected XSS inert (model text, citation URLs, visitor input), zero CSP violations, zero non-local requests, named launcher/submit, transcript log + `aria-busy`, named `[n]` markers, Sources list, visible stage, input focus ring, focus held during a slow load, new chat mid-answer, Ctrl+Enter / send button / Android-UA input sent verbatim, failed question restored, disclaimer from `meta` when `/api/config` fails, third-party page (dark theme, `rel=noopener noreferrer`), narrow screen, Danish shell. Skips without node/playwright/Chromium unless `LEGALBOT_REQUIRE_SMOKE=1` |
+| `test_ui_smoke.py` | 1 | Runs `ui/tests/smoke.mjs` (22 checks) in Chromium against the strict build with the production CSP and the BFF (`UPSTREAM_MODE=mock`), site and window on two origins: streaming, stop, citations, instant navigation and highlight, kept conversation, failures, injected XSS, theme, 360 px. Skips without Node, `CHROMIUM_PATH` or the built window unless `LEGALBOT_REQUIRE_SMOKE=1` |
 | `test_golden.py` | 3 | Golden-set anchors exist; runner |
-| `tests/widget/render.test.mjs` | 19 | `escapeMd`/`renderAnswer`/`safeHref` against hostile markdown (javascript:/vbscript:/data:, mixed case, entities, control characters, reference definitions, images, raw HTML, autolinks, nested brackets, backslash tricks, tables), SSE parser, HTTP errors, static guards on the glue and loader (Node, no browser) |
+| `ui/src/**/*.test.*` | 34 | SSE parser, event handling, link rule, rendering of answers and citations against hostile text (vitest, no browser) |
 
 End to end (both pass):
 
@@ -408,36 +406,21 @@ End to end (both pass):
   events cover tool calls.
 - **Theme pinned**: the CSP hash generator reads the Zensical 0.1.7 theme bundle. A theme upgrade that
   injects styles differently makes it fail (closed), not pass silently.
-- **Deep Chat is a dependency with known sharp edges** (decision record: the 2026-12-19 spike).
-  It has a single maintainer and an uneven release cadence (no release 2026-01-31 to 2026-07-19;
-  2.5.1 on 2026-08-27); we vendor and pin it, so fixes are ours to pull. It is XSS-unsafe by
-  default (all link URLs accepted), which the glue's escape-then-relink step and the CSP mitigate;
-  `tests/widget/render.test.mjs`, the smoke test and `tests/test_vendor.py` must be run before
-  merging - no CI job runs this PoC yet. Run the smoke test with `LEGALBOT_REQUIRE_SMOKE=1`, which
-  turns its skips (no zensical, Node, Playwright or Chromium) into failures. Its accessibility
-  fixes and the submit takeover reach into internal shadow-DOM selectors and classes
-  (`.input-button`, `.submit-button`, `#text-input`, `#messages`, `#stop-icon`,
-  `.ai-message-text`) and mirror Deep Chat's Enter rule (no send on Shift/Ctrl+Enter, during IME
-  composition or on mobile user agents); all of this can change between versions. The bundle is
-  387 KB (107 KB gzip, 8x the old widget) with unused features (speech, file upload, provider
-  clients) that cannot be tree-shaken; it is loaded only on first open. Third-party embedding needs
-  CORS on the docs site's modules. Zensical's `navigation.instant` is not enabled and was not tested
-  with the widget.
+- **Chat window gaps**: no Turnstile support (a BFF with `TURNSTILE_SECRET` refuses the window), a fixed
+  Danish disclaimer instead of `DISCLAIMER`, and only the site in `DOCS_SITE_URL` can embed it. The first
+  open loads about 180 KB (gzip). No CI job runs the smoke test.
 - **Answer quality is unmeasured.** The demos check structure (events, links, anchors), not legal
   correctness. `scripts/eval_golden.py` has not been run against a real model.
 - **Citation presentation gaps**: no document date or version on citations (the front matter now
   carries them), no range label for clause-level links (e.g. "§§ 3–7"), no `lang="da"` on Danish
-  content, no table rendering in the widget (the prompt forbids tables; `|` is escaped), no quote
-  preview on citations (the old widget showed one as a tooltip; Deep Chat only gets markdown), and
-  the disclaimer is not collapsible. Escaping also turns links, images and blockquotes the model writes itself into
-  plain text, and shows backslashes inside code spans (`\[`). `docs-site/docs/assets/legalbot-config.js` assumes the BFF on `:8787` for
-  `localhost`; the demos patch the built copy.
+  content, no table rendering (the prompt forbids tables), and links or images the model writes itself
+  show as plain text.
 
 ## Remaining unknowns (from RESEARCH §6)
 
 | # | Unknown | Status |
 |---|---|---|
-| 1 | Chat UI in front of the BFF, and the façade format it needs | **Resolved**: Deep Chat, through a glue module, speaks the native SSE API (`/api/chat`); server-side UIs use the OpenAI-compatible `/v1`. |
+| 1 | Chat UI in front of the BFF, and the façade format it needs | **Resolved**: the chat window in `ui/` speaks the native SSE API (`/api/chat`); server-side UIs use the OpenAI-compatible `/v1`. |
 | 2 | Live check: agent-mode frame sequence, `<kb chunk_id>` via `sub_chunk_id`/chunk fetch, text locators on parent-child chunks, 409 `duplicate_file` body | **Resolved on WeKnora Lite** (§ Live run findings): refs come only from `tool_result` rows, which cite child chunks directly; chunk fetch gives exact offsets; locators are paragraph-wide. The 409 body was not exercised. |
 | 3 | Setext headings / leftover `---` fences in the heading splitter | **Mitigated**: front matter is stripped before upload, the scanner reads setext headings (unit-tested), and the corpus uses ATX headings only. |
 | 4 | Headings in admonitions, tabs (`combine_header_slug`), snippets | **Mitigated**: unsupported, and detected at build time (`AnchorMismatch`), never mis-linked. |

@@ -31,12 +31,9 @@ nav = [
   { "Særlige vilkår (DA)" = "da/saerlige-vilkaar.md" },
 ]
 
-# Chat widget assets. docs/assets/ holds their only copy; third-party pages embed
-# assets/legalbot-widget.js from the published site. That classic loader imports
-# assets/legalbot-chat.mjs (and with it the vendored Deep Chat bundle under
-# assets/vendor/deep-chat/) only when the chat is first opened.
-extra_css = ["assets/legalbot.css"]
-extra_javascript = ["assets/legalbot-config.js", "assets/legalbot-widget.js"]
+# The chat window's loader, served by the BFF (ui/README.md). This is the local address; a
+# deployment puts its own BFF address here.
+extra_javascript = ["http://localhost:8787/chat/legalbot.js"]
 
 [project.theme]
 language = "en"

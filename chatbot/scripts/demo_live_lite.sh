@@ -277,7 +277,7 @@ if [[ ${DEMO_KEEP_RUNNING:-0} == 1 ]]; then
   cat <<EOF
 
 Servers are up (Ctrl-C to stop and delete the throwaway secrets):
-  docs site + widget   http://localhost:$DOCS_PORT/
+  docs site            http://localhost:$DOCS_PORT/
   BFF (apikey mode)    http://localhost:$BFF_PORT/api/config
   BFF (embed mode)     http://localhost:$EMBED_BFF_PORT/api/config
   WeKnora Lite         $WEKNORA_URL  (data: $WORK/lite-data)

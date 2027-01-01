@@ -60,6 +60,7 @@ def test_hashes_distinct_inline_code_and_skips_data_and_external(tmp_path: Path)
         "default-src 'none'",
         "frame-ancestors 'none'",
         "connect-src 'self';",
+        "frame-src 'self';",
         "object-src 'none'",
     ):
         assert directive in policy
@@ -92,13 +93,11 @@ def test_inline_handlers_and_style_attributes_fail_closed(tmp_path: Path, html: 
         csp.collect(_site(tmp_path, {"index.html": html}))
 
 
-def test_connect_src_accepts_only_https_origins() -> None:
-    assert "connect-src 'self' https://bff.example;" in csp.build_policy(
-        set(), set(), ["https://bff.example/"]
-    )
-    assert "connect-src 'self' http://127.0.0.1:8787;" in csp.build_policy(
-        set(), set(), ["http://127.0.0.1:8787"]
-    )
+def test_connect_src_accepts_only_https_and_loopback_origins() -> None:
+    for origin in ("https://bff.example", "http://127.0.0.1:8787"):
+        policy = csp.build_policy(set(), set(), [f"{origin}/"])
+        for directive in ("script-src", "connect-src", "frame-src"):
+            assert f"{directive} 'self' {origin};" in policy
     for bad in ("http://bff.example", "https://bff.example/api", "*"):
         with pytest.raises(ValueError):
             csp.build_policy(set(), set(), [bad])
