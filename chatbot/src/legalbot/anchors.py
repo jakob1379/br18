@@ -73,6 +73,15 @@ class Section(TypedDict):
     end: int
 
 
+class Act(TypedDict):
+    """What a citation of a law text shows besides the section's ``title``."""
+
+    short_title: str
+    document_type: str
+    number: str
+    date: str
+
+
 class Page(TypedDict):
     src: str
     page_url: str
@@ -81,6 +90,7 @@ class Page(TypedDict):
     text: str
     sha256: str
     sections: list[Section]
+    act: NotRequired[Act]
 
 
 class KnowledgeEntry(TypedDict):
