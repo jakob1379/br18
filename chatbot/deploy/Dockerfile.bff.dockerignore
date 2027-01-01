@@ -1,0 +1,6 @@
+# BuildKit reads <Dockerfile>.dockerignore: keep the build context to what the image needs.
+*
+!pyproject.toml
+!uv.lock
+!src/
+**/__pycache__

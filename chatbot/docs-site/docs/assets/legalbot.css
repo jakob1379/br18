@@ -1,0 +1,67 @@
+/*
+ * LegalBot: page-level styles for the docs site (Zensical / Material markup).
+ * The launcher and panel style themselves inside their Shadow DOM (legalbot-widget.js, constructable
+ * stylesheet), and Deep Chat styles itself, so third-party pages need no CSS from us. This file only
+ * highlights the section a citation points to. A citation URL `page/#id` targets a heading inside `article.md-typeset`;
+ * the cited section is that heading plus its content and subsections. Uses only Zensical
+ * palette variables, so it follows the light/dark scheme.
+ */
+
+.md-typeset {
+  --legalbot-accent: var(--md-accent-fg-color, #526cfe);
+  --legalbot-tint: rgba(82, 108, 254, 0.1);
+  --legalbot-flash: rgba(255, 196, 0, 0.45);
+}
+
+@supports (color: color-mix(in srgb, red, blue)) {
+  .md-typeset {
+    --legalbot-tint: color-mix(in srgb, var(--legalbot-accent) 12%, transparent);
+  }
+}
+
+/*
+ * The cited heading and its section content. CSS alone stops before the next heading of any
+ * level; the loader script extends `.legalbot-target` to the next heading of the same or a
+ * higher level, so a cited clause is tinted together with its subclauses.
+ */
+article.md-typeset :is(h2, h3, h4, h5, h6):target,
+article.md-typeset
+  :is(h2, h3, h4, h5, h6):target
+  ~ :not(h1, h2, h3, h4, h5, h6):not(:target ~ :is(h1, h2, h3, h4, h5, h6) ~ *),
+article.md-typeset .legalbot-target {
+  background-color: var(--legalbot-tint);
+  /* Paint a gutter bar to the left without shifting layout. */
+  box-shadow: -0.6rem 0 0 0 var(--legalbot-tint), -0.8rem 0 0 0 var(--legalbot-accent);
+  animation: legalbot-flash 1.6s ease-out;
+}
+
+/* Re-flash on demand (the loader toggles this when a citation for the current target is clicked). */
+article.md-typeset .legalbot-flash {
+  animation: legalbot-flash-again 1.6s ease-out;
+}
+
+@keyframes legalbot-flash {
+  from {
+    background-color: var(--legalbot-flash);
+  }
+}
+
+@keyframes legalbot-flash-again {
+  from {
+    background-color: var(--legalbot-flash);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  article.md-typeset :target,
+  article.md-typeset :target ~ *,
+  article.md-typeset .legalbot-target,
+  article.md-typeset .legalbot-flash {
+    animation: none;
+  }
+
+  article.md-typeset .legalbot-flash {
+    outline: 2px solid var(--legalbot-accent);
+    outline-offset: 2px;
+  }
+}

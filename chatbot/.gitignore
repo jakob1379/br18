@@ -1,0 +1,14 @@
+.env
+.env.*
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.venv/
+__pycache__/
+build/
+docs-site/.cache/
+docs-site/site/
+docs-site/zensical.demo*.toml
+docs-site/.site.demo.*/
+docs-site/site-live/
+docs-site/zensical.live.toml

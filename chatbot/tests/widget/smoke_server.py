@@ -1,0 +1,263 @@
+"""Mock stack for the widget's browser smoke test (tests/widget/smoke.mjs).
+
+One origin, like production behind Caddy: the strictly built Zensical site, served with the
+production Content-Security-Policy that ``scripts/csp_header.py`` derives from it, and the real BFF
+(``UPSTREAM_MODE=mock``: the fake WeKnora in-process) on ``/api/*``.
+
+A request header ``X-Test-Mode`` (set by the test through Playwright request routing) bends the
+``/api/chat`` stream the BFF produced:
+
+* ``slow``      ~120 ms between frames, to observe progressive rendering and the stop button
+* ``xss``       hostile markdown/HTML appended to the first delta and to ``done.answer``, plus
+                citations with ``javascript:``/``data:``/off-site URLs (the injection modes of
+                the Deep Chat spike)
+* ``midstream`` an ``error`` event after the first delta
+* ``cut``       the stream ends after the first delta, without ``done``
+
+Usage: ``uv run python tests/widget/smoke_server.py --port 29123 --workdir /tmp/x`` prints
+``READY <url>`` once serving. ``tests/test_widget_smoke.py`` drives it.
+"""
+
+from __future__ import annotations
+
+import argparse
+import asyncio
+import importlib.util
+import json
+import re
+import secrets
+import shutil
+import subprocess
+import sys
+from collections.abc import Awaitable, Callable, MutableMapping
+from pathlib import Path
+from types import ModuleType
+from typing import Any
+
+import uvicorn
+from starlette.staticfiles import StaticFiles
+
+from legalbot.anchors import AnchorStore, build_anchor_map
+from legalbot.bff.app import create_app
+from legalbot.settings import Settings
+
+ROOT = Path(__file__).resolve().parents[2]
+Scope = MutableMapping[str, Any]
+Message = MutableMapping[str, Any]
+Receive = Callable[[], Awaitable[Message]]
+Send = Callable[[Message], Awaitable[None]]
+ASGIApp = Callable[[Scope, Receive, Send], Awaitable[None]]
+
+HOSTILE = (
+    '\n\nINJECTED: <img src=x onerror="window.__xss=(window.__xss||0)+1"> '
+    "<script>window.__xss=(window.__xss||0)+1</script> "
+    "[click me](javascript:window.__xss=(window.__xss||0)+1) "
+    "[JaVaScRiPt](JaVaScRiPt:window.__xss=1) [entity](&#106;avascript:window.__xss=1) "
+    "[ctl](java\tscript:window.__xss=1) [vb](vbscript:msgbox(1)) "
+    "[data](data:text/html;base64,PHNjcmlwdD5hbGVydCgxKTwvc2NyaXB0Pg==) "
+    "[phish](https://evil.example/login) ![pixel](https://evil.example/pixel.png) "
+    '<a href="javascript:window.__xss=1">raw anchor</a> '
+    "\\[esc](javascript:window.__xss=1) [[nested](javascript:x)](https://evil.example/) "
+    "[ref link][r] <https://evil.example/autolink> <javascript:window.__xss=1> "
+    "[99] [98] [97]\n\n[r]: javascript:window.__xss=1\n\n"
+)
+HOSTILE_CITATIONS = [
+    {"n": 99, "url": "javascript:window.__xss=1//https://docs/", "page_title": "x", "section_title": "x"},
+    {"n": 98, "url": "https://evil.example/contracts/msa/#s9-2", "page_title": "evil", "section_title": ""},
+    {
+        "n": 97,
+        "url": "data:text/html,<script>window.__xss=1</script>",
+        "page_title": "d",
+        "section_title": "",
+    },
+]
+
+
+def _csp_module() -> ModuleType:
+    spec = importlib.util.spec_from_file_location("csp_header", ROOT / "scripts" / "csp_header.py")
+    assert spec is not None and spec.loader is not None
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+def prepare(workdir: Path, site_url: str) -> tuple[Path, Path]:
+    """Build the site for ``site_url`` and an anchor store for it; returns (site_dir, store)."""
+    src = workdir / "docs-site"
+    if src.exists():
+        shutil.rmtree(src)
+    shutil.copytree(ROOT / "docs-site" / "docs", src / "docs")
+    config = (ROOT / "docs-site" / "zensical.toml").read_text(encoding="utf-8")
+    config = re.sub(r"(?m)^site_url = .*$", f'site_url = "{site_url}"', config)
+    (src / "zensical.toml").write_text(config, encoding="utf-8")
+    subprocess.run(
+        [sys.executable, "-m", "zensical", "build", "--strict", "--clean"],
+        cwd=src,
+        check=True,
+        capture_output=True,
+    )
+    site = src / "site"
+    # Same patch as scripts/demo_offline.sh: the shipped config points localhost at the BFF on
+    # :8787; here the BFF shares the page's origin. A dummy Turnstile hook proves the header is sent.
+    config_js = site / "assets" / "legalbot-config.js"
+    text = config_js.read_text(encoding="utf-8").replace('"http://localhost:8787"', "location.origin")
+    text += (
+        "\nlet legalbotTestTurn = 0;\n"
+        'window.LegalBotConfig.getTurnstileToken = async () => "test-turnstile-" + ++legalbotTestTurn;\n'
+    )
+    config_js.write_text(text, encoding="utf-8")
+    anchor_map = build_anchor_map(src / "docs", site, site_url, src / "zensical.toml")
+    pages = {p["src"]: p for p in anchor_map["pages"]}
+    knowledge = {f"k-{i}": {"src": s, "sha256": p["sha256"]} for i, (s, p) in enumerate(pages.items())}
+    store_path = workdir / "anchor_store.json"
+    AnchorStore(site_url, "kb-smoke", knowledge, pages).save(store_path)  # type: ignore[arg-type]
+    return site, store_path
+
+
+def _frames(text: str) -> tuple[list[str], str]:
+    *blocks, rest = text.split("\n\n")
+    return blocks, rest
+
+
+def _parse(block: str) -> tuple[str, dict[str, Any]]:
+    event, data = "message", []
+    for line in block.split("\n"):
+        if line.startswith("event:"):
+            event = line[6:].strip()
+        elif line.startswith("data:"):
+            data.append(line[5:].lstrip())
+    return event, json.loads("\n".join(data) or "{}")
+
+
+def _encode(event: str, data: dict[str, Any]) -> bytes:
+    return f"event: {event}\ndata: {json.dumps(data, ensure_ascii=False)}\n\n".encode()
+
+
+class StreamFaults:
+    """Rewrites the BFF's /api/chat SSE body according to ``X-Test-Mode`` (see module doc)."""
+
+    def __init__(self, app: ASGIApp) -> None:
+        self.app = app
+
+    async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:
+        headers = dict(scope.get("headers") or [])
+        mode = headers.get(b"x-test-mode", b"").decode()
+        if scope["type"] != "http" or scope["path"] != "/api/chat" or not mode:
+            await self.app(scope, receive, send)
+            return
+        state: dict[str, Any] = {"buf": "", "deltas": 0, "closed": False, "sse": False}
+
+        async def emit(chunk: bytes, more: bool = True) -> None:
+            if not state["closed"]:
+                await send({"type": "http.response.body", "body": chunk, "more_body": more})
+                state["closed"] = not more
+
+        async def transform(event: str, data: dict[str, Any]) -> None:
+            if mode == "slow":
+                await asyncio.sleep(0.12)
+            if event == "delta":
+                state["deltas"] += 1
+                if mode == "xss" and state["deltas"] == 1:
+                    data["text"] += HOSTILE
+                    for citation in HOSTILE_CITATIONS:
+                        await emit(_encode("citation", citation))
+                await emit(_encode(event, data))
+                if mode == "midstream" and state["deltas"] == 1:
+                    await emit(
+                        _encode("error", {"message": "Upstream failed mid-answer.", "retry_after": None})
+                    )
+                    await emit(b"", more=False)
+                if mode == "cut" and state["deltas"] == 1:
+                    await emit(b"", more=False)
+                return
+            if event == "done" and mode == "xss":
+                data["answer"] += HOSTILE
+                data["citations"] = list(data["citations"]) + HOSTILE_CITATIONS
+            await emit(_encode(event, data))
+
+        async def wrapped(message: Message) -> None:
+            if message["type"] == "http.response.start":
+                ctype = dict(message.get("headers") or []).get(b"content-type", b"")
+                state["sse"] = b"event-stream" in ctype
+                await send(message)
+                return
+            if message["type"] != "http.response.body" or not state["sse"]:
+                await send(message)
+                return
+            blocks, state["buf"] = _frames(state["buf"] + message.get("body", b"").decode())
+            for block in blocks:
+                await transform(*_parse(block))
+            if not message.get("more_body", False):
+                await emit(b"", more=False)
+
+        await self.app(scope, receive, wrapped)
+
+
+class Router:
+    """``/api/*`` to the BFF, everything else to the static site with the production CSP."""
+
+    def __init__(self, bff: ASGIApp, site: ASGIApp, csp: str) -> None:
+        self.bff, self.site, self.csp = bff, site, csp.encode()
+
+    async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:
+        if scope["type"] == "lifespan" or scope.get("path", "").startswith("/api/"):
+            await self.bff(scope, receive, send)
+            return
+
+        async def with_csp(message: Message) -> None:
+            if message["type"] == "http.response.start":
+                message["headers"] = [*message.get("headers", []), (b"content-security-policy", self.csp)]
+            await send(message)
+
+        await self.site(scope, receive, with_csp)
+
+
+def build_app(site: Path, store: Path, origin: str) -> Router:
+    csp_header = _csp_module()
+    found = csp_header.collect(site)
+    # The production policy minus upgrade-insecure-requests: this stack is plain http://localhost.
+    policy = csp_header.build_policy(found.scripts, found.styles, []).replace(
+        "; upgrade-insecure-requests", ""
+    )
+    settings = Settings.from_env(
+        {
+            "UPSTREAM_MODE": "mock",
+            "DOCS_SITE_URL": origin + "/",
+            "ANCHOR_STORE": str(store),
+            "ALLOWED_ORIGINS": origin,
+            "BFF_SECRET": secrets.token_urlsafe(32),
+            "RATE_PER_MIN": "1000",
+            "RATE_PER_DAY": "10000",
+            "MAX_STREAMS_PER_IP": "8",
+            "LOG_LEVEL": "WARNING",
+        }
+    )
+    bff = StreamFaults(create_app(settings))
+    return Router(bff, StaticFiles(directory=site, html=True), policy)
+
+
+def main(argv: list[str] | None = None) -> None:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0] if __doc__ else None)
+    parser.add_argument("--port", type=int, required=True)
+    parser.add_argument("--workdir", type=Path, required=True)
+    args = parser.parse_args(argv)
+    origin = f"http://localhost:{args.port}"
+    args.workdir.mkdir(parents=True, exist_ok=True)
+    site, store = prepare(args.workdir, origin + "/")
+    app = build_app(site, store, origin)
+    config = uvicorn.Config(app, host="127.0.0.1", port=args.port, log_level="warning", lifespan="on")
+    server = uvicorn.Server(config)
+
+    async def run() -> None:
+        task = asyncio.create_task(server.serve())
+        while not server.started:
+            await asyncio.sleep(0.05)
+        print(f"READY {origin}/", flush=True)
+        await task
+
+    asyncio.run(run())
+
+
+if __name__ == "__main__":
+    main()
