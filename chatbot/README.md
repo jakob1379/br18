@@ -416,9 +416,9 @@ on src, scripts and tests.
 
 End to end:
 
-- `scripts/demo_legoleze.sh --steps ingest,serve` on one law text with the fake WeKnora: a question in the
-  window, and its citation lands on the cited subsection. `--steps start` with a real WeKnora Lite has
-  not been run.
+- `scripts/demo_legoleze.sh` with a real WeKnora Lite and Claude as the chat model: 200 law texts, 50
+  questions, and a question in the window whose citation lands on the cited subsection
+  (`eval/RUN-2027-01-01.md`). Embedding and rerank were fake.
 - `scripts/demo_offline.sh`: fake WeKnora, 7 pages / 88 sections ingested; two chained SSE answers
   and one `/v1` answer pass `check_stream.py` (`OK (sse): citation=3 …`, `OK (openai): links=2`).
 - `scripts/demo_live_lite.sh` (WeKnora Lite `cf7befb` + fake LLM): bootstrap twice (second creates
@@ -427,10 +427,10 @@ End to end:
 
 ## Limitations
 
-- **Live coverage is WeKnora Lite with a fake model.** The engine, ingest, agent loop, streams,
+- **Live coverage is WeKnora Lite with a fake embedding and rerank model.** The engine, ingest, agent loop, streams,
   embed channel and scoped keys ran for real (§ Live run findings). The full edition
   (`deploy/compose.yaml`: ParadeDB, Redis, docreader) was validated with `docker compose config`,
-  not started, and no real LLM was used. The Caddyfile was validated with `caddy validate` and run
+  not started. The only real chat model so far is the Claude stand-in. The Caddyfile was validated with `caddy validate` and run
   against a local BFF. The BFF image build was emulated with the same `uv sync` steps. No Docker
   daemon was available.
 - **The fake is not WeKnora**: keyword retrieval instead of hybrid search, synchronous parsing, and a
