@@ -288,7 +288,7 @@ def led(e: ElementTree.Element) -> Iterator[ElementTree.Element]:
 def fremhaevet(e: ElementTree.Element) -> bool:
     """Om hele linjen er fed eller hele linjen er kursiv og har et ord. "RM." i kursiv er en enhed over et beløb."""
     formater = [c.get("formaChar", "") for barn in e if barn.tag == "Linea" for c in barn if c.tag == "Char" and ren(c.text).strip()]
-    return bool(re.search(r"[^\W\d_]{3}", linjetekst(e))) and any(all(navn in format_ for format_ in formater) for navn in ("Bold", "Italic"))
+    return bool(formater) and bool(re.search(r"[^\W\d_]{3}", linjetekst(e))) and any(all(navn in format_ for format_ in formater) for navn in ("Bold", "Italic"))
 
 
 def er_titel(e: ElementTree.Element, tekst: str) -> bool:

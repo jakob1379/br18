@@ -253,6 +253,7 @@ class AfsnitTest(unittest.TestCase):
             "fortsætter": char("PLACERING AF MATERIEL,", "Bold"),
             "citat": char("»Caching«", ""),
             "lang": char(langt, ""),
+            "kun en fodnote": f"<Nota><Explicatus>1)</Explicatus>{exitus('Forbud mod forskelsbehandling.')}</Nota>",
         }.items():
             with self.subTest(navn):
                 self.assertEqual(overskrifter(afsnit(exitus("Artikel 8.") + exitus_af(f"<Linea>{linje}</Linea>"))), [(2, "Artikel 8.")])
