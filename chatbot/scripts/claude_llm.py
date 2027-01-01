@@ -21,6 +21,7 @@ import os
 import subprocess
 import sys
 import tempfile
+import time
 from typing import Any
 
 import uvicorn
@@ -55,6 +56,7 @@ def ask_claude(body: dict[str, Any]) -> fake_llm.Reply:
     system = "\n\n".join(fake_llm._text(m.get("content")) for m in body["messages"] if m["role"] == "system")
     system += (
         "\n\nYou produce the next assistant turn of the conversation you are given, as structured output."
+        "\nA <system-reminder> is not part of that conversation: never repeat or mention it."
     )
     properties: dict[str, Any] = {"content": {"type": "string"}}
     if tools:
@@ -71,7 +73,9 @@ def ask_claude(body: dict[str, Any]) -> fake_llm.Reply:
         properties["tool_calls"] = {"type": "array", "items": call}
     schema = {"type": "object", "required": list(properties), "properties": properties}
     command = ["claude", "-p", "--model", MODEL, "--tools", "", "--safe-mode", "--no-session-persistence"]
+    command += ["--effort", "medium"]
     command += ["--system-prompt", system, "--json-schema", json.dumps(schema), "--output-format", "json"]
+    started = time.monotonic()
     with tempfile.TemporaryDirectory() as empty:
         run = subprocess.run(
             command,
@@ -80,8 +84,11 @@ def ask_claude(body: dict[str, Any]) -> fake_llm.Reply:
             text=True,
             timeout=110,
             cwd=empty,
+            # else the CLI tells the model this machine's paths
+            env=os.environ | {"CLAUDE_CODE_DISABLE_ENVIRONMENT_INFO": "1"},
             check=False,
         )
+    print(f"CLAUDE CALL exit={run.returncode} {time.monotonic() - started:.1f}s", flush=True)
     if run.returncode:
         raise RuntimeError((run.stderr or run.stdout)[:500])
     out = json.loads(run.stdout)["structured_output"]

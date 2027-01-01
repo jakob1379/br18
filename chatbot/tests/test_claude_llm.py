@@ -30,8 +30,12 @@ class FakeClaude:
     def __init__(self, output: dict[str, Any], returncode: int = 0) -> None:
         self.output, self.returncode = output, returncode
         self.calls: list[tuple[list[str], str]] = []
+        self.env: dict[str, str] = {}
 
-    def __call__(self, command: list[str], *, input: str, **_: Any) -> subprocess.CompletedProcess[str]:
+    def __call__(
+        self, command: list[str], *, input: str, env: dict[str, str], **_: Any
+    ) -> subprocess.CompletedProcess[str]:
+        self.env = env
         self.calls.append((command, input))
         stdout = json.dumps({"structured_output": self.output})
         return subprocess.CompletedProcess(command, self.returncode, stdout, "not logged in")
@@ -59,6 +63,8 @@ def test_agent_turn_returns_claudes_tool_call_without_giving_claude_tools(
     ((command, stdin),) = claude.calls
     assert command[command.index("--tools") + 1] == ""
     assert "--safe-mode" in command
+    assert command[command.index("--effort") + 1] == "medium"
+    assert claude.env["CLAUDE_CODE_DISABLE_ENVIRONMENT_INFO"] == "1"
     assert "SYSTEM RULES" in command[command.index("--system-prompt") + 1]
     assert "Hvad gælder?" in stdin and "SYSTEM RULES" not in stdin
 
