@@ -104,7 +104,7 @@ def er_vist(afsnit_: str) -> bool:
 def kundgjort(fil: Path, bekendtgjort: str) -> tuple[str, str] | None:
     """Dag og tidende for kundgørelsen. DiesEdicti følger den seneste udgivelse, så den vises kun, når eksportens første dag er den samme.
 
-    Fra 2021 er eksportens dag oftest dagen efter DiesEdicti. Derfor må den ligge op til 2 dage efter, og derfor vises DiesEdicti. Ligger den før, er DiesEdicti dagen for en senere udgivelse.
+    Fra 2021 er eksportens dag oftest dagen efter DiesEdicti. Derfor må den ligge op til 2 dage efter, og derfor vises DiesEdicti. Ligger den før, er DiesEdicti dagen for en senere udgivelse. Mere end et år efter underskriften er begge dage dagen for den elektroniske registrering (ltc-1984-17).
     """
     try:
         foerste = date.fromisoformat(bekendtgjort)
@@ -114,10 +114,12 @@ def kundgjort(fil: Path, bekendtgjort: str) -> tuple[str, str] | None:
         meta = next((e for _, e in ElementTree.iterparse(fh) if e.tag == "Meta"), None)
     if meta is None:
         return None
-    tidende, dag = (meta.findtext(tag, "").strip() for tag in ("AnnouncedIn", "DiesEdicti"))
+    tidende, dag, underskrevet = (meta.findtext(tag, "").strip() for tag in ("AnnouncedIn", "DiesEdicti", "DiesSigni"))
     if not (tidende.startswith("Lovtidende") or tidende == "Ministerialtidende") or not dag:
         return None
     if meta.findtext("Republished") == "Ja" or not 0 <= (foerste - date.fromisoformat(dag)).days <= 2:
+        return None
+    if underskrevet and (date.fromisoformat(dag) - date.fromisoformat(underskrevet)).days > 365:
         return None
     return dag, tidende
 

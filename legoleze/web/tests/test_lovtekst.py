@@ -654,10 +654,13 @@ class KundgjortTest(unittest.TestCase):
         self.assertEqual(kundgjort(), ("2023-03-08", "Lovtidende A"))
         self.assertEqual(kundgjort(AnnouncedIn="Ministerialtidende", DiesEdicti="2023-03-07"), ("2023-03-07", "Ministerialtidende"))
         self.assertEqual(kundgjort(DiesEdicti="2023-03-06", Republished=""), ("2023-03-06", "Lovtidende A"))
+        self.assertEqual(kundgjort(bekendtgjort="20100322", DiesSigni="2009-09-07", DiesEdicti="2010-03-21"), ("2010-03-21", "Lovtidende A"))
+        self.assertEqual(kundgjort(DiesSigni=""), ("2023-03-08", "Lovtidende A"))
 
     def test_upaalidelig_dag_vises_ikke(self) -> None:
         sager = [
             {"bekendtgjort": "19670526", "DiesSigni": "1967-05-18", "DiesEdicti": "2015-03-04"},
+            {"bekendtgjort": "20241116", "DiesSigni": "1984-02-22", "DiesEdicti": "2024-11-15"},
             {"bekendtgjort": ""},
             {"bekendtgjort": "abc"},
             {"bekendtgjort": "20230399"},
