@@ -5,7 +5,8 @@
 #   DEMO_KEEP_RUNNING=1 scripts/demo_offline.sh  # ... then keep the servers up for a browser session
 #
 # Ports (127.0.0.1; override to run next to another instance): DOCS_PORT=8000 WEKNORA_PORT=8080
-# WIDGET_PORT=8081 BFF_PORT=8787. Generated artifacts go to BUILD (default build/) and SITE_DIR
+# BFF_PORT=8787. The chat window needs `npm ci && npm run build` in ui/ first.
+# Generated artifacts go to BUILD (default build/) and SITE_DIR
 # (default docs-site/site/); background processes are stopped on exit.
 set -euo pipefail
 
@@ -13,7 +14,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
 readonly DOCS_PORT="${DOCS_PORT:-8000}" WEKNORA_PORT="${WEKNORA_PORT:-8080}"
-readonly WIDGET_PORT="${WIDGET_PORT:-8081}" BFF_PORT="${BFF_PORT:-8787}"
+readonly BFF_PORT="${BFF_PORT:-8787}"
 readonly SITE_URL="http://localhost:${DOCS_PORT}/"
 BUILD="$(realpath -m "${BUILD:-build}")" SITE_DIR="$(realpath -m "${SITE_DIR:-docs-site/site}")"
 readonly BUILD SITE_DIR LOGS="$BUILD/demo-logs"
@@ -66,18 +67,17 @@ wait_http() {  # wait_http URL : poll until it answers 2xx (30 s max)
   return 1
 }
 
-for port in $DOCS_PORT $WEKNORA_PORT $WIDGET_PORT $BFF_PORT; do require_free_port "$port"; done
+for port in $DOCS_PORT $WEKNORA_PORT $BFF_PORT; do require_free_port "$port"; done
+[[ -f ui/dist/legalbot.js ]] || { echo "ui/dist is missing: run npm ci && npm run build in ui/" >&2; exit 1; }
 mkdir -p "$LOGS"
 uv sync --quiet
 
 log "1/7 Build the Zensical site with site_url=$SITE_URL into $SITE_DIR (generated $DEMO_CONFIG)"
 sed -E -e "s#^site_url = .*#site_url = \"$SITE_URL\"#" -e "s#^site_dir = .*#site_dir = \"$DEMO_SITE\"#" \
-  docs-site/zensical.toml >"$DEMO_CONFIG"
+  -e "s#http://localhost:8787#http://localhost:$BFF_PORT#" docs-site/zensical.toml >"$DEMO_CONFIG"
 grep -q "^site_url = \"$SITE_URL\"" "$DEMO_CONFIG" && grep -q "^site_dir = \"$DEMO_SITE\"" "$DEMO_CONFIG"
 (cd docs-site && uv run --quiet zensical build --clean --strict -f "$(basename "$DEMO_CONFIG")")
 rm -rf "$SITE_DIR" && mkdir -p "$(dirname "$SITE_DIR")" && mv "docs-site/$DEMO_SITE" "$SITE_DIR"
-# The site's widget config assumes the BFF on :8787 for localhost; point it at this run's BFF.
-sed -i "s#http://localhost:8787#http://localhost:$BFF_PORT#" "$SITE_DIR/assets/legalbot-config.js"
 
 log "2/7 Build and validate build/anchor_map.json against site/search.json"
 uv run --quiet python -m legalbot.anchors --docs docs-site/docs --site "$SITE_DIR" \
@@ -97,34 +97,21 @@ WEKNORA_BASE_URL="http://127.0.0.1:$WEKNORA_PORT" WEKNORA_INGEST_KEY="$WEKNORA_K
   >"$LOGS/ingest.log" 2>&1
 grep -E "uploaded=|WARNING|ERROR" "$LOGS/ingest.log" | sed -E 's/^[A-Z]+ legalbot\.ingest: //'
 
-log "5/7 Start the BFF (UPSTREAM_MODE=apikey) on :$BFF_PORT, docs on :$DOCS_PORT, widget demo on :$WIDGET_PORT"
+log "5/7 Start the BFF (UPSTREAM_MODE=apikey) with the chat window on :$BFF_PORT, docs on :$DOCS_PORT"
 SERVER_KEY="$(random_secret)"
 UPSTREAM_MODE=apikey \
   WEKNORA_BASE_URL="http://127.0.0.1:$WEKNORA_PORT" WEKNORA_API_KEY="$WEKNORA_KEY" \
   WEKNORA_AGENT_ID="$AGENT_ID" WEKNORA_KB_ID="$KB_ID" \
   ANCHOR_STORE="$BUILD/anchor_store.json" DOCS_SITE_URL="$SITE_URL" \
   BFF_SECRET="$(random_secret)" BFF_SERVER_KEYS="$SERVER_KEY" \
-  ALLOWED_ORIGINS="http://localhost:$DOCS_PORT,http://localhost:$WIDGET_PORT" \
+  ALLOWED_ORIGINS="http://localhost:$DOCS_PORT,http://localhost:$BFF_PORT" \
   RATE_PER_MIN=30 RATE_PER_DAY=500 GLOBAL_DAILY_TURNS=1000 LOG_LEVEL=INFO \
-  start bff uv run --quiet uvicorn legalbot.bff.app:app --host 127.0.0.1 --port "$BFF_PORT" \
+  start bff uv run --quiet uvicorn legalbot.chat_ui:app --host 127.0.0.1 --port "$BFF_PORT" \
   --no-server-header --no-proxy-headers  # client IPs come from TRUSTED_PROXIES, never uvicorn
-# serve_static.py = http.server + .mjs MIME type + CORS on the widget modules (demo.html imports them).
 start docs python3 scripts/serve_static.py "$DOCS_PORT" --bind 127.0.0.1 --directory "$SITE_DIR"
-# The third-party demo page, pointed at this run's BFF and at the widget script on this run's docs site.
-rm -rf "$BUILD/widget" && mkdir -p "$BUILD/widget" && cp widget/demo.html "$BUILD/widget/"
-sed -i -e "s#http://localhost:8787#http://localhost:$BFF_PORT#g" \
-  -e "s#http://localhost:8000/#http://localhost:$DOCS_PORT/#g" "$BUILD/widget/demo.html"
-start widget python3 -m http.server "$WIDGET_PORT" --bind 127.0.0.1 --directory "$BUILD/widget"
 wait_http "http://127.0.0.1:$BFF_PORT/healthz"
 wait_http "http://127.0.0.1:$DOCS_PORT/contracts/msa/"
-wait_http "http://127.0.0.1:$WIDGET_PORT/demo.html"
-wait_http "http://127.0.0.1:$DOCS_PORT/assets/legalbot-widget.js"  # the script demo.html embeds
-# ...and the lazily imported chat modules, which the widget fetches in CORS mode from other origins.
-for asset in legalbot-chat.mjs legalbot-render.mjs vendor/deep-chat/deepChat.bundle.mjs; do
-  headers=$(curl -fsS -o /dev/null -D - -H "Origin: http://localhost:$WIDGET_PORT" "http://127.0.0.1:$DOCS_PORT/assets/$asset" | tr -d '\r')
-  grep -qi '^content-type: text/javascript' <<<"$headers" && grep -qi '^access-control-allow-origin: \*' <<<"$headers" \
-    || { echo "assets/$asset is not served as a CORS-enabled JavaScript module" >&2; exit 1; }
-done
+wait_http "http://127.0.0.1:$BFF_PORT/chat/legalbot.js"
 
 log "6/7 Security smoke checks"
 cors=$(curl -sS -o /dev/null -D - -X OPTIONS "http://127.0.0.1:$BFF_PORT/api/chat" \
@@ -180,9 +167,8 @@ if [[ ${DEMO_KEEP_RUNNING:-0} == 1 ]]; then
   cat <<EOF
 
 Servers are up (Ctrl-C to stop):
-  docs site + widget   http://localhost:$DOCS_PORT/
-  widget on 3rd-party  http://localhost:$WIDGET_PORT/demo.html
-  BFF                  http://localhost:$BFF_PORT/api/config
+  docs site + chat  http://localhost:$DOCS_PORT/
+  BFF               http://localhost:$BFF_PORT/api/config
 EOF
   wait
 fi

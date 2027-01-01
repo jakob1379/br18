@@ -37,6 +37,7 @@ services:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - ../build/caddy/csp.caddy:/etc/caddy/csp.caddy:ro
       - ../docs-site/site:/srv/docs:ro
+      - ../ui/dist:/srv/chat:ro
       - caddy-data:/data
       - caddy-config:/config
     read_only: true

@@ -1,21 +1,22 @@
-"""Mock stack for the widget's browser smoke test (tests/widget/smoke.mjs).
+"""Mock stack for the chat window's browser smoke test (ui/tests/smoke.mjs).
 
-One origin, like production behind Caddy: the strictly built Zensical site, served with the
-production Content-Security-Policy that ``scripts/csp_header.py`` derives from it, and the real BFF
-(``UPSTREAM_MODE=mock``: the fake WeKnora in-process) on ``/api/*``.
+Two origins, like a site and its BFF: the strictly built Zensical site on ``localhost``, with
+``navigation.instant`` as on legoleze and the Content-Security-Policy that ``scripts/csp_header.py``
+derives from it, and on ``127.0.0.1`` the real BFF (``UPSTREAM_MODE=mock``: the fake WeKnora
+in-process) with the built window from ``ui/dist`` under ``/chat/``.
 
 A request header ``X-Test-Mode`` (set by the test through Playwright request routing) bends the
 ``/api/chat`` stream the BFF produced:
 
 * ``slow``      ~120 ms between frames, to observe progressive rendering and the stop button
 * ``xss``       hostile markdown/HTML appended to the first delta and to ``done.answer``, plus
-                citations with ``javascript:``/``data:``/off-site URLs (the injection modes of
-                the Deep Chat spike)
+                citations with ``javascript:``/``data:``/off-site URLs
+* ``span``      a citation of a ``<span id>`` inside a paragraph, as on the legoleze law texts
 * ``midstream`` an ``error`` event after the first delta
 * ``cut``       the stream ends after the first delta, without ``done``
 
-Usage: ``uv run python tests/widget/smoke_server.py --port 29123 --workdir /tmp/x`` prints
-``READY <url>`` once serving. ``tests/test_widget_smoke.py`` drives it.
+Usage: ``uv run python tests/smoke_server.py --port 29123 --bff-port 29124 --workdir DIR`` prints
+``READY <url>`` once serving. ``tests/test_ui_smoke.py`` drives it.
 """
 
 from __future__ import annotations
@@ -39,9 +40,10 @@ from starlette.staticfiles import StaticFiles
 
 from legalbot.anchors import AnchorStore, build_anchor_map
 from legalbot.bff.app import create_app
+from legalbot.chat_ui import ChatUI
 from legalbot.settings import Settings
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 Scope = MutableMapping[str, Any]
 Message = MutableMapping[str, Any]
 Receive = Callable[[], Awaitable[Message]]
@@ -71,6 +73,8 @@ HOSTILE_CITATIONS = [
         "section_title": "",
     },
 ]
+SPAN_PAGE = "da/saerlige-vilkaar"
+SPAN_PARAGRAPH = '\n\n<span id="p5-stk2"><em>Stk. 2.</em></span> Et afsnit med sit anker inde i teksten, som på legoleze.\n'
 
 
 def _csp_module() -> ModuleType:
@@ -82,7 +86,7 @@ def _csp_module() -> ModuleType:
     return module
 
 
-def prepare(workdir: Path, site_url: str) -> tuple[Path, Path]:
+def prepare(workdir: Path, site_url: str, bff_origin: str) -> tuple[Path, Path]:
     """Build the site for ``site_url`` and an anchor store for it; returns (site_dir, store)."""
     src = workdir / "docs-site"
     if src.exists():
@@ -90,7 +94,11 @@ def prepare(workdir: Path, site_url: str) -> tuple[Path, Path]:
     shutil.copytree(ROOT / "docs-site" / "docs", src / "docs")
     config = (ROOT / "docs-site" / "zensical.toml").read_text(encoding="utf-8")
     config = re.sub(r"(?m)^site_url = .*$", f'site_url = "{site_url}"', config)
+    config = config.replace("http://localhost:8787", bff_origin)
+    config = config.replace("features = [", 'features = [\n  "navigation.instant",')
     (src / "zensical.toml").write_text(config, encoding="utf-8")
+    page = src / "docs" / f"{SPAN_PAGE}.md"
+    page.write_text(page.read_text(encoding="utf-8") + SPAN_PARAGRAPH, encoding="utf-8")
     subprocess.run(
         [sys.executable, "-m", "zensical", "build", "--strict", "--clean"],
         cwd=src,
@@ -98,15 +106,6 @@ def prepare(workdir: Path, site_url: str) -> tuple[Path, Path]:
         capture_output=True,
     )
     site = src / "site"
-    # Same patch as scripts/demo_offline.sh: the shipped config points localhost at the BFF on
-    # :8787; here the BFF shares the page's origin. A dummy Turnstile hook proves the header is sent.
-    config_js = site / "assets" / "legalbot-config.js"
-    text = config_js.read_text(encoding="utf-8").replace('"http://localhost:8787"', "location.origin")
-    text += (
-        "\nlet legalbotTestTurn = 0;\n"
-        'window.LegalBotConfig.getTurnstileToken = async () => "test-turnstile-" + ++legalbotTestTurn;\n'
-    )
-    config_js.write_text(text, encoding="utf-8")
     anchor_map = build_anchor_map(src / "docs", site, site_url, src / "zensical.toml")
     pages = {p["src"]: p for p in anchor_map["pages"]}
     knowledge = {f"k-{i}": {"src": s, "sha256": p["sha256"]} for i, (s, p) in enumerate(pages.items())}
@@ -137,8 +136,9 @@ def _encode(event: str, data: dict[str, Any]) -> bytes:
 class StreamFaults:
     """Rewrites the BFF's /api/chat SSE body according to ``X-Test-Mode`` (see module doc)."""
 
-    def __init__(self, app: ASGIApp) -> None:
+    def __init__(self, app: ASGIApp, span_url: str) -> None:
         self.app = app
+        self.span = {"n": 9, "url": span_url, "page_title": "Særlige vilkår", "section_title": "§ 5, stk. 2"}
 
     async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:
         headers = dict(scope.get("headers") or [])
@@ -162,6 +162,9 @@ class StreamFaults:
                     data["text"] += HOSTILE
                     for citation in HOSTILE_CITATIONS:
                         await emit(_encode("citation", citation))
+                if mode == "span" and state["deltas"] == 1:
+                    data["text"] = "Se bestemmelsen [9]. " + data["text"]
+                    await emit(_encode("citation", self.span))
                 await emit(_encode(event, data))
                 if mode == "midstream" and state["deltas"] == 1:
                     await emit(
@@ -174,6 +177,9 @@ class StreamFaults:
             if event == "done" and mode == "xss":
                 data["answer"] += HOSTILE
                 data["citations"] = list(data["citations"]) + HOSTILE_CITATIONS
+            if event == "done" and mode == "span":
+                data["answer"] = "Se bestemmelsen [9]. " + data["answer"]
+                data["citations"] = [*data["citations"], self.span]
             await emit(_encode(event, data))
 
         async def wrapped(message: Message) -> None:
@@ -194,38 +200,34 @@ class StreamFaults:
         await self.app(scope, receive, wrapped)
 
 
-class Router:
-    """``/api/*`` to the BFF, everything else to the static site with the production CSP."""
-
-    def __init__(self, bff: ASGIApp, site: ASGIApp, csp: str) -> None:
-        self.bff, self.site, self.csp = bff, site, csp.encode()
-
-    async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:
-        if scope["type"] == "lifespan" or scope.get("path", "").startswith("/api/"):
-            await self.bff(scope, receive, send)
-            return
-
-        async def with_csp(message: Message) -> None:
+def with_csp(app: ASGIApp, policy: str) -> ASGIApp:
+    async def wrapped(scope: Scope, receive: Receive, send: Send) -> None:
+        async def with_header(message: Message) -> None:
             if message["type"] == "http.response.start":
-                message["headers"] = [*message.get("headers", []), (b"content-security-policy", self.csp)]
+                message["headers"] = [
+                    *message.get("headers", []),
+                    (b"content-security-policy", policy.encode()),
+                ]
             await send(message)
 
-        await self.site(scope, receive, with_csp)
+        await app(scope, receive, with_header)
+
+    return wrapped
 
 
-def build_app(site: Path, store: Path, origin: str) -> Router:
+def build_apps(site: Path, store: Path, origin: str, bff_origin: str) -> tuple[ASGIApp, ASGIApp]:
     csp_header = _csp_module()
     found = csp_header.collect(site)
-    # The production policy minus upgrade-insecure-requests: this stack is plain http://localhost.
-    policy = csp_header.build_policy(found.scripts, found.styles, []).replace(
-        "; upgrade-insecure-requests", ""
-    )
+    # The production policy minus upgrade-insecure-requests, with a plain http BFF: a local stack.
+    placeholder = "https://bff.example"
+    policy = csp_header.build_policy(found.scripts, found.styles, [placeholder])
+    policy = policy.replace("; upgrade-insecure-requests", "").replace(placeholder, bff_origin)
     settings = Settings.from_env(
         {
             "UPSTREAM_MODE": "mock",
             "DOCS_SITE_URL": origin + "/",
             "ANCHOR_STORE": str(store),
-            "ALLOWED_ORIGINS": origin,
+            "ALLOWED_ORIGINS": bff_origin,
             "BFF_SECRET": secrets.token_urlsafe(32),
             "RATE_PER_MIN": "1000",
             "RATE_PER_DAY": "10000",
@@ -233,28 +235,32 @@ def build_app(site: Path, store: Path, origin: str) -> Router:
             "LOG_LEVEL": "WARNING",
         }
     )
-    bff = StreamFaults(create_app(settings))
-    return Router(bff, StaticFiles(directory=site, html=True), policy)
+    bff = StreamFaults(create_app(settings), f"{origin}/{SPAN_PAGE}/#p5-stk2")
+    window = ChatUI(bff, ROOT / "ui" / "dist", settings.docs_site_url)
+    return with_csp(StaticFiles(directory=site, html=True), policy), window
 
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0] if __doc__ else None)
     parser.add_argument("--port", type=int, required=True)
+    parser.add_argument("--bff-port", type=int, required=True)
     parser.add_argument("--workdir", type=Path, required=True)
     args = parser.parse_args(argv)
-    origin = f"http://localhost:{args.port}"
+    origin, bff_origin = f"http://localhost:{args.port}", f"http://127.0.0.1:{args.bff_port}"
     args.workdir.mkdir(parents=True, exist_ok=True)
-    site, store = prepare(args.workdir, origin + "/")
-    app = build_app(site, store, origin)
-    config = uvicorn.Config(app, host="127.0.0.1", port=args.port, log_level="warning", lifespan="on")
-    server = uvicorn.Server(config)
+    site, store = prepare(args.workdir, origin + "/", bff_origin)
+    apps = zip(build_apps(site, store, origin, bff_origin), (args.port, args.bff_port), strict=True)
+    servers = [
+        uvicorn.Server(uvicorn.Config(app, host="127.0.0.1", port=port, log_level="warning"))
+        for app, port in apps
+    ]
 
     async def run() -> None:
-        task = asyncio.create_task(server.serve())
-        while not server.started:
+        tasks = [asyncio.create_task(server.serve()) for server in servers]
+        while not all(server.started for server in servers):
             await asyncio.sleep(0.05)
         print(f"READY {origin}/", flush=True)
-        await task
+        await asyncio.gather(*tasks)
 
     asyncio.run(run())
 

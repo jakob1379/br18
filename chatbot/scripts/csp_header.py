@@ -136,9 +136,11 @@ def _origin(value: str) -> str:
 
 def build_policy(scripts: set[str], styles: set[str], connect_src: list[str]) -> str:
     """The CSP for the docs site: same-origin everything, hashed inline code, no framing."""
-    script_src = " ".join(["'self'", *sorted(_hash(s) for s in scripts)])
+    # The BFF also serves the chat window: its loader script and the page in its iframe.
+    bff = sorted({_origin(o) for o in connect_src})
+    script_src = " ".join(["'self'", *bff, *sorted(_hash(s) for s in scripts)])
     style_src = " ".join(["'self'", *sorted(_hash(s) for s in styles)])
-    connect = " ".join(["'self'", *sorted({_origin(o) for o in connect_src})])
+    connect = " ".join(["'self'", *bff])
     return "; ".join(
         [
             "default-src 'none'",
@@ -148,6 +150,7 @@ def build_policy(scripts: set[str], styles: set[str], connect_src: list[str]) ->
             "img-src 'self' data:",
             "font-src 'self'",
             f"connect-src {connect}",
+            f"frame-src {connect}",
             "worker-src 'self'",
             "manifest-src 'self'",
             "base-uri 'self'",
@@ -163,7 +166,12 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     parser.add_argument("--site", type=Path, required=True, help="built Zensical site directory")
     parser.add_argument("--out", type=Path, required=True, help="Caddyfile snippet to write")
-    parser.add_argument("--connect-src", action="append", default=[], help="extra https origin (repeatable)")
+    parser.add_argument(
+        "--connect-src",
+        action="append",
+        default=[],
+        help="https origin of the BFF and its chat window, if not the site's own",
+    )
     args = parser.parse_args(argv)
     try:
         found = collect(args.site)
