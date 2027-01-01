@@ -148,10 +148,14 @@ class OriginPolicyMiddleware:
             if allowed and headers.get("access-control-request-method", "").upper() in ("GET", "POST"):
                 await self._preflight(send, origin or "")
             else:
-                await send_json(send, 403, {"message": "Origin not allowed"}, {"vary": "Origin"})
+                await send_json(
+                    send, 403, {"message": "Siden har ikke adgang til assistenten."}, {"vary": "Origin"}
+                )
             return
         if (origin is not None and not allowed) or (origin is None and method not in _SAFE_METHODS):
-            await send_json(send, 403, {"message": "Origin not allowed"}, {"vary": "Origin"})
+            await send_json(
+                send, 403, {"message": "Siden har ikke adgang til assistenten."}, {"vary": "Origin"}
+            )
             return
         if not allowed:
             await self.app(scope, receive, send)
@@ -198,7 +202,7 @@ class BodyLimitMiddleware:
             return
         declared = Headers(scope=scope).get("content-length")
         if declared is not None and (not declared.isdigit() or int(declared) > self._max):
-            await send_json(send, 413, {"message": "Request too large"})
+            await send_json(send, 413, {"message": "Forespørgslen er for stor."})
             return
         received = 0
         response_started = False
@@ -223,4 +227,4 @@ class BodyLimitMiddleware:
         except _BodyTooLarge:
             if response_started:
                 raise
-            await send_json(send, 413, {"message": "Request too large"})
+            await send_json(send, 413, {"message": "Forespørgslen er for stor."})

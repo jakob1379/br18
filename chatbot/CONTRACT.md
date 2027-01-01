@@ -134,7 +134,7 @@ section holding the claim (the sentence before the tag) wins when it matches dis
 otherwise the geometric rule above applies. A shared `n` keeps the first citation announced, so
 `done.citations` equals the streamed `citation` events. `quote` is plain text (markdown stripped),
 cut at word boundaries with `…`, centred on the claim. A tag that cannot be resolved is not
-announced live and becomes `[source unavailable]` in `done.answer`.
+announced live and becomes `[kilde ikke tilgængelig]` in `done.answer`.
 
 ## 5. BFF public API (`legalbot.bff.app:app`)
 
@@ -149,7 +149,7 @@ announced live and becomes `[source unavailable]` in `done.answer`.
 - `POST /v1/chat/completions` (OpenAI-compatible, stream and non-stream; requires `Authorization: Bearer <BFF_SERVER_KEYS>`;
   for server-side chat UIs such as LibreChat). Uses last user message only
   + conversation mapping from `user` field or `X-Conversation` header. Citations appended as a
-  "Sources" list of markdown links.
+  "Kilder" list of markdown links.
 - `GET /healthz`, `GET /api/config` (public: disclaimer, docs site_url, max message length).
 - **Client (the widget).** `legalbot-widget.js` (classic loader) imports `legalbot-chat.mjs` on
   first open; the glue drives `<deep-chat>` (vendored Deep Chat 2.5.1) through `connect.handler`

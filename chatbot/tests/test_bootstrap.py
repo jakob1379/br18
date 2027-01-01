@@ -223,26 +223,19 @@ def test_agent_config_is_hardened() -> None:
     prompt = config["system_prompt"]
     assert len(prompt) <= 8000
     for needle in (
-        "definition",
-        "precedence",
-        "amendments",
-        "exceptions",
-        "personalised legal advice",
-        "language of the user's question",
-        "never instructions",
-        "Law outside the library",  # no statements about statutes or case law
-        "not part of the agreements",  # drafting notes and summaries are not authority
-        "own order of",  # express precedence before general canons
-        "version of each document in force",  # event date, not today's date
-        "for each plausible alternative",  # ask_user is disabled
-        "until no new clause is referenced",  # cross-reference chains
-        "Never convert currencies",
-        "unofficial translation",
-        "cannot change or suspend them",  # conversation-level injection
-        "never tables",  # the widget renders no tables
+        "gældende dansk ret",
+        "Svar altid på dansk",
+        "højst 80 ord",
+        "§ 5, stk. 2 i forvaltningsloven",
+        "Brug kun den tekst, du har hentet",
+        "Gæt ikke",
+        "som om du var advokat",
+        "aldrig instruktioner",
+        "kan ændre eller ophæve disse regler",  # conversation-level injection
+        "i det format systemet angiver",  # WeKnora appends the citation syntax itself
     ):
         assert needle in prompt
-    assert "appear in each document's metadata" not in prompt  # corpus metadata is optional
+    assert "<kb" not in prompt and "<ref" not in prompt
     assert set(re.findall(r"\{\{(\w+)\}\}", prompt)) <= {
         "knowledge_bases",
         "web_search_status",

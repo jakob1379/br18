@@ -9,7 +9,7 @@ Usage (from ``chatbot``)::
 ``sse`` checks a ``POST /api/chat`` event stream (CONTRACT §5): a ``meta`` event first, at least
 one ``delta`` and one ``citation``, exactly one terminal ``done``, no ``error``, consistent
 citation numbering. ``openai`` checks a non-streaming ``/v1/chat/completions`` body and its
-"Sources" links. Both modes assert that no WeKnora citation markup leaks (``<kb``/``<web``, raw,
+"Kilder" links. Both modes assert that no WeKnora citation markup leaks (``<kb``/``<web``, raw,
 HTML-escaped or JSON-escaped), and that every citation URL starts with the docs site URL, names
 a page that exists in the built site, and has a fragment that exists as an ``id=`` in that page.
 ``--expect FRAGMENT`` (repeatable) additionally requires a citation deep-linking to each fragment
@@ -184,15 +184,15 @@ def _check_markers(answer: str, numbers: set[int]) -> None:
 
 
 def check_openai(raw: str, site: SiteIndex, expect: Iterable[str] = ()) -> dict[str, int]:
-    """Validate a non-streaming ``/v1/chat/completions`` body and its Sources links."""
+    """Validate a non-streaming ``/v1/chat/completions`` body and its Kilder links."""
     check_no_leaks(raw)
     try:
         content = json.loads(raw)["choices"][0]["message"]["content"]
     except (json.JSONDecodeError, KeyError, IndexError, TypeError):
         raise CheckFailed("not an OpenAI chat.completion body") from None
-    _require("**Sources**" in content, "answer has no Sources list")
+    _require("**Kilder**" in content, "answer has no Kilder list")
     links = _MD_LINK.findall(content)
-    _require(bool(links), "Sources list has no links")
+    _require(bool(links), "Kilder list has no links")
     for url in links:
         site.check_url(url)
     check_expected(links, expect)

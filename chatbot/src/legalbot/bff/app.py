@@ -42,10 +42,10 @@ from legalbot.weknora import ChatUpstream
 __all__ = ["create_app"]
 
 _LIMIT_MESSAGES = {
-    "rate_limited": "Too many questions. Please wait a little before asking again.",
-    "daily_budget_exhausted": "The assistant has reached its daily limit. Please come back tomorrow.",
-    "too_many_streams": "Please wait for the current answer to finish.",
-    "busy": "The assistant is busy right now. Please try again in a moment.",
+    "rate_limited": "Du har stillet for mange spørgsmål. Vent lidt, og prøv igen.",
+    "daily_budget_exhausted": "Assistenten har nået sin daglige grænse. Prøv igen i morgen.",
+    "too_many_streams": "Vent, til det igangværende svar er færdigt.",
+    "busy": "Assistenten har travlt lige nu. Prøv igen om lidt.",
 }
 
 
@@ -119,11 +119,11 @@ def _add_public_routes(app: FastAPI) -> None:
         body = await read_json_object(request)
         message, token = (body or {}).get("message"), (body or {}).get("conversation")
         if body is None or not isinstance(message, str) or not isinstance(token, str | None):
-            return reject(400, "Invalid request.")
+            return reject(400, "Ugyldig forespørgsel.")
         try:
             message = sanitize_message(message, settings.max_message_chars)
         except InvalidMessage:
-            return reject(400, f"Please enter a question of 1 to {settings.max_message_chars} characters.")
+            return reject(400, f"Skriv et spørgsmål på 1 til {settings.max_message_chars} tegn.")
 
         ip = runtime.client_ip(request)
         keys = rate_keys(ip)
@@ -138,7 +138,7 @@ def _add_public_routes(app: FastAPI) -> None:
             and runtime.turnstile is not None
             and not await runtime.turnstile.verify(request.headers.get("x-turnstile-token"), ip)
         ):
-            return reject(403, "Please complete the verification challenge.")
+            return reject(403, "Gennemfør bekræftelsen, og prøv igen.")
         conversation = conversation or runtime.tokens.start()
         try:
             releases = runtime.admit(conversation.id, runtime.streams, keys)
