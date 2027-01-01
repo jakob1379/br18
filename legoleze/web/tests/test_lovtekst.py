@@ -20,6 +20,7 @@ from byg import (
     bygget,
     dokumenter,
     ny_mappe,
+    ret_linjer,
     side,
     soegeindeks,
     tekst,
@@ -88,7 +89,7 @@ def afsnit_af(xml: str | None) -> str:
         (Path(mappe) / "t.xml.gz").write_bytes(gzip.compress((xml or "").encode()))
         dok = {"id": ID, "status": {"vaerdi": "gældende"}, "kilder": [f"{URL}/xml"]}
         katalog = {"docs": [dok], "edges": [], "eu": [], "tekst": [] if xml is None else [{"id": ID, "xml": "t.xml.gz"}]}
-        data = Data(Path(mappe), {"nodes": [], "edges": [], "huller": []}, katalog, {}, [])
+        data = Data(Path(mappe), {"nodes": [], "edges": [], "huller": []}, katalog, {}, {}, [])
         return lovtekst.afsnit(data, ID)
 
 
@@ -639,36 +640,63 @@ class AfsnitTest(unittest.TestCase):
                 self.assertFalse(lovtekst.er_vist(ud))
 
 
-def kundgjort(**meta: str) -> tuple[str, str] | None:
+def kundgjort(bekendtgjort: str = "20230308", **meta: str) -> tuple[str, str] | None:
     felter = {"AnnouncedIn": "Lovtidende A", "DiesSigni": "2023-03-07", "DiesEdicti": "2023-03-08", "Republished": "Nej", **meta}
     xml = f"<Dokument><Meta>{''.join(f'<{tag}>{v}</{tag}>' for tag, v in felter.items() if v)}</Meta></Dokument>"
     with tempfile.TemporaryDirectory() as mappe:
         fil = Path(mappe) / "t.xml.gz"
         fil.write_bytes(gzip.compress(xml.encode()))
-        return lovtekst.kundgjort(fil)
+        return lovtekst.kundgjort(fil, bekendtgjort)
 
 
 class KundgjortTest(unittest.TestCase):
     def test_kundgoerelsesdagen_og_hvor(self) -> None:
         self.assertEqual(kundgjort(), ("2023-03-08", "Lovtidende A"))
         self.assertEqual(kundgjort(AnnouncedIn="Ministerialtidende", DiesEdicti="2023-03-07"), ("2023-03-07", "Ministerialtidende"))
-        self.assertEqual(kundgjort(DiesEdicti="2023-04-06", Republished=""), ("2023-04-06", "Lovtidende A"))
+        self.assertEqual(kundgjort(DiesEdicti="2023-03-06", Republished=""), ("2023-03-06", "Lovtidende A"))
+        self.assertEqual(kundgjort(DiesEdicti="2023-03-10"), ("2023-03-10", "Lovtidende A"))
 
     def test_upaalidelig_dag_vises_ikke(self) -> None:
         sager = [
-            {"DiesSigni": "1967-05-18", "DiesEdicti": "2015-03-04"},
-            {"DiesEdicti": "2023-03-06"},
-            {"DiesEdicti": "2023-04-07"},
+            {"bekendtgjort": "19670526", "DiesSigni": "1967-05-18", "DiesEdicti": "2015-03-04"},
+            {"bekendtgjort": ""},
+            {"DiesEdicti": "2023-03-05"},
+            {"DiesEdicti": "2023-03-11"},
             {"Republished": "Ja"},
             {"AnnouncedIn": "Retsinformation"},
             {"AnnouncedIn": ""},
-            {"DiesSigni": ""},
             {"DiesEdicti": ""},
         ]
 
         for meta in sager:
             with self.subTest(meta):
                 self.assertIsNone(kundgjort(**meta))
+
+    def test_siden_viser_kun_dagen_naar_eksporten_har_den_samme(self) -> None:
+        data = ny_mappe() / "data"
+        shutil.copytree(FIXTURE, data)
+
+        def ret_xml(id: str, tag: str, dag: str) -> None:
+            fil = data / f"intermediate/corpus/xml/lta/{id.removeprefix('lta-')}.xml.gz"
+            xml, antal = re.subn(rf"(<{tag}>)[^<]*", rf"\g<1>{dag}", gzip.decompress(fil.read_bytes()).decode())
+            self.assertEqual(antal, 1)
+            fil.write_bytes(gzip.compress(xml.encode()))
+
+        ret_xml("lta-2015-1369", "DiesSigni", "2015-08-25")
+        ret_xml("lta-2022-341", "DiesEdicti", "2022-03-23")
+        eksport = {"B20150136905": "20151203", "A20250164130": "20251213", "A20220034130": ""}
+        ret_linjer(data / "intermediate/corpus/eksport/lta.jsonl", lambda p: p.update({"BekendtgørelsesDato": eksport.get(p["ACCN"], p["BekendtgørelsesDato"])}))
+        sider, _ = generate.saml(indlaes(data))
+
+        sager = {
+            "ens dage": ("lta-2014-1249", ["28-11-2014 i Lovtidende A"]),
+            "længe efter underskriften": ("lta-2015-1369", ["03-12-2015 i Lovtidende A"]),
+            "genudgivelse": ("lta-2025-1641", []),
+            "uden dag i eksporten": ("lta-2022-341", []),
+        }
+        for navn, (id, dage) in sager.items():
+            with self.subTest(navn):
+                self.assertEqual(re.findall(r"\| Kundgjort \| (.*) \|", sider[f"dok/{id}.md"]), dage)
 
 
 def lovtekstdel(id: str) -> str:
