@@ -71,129 +71,86 @@ flowchart LR
 | `deploy/` | `compose.yaml`, `Caddyfile`, `Dockerfile.bff`, `env.example` |
 | `tests/fixtures/` | Real WeKnora Lite v0.9.1 captures (agent stream, chunks, persisted messages) |
 
-## Quickstart
+## Run it on the legoleze law texts
+
+Models are stand-ins until you configure real ones ([MODELS.md](MODELS.md)). Fake embeddings and fake
+rerank are word overlap: **search results from them say nothing about search quality**. The fake chat
+model quotes the first retrieved chunks and does not reason.
+
+You need:
+
+- a legoleze build folder (`legoleze/web/build`, with `site/search.json`). It is only read;
+- a WeKnora Lite v0.9.1 binary with `config/` and `migrations/sqlite/` next to it;
+- a user systemd with the slice `app-t3code-agents.slice` (each process runs in its own scope,
+  capped at 6 GB).
+
+From the repository root:
+
+```bash
+export LEGOLEZE_BUILD=/path/to/legoleze/web/build
+export WEKNORA_LITE_BIN=/path/to/WeKnora-lite
+nix develop -c chatbot/scripts/demo_legoleze.sh        # start, ingest, serve; Ctrl-C stops
+```
+
+Open `http://127.0.0.1:8000/` (use `127.0.0.1`: the BFF refuses the `localhost` origin).
+
+Or step by step, leaving the processes running:
+
+```bash
+nix develop -c chatbot/scripts/demo_legoleze.sh --steps start    # models, WeKnora, bootstrap
+nix develop -c chatbot/scripts/demo_legoleze.sh --steps ingest   # anchor map, ingest
+nix develop -c chatbot/scripts/demo_legoleze.sh --steps serve    # BFF and site
+nix develop -c chatbot/scripts/demo_legoleze.sh --steps stop
+```
+
+The first `serve` hashes the inline scripts of every page for the CSP, which takes minutes.
+`stop` stops only what this data folder started. Logs are in `<data>/logs`. The keys that `start`
+creates expire after 7 days; `stop` and `start` again.
+
+| Variable | Argument | Default | Meaning |
+|---|---|---|---|
+| `LEGOLEZE_BUILD` | `--build` | none | legoleze build folder (`ingest`, `serve`) |
+| `CORPUS` | `--corpus` | `chatbot/corpus/legoleze-200.tsv` | texts to ingest (also `-20`, `-1`) |
+| `DATA_DIR` | `--data` | `chatbot/build/legoleze` | WeKnora data, secrets, anchor map and store, logs |
+| `WEKNORA_LITE_BIN` | `--weknora-lite` | none | WeKnora Lite binary (`start`) |
+| `CHAT_STANDIN` | | `fake` | `fake` or `claude` (below) |
+| `CLAUDE_MODEL` | | `claude-sonnet-5-6` | model of the Claude stand-in |
+| `CHAT_TAG` | | none | loader `<script>` tag added to every page; without it there is no chat window |
+| `CHAT_UI_DIR` | | none | built chat window, served under `/chat/` |
+| `SITE_PORT`, `BFF_PORT`, `WEKNORA_PORT`, `MODEL_PORT` | | `8000`, `8787`, `8080`, `8090` | all on `127.0.0.1`; use the same values for every step |
+| `ANCHORS_MODULE` | | `legalbot.legoleze_anchors` | anchor-map command, run with `--build --corpus --site-url --out` |
+| `INGEST_TIMEOUT_S` | | `3600` | how long `ingest` waits for WeKnora to parse |
+| `KB_NAME`, `KB_LANGUAGES` | | `legoleze-law`, `da` | knowledge base |
+| `RATE_PER_MIN`, `RATE_PER_DAY`, `MAX_STREAMS_PER_IP` | | `30`, `500`, `4` | BFF limits |
+
+The model variables are in [MODELS.md](MODELS.md). The other BFF variables of `deploy/env.example`
+are passed through. The script sets the WeKnora and BFF addresses, keys and secrets itself.
+
+The chat window's tag must load a file from the site itself, such as
+`<script src="/chat/LOADER.js" defer></script>`: the CSP blocks inline and third-party scripts.
+
+### Claude stand-in
+
+> **Warning:** `CHAT_STANDIN=claude` answers through your local Claude login, with no authentication
+> and no limit. It listens on `127.0.0.1` only. Never put it, or a BFF that uses it, behind a proxy,
+> a tunnel or any address other people can reach.
+
+Questions and the retrieved law text are sent to Anthropic. Embeddings and rerank stay fake.
 
 ### Tests
 
+From `chatbot/`, inside `nix develop`:
+
 ```bash
 uv sync
-uv run pytest -q                          # Python (see § Test matrix), incl. the browser smoke test
-node --test tests/widget/*.test.mjs       # widget unit tests (Node 22: pass the glob, not a directory)
-uv run pytest tests/test_widget_smoke.py  # just the Playwright smoke test (skips without node/playwright/Chromium; LEGALBOT_REQUIRE_SMOKE=1 makes that a failure)
+uv run pytest -q                          # Python (see § Test matrix); no model is called
+node --test tests/widget/*.test.mjs       # PoC widget unit tests
 uv run ruff check src scripts tests && uv run ruff format --check src scripts tests
-uv run mypy                               # --strict on src/, scripts/, tests/ (config in pyproject.toml)
+uv run mypy
 ```
 
-### Offline demo (no Docker, no LLM)
-
-```bash
-scripts/demo_offline.sh                       # build, ingest, serve, ask, assert, clean up
-DEMO_KEEP_RUNNING=1 scripts/demo_offline.sh   # ...then keep it up: http://localhost:8000/ (docs + widget)
-                                              #                     http://localhost:8081/demo.html (3rd-party page)
-```
-
-The script:
-
-1. Builds the site with `site_url=http://localhost:8000/`, using a per-run generated
-   `docs-site/zensical.demo.<pid>.toml`. Ports (`DOCS_PORT`, `WEKNORA_PORT`, `WIDGET_PORT`,
-   `BFF_PORT`), `BUILD` and `SITE_DIR` can be overridden to run next to other instances.
-2. Builds and validates `build/anchor_map.json`.
-3. Starts the fake WeKnora (:8080) with a random API key.
-4. Ingests through the real `legalbot.ingest` into `build/anchor_store.json`.
-5. Starts the BFF in `apikey` mode (:8787) and the static servers (`scripts/serve_static.py`, which
-   serves the widget's `.mjs` modules as JavaScript with CORS; the script checks both).
-6. Runs security smoke checks: CORS allowlist, foreign `Origin` → 403, `/v1` without a key → 401.
-7. Asks two chained questions and one `/v1/chat/completions` question.
-
-`scripts/check_stream.py` checks every answer:
-
-- the stream has `meta`, `delta`, `citation` and `done` events and no `error`;
-- no `<kb`/`<web` markup leaks, whether raw, HTML-escaped or JSON-escaped;
-- numbering is consistent;
-- every citation URL starts with `DOCS_SITE_URL`, and its fragment exists as an `id=` in that page's built HTML.
-
-Background processes are stopped on any exit, including Ctrl-C.
-
-These checks cover structure, not substance. `tests/golden.json` lists questions that exercise
-the corpus traps (the amendment and its transitional rule, the public-sector override, exceptions
-to exceptions), each with the sections a correct answer must cite. Run them against a BFF backed
-by a real model (the fakes do not reason):
-
-```bash
-python3 scripts/eval_golden.py --bff-url http://127.0.0.1:8787 --origin http://localhost:8000 \
-  --site-url http://localhost:8000/ --site-dir docs-site/site
-```
-
-### Live demo (real WeKnora Lite v0.9.1, no Docker)
-
-```bash
-scripts/demo_live_lite.sh                                  # first run builds Lite (cached)
-WEKNORA_LITE_BIN=~/src/WeKnora/WeKnora-lite scripts/demo_live_lite.sh   # reuse a built binary
-DOCS_PORT=18000 WEKNORA_PORT=18080 LLM_PORT=18090 BFF_PORT=18787 EMBED_BFF_PORT=18788 \
-  scripts/demo_live_lite.sh                                # next to another running instance
-```
-
-It runs the real WeKnora engine (Lite edition: one Go binary, SQLite, in-memory stream manager)
-with `legalbot.mock.fake_llm` standing in for the chat, embedding and rerank models:
-
-1. Builds Lite from `WEKNORA_REF` (default `cf7befb`, the VERSION 0.9.1 tree this PoC was verified
-   against; the `v0.9.1` tag is `71c32af` and untested) into `$LEGALBOT_CACHE` (default
-   `~/.cache/legalbot`) with `SKIP_FRONTEND=1 make build-lite`. That needs git, make, Go and a C
-   compiler. `WEKNORA_LITE_BIN` skips the build; the binary must sit in a WeKnora checkout or Lite
-   package, because it reads `config/` and `migrations/sqlite/` from its working directory.
-2. Starts the fake LLM and Lite with freshly generated `JWT_SECRET`, `SYSTEM_AES_KEY` and
-   `SYSTEM_SIGNING_KEY`, and `SSRF_WHITELIST=127.0.0.1,localhost` (model URLs are local).
-3. Registers an admin with a random password, logs in, and creates a full-access bootstrap key.
-4. Runs `legalbot.bootstrap` twice; the second run must report `created: nothing`.
-5. Creates KB-scoped keys: `ingest`+`retrieve` for ingest, `chat`+`retrieve` (1-day expiry) for the BFF.
-6. Builds the site into `docs-site/site-live/` and the anchor map; ingests (real parsing, chunking
-   and embedding) into `build/live-demo/anchor_store.json`.
-7. Starts the BFF in `apikey` mode and in `embed` mode, asks two chained questions in each and one
-   `/v1/chat/completions` question, and checks every stream with `scripts/check_stream.py`.
-
-All secrets live in a private temp directory and are never printed; it is deleted on exit, along
-with every background process. WeKnora data stays in `build/live-demo/lite-data/` for inspection.
-
-### Real WeKnora (production-like, `deploy/`)
-
-Prerequisites: Docker with Compose ≥ 2.20, a DNS name for the site, and an OpenAI-compatible LLM and
-embedding API.
-
-```bash
-# 0. configuration (§ Configuration reference)
-cp deploy/env.example deploy/.env && chmod 600 deploy/.env   # then fill in every CHANGE-ME
-# 1. publish the docs: set site_url in docs-site/zensical.toml = DOCS_SITE_URL, then
-(cd docs-site && uv run zensical build --clean --strict)
-uv run python -m legalbot.anchors --docs docs-site/docs --site docs-site/site \
-  --config docs-site/zensical.toml --out build/anchor_map.json
-uv run python scripts/csp_header.py --site docs-site/site --out build/caddy/csp.caddy
-sudo chown -R 10001:10001 build          # the ops containers run as uid 10001
-
-# 2. WeKnora only. First boot with registration open, so the admin can sign up. The app has no
-#    published ports, so only someone with shell access to the host can register.
-DISABLE_REGISTRATION=false docker compose -f deploy/compose.yaml up -d app
-docker compose -f deploy/compose.yaml exec app curl -sf -X POST http://localhost:8080/api/v1/auth/register \
-  -H 'Content-Type: application/json' \
-  -d '{"username":"admin","email":"<WEKNORA_BOOTSTRAP_SYSTEM_ADMIN_EMAIL>","password":"<strong password>"}'
-docker compose -f deploy/compose.yaml up -d app   # recreate: registration closed (invite-only) from now on
-#    Then log in (POST /api/v1/auth/login) and create scoped keys in that account's tenant
-#    (POST /api/v1/tenants/:id/api-keys): an admin key for bootstrap and an ingest key
-#    (plus a chat+retrieve key for apikey mode). The usable key is the response's data.token
-#    (sk-…), shown once. data.api_key is the stored, encrypted form ("enc:…") and gets a 401.
-
-# 3. provision models, KB, hardened agent, embed channel (idempotent; prints the publish token once)
-docker compose -f deploy/compose.yaml --profile ops run --rm bootstrap
-#    copy ids from build/weknora.env + the token into deploy/.env; create an ingest key
-docker compose -f deploy/compose.yaml --profile ops run --rm ingest
-
-# 4. everything
-docker compose -f deploy/compose.yaml up -d --build
-```
-
-After each docs change, repeat step 1 and the ingest step, then `docker compose restart bff caddy`.
-The BFF reads the anchor store at start-up, and Caddy reads the CSP snippet at start-up. Re-running
-ingest is incremental: unchanged pages are reused, changed pages are re-uploaded (a new
-`knowledge_id`), and deleted pages are retired but kept, so old conversations still resolve.
+`scripts/demo_offline.sh` and `scripts/demo_live_lite.sh` run the PoC on its fictional corpus
+(`docs-site/`). The sections below on the corpus and the Deep Chat widget describe that PoC.
 
 ## Anchor pipeline: from chunk to `page#anchor`
 

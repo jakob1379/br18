@@ -583,6 +583,16 @@ class WeKnoraClient(_HTTPBase):
         """``POST /models`` with ``CreateModelRequest`` (handler/model.go:51-58) → 201."""
         return _object(await self._json("POST", f"{API_PREFIX}/models", json=dict(body)))
 
+    async def update_model(self, model_id: str, body: Mapping[str, Any]) -> None:
+        """``PUT /models/:id``; it ignores credentials (handler/model.go UpdateModel)."""
+        await self._json("PUT", f"{API_PREFIX}/models/{_seg(model_id)}", json=dict(body))
+
+    async def set_model_api_key(self, model_id: str, api_key: str) -> None:
+        """``PUT /models/:id/credentials`` (handler/model_credentials.go)."""
+        await self._json(
+            "PUT", f"{API_PREFIX}/models/{_seg(model_id)}/credentials", json={"api_key": api_key}
+        )
+
     # -- knowledge bases (routes_knowledge.go:216+) --------------------------------
 
     async def list_kbs(self) -> list[dict[str, Any]]:

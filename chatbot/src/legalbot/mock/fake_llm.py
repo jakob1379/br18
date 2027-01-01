@@ -340,9 +340,9 @@ def _wire_tool_calls(reply: Reply, completion_id: str) -> list[dict[str, Any]]:
     ]
 
 
-def completion(body: Mapping[str, Any], model: str) -> dict[str, Any]:
+def completion(body: Mapping[str, Any], model: str, reply: Reply | None = None) -> dict[str, Any]:
     """Non-streaming ``chat.completion`` object."""
-    reply = plan_reply(body)
+    reply = reply or plan_reply(body)
     completion_id = _completion_id(body)
     message: dict[str, Any] = {"role": "assistant", "content": reply.content or None}
     if reply.tool_calls:
@@ -357,9 +357,11 @@ def completion(body: Mapping[str, Any], model: str) -> dict[str, Any]:
     }
 
 
-def completion_chunks(body: Mapping[str, Any], model: str) -> list[dict[str, Any]]:
+def completion_chunks(
+    body: Mapping[str, Any], model: str, reply: Reply | None = None
+) -> list[dict[str, Any]]:
     """``chat.completion.chunk`` objects for a streamed reply (role, deltas, finish, usage)."""
-    reply = plan_reply(body)
+    reply = reply or plan_reply(body)
     completion_id = _completion_id(body)
 
     def chunk(delta: dict[str, Any], finish: str | None = None) -> dict[str, Any]:

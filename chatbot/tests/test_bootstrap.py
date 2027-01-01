@@ -52,6 +52,15 @@ class FakeAdmin:
         body: dict[str, Any] = json.loads(request.content) if request.content else {}
         self.calls.append((request.method, path, body))
         match (request.method, path):
+            case ("PUT", path) if path.startswith("/models/"):
+                model_id, _, sub = path.removeprefix("/models/").partition("/")
+                model = next(m for m in self.models if m["id"] == model_id)
+                if sub == "credentials":
+                    model["parameters"]["api_key"] = body["api_key"]
+                else:
+                    stored_key = model["parameters"]["api_key"]
+                    model["parameters"] = {**body["parameters"], "api_key": stored_key}
+                return self._ok(model)
             case ("GET", "/models"):
                 return self._ok(self.models)
             case ("POST", "/models"):
@@ -276,6 +285,47 @@ def test_invalid_configuration_is_rejected(tmp_path: Path, key: str, value: str)
 def test_kb_language_hints_cover_the_corpus() -> None:
     assert BootstrapConfig.from_env(ENV).kb_languages == ("en", "da")
     assert BootstrapConfig.from_env({**ENV, "KB_LANGUAGES": ""}).kb_languages == ()
+
+
+def test_unset_model_roles_use_the_local_stand_ins() -> None:
+    cfg = BootstrapConfig.from_env(
+        {"EMBED_ALLOWED_ORIGINS": "http://127.0.0.1:8000", "LLM_API_KEY": "sk-real"}
+    )
+    assert [(m.name, m.base_url) for m in (cfg.chat, cfg.embedding, cfg.rerank)] == [
+        ("fake-llm", "http://127.0.0.1:8090/v1"),
+        ("fake-embedding", "http://127.0.0.1:8090/v1"),
+        ("fake-rerank", "http://127.0.0.1:8090/v1"),
+    ]
+    assert cfg.embedding.dimension == 256
+    assert "sk-real" not in {cfg.chat.api_key, cfg.embedding.api_key, cfg.rerank.api_key}
+
+
+def test_one_role_can_be_real_while_the_others_are_stand_ins() -> None:
+    env = {
+        k: v for k, v in ENV.items() if not k.startswith(("EMBED_BASE", "EMBED_MODEL", "EMBED_DIM", "RERANK"))
+    }
+    cfg = BootstrapConfig.from_env({**env, "MODEL_STANDIN_URL": "http://127.0.0.1:9999/v1"})
+    assert (cfg.chat.name, cfg.chat.base_url) == ("legal-llm", "https://llm.example/v1")
+    assert (cfg.embedding.name, cfg.embedding.base_url) == ("fake-embedding", "http://127.0.0.1:9999/v1")
+    assert cfg.embedding.api_key != "sk-llm-secret"
+
+
+def test_rerun_registers_the_changed_endpoint_and_key(fake: FakeAdmin, tmp_path: Path) -> None:
+    assert run_main(tmp_path) == 0
+    env = {**ENV, "LLM_BASE_URL": "http://gpu:8000/v1", "LLM_API_KEY": "sk-new"}
+    assert bootstrap.main(["--env-out", str(tmp_path / "weknora.env")], env=env) == 0
+    chat = next(m for m in fake.models if m["type"] == "KnowledgeQA" and not m.get("is_builtin"))
+    assert chat["parameters"]["base_url"] == "http://gpu:8000/v1"
+    assert chat["parameters"]["api_key"] == "sk-new"
+
+
+@pytest.mark.parametrize(("key", "value"), [("EMBED_MODEL", "embed-2"), ("EMBED_DIM", "1024")])
+def test_changed_embedding_model_demands_a_reingest(
+    fake: FakeAdmin, tmp_path: Path, caplog: pytest.LogCaptureFixture, key: str, value: str
+) -> None:
+    assert run_main(tmp_path) == 0
+    assert bootstrap.main(["--env-out", str(tmp_path / "weknora.env")], env={**ENV, key: value}) == 1
+    assert "re-ingest" in caplog.text
 
 
 ROOT = Path(__file__).resolve().parents[1]
