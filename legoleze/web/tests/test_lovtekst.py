@@ -15,6 +15,7 @@ from byg import (
     FIXTURE,
     WEB,
     artikel,
+    byg,
     byg_aendret,
     bygget,
     dokumenter,
@@ -763,6 +764,47 @@ class BygningTest(unittest.TestCase):
         for navn in former:
             with self.subTest(navn):
                 self.assertIn(f"dok/{navn}.md:", meldt)
+
+    def test_strict_kender_ankrene_i_et_uddrag(self) -> None:
+        sider, uddrag = generate.saml(indlaes(FIXTURE))
+        lov = f"dok/{LEJELOVEN}.md"
+        self.assertNotIn("#p2 ", sider[lov])
+        sider["om/link.md"] = f"# Link\n\n[paragraf](../{lov}#p2) [stykke](../{lov}#p2-stk1)\n"
+
+        resultat, ud = self.byg_sider(sider, uddrag)
+
+        self.assertEqual(resultat.returncode, 0, resultat.stdout + resultat.stderr)
+        for anker in ("p2", "p2-stk1"):
+            self.assertIn(f'id="{anker}"', side(ud, f"dok/{LEJELOVEN}"))
+            self.assertIn(f'href="../../dok/{LEJELOVEN}/#{anker}"', artikel(ud, "om/link"))
+
+        sider["om/link.md"] += f"\n[væk](../{lov}#p2-vaek)\n"
+        resultat, _ = self.byg_sider(sider, uddrag)
+
+        self.assertNotEqual(resultat.returncode, 0)
+        self.assertRegex(re.sub(r"\x1b\[[\d;]*m", "", resultat.stdout + resultat.stderr), r"om/link\.md:5:")
+
+    def test_ny_lovtekst_vises_naar_der_bygges_igen_med_cachen(self) -> None:
+        rod = ny_mappe()
+        data, ud = rod / "data", rod / "ud"
+        shutil.copytree(FIXTURE, data)
+        fil, side_ = data / "intermediate/corpus/xml/lta/2014-1249.xml.gz", ud / "docs/dok/lta-2014-1249.md"
+
+        def byg_med(ord_: str) -> tuple[str, str]:
+            fil.write_bytes(gzip.compress(f"<Dokument><DokumentIndhold>{exitus(ord_)}</DokumentIndhold></Dokument>".encode()))
+            resultat = byg(data, ud)
+            self.assertEqual(resultat.returncode, 0, resultat.stderr)
+            return side_.read_text(encoding="utf-8"), tekst(artikel(ud, "dok/lta-2014-1249"))
+
+        markdown, vist = byg_med("qzxfoer")
+        self.assertIn("qzxfoer", vist)
+        (ud / ".cache/maerke").touch()
+        ny_markdown, vist = byg_med("qzxefter")
+
+        self.assertTrue((ud / ".cache/maerke").exists())
+        self.assertEqual(ny_markdown, markdown)
+        self.assertIn("qzxefter", vist)
+        self.assertNotIn("qzxfoer", vist)
 
     def test_ukendt_ordpar_ved_linjeskifttegn_meldes_med_dokument_og_dele(self) -> None:
         data = ny_mappe() / "data"
