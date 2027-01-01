@@ -14,6 +14,9 @@ numbers and letters, and footnotes (``fn:n1``).
 Every section is checked against the built ``site/dok/<id>/index.html``: its id must exist
 there, and the page text that follows the id must equal the section's text (letters and
 digits compared). A text that fails is left out of the map and reported with its reason.
+
+Text that follows a list of numbers without being part of it belongs to the provision that holds
+the list. It is a second section with that provision's id.
 """
 
 from __future__ import annotations
@@ -57,7 +60,7 @@ _MARK_RE = re.compile(f"{_OPEN}(\\d+){_CLOSE}")
 _HEADING_RE = re.compile(r"^(#{1,6}) (.*?)[ \t]*\{([^{}]*)\}[ \t]*$", re.MULTILINE)
 _HEADING_ID_RE = re.compile(r"(?:^|\s)#([^\s}]+)")
 _SPAN_RE = re.compile(r'<span\b[^>]*?\bid="([^"]+)"[^>]*>(.*?)</span>')
-_BULLET_RE = re.compile(r"^[ \t]*- (?=<span\b)", re.MULTILINE)
+_BULLET_RE = re.compile(f"^[ \\t]*- (?={_OPEN}|<span\\b)")
 _NOTE_RE = re.compile(r"^\[\^([^\]]+)\]:[ \t]*", re.MULTILINE)
 _NOTE_REF_RE = re.compile(r"\[\^[^\]]+\]")
 _NOTE_PLACE_RE = re.compile(r"^///Footnotes Go Here///$", re.MULTILINE)
@@ -130,8 +133,25 @@ def _mark_anchors(snippet: str) -> tuple[str, list[_Anchor]]:
 
     text = _NOTE_PLACE_RE.sub("", snippet)
     text = _HEADING_RE.sub(heading, text)
-    text = _SPAN_RE.sub(span, _BULLET_RE.sub("", text))
-    return _NOTE_RE.sub(note, text), anchors
+    text = _SPAN_RE.sub(span, text)
+    return _mark_list_ends(_NOTE_RE.sub(note, text)), anchors
+
+
+def _mark_list_ends(marked: str) -> str:
+    """Drop the bullets, and repeat the marker of the provision that holds a list after the list."""
+    # shortcut: text after an inner list stays in its last item; no such text in the corpus yet
+    lines: list[str] = []
+    holder = ""
+    in_list = False
+    for line in marked.split("\n"):
+        if (item := _BULLET_RE.sub("", line)) != line:
+            in_list = in_list or item.startswith(_OPEN)
+        elif found := _MARK_RE.match(line):
+            holder, in_list = found[0], False
+        elif in_list and line[:1].strip() and not lines[-1].strip():
+            item, in_list = holder + line, False
+        lines.append(item)
+    return "\n".join(lines)
 
 
 def _clean(marked: str) -> str:
@@ -240,13 +260,18 @@ def _amending_acts(text: str, found: Sequence[tuple[int, int]], anchors: Sequenc
 def _sections(
     text: str, found: Sequence[tuple[int, int]], anchors: Sequence[_Anchor], title: str
 ) -> list[Section]:
-    """Contiguous sections: the H1, the text before the first anchor (``#tekst``), the anchors."""
+    """Contiguous sections: the H1, the text before the first anchor (``#tekst``), the anchors.
+
+    A repeated anchor (:func:`_mark_list_ends`) is one level below its first section, so the list
+    and the text after it have that section as their common parent.
+    """
     locators = _Locators(anchors, _amending_acts(text, found, anchors))
     body = text.index("\n\n") + 2
     sections = [Section(id="", level=1, title=title, start=0, end=body)]
     if not found or found[0][1] > body:
         sections.append(Section(id="tekst", level=2, title="Indledning", start=body, end=len(text)))
     heading_level = 1
+    seen: set[int] = set()
     for number, offset in found:
         anchor = anchors[number]
         if anchor.level is not None:
@@ -256,6 +281,8 @@ def _sections(
             steps = anchor.id.removeprefix(locators.heading_of(anchor.id)).strip("-").split("-")
             level = heading_level + sum(1 for step in steps if not re.fullmatch(r"x\d+", step))
             locator = locators.span(anchor.id)
+        level += number in seen
+        seen.add(number)
         sections[-1]["end"] = offset
         sections.append(Section(id=anchor.id, level=level, title=locator, start=offset, end=len(text)))
     return sections
@@ -304,12 +331,13 @@ def _validate(page: Page, source: str) -> list[str]:
     """Sections whose id is missing in the built page, or is followed by another text there."""
     built = _BuiltPage(source)
     misses = []
+    starts: dict[str, int] = {}
     for section in page["sections"][1:]:
         id = section["id"]
         if id not in built.ids:
             misses.append(f"#{id} is not in the built page")
             continue
-        text = page["text"][section["start"] : section["end"]]
+        text = page["text"][starts.setdefault(id, section["start"]) : section["end"]]
         if id == "tekst":
             text = f"Tekst {text}"
         elif id.startswith("fn:"):
@@ -354,8 +382,8 @@ def build_law_page(build_dir: Path, id: str) -> Page:
     title = f"{act['short_title']} ({act['number']} af {day}/{month}/{year})"
     marked, anchors = _mark_anchors(snippet.read_text(encoding="utf-8"))
     text, found = _split_marks(f"# {title}\n\n{_clean(marked)}")
-    if len(found) != len(anchors):
-        raise AnchorMismatch([f"{len(anchors)} anchors in the snippet, {len(found)} in the text"])
+    if (kept := len({number for number, _ in found})) != len(anchors):
+        raise AnchorMismatch([f"{len(anchors)} anchors in the snippet, {kept} in the text"])
     page = Page(
         src=src,
         page_url=page_url_for(src, use_directory_urls=True),

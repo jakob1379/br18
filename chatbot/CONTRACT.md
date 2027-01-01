@@ -81,6 +81,8 @@ build/anchor_map.json [--site-url URL] [--max-failed 0.02]` writes the same sche
 - `sections[].title` is the locator to show: `§ 1, stk. 2, nr. 1`; `Lov nr. 347 af 6. juni 1991, § 3` for
   the commencement provisions of an amending act. Two sections may share a title (`p5` and `p5-stk1` are
   both `§ 5` when the paragraph has one subsection).
+- Text after a list of numbers that is not part of the list is a second section with the `id` and `title`
+  of the provision that holds the list, one level below it. So `id` is not unique within a page.
 - `pages[].act` is `{"short_title", "document_type", "number", "date"}`; ingest also sends it as
   model-visible `custom_metadata`.
 - `failed` maps each text left out to its reasons. Ids and texts are checked against the built HTML,

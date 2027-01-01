@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import shutil
 from itertools import pairwise
 from pathlib import Path
@@ -106,6 +107,24 @@ class TestPage:
         assert section(page, "bilag1-artikel-12")["title"] == "Bilag 1, Artikel 12 – Ikrafttræden"
         assert "| Artikel 1 | Artikel 1, litra a) Artikel 1, litra b) |\n" in page["text"]
 
+    def test_clause_after_a_list_belongs_to_the_subsection_not_to_its_last_number(self) -> None:
+        page = build_law_page(BUILD, "lta-2024-927")
+        clause = page["text"].index("når sådanne naturtyper")
+        end = page["text"].index("Stk. 3.")
+        found = section_for_spans(page, [(clause, end)])
+        assert found and (found["id"], found["title"]) == ("p3-stk2", "§ 3, stk. 2")
+        assert text_of(page, "p3-stk2-nr4") == "4) ferske enge og biologiske overdrev,\n\n"
+        last_number = section(page, "p3-stk2-nr4")
+        both = section_for_spans(page, [(last_number["start"], end)])
+        assert both and both["id"] == "p3-stk2"
+
+    def test_list_without_anchors_loses_its_bullets_and_stays_in_the_subsection(self, build: Path) -> None:
+        snippet = build / "tekst/dok/lta-2024-927.md"
+        source = snippet.read_text(encoding="utf-8")
+        snippet.write_text(re.sub(r' id="p3-stk2-nr\d"', "", source), encoding="utf-8")
+        text = text_of(build_law_page(build, "lta-2024-927"), "p3-stk2")
+        assert "\n\n1) heder,\n\n2) moser" in text and "når sådanne naturtyper" in text
+
 
 class TestValidation:
     def damage(self, build: Path, old: str, new: str) -> list[str]:
@@ -124,6 +143,14 @@ class TestValidation:
     def test_id_in_front_of_another_text(self, build: Path) -> None:
         misses = self.damage(build, "Loven gælder for alle dele", "Loven gælder ikke for alle dele")
         assert misses == ["#p1-stk1 is followed by another text in the built page"]
+
+    def test_clause_after_a_list_differs_in_the_built_page(self, build: Path) -> None:
+        built = build / "site/dok/lta-2024-927/index.html"
+        source = built.read_text(encoding="utf-8")
+        built.write_text(source.replace("når sådanne", "hvis sådanne"), encoding="utf-8")
+        with pytest.raises(AnchorMismatch) as caught:
+            build_law_page(build, "lta-2024-927")
+        assert caught.value.misses == ["#p3-stk2 is followed by another text in the built page"]
 
     def test_page_that_does_not_show_the_text(self, build: Path) -> None:
         source = build / "docs/dok/lta-2014-433.md"
