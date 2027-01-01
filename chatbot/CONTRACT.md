@@ -65,6 +65,23 @@ chatbot/
   normalised search, used as a fallback when locators are missing).
 - `deep_link(site_url, page_url, id) -> str`: absolute URL; fragment percent-encoded if non-ASCII.
 
+### Legoleze law texts (`legalbot.legoleze`)
+
+`python -m legalbot.legoleze --build <legoleze/web/build> --corpus corpus/legoleze-200.tsv --out
+build/anchor_map.json [--site-url URL] [--max-failed 0.02]` writes the same schema, with these differences:
+
+- `text` is an H1 `# <short title> (<number> af <date>)` plus the snippet `tekst/dok/<id>.md` as plain
+  text. Footnote marks are left out of the sentences; each footnote is a section of its own (`fn:n1`).
+- Subsections, numbers and letters (`<span id="p1-stk2">`) are sections below their paragraph, so a
+  paragraph section with subsections holds only its heading line. The text before the first heading is `tekst`.
+- `sections[].title` is the locator to show: `§ 1, stk. 2, nr. 1`; `Lov nr. 347 af 6. juni 1991, § 3` for
+  the commencement provisions of an amending act. Two sections may share a title (`p5` and `p5-stk1` are
+  both `§ 5` when the paragraph has one subsection).
+- `pages[].act` is `{"short_title", "document_type", "number", "date"}`; ingest also sends it as
+  model-visible `custom_metadata`.
+- `failed` maps each text left out to its reasons. Ids and texts are checked against the built HTML,
+  not against `search.json`.
+
 ## 2. Anchor store (`build/anchor_store.json`, written by ingest, read by BFF)
 
 ```json
