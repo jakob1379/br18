@@ -136,6 +136,10 @@ to every page on its way out; the site's files are not changed. The CSP allows t
 > and no limit. It listens on `127.0.0.1` only. Never put it, or a BFF that uses it, behind a proxy,
 > a tunnel or any address other people can reach.
 
+The stand-in refuses a `Host` other than `127.0.0.1` or `localhost` and a body that is not
+`application/json`, so a web page cannot use it. It writes `@` as `(at)`, because `claude -p` would
+otherwise read the file named after it.
+
 Questions and the retrieved law text are sent to Anthropic. Embeddings and rerank stay fake.
 
 ### Evaluate
@@ -151,7 +155,10 @@ BFF_URL=http://127.0.0.1:8787 uv run python eval/run.py --out build/eval/results
 uv run python eval/grade.py --results build/eval/results.json --anchor-map <data>/anchor_map.json
 ```
 
-The grade checks the cited provision, refusals, links and length, not the wording of the answer.
+The grade checks the cited provision, refusals, links and length, not the wording of the answer. An
+answer counts as a refusal when its first sentence is one; where a refusal is expected, it must also
+state no figure that the question does not hold. Read the answers to those nine questions yourself: a
+claim in words after the refusal is not caught.
 
 ### Tests
 
@@ -375,7 +382,7 @@ Points that are easy to get wrong:
 
 ## Test matrix
 
-Counts as of the last full run: `uv run pytest -q` → **1034 passed** (including the browser smoke
+Counts as of the last full run: `uv run pytest -q` → **1065 passed** (including the browser smoke
 test); `npm test` in `ui/` → **34 passed**. `ruff check`, `ruff format --check` and `mypy --strict` are clean
 on src, scripts and tests.
 
@@ -396,9 +403,9 @@ on src, scripts and tests.
 | `test_deploy.py` | 4 | `env.example` ↔ `compose.yaml` ↔ `legalbot.settings` |
 | `test_chat_ui.py` | 4 | The window under `/chat/`: headers, framing, and every other path still the BFF's |
 | `test_serve_static.py` | 9 | The file server: loader tag once per page, CSP, nothing outside the site |
-| `test_legoleze.py` | 16 | Anchor map of real law texts against their built pages |
-| `test_claude_llm.py` | 4 | Claude stand-in, with the `claude` call replaced |
-| `test_eval.py` | 8 | Grader, search check and runner against the mock stack |
+| `test_legoleze.py` | 19 | Anchor map of real law texts against their built pages |
+| `test_claude_llm.py` | 10 | Claude stand-in, with the `claude` call replaced |
+| `test_eval.py` | 30 | Grader, search check and runner against the mock stack |
 | `test_ui_smoke.py` | 1 | Runs `ui/tests/smoke.mjs` (22 checks) in Chromium against the strict build with the production CSP and the BFF (`UPSTREAM_MODE=mock`), site and window on two origins: streaming, stop, citations, instant navigation and highlight, kept conversation, failures, injected XSS, theme, 360 px. Skips without Node, `CHROMIUM_PATH` or the built window unless `LEGALBOT_REQUIRE_SMOKE=1` |
 | `test_golden.py` | 3 | Golden-set anchors exist; runner |
 | `ui/src/**/*.test.*` | 34 | SSE parser, event handling, link rule, rendering of answers and citations against hostile text (vitest, no browser) |
