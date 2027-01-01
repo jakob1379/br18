@@ -140,7 +140,10 @@ The stand-in refuses a `Host` other than `127.0.0.1` or `localhost` and a body t
 `application/json`, so a web page cannot use it. It writes `@` as `(at)`, because `claude -p` would
 otherwise read the file named after it.
 
-Questions and the retrieved law text are sent to Anthropic. Embeddings and rerank stay fake.
+Questions and the retrieved law text are sent to Anthropic. Embeddings and rerank stay fake. Your
+hooks, plugins and instruction files are not loaded, but the CLI also tells the model the e-mail address
+of the login; the stand-in tells the model never to repeat it, which is no guarantee. Each call
+writes a `CLAUDE CALL` line to `<data>/logs/models.log`.
 
 ### Evaluate
 
@@ -253,7 +256,8 @@ Each step exists because a simpler approach was verified to fail in the WeKnora/
    ancestor (a chunk with § 3 and § 3.1–3.2 links to § 3), never the page root unless its own text
    dominates.
 5. Within the located span, the section holding the *claim* (the sentence before the tag) wins when
-   it matches distinctively (IDF-weighted word overlap with a margin); otherwise rule 4 applies.
+   it matches distinctively (IDF-weighted word overlap with a margin). Otherwise the one provision the
+   claim names ("§ 13, stk. 3") wins when the span holds it; otherwise rule 4 applies.
 6. A tag that resolves nowhere gets no link and becomes `[kilde ikke tilgængelig]` in `done.answer`.
 
 The chat window's loader highlights the cited section: a heading with its content up to the next
@@ -382,7 +386,7 @@ Points that are easy to get wrong:
 
 ## Test matrix
 
-Counts as of the last full run: `uv run pytest -q` → **1072 passed** (including the browser smoke
+Counts as of the last full run: `uv run pytest -q` → **1084 passed** (including the browser smoke
 test); `npm test` in `ui/` → **35 passed**. `ruff check`, `ruff format --check` and `mypy --strict` are clean
 on src, scripts and tests.
 
