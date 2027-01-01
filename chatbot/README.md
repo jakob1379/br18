@@ -399,7 +399,7 @@ on src, scripts and tests.
 |---|---:|---|
 | `test_precision_real.py` | 472 | Real WeKnora v0.9.1 MSA chunks (expected anchors by hand) + property tests on random pages |
 | `test_bff.py` | 162 | BFF in-process: event translation, citations, abuse limits, tokens, headers, `/v1` |
-| `test_resolver.py` | 118 | Tag scanning, resolution order, streaming rewrite |
+| `test_resolver.py` | 123 | Tag scanning, resolution order, streaming rewrite |
 | `test_markdown.py` | 62 | Link-safe streaming markdown rewrite: only docs links survive, none split across frames |
 | `test_anchors.py` | 52 | Real Zensical build of the corpus, heading scanner |
 | `test_weknora.py` | 36 | SSE parsing, envelopes, API-key and embed clients (`httpx.MockTransport`) |
