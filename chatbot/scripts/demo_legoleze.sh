@@ -44,15 +44,13 @@ BUILD="${BUILD:+$(realpath -m -- "$BUILD")}"
 CORPUS="$(realpath -m -- "$CORPUS")"
 DATA="$(realpath -m -- "$DATA")"
 LITE_BIN="${LITE_BIN:+$(realpath -m -- "$LITE_BIN")}"
-CHAT_UI_DIR="${CHAT_UI_DIR:+$(realpath -m -- "$CHAT_UI_DIR")}"
+CHAT_UI_DIST="$(realpath -m -- "${CHAT_UI_DIST:-$ROOT/ui/dist}")"
 
-# The CLI of the legoleze anchor-map command: --build --corpus --site-url --out.
-readonly ANCHORS_MODULE="${ANCHORS_MODULE:-legalbot.legoleze_anchors}"
 readonly SITE_PORT="${SITE_PORT:-8000}" WEKNORA_PORT="${WEKNORA_PORT:-8080}"
 readonly MODEL_PORT="${MODEL_PORT:-8090}" BFF_PORT="${BFF_PORT:-8787}"
 readonly CHAT_STANDIN="${CHAT_STANDIN:-fake}"
 readonly SITE_URL="http://127.0.0.1:$SITE_PORT/" ORIGIN="http://127.0.0.1:$SITE_PORT"
-readonly WEKNORA_URL="http://127.0.0.1:$WEKNORA_PORT"
+readonly WEKNORA_URL="http://127.0.0.1:$WEKNORA_PORT" BFF_ORIGIN="http://127.0.0.1:$BFF_PORT"
 readonly LOGS="$DATA/logs" SECRETS="$DATA/secrets" UNITS="$DATA/units"
 PREFIX="legalbot-$(printf '%s' "$DATA" | cksum | cut -d' ' -f1)"
 readonly PREFIX
@@ -157,10 +155,11 @@ step_start() {
   fi
 
   log "WeKnora Lite on $WEKNORA_URL"
+  # WeKnora knows no Danish locale; an unknown value goes into its prompts as written.
   EDITION=lite DB_DRIVER=sqlite DB_PATH="$DATA/lite-data/weknora.db" RETRIEVE_DRIVER=sqlite \
     STREAM_MANAGER_TYPE=memory STORAGE_TYPE=local LOCAL_STORAGE_BASE_DIR="$DATA/lite-data/files" \
     SERVER_HOST=127.0.0.1 SERVER_PORT="$WEKNORA_PORT" GIN_MODE=release LOG_LEVEL=info ENV_FILE=/dev/null \
-    WEKNORA_LANGUAGE=en-US JWT_SECRET="$(secret jwt 32)" SYSTEM_AES_KEY="$(secret aes 16)" \
+    WEKNORA_LANGUAGE=Danish JWT_SECRET="$(secret jwt 32)" SYSTEM_AES_KEY="$(secret aes 16)" \
     SYSTEM_SIGNING_KEY="$(secret signing 32)" SSRF_WHITELIST="$(model_hosts)" \
     launch weknora env -C "$lite_dir" "$LITE_BIN"
   wait_http "$WEKNORA_URL/health" weknora 180
@@ -228,7 +227,7 @@ step_ingest() {
   [[ -f $CORPUS ]] || die "corpus list $CORPUS not found"
   load_ids
   log "Anchor map for $(basename "$CORPUS")"
-  py -m "$ANCHORS_MODULE" --build "$BUILD" --corpus "$CORPUS" --site-url "$SITE_URL" --out "$DATA/anchor_map.json"
+  py -m legalbot.legoleze --build "$BUILD" --corpus "$CORPUS" --site-url "$SITE_URL" --out "$DATA/anchor_map.json"
   log "Ingest (restart a running BFF afterwards: it reads the store at start)"
   WEKNORA_BASE_URL="$WEKNORA_URL" WEKNORA_INGEST_KEY="$(<"$SECRETS/ingest.key")" \
     py -m legalbot.ingest --anchor-map "$DATA/anchor_map.json" --store "$DATA/anchor_store.json" \
@@ -239,6 +238,8 @@ step_serve() {
   need_build
   load_ids
   [[ -f $DATA/anchor_store.json ]] || die "no anchor store: run --steps ingest first"
+  [[ -f $CHAT_UI_DIST/legalbot.js ]] \
+    || die "no built chat window in $CHAT_UI_DIST: run npm ci && npm run build in chatbot/ui"
   require_free_port "$SITE_PORT"
   require_free_port "$BFF_PORT"
   secret bff 32 >/dev/null
@@ -246,24 +247,24 @@ step_serve() {
   local csp="$DATA/csp-$BFF_PORT.caddy"
   if [[ ! -s $csp || $BUILD/site/search.json -nt $csp ]]; then
     log "Hashing the site's inline scripts for the CSP (minutes for the full site)"
-    py scripts/csp_header.py --site "$BUILD/site" --out "$csp" --connect-src "http://127.0.0.1:$BFF_PORT"
+    py scripts/csp_header.py --site "$BUILD/site" --out "$csp" --connect-src "$BFF_ORIGIN"
   fi
 
-  [[ -n ${CHAT_TAG:-} ]] || log "WARNING: CHAT_TAG is not set: the site is served without a chat window"
   launch site uv run --quiet python scripts/serve_static.py "$SITE_PORT" --bind 127.0.0.1 \
-    --directory "$BUILD/site" --chat-dir "${CHAT_UI_DIR:-}" --csp "$csp"
+    --directory "$BUILD/site" --csp "$csp" \
+    --chat-tag "<script src=\"$BFF_ORIGIN/chat/legalbot.js\" defer></script>"
 
   UPSTREAM_MODE=apikey WEKNORA_BASE_URL="$WEKNORA_URL" WEKNORA_API_KEY="$(<"$SECRETS/chat.key")" \
     WEKNORA_AGENT_ID="$WEKNORA_AGENT_ID" WEKNORA_KB_ID="$WEKNORA_KB_ID" \
-    ANCHOR_STORE="$DATA/anchor_store.json" DOCS_SITE_URL="$SITE_URL" ALLOWED_ORIGINS="$ORIGIN" \
-    BFF_SECRET="$(secret bff 32)" RATE_PER_MIN="${RATE_PER_MIN:-30}" RATE_PER_DAY="${RATE_PER_DAY:-500}" \
+    ANCHOR_STORE="$DATA/anchor_store.json" DOCS_SITE_URL="$SITE_URL" ALLOWED_ORIGINS="$ORIGIN,$BFF_ORIGIN" \
+    CHAT_UI_DIST="$CHAT_UI_DIST" BFF_SECRET="$(secret bff 32)" RATE_PER_MIN="${RATE_PER_MIN:-30}" RATE_PER_DAY="${RATE_PER_DAY:-500}" \
     MAX_STREAMS_PER_IP="${MAX_STREAMS_PER_IP:-4}" \
-    launch bff uv run --quiet uvicorn legalbot.bff.app:app --host 127.0.0.1 --port "$BFF_PORT" \
+    launch bff uv run --quiet uvicorn legalbot.chat_ui:app --host 127.0.0.1 --port "$BFF_PORT" \
     --no-server-header --no-proxy-headers
 
   wait_http "${SITE_URL}search.json" site
-  wait_http "http://127.0.0.1:$BFF_PORT/healthz" bff
-  log "Site: $SITE_URL   BFF: http://127.0.0.1:$BFF_PORT"
+  wait_http "$BFF_ORIGIN/chat/legalbot.js" bff
+  log "Site: $SITE_URL   BFF: $BFF_ORIGIN"
 }
 
 step_stop() {
