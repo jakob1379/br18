@@ -654,14 +654,14 @@ class KundgjortTest(unittest.TestCase):
         self.assertEqual(kundgjort(), ("2023-03-08", "Lovtidende A"))
         self.assertEqual(kundgjort(AnnouncedIn="Ministerialtidende", DiesEdicti="2023-03-07"), ("2023-03-07", "Ministerialtidende"))
         self.assertEqual(kundgjort(DiesEdicti="2023-03-06", Republished=""), ("2023-03-06", "Lovtidende A"))
-        self.assertEqual(kundgjort(DiesEdicti="2023-03-10"), ("2023-03-10", "Lovtidende A"))
 
     def test_upaalidelig_dag_vises_ikke(self) -> None:
         sager = [
             {"bekendtgjort": "19670526", "DiesSigni": "1967-05-18", "DiesEdicti": "2015-03-04"},
             {"bekendtgjort": ""},
             {"DiesEdicti": "2023-03-05"},
-            {"DiesEdicti": "2023-03-11"},
+            {"DiesEdicti": "2023-03-09"},
+            {"DiesEdicti": "2023-03-10"},
             {"Republished": "Ja"},
             {"AnnouncedIn": "Retsinformation"},
             {"AnnouncedIn": ""},
@@ -684,7 +684,7 @@ class KundgjortTest(unittest.TestCase):
 
         ret_xml("lta-2015-1369", "DiesSigni", "2015-08-25")
         ret_xml("lta-2022-341", "DiesEdicti", "2022-03-23")
-        eksport = {"B20150136905": "20151203", "A20250164130": "20251213", "A20220034130": ""}
+        eksport = {"B20150136905": "20151203", "A20250164130": "20251215", "A20220034130": ""}
         ret_linjer(data / "intermediate/corpus/eksport/lta.jsonl", lambda p: p.update({"BekendtgørelsesDato": eksport.get(p["ACCN"], p["BekendtgørelsesDato"])}))
         sider, _ = generate.saml(indlaes(data))
 

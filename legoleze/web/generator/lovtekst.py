@@ -104,7 +104,7 @@ def er_vist(afsnit_: str) -> bool:
 def kundgjort(fil: Path, bekendtgjort: str) -> tuple[str, str] | None:
     """Dag og tidende for kundgørelsen. DiesEdicti følger den seneste udgivelse, så den vises kun, når eksportens første dag er den samme.
 
-    Fra 2021 er eksportens dag oftest dagen efter DiesEdicti. Derfor må de to ligge op til 2 dage fra hinanden, og derfor vises DiesEdicti.
+    Fra 2021 er eksportens dag oftest dagen efter DiesEdicti. Derfor må den ligge op til 2 dage efter, og derfor vises DiesEdicti. Ligger den før, er DiesEdicti dagen for en senere udgivelse.
     """
     if not bekendtgjort:
         return None
@@ -115,7 +115,7 @@ def kundgjort(fil: Path, bekendtgjort: str) -> tuple[str, str] | None:
     tidende, dag = (meta.findtext(tag, "").strip() for tag in ("AnnouncedIn", "DiesEdicti"))
     if not (tidende.startswith("Lovtidende") or tidende == "Ministerialtidende") or not dag:
         return None
-    if meta.findtext("Republished") == "Ja" or abs((date.fromisoformat(dag) - date.fromisoformat(bekendtgjort)).days) > 2:
+    if meta.findtext("Republished") == "Ja" or not 0 <= (date.fromisoformat(bekendtgjort) - date.fromisoformat(dag)).days <= 2:
         return None
     return dag, tidende
 
