@@ -1,7 +1,10 @@
 from __future__ import annotations
 
+import contextlib
 import gzip
+import io
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -742,6 +745,21 @@ class BygningTest(unittest.TestCase):
         for navn in former:
             with self.subTest(navn):
                 self.assertIn(f"dok/{navn}.md:", meldt)
+
+    def test_ukendt_ordpar_ved_linjeskifttegn_meldes_med_dokument_og_dele(self) -> None:
+        data = ny_mappe() / "data"
+        shutil.copytree(FIXTURE, data)
+
+        self.assertNotIn("Ukendte ordpar", self.generator_svar(data))
+        tabel = f"<Table><Tr>{celle(exitus('ord¬ord'))}</Tr></Table>"
+        xml = f"<Dokument><DokumentIndhold>{exitus('Ved¬den lejlighed, på¬den dag, syg¬dom¬men, Stk¬2 og en¬to¬tre.')}{tabel}</DokumentIndhold></Dokument>"
+        (data / "intermediate/corpus/xml/lta/2014-1249.xml.gz").write_bytes(gzip.compress(xml.encode()))
+        self.assertIn("Ukendte ordpar ved ¬ i lovteksten: 2\n  lta-2014-1249: Ved¬den, en¬to¬tre\n", self.generator_svar(data))
+
+    def generator_svar(self, data: Path) -> str:
+        with contextlib.redirect_stdout(io.StringIO()) as svar:
+            generate.main(str(data), str(ny_mappe()))
+        return svar.getvalue()
 
     def test_to_sider_med_samme_filnavn_viser_hver_sin_lovtekst(self) -> None:
         sider, uddrag = generate.saml(indlaes(FIXTURE))

@@ -62,6 +62,21 @@ HELE_ORD = (
 )
 MELLEM_HELE_ORD = re.compile("|".join([*(rf"(?<=\b{v})¬+(?={h}\b)" for v, h in map(str.split, HELE_ORD)), r"(?<=[a-zæøå])¬+(?=[a-z]\))"]))
 ORDDELING = re.compile(r"(?<=[a-zæøå])¬+(?=[a-zæøå])")
+DELT_ORD = re.compile(rf"[\w-]+(?:{ORDDELING.pattern}[\w-]+)+")
+ET_ORD = {
+    "afledes", "alvorlig", "anmodning", "ansøgningen", "anvendelse", "barnet", "besiddelse", "bestemmelse", "betaling",
+    "bygnings", "bødepåstande", "bødevedtagelse", "Danmark", "diagnosticeret", "domfældte", "Efterretningstjeneste",
+    "ekspertise", "ekspropriationen", "eltransmissionsanlæg", "epigenetiske", "erhvervsevnetabserstatning",
+    "Erhvervssygdoms-udvalget", "erstatningsbegrundende", "forbindelse", "forhold", "forholdet", "forslag", "frafaldes",
+    "fravigelse", "funktionsbegrænsninger", "færdselslovens", "helbredsmæssige", "herunder", "immunosuppression",
+    "institution", "international", "kommissionsmedlemmer", "Kriminalforsorgen", "Kriminalforsorgens", "kroppens",
+    "kræftlidelser", "Lovforslagets", "medfør", "medregne", "medsendes", "mennesker", "miljøbeskyttelse",
+    "normalbefolknin-gen", "offentliggjorte", "områder", "opholdskommune", "oplysningerne", "oversteg", "overstiger",
+    "overtrædelse", "personlige", "politidirektøren", "politikredsen", "reglerne", "retningslinjer", "retskendelse",
+    "sagen", "sammenhæng", "situation", "skadens", "statsadvokaten", "straffesagen", "strafforfølgningens", "sygdommen",
+    "sædelighedsforbrydelse", "tankanlæg", "testi-kelkræft", "tidsubestemte", "tilfælde", "tilsvarende",
+    "tjenestemandslignende", "ubetinget", "udlændingelovens", "underrettet", "varetægtsfængslet", "vejbyggelinje",
+}
 MELLEMRUM_EFTER_NOTE = re.compile(r"((?:\[\^n\d+\]|</small>)(?:<\w+>)*) +(?=(?:<\w+>)*(?:[.,;:!?)«]|&#93;)(?!\.\.))")
 BINDEORD = r"(?:af|angående|for|med|mellem|og|om|samt|til|ved|vedrørende)"
 FORTSAETTELSE = re.compile(rf"(?:{BINDEORD}|{BINDEORD.upper()})\b")
@@ -74,7 +89,7 @@ ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate(["første", "anden", "tredje"
 def afsnit(data: Data, id: str) -> str:
     post = data.tekst.get(id)
     kilde = data.dokumenter[id]["kilder"][0]
-    tekst = omsaet(data.rod / post["xml"], id, kilde) if post else ""
+    tekst = omsaet(data.rod / post["xml"], id, kilde, data.ukendte_par) if post else ""
     if tekst and len(tekst) <= MAKS_TEGN:
         return f"{OVERSKRIFT}\n\n{tekst}"
     grund = FOR_LANG if tekst else INGEN_TEKST if post else IKKE_HENTET
@@ -110,7 +125,7 @@ def uddrag(afsnit_: str, fra: str) -> tuple[str, str]:
     return f'{OVERSKRIFT}\n\n--8<-- "{fra}"', afsnit_.removeprefix(f"{OVERSKRIFT}\n\n")
 
 
-def omsaet(fil: Path, id: str, kilde: str) -> str:
+def omsaet(fil: Path, id: str, kilde: str, ukendte_par: dict[str, list[str]]) -> str:
     rod = ElementTree.fromstring(gzip.decompress(fil.read_bytes()))
     layoutparagraffer = pak_layouttabeller_ud(rod)
     titler, linjer = nummerlinjer(rod)
@@ -120,6 +135,8 @@ def omsaet(fil: Path, id: str, kilde: str) -> str:
     omsaetter.ukendte |= {barn.tag for blad in rod.iter() if blad.tag in ("Char", "Explicatus") for barn in blad}
     if omsaetter.ukendte:
         raise SystemExit(f"Ukendt element i lovteksten: {', '.join(sorted(omsaetter.ukendte))} i dokumentet {id}")
+    if omsaetter.ukendte_par:
+        ukendte_par[id] = omsaetter.ukendte_par
     noter = [f"[^n{nummer}]: {note}" for nummer, note in enumerate(omsaetter.noter, 1)]
     figurer = [f"Figurer er ikke medtaget. Se dem på {md.kilde(kilde, 'Retsinformation')}."] if omsaetter.har_figurer else []
     ud = "\n\n".join([*figurer, *filter(None, blokke), *([FODNOTER_HER] if noter else []), *noter])
@@ -385,6 +402,7 @@ class Omsaetter:
         self.noter: list[str] = []
         self.ankre: Counter[str] = Counter()
         self.ukendte: set[str] = set()
+        self.ukendte_par: list[str] = []
         self.ikraft = 0
         self.over = [(2, 2)]
         self.grund = 2
@@ -467,12 +485,14 @@ class Omsaetter:
 
         Ellers er ¬ et orddelingstegn mellem to små bogstaver, undtagen mellem ordparrene i HELE_ORD og før et listemærke som d).
 
-        HELE_ORD er alle de par, de hentede tekster har. Et ukendt par samles: "for hold" for "forhold" ville ændre meningen ubemærket.
+        HELE_ORD og ET_ORD er alle de par, de hentede tekster har. Et ukendt par samles og meldes, når siderne er skrevet.
         """
         if e.tag == "Char":
             tekst = esc(e.text)
-            if not raa:
-                tekst = ORDDELING.sub("", MELLEM_HELE_ORD.sub(" ", tekst))
+            if not raa and "¬" in tekst:
+                tekst = MELLEM_HELE_ORD.sub(" ", tekst)
+                self.ukendte_par += [par for par in DELT_ORD.findall(tekst) if ORDDELING.sub("", par) not in ET_ORD]
+                tekst = ORDDELING.sub("", tekst)
             tekst = tekst.replace("¬", "<br>")
             for format_, tag in FORMATER.items():
                 if tekst.strip() and format_ in e.get("formaChar", ""):
