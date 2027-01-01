@@ -42,7 +42,7 @@
   "id": "q04",
   "type": "answerable",
   "kind": "deadline",
-  "question": "Hvor hurtigt skal jeg have svar, når jeg har søgt om aktindsigt hos en kommune?",
+  "question": "Jeg har søgt en kommune om aktindsigt i en sag, jeg ikke selv er part i. Hvor hurtigt skal jeg have svar?",
   "doc": "lta-2020-145",
   "anchors": [
    "p36",
@@ -55,7 +55,7 @@
   "id": "q05",
   "type": "answerable",
   "kind": "appeal",
-  "question": "Hvor kan jeg klage, hvis jeg får nej til aktindsigt?",
+  "question": "Jeg har fået nej til aktindsigt i en sag, jeg ikke selv er part i. Hvor kan jeg klage?",
   "doc": "lta-2020-145",
   "anchors": [
    "p37",
@@ -68,7 +68,7 @@
   "id": "q06",
   "type": "answerable",
   "kind": "deadline",
-  "question": "Hvor længe må klageinstansen være om at behandle min klage over et afslag på aktindsigt?",
+  "question": "Jeg har klaget over et afslag på aktindsigt i en sag, jeg ikke selv er part i. Hvor længe må klageinstansen være om at behandle klagen?",
   "doc": "lta-2020-145",
   "anchors": [
    "p37",
@@ -111,6 +111,7 @@
   "doc": "lta-2017-1002",
   "anchors": [
    "p2",
+   "p2-stk2-nr2",
    "p2-stk2"
   ],
   "quote": "3 måneders varsel til fratræden ved en måneds udgang efter 6 måneders ansættelse.",
@@ -120,7 +121,7 @@
   "id": "q10",
   "type": "answerable",
   "kind": "limit",
-  "question": "Får jeg ekstra penge, hvis jeg bliver opsagt efter 12 år i samme firma?",
+  "question": "Får jeg ekstra penge, hvis jeg som funktionær bliver opsagt efter 12 år i samme firma?",
   "doc": "lta-2017-1002",
   "anchors": [
    "p2a",
@@ -146,7 +147,7 @@
   "id": "q12",
   "type": "answerable",
   "kind": "limit",
-  "question": "Hvor stort et indskud som sikkerhed må udlejeren forlange, når jeg lejer en lejlighed?",
+  "question": "Hvor stort et indskud som sikkerhed må en privat udlejer forlange, når jeg lejer en lejlighed?",
   "doc": "lta-2022-341",
   "anchors": [
    "p59",
@@ -205,7 +206,7 @@
    "p60-stk1"
   ],
   "quote": "skal være indgivet skriftligt, inden 4 uger efter at afgørelsen er meddelt.",
-  "answer": "Klagen skal indgives skriftligt inden 4 uger efter, at afgørelsen er meddelt."
+  "answer": "Klagen skal indgives skriftligt inden 4 uger efter, at afgørelsen er meddelt; er afgørelsen offentligt bekendtgjort, regnes fristen fra bekendtgørelsen."
  },
  {
   "id": "q17",
@@ -241,10 +242,11 @@
   "doc": "lta-2025-1184",
   "anchors": [
    "p19",
-   "p19-stk1"
+   "p19-stk1",
+   "p19-stk2-nr2"
   ],
   "quote": "Vil forbrugeren udøve sin fortrydelsesret, skal forbrugeren inden 14 dage benytte den i § 20 angivne fremgangsmåde",
-  "answer": "Inden 14 dage (30 dage for individuelle pensionsordninger)."
+  "answer": "Inden 14 dage, for en vare regnet fra den dag, du får den (30 dage for individuelle pensionsordninger)."
  },
  {
   "id": "q20",
@@ -289,14 +291,14 @@
   "id": "q23",
   "type": "answerable",
   "kind": "condition",
-  "question": "Min mand og jeg har boet hver for sig i lang tid på grund af skænderier. Hvornår kan jeg kræve skilsmisse?",
+  "question": "Min mand og jeg har boet hver for sig på grund af skænderier, men vi er ikke separeret. Hvor længe skal vi have levet adskilt, før jeg alene af den grund har ret til skilsmisse?",
   "doc": "lta-2026-663",
   "anchors": [
    "p32",
    "p32-stk1"
   ],
   "quote": "En ægtefælle har ret til skilsmisse, når ægtefællerne på grund af uoverensstemmelser har levet adskilt i de sidste 2 år.",
-  "answer": "Når I på grund af uoverensstemmelser har levet adskilt i de sidste 2 år."
+  "answer": "I 2 år. Skilsmisse kan dog også fås efter 6 måneders separation, eller hvis I er enige om det."
  },
  {
   "id": "q24",
@@ -387,7 +389,7 @@
    "p10-stk1"
   ],
   "quote": "Erstatning er betinget af, at lovovertrædelsen er anmeldt til politiet inden 72 timer",
-  "answer": "Inden 72 timer, og du skal kræve erstatning under en eventuel straffesag."
+  "answer": "Inden 72 timer, og du skal kræve erstatning under en eventuel straffesag. Fristen kan fraviges, hvis forholdene taler for det."
  },
  {
   "id": "q31",
@@ -400,7 +402,7 @@
    "p13-stk3"
   ],
   "quote": "Klage skal være indgivet inden et år efter, at forholdet er begået.",
-  "answer": "Klagen skal indgives inden et år efter forholdet."
+  "answer": "Klagen skal indgives inden et år efter forholdet; Ombudsmanden kan i særlige tilfælde forlænge fristen."
  },
  {
   "id": "q32",
@@ -458,14 +460,14 @@
   "id": "q36",
   "type": "answerable",
   "kind": "amount",
-  "question": "Hvad koster et pas til mit barn på 10 år?",
+  "question": "Hvad koster selve udstedelsen af et pas til mit barn på 10 år?",
   "doc": "lta-2026-1024",
   "anchors": [
    "p4a",
    "p4a-stk5"
   ],
   "quote": "For udstedelse af pas til personer, der er under 18 år, betales 150 kr.",
-  "answer": "150 kr."
+  "answer": "150 kr. Optages der digitalt fingeraftryk, betales desuden en afgift for det."
  },
  {
   "id": "q37",
