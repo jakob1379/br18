@@ -22,8 +22,8 @@ def ny_mappe() -> Path:
     return Path(tempfile.mkdtemp(dir=_midlertidig.name))
 
 
-def byg(data: Path, ud: Path) -> subprocess.CompletedProcess[str]:
-    return subprocess.run(["bash", str(WEB / "build.sh"), str(data), str(ud)], capture_output=True, text=True, timeout=300)
+def byg(data: Path, ud: Path, web: Path = WEB) -> subprocess.CompletedProcess[str]:
+    return subprocess.run(["bash", str(web / "build.sh"), str(data), str(ud)], capture_output=True, text=True, timeout=300)
 
 
 @cache

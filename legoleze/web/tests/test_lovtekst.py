@@ -1,7 +1,10 @@
 from __future__ import annotations
 
+import contextlib
 import gzip
+import io
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -12,6 +15,7 @@ from byg import (
     FIXTURE,
     WEB,
     artikel,
+    byg,
     byg_aendret,
     bygget,
     dokumenter,
@@ -230,6 +234,29 @@ class AfsnitTest(unittest.TestCase):
         for titel in ("Den lovgivning som overenskomsten finder anvendelse på", "Den valuta, som anvendes", "Generelle kriterier for CIU'er", "Borgeren skal medvirke"):
             with self.subTest(titel):
                 self.assertEqual(overskrifter(afsnit(exitus("Artikel 5", ex="Center") + exitus(titel, ex="Center"))), [(2, f"Artikel 5 – {titel}")])
+
+    def test_hel_linje_i_fed_eller_kursiv_er_nummerets_titel_trods_punktum_citat_og_laengde(self) -> None:
+        def char(tekst_: str, format_: str) -> str:
+            return f'<Char formaChar="{format_}">{tekst_}</Char>'
+
+        langt = "Foranstaltninger" + " og tilsyn" * 20
+        for titel, format_, tag in (
+            ("Forbud mod forskelsbehandling.", "Italic", "em"), ("For alle virksomheder:", "Bold", "strong"), ("»Caching«", "Bold", "strong"), (langt, "Italic", "em"),
+        ):
+            with self.subTest(titel):
+                ud = afsnit(exitus("Artikel 8.") + exitus_af(f"<Linea>{char(titel, format_)}</Linea>"))
+                self.assertEqual(overskrifter(ud), [(2, f"Artikel 8. – <{tag}>{titel}</{tag}>")])
+        for navn, linje in {
+            "kun første ord": char("Forbud", "Italic") + char(" gælder ikke.", ""),
+            "fed og kursiv hver for sig": char("Forbud", "Italic") + char(" gælder ikke.", "Bold"),
+            "enhed": char("RM.", "Italic"),
+            "fortsætter": char("PLACERING AF MATERIEL,", "Bold"),
+            "citat": char("»Caching«", ""),
+            "lang": char(langt, ""),
+            "kun en fodnote": f"<Nota><Explicatus>1)</Explicatus>{exitus('Forbud mod forskelsbehandling.')}</Nota>",
+        }.items():
+            with self.subTest(navn):
+                self.assertEqual(overskrifter(afsnit(exitus("Artikel 8.") + exitus_af(f"<Linea>{linje}</Linea>"))), [(2, "Artikel 8.")])
 
     def test_overskriftsnummer_er_en_overskrift_undtagen_underskrift_titelblad_og_saetninger(self) -> None:
         under = exitus("1.", "Overskriftsnummer1").replace("</Linea>", f"</Linea>{linea('Forhold')}")
@@ -450,6 +477,7 @@ class AfsnitTest(unittest.TestCase):
             ["Givet på Amalienborg, den 9. oktober 2022", segl, "MARGRETHE R.", "P.M.V.<br>E.B.<br>Jens &#42;Møller&#42;<br>Kontorchef", bilag_1],
         )
         self.assertEqual(dokument(sign.format("x") + subsign.format(" ") + "<PlaceOfSignature>x</PlaceOfSignature>"), ["Den 9. oktober 2022", segl, bilag_1])
+        self.assertEqual(dokument(sign.format("Rigsadvokaten") + subsign.format("Rigsadvokaten"))[2:], ["Rigsadvokaten", bilag_1])
         ny = f"<Aendring><AendringNyTekst><UnderskriftGruppe>{exitus('Ny tekst')}</UnderskriftGruppe></AendringNyTekst></Aendring>"
         self.assertEqual(dokument(sign.format("Bo Bo"), ny), ["> Ny tekst", "Den 9. oktober 2022", segl, "Bo Bo", bilag_1])
 
@@ -742,6 +770,67 @@ class BygningTest(unittest.TestCase):
         for navn in former:
             with self.subTest(navn):
                 self.assertIn(f"dok/{navn}.md:", meldt)
+
+    def test_build_sh_kender_ankrene_i_et_uddrag_og_stopper_ved_et_doedt_link(self) -> None:
+        rod = ny_mappe()
+        web, ud, lov = rod / "web", rod / "ud", f"dok/{LEJELOVEN}.md"
+        shutil.copytree(WEB, web, ignore=shutil.ignore_patterns(".venv", "build", "tests"))
+        (web / ".venv").symlink_to(WEB / ".venv")
+        (rod / "dk-regulering").symlink_to(WEB.parent / "dk-regulering")
+        link = web / "assets/link.md"
+        link.write_text(f"# Link\n\n[paragraf]({lov}#p2) [stykke]({lov}#p2-stk1)\n", encoding="utf-8")
+
+        resultat = byg(FIXTURE, ud, web)
+
+        self.assertEqual(resultat.returncode, 0, resultat.stdout + resultat.stderr)
+        self.assertNotIn("#p2 ", (ud / "docs" / lov).read_text(encoding="utf-8"))
+        for anker in ("p2", "p2-stk1"):
+            self.assertIn(f'id="{anker}"', side(ud, f"dok/{LEJELOVEN}"))
+            self.assertIn(f'href="../dok/{LEJELOVEN}/#{anker}"', artikel(ud, "link"))
+
+        with link.open("a", encoding="utf-8") as fh:
+            fh.write(f"\n[væk]({lov}#p2-vaek)\n")
+        resultat = byg(FIXTURE, ud, web)
+
+        self.assertNotEqual(resultat.returncode, 0)
+        self.assertRegex(re.sub(r"\x1b\[[\d;]*m", "", resultat.stdout + resultat.stderr), r"link\.md:5:")
+
+    def test_ny_lovtekst_vises_naar_der_bygges_igen_med_cachen(self) -> None:
+        rod = ny_mappe()
+        data, ud = rod / "data", rod / "ud"
+        shutil.copytree(FIXTURE, data)
+        fil, side_ = data / "intermediate/corpus/xml/lta/2014-1249.xml.gz", ud / "docs/dok/lta-2014-1249.md"
+
+        def byg_med(ord_: str) -> tuple[str, str]:
+            fil.write_bytes(gzip.compress(f"<Dokument><DokumentIndhold>{exitus(ord_)}</DokumentIndhold></Dokument>".encode()))
+            resultat = byg(data, ud)
+            self.assertEqual(resultat.returncode, 0, resultat.stderr)
+            return side_.read_text(encoding="utf-8"), tekst(artikel(ud, "dok/lta-2014-1249"))
+
+        markdown, vist = byg_med("qzxfoer")
+        self.assertIn("qzxfoer", vist)
+        (ud / ".cache/maerke").touch()
+        ny_markdown, vist = byg_med("qzxefter")
+
+        self.assertTrue((ud / ".cache/maerke").exists())
+        self.assertEqual(ny_markdown, markdown)
+        self.assertIn("qzxefter", vist)
+        self.assertNotIn("qzxfoer", vist)
+
+    def test_ukendt_ordpar_ved_linjeskifttegn_meldes_med_dokument_og_dele(self) -> None:
+        data = ny_mappe() / "data"
+        shutil.copytree(FIXTURE, data)
+
+        self.assertNotIn("Ukendte ordpar", self.generator_svar(data))
+        tabel = f"<Table><Tr>{celle(exitus('ord¬ord'))}</Tr></Table>"
+        xml = f"<Dokument><DokumentIndhold>{exitus('Ved¬den lejlighed, på¬den dag, syg¬dom¬men, Stk¬2 og en¬to¬tre.')}{tabel}</DokumentIndhold></Dokument>"
+        (data / "intermediate/corpus/xml/lta/2014-1249.xml.gz").write_bytes(gzip.compress(xml.encode()))
+        self.assertIn("Ukendte ordpar ved ¬ i lovteksten: 2\n  lta-2014-1249: Ved¬den, en¬to¬tre\n", self.generator_svar(data))
+
+    def generator_svar(self, data: Path) -> str:
+        with contextlib.redirect_stdout(io.StringIO()) as svar:
+            generate.main(str(data), str(ny_mappe()))
+        return svar.getvalue()
 
     def test_to_sider_med_samme_filnavn_viser_hver_sin_lovtekst(self) -> None:
         sider, uddrag = generate.saml(indlaes(FIXTURE))

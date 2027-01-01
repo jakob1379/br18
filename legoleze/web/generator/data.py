@@ -154,6 +154,7 @@ class Data:
         self.eu = {e["id"]: e for e in katalog["eu"]}
         self.tekst = {t["id"]: t for t in katalog["tekst"]}
         self.emner = {o["omraade"]: o for o in omraader}
+        self.ukendte_par: dict[str, list[str]] = {}
         self._kaldenavne = kaldenavne
         self._katalogkanter = katalog["edges"]
         # katalog_id på en ophævet retskilde kan pege på afløseren, som er en anden lov.
