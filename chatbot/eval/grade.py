@@ -21,6 +21,7 @@ SAMPLE, PASS_SHARE, MAX_MEDIAN_WORDS = 30, 0.9, 80
 
 LINK = re.compile(r"\]\(\s*<?([^)\s>]+)|((?:https?://|www\.)[^\s)\]<>\"']+)")
 FIGURE = re.compile(r"\d+(?:[.,]\d+)*")
+LABEL = re.compile(r"^(?:#+ *|\*\*)?kort svar\b[:*\s]*", re.IGNORECASE)
 OPENER = re.compile(r"^(?:(?:beklager|desværre|undskyld|nej)[.!]\s+)+", re.IGNORECASE)
 SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[A-ZÆØÅ§])|\n")
 SOURCES = r"(?:lovtekst(?:er|erne)|kilder(?:ne)?|tekster(?:ne)?|uddrag(?:ene)?|materialet)\b"
@@ -52,7 +53,7 @@ def anchor_ids(anchor_map: dict[str, Any]) -> dict[str, set[str]]:
 
 
 def first_paragraph(answer: str) -> str:
-    for block in re.split(r"\n\s*\n", answer.strip()):
+    for block in re.split(r"\n\s*\n", LABEL.sub("", answer.strip())):
         if not block.startswith("#"):
             return block
     return ""

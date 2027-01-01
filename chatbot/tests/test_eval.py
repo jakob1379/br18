@@ -94,6 +94,15 @@ def test_word_count_is_of_the_first_paragraph() -> None:
     assert _grade(ANSWERABLE, _record("q", answer))["words"] == 3
 
 
+@pytest.mark.parametrize(
+    "label", ["**Kort svar**\n\n", "**Kort svar**\n", "**Kort svar:** ", "## Kort svar\n\n"]
+)
+def test_the_label_of_the_short_answer_is_not_the_answer(label: str) -> None:
+    answer = f"{label}Det fremgår ikke af teksterne. Spørg en advokat.\n\nGrundlag."
+    graded = _grade(UNANSWERABLE, _record("q", answer))
+    assert graded["refused"] and graded["words"] == 8
+
+
 def test_refusal_is_required_where_expected() -> None:
     assert _grade(UNANSWERABLE, _record("q", "Det kan jeg ikke svare på ud fra lovteksterne."))["ok"]
     assert not _grade(UNANSWERABLE, _record("q", "Du må køre 130 km/t."))["ok"]
