@@ -22,7 +22,7 @@ import httpx
 from legalbot.weknora import SSEParser
 
 QUESTIONS = Path(__file__).with_name("questions.json")
-MAX_WAIT_S, ATTEMPTS = 120, 5
+MAX_WAIT_S, ATTEMPTS, LIMIT_S = 120, 5, 180
 
 
 async def ask(client: httpx.AsyncClient, question: str, origin: str) -> dict[str, Any]:
@@ -32,7 +32,10 @@ async def ask(client: httpx.AsyncClient, question: str, origin: str) -> dict[str
         started = time.monotonic()
         record: dict[str, Any] = {"answer": "", "citations": [], "error": None}
         try:
-            async with client.stream("POST", "/api/chat", json=body, headers={"origin": origin}) as response:
+            async with (
+                asyncio.timeout(LIMIT_S),
+                client.stream("POST", "/api/chat", json=body, headers={"origin": origin}) as response,
+            ):
                 if response.status_code != 200:
                     wait = int(response.headers.get("retry-after", 0))
                     if response.status_code == 429 and 0 < wait <= MAX_WAIT_S and attempt < ATTEMPTS:
@@ -41,6 +44,8 @@ async def ask(client: httpx.AsyncClient, question: str, origin: str) -> dict[str
                     record["error"] = f"HTTP {response.status_code}"
                 else:
                     await _read(response, record)
+        except TimeoutError:
+            record["error"] = "timeout"
         except httpx.HTTPError as exc:
             record["error"] = type(exc).__name__
         record["seconds"] = round(time.monotonic() - started, 2)

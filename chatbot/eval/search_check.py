@@ -32,6 +32,11 @@ def covers(store: AnchorStore, hit: dict[str, Any], doc: str, section_id: str) -
         return False
     first, last = section_extent(page, section)
     start, end = hit["start_at"], hit["end_at"]
+    # the offsets are those of the child chunk that matched; the content is its parent's
+    content = hit.get("content", "")
+    parent = page["text"].rfind(content, 0, start + len(content)) if content else -1
+    if parent >= 0:
+        start, end = parent, parent + len(content)
     overlap = min(last, end) - max(first, start)
     return overlap >= min((last - first) / 2, (end - start) / 5)
 

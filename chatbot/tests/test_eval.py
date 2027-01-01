@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 import importlib.util
 import json
 from pathlib import Path
@@ -10,7 +11,7 @@ from typing import Any
 
 import httpx
 import pytest
-from fastapi import Request
+from fastapi import FastAPI, Request
 
 from legalbot.anchors import AnchorStore
 from legalbot.bff.app import create_app
@@ -207,6 +208,27 @@ def test_a_hit_on_a_subsection_covers_its_paragraph(tmp_path: Path) -> None:
     assert search_check.covers(store, hit, "lta-1-1", "p1")
     assert not search_check.covers(store, hit, "lta-1-1", "p2")
     assert not search_check.covers(store, {**hit, "end_at": len(TEXT)}, "lta-2-2", "p1")
+
+
+def test_a_hit_covers_the_parent_text_it_returns(tmp_path: Path) -> None:
+    store, _ = _fake(tmp_path)
+    # WeKnora returns the parent chunk's text with the offsets of the child that matched
+    hit = {"knowledge_id": "k-1", "start_at": CUT, "end_at": len(TEXT), "content": TEXT}
+    assert search_check.covers(store, hit, "lta-1-1", "p1")
+
+
+async def test_a_question_over_the_time_limit_is_recorded(monkeypatch: pytest.MonkeyPatch) -> None:
+    app = FastAPI()
+
+    @app.post("/api/chat")
+    async def slow() -> None:
+        await asyncio.sleep(5)
+
+    monkeypatch.setattr(run, "LIMIT_S", 0.05)
+    transport = httpx.ASGITransport(app=app)
+    async with httpx.AsyncClient(transport=transport, base_url="http://bff") as client:
+        record = await run.ask(client, "Hvad gælder?", ORIGIN)
+    assert record["error"] == "timeout"
 
 
 async def test_runner_against_the_mock_stack(tmp_path: Path) -> None:
