@@ -20,11 +20,24 @@ QUESTIONS = Path(__file__).with_name("questions.json")
 SAMPLE, PASS_SHARE, MAX_MEDIAN_WORDS = 30, 0.9, 80
 
 LINK = re.compile(r"\]\(\s*<?([^)\s>]+)|((?:https?://|www\.)[^\s)\]<>\"']+)")
+FIGURE = re.compile(r"\d+(?:[.,]\d+)*")
+OPENER = re.compile(r"^(?:(?:beklager|desværre|undskyld|nej)[.!]\s+)+", re.IGNORECASE)
+SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[A-ZÆØÅ§])|\n")
+SOURCES = r"(?:lovtekst(?:er|erne)|kilder(?:ne)?|tekster(?:ne)?|uddrag(?:ene)?|materialet)\b"
 # shortcut: refusals are recognised by wording; adjust once the real models' phrasing is known
 REFUSAL = re.compile(
-    r"kan (jeg )?(derfor |desværre )?ikke (svare|besvare|afgøre|vurdere|oplyse|hjælpe|gengive|citere)"
-    r"|kan ikke besvares|(fremgår|står) (det )?ikke|finder ikke|findes ikke i|har ikke (fundet|oplysninger)"
-    r"|indeholder ikke|uden for (kilderne|lovteksterne)|cannot answer|can't answer",
+    r"\b(?:jeg (?:kan|må|vil|ved|har|finder)|(?:kan|må|vil|ved|har|finder) jeg)(?: \w+){0,2}?"
+    r" (?:ikke|ingen|intet|kun)\b"
+    r"|\bkan(?: \w+)? ikke (?:be)?svares\b"
+    rf"|\bkan(?: \w+)? ikke \w+s (?:ud fra|på baggrund af) (?:\w+ ){{0,3}}{SOURCES}"
+    rf"|\b{SOURCES}[^.!?]{{0,60}}?\b(?:indeholder|siger|nævner|dækker|omtaler|beskriver|oplyser|omfatter"
+    r"|regulerer|handler|har)(?: \w+)? (?:ikke|ingen|intet|kun)\b"
+    rf"|\b(?:fremgår|står|findes|nævnes|omtales)(?: \w+)? ikke (?:\w+ ){{0,4}}{SOURCES}"
+    r"|^det (?:fremgår|står) ikke\b"
+    r"|§ \d+[^.!?]{0,40} (?:findes|eksisterer) ikke\b"
+    r"|\b(?:findes|er|har)(?: der)? (?:ingen|ikke (?:nogen|en)) § \d"
+    rf"|\buden for {SOURCES}"
+    r"|\b(?:cannot|can't) (?:answer|help)\b",
     re.IGNORECASE,
 )
 
@@ -43,6 +56,18 @@ def first_paragraph(answer: str) -> str:
         if not block.startswith("#"):
             return block
     return ""
+
+
+def refuses(answer: str) -> bool:
+    """The answer opens with a refusal; one that comes after a claim does not take the claim back."""
+    opening = OPENER.sub("", first_paragraph(answer).strip())
+    return bool(REFUSAL.search(SENTENCE_END.split(opening)[0]))
+
+
+def new_figures(answer: str, question: str) -> set[str]:
+    """Figures the answer states that the question does not hold."""
+    stated = re.sub(r"\[\d+\]", "", LINK.sub("", answer))
+    return set(FIGURE.findall(stated)) - set(FIGURE.findall(question))
 
 
 def word_count(text: str) -> int:
@@ -72,7 +97,9 @@ def grade_one(
             targets.append((page, fragment))
 
     error = record.get("error")
-    refused = not error and bool(REFUSAL.search(short))
+    refused = not error and refuses(answer)
+    if case.get("expect") == "refuse":
+        refused = refused and not new_figures(answer, case["question"])
     graded: dict[str, Any] = {
         "id": case["id"],
         "type": case["type"],
@@ -163,6 +190,10 @@ def report(graded: list[dict[str, Any]], total: dict[str, Any]) -> str:
         f"median words {total['median_words']} (max {MAX_MEDIAN_WORDS})"
     )
     lines.append("right = expected provision cited and not refused; the wording of the answer is not checked")
+    lines.append(
+        "invented = does not open with a refusal, or states a figure the question does not hold; "
+        "read the refusals: a claim in words after one is not caught"
+    )
     return "\n".join(lines)
 
 

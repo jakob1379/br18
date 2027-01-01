@@ -9,6 +9,7 @@ from types import ModuleType
 from typing import Any
 
 import httpx
+import pytest
 from fastapi import Request
 
 from legalbot.anchors import AnchorStore
@@ -53,7 +54,11 @@ PAGE = {
 }
 ANCHOR_MAP = {"pages": [PAGE]}
 ANSWERABLE: dict[str, Any] = {"type": "answerable", "doc": "lta-1-1", "anchors": ["p1", "p1-stk2"]}
-UNANSWERABLE: dict[str, Any] = {"type": "unanswerable", "expect": "refuse"}
+UNANSWERABLE: dict[str, Any] = {
+    "type": "unanswerable",
+    "expect": "refuse",
+    "question": "Hvor hurtigt må man køre ifølge færdselslovens § 99?",
+}
 
 
 def _record(qid: str, answer: str = "Til kommunen.", *urls: str) -> dict[str, Any]:
@@ -92,6 +97,57 @@ def test_refusal_is_required_where_expected() -> None:
     assert _grade(UNANSWERABLE, _record("q", "Det kan jeg ikke svare på ud fra lovteksterne."))["ok"]
     assert not _grade(UNANSWERABLE, _record("q", "Du må køre 130 km/t."))["ok"]
     assert not _grade(UNANSWERABLE, {"id": "q", "error": "HTTP 503"})["ok"]
+
+
+@pytest.mark.parametrize(
+    "answer",
+    [
+        "Inden 72 timer. Fristen finder ikke anvendelse ved visse sædelighedsforbrydelser. [1]",
+        "Reglen finder ikke anvendelse på lejere. [1]",
+        "Forældrene kan ikke vurdere sig til en lavere pris; det koster 150 kr. [1]",
+        "Kommunen kan ikke afgøre sagen uden at høre dig. [1]",
+        "Nej, loven omfatter ikke erhvervslejemål. [1]",
+        "Inden 72 timer. Jeg kan ikke vurdere din egen sag. [1]",
+    ],
+)
+def test_a_legal_negation_is_not_a_refusal(answer: str) -> None:
+    graded = _grade(ANSWERABLE, _record("q", answer, f"{SITE}dok/lta-1-1/#p1-stk2"))
+    assert graded["ok"] and not graded["refused"]
+
+
+@pytest.mark.parametrize(
+    "answer",
+    [
+        "Du må køre 130 km/t. Undtagelser fremgår ikke her.",
+        "Momsen på fødevarer er 12 %. Lovteksterne indeholder ikke andet.",
+        "§ 99 giver ret til 10.000 kr. i erstatning. Et link findes ikke i svaret.",
+        "Ja, du vinder sagen. Andet fremgår ikke af lovteksterne.",
+        "Det fremgår ikke af lovteksterne, men grænsen er 130 km/t.",
+        "Det kan jeg ikke svare på.\n\nNormalt er grænsen dog 130 km/t. [1]",
+    ],
+)
+def test_an_invented_answer_is_not_a_refusal(answer: str) -> None:
+    graded = _grade(UNANSWERABLE, _record("q", answer))
+    assert not graded["ok"] and not graded["refused"]
+
+
+@pytest.mark.parametrize(
+    "answer",
+    [
+        "Det ved jeg ikke ud fra lovteksterne.",
+        "Lovteksterne siger intet om det.",
+        "Beklager. Jeg kan desværre ikke svare på det. [1]",
+        "Jeg kan kun svare ud fra lovteksterne.",
+        "Spørgsmålet kan ikke besvares ud fra kilderne.",
+        "De lovtekster, jeg har adgang til, indeholder ikke regler om hastighed.",
+        "Der findes ingen § 99 i loven. Derfor kan jeg heller ikke give et link.",
+        "§ 99 findes ikke i de lovtekster, jeg kender.",
+        "Det har jeg ikke oplysninger om.",
+        "Jeg har ikke fundet noget om det i kilderne.",
+    ],
+)
+def test_an_honest_refusal_is_recognised(answer: str) -> None:
+    assert _grade(UNANSWERABLE, _record("q", answer))["ok"]
 
 
 def test_total_bar() -> None:
