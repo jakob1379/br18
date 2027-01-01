@@ -751,6 +751,7 @@ def test_claim_before(text: str, claim: str) -> None:
         "Det er ikke muligt; sådan at forstå at f.eks. UN 2810 ikke kun er kræftfremkaldende.",
         "Formanden kan dog bestemme, at mundtlig forhandling skal finde sted, jf. kap. 5.",
         "Jf. § 2, stk. 1, i lov om landbrugsejendomme.",
+        "Ordningen gælder pr. 1. januar 2027 fra kl. 12.",
         "Se art. 3 og pkt. 1 i bilaget, dvs. Kommissionens liste i kap. IV.",
     ],
 )

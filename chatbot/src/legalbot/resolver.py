@@ -102,9 +102,9 @@ _WORD_RE: Final = re.compile(r"\w+")
 _CLAIM_SPLIT_RE: Final = re.compile(
     r"(?<=[.!?])"
     r"(?i:(?<!\bstk\.)(?<!\bnr\.)(?<!\bjf\.)(?<!\bjfr\.)(?<!\blbk\.)(?<!\bbl\.a\.)(?<!\bf\.eks\.)"
-    r"(?<!\bdvs\.)(?<!\bca\.)(?<!\bevt\.)(?<!\bvedr\.)(?<!\bhhv\.)(?<!\binkl\.)(?<!\bekskl\.))"
+    r"(?<!\bdvs\.)(?<!\bca\.)(?<!\bevt\.)(?<!\bvedr\.)(?<!\bhhv\.)(?<!\binkl\.)(?<!\bekskl\.)(?<!\bpr\.))"
     r"\s+(?![a-zæøå\s])"
-    r"(?!(?<=(?i:pkt|art|afd)\.\s)\d)(?!(?<=(?i:kap)\.\s)(?:\d|[IVX]+\b))"
+    r"(?!(?<=(?i:pkt|art|afd)\.\s)\d)(?!(?<=(?i:kl)\.\s)\d)(?!(?<=(?i:kap)\.\s)(?:\d|[IVX]+\b))"
     r"|\n+"
 )
 #: Answer characters before a tag searched for its claim, and claim words compared.
