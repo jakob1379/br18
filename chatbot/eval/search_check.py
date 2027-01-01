@@ -15,23 +15,25 @@ from typing import Any
 
 import httpx
 
-from legalbot.anchors import AnchorStore, section_overlaps
+from legalbot.anchors import AnchorStore, section_extent
 
 QUESTIONS = Path(__file__).with_name("questions.json")
 TOP = (5, 20)
 
 
 def covers(store: AnchorStore, hit: dict[str, Any], doc: str, section_id: str) -> bool:
-    """The hit is from ``doc`` and holds a real part of the section, not just the chunk overlap."""
+    """The hit is from ``doc`` and holds a real part of the section with its subsections, not just
+    the chunk overlap."""
     page = store.page_for_knowledge(hit["knowledge_id"])
     if page is None or not page["page_url"].endswith(f"dok/{doc}/"):
         return False
+    section = next((s for s in page["sections"] if s["id"] == section_id), None)
+    if section is None:
+        return False
+    first, last = section_extent(page, section)
     start, end = hit["start_at"], hit["end_at"]
-    for index, overlap in section_overlaps(page, [(start, end)]):
-        section = page["sections"][index]
-        if section["id"] == section_id:
-            return overlap >= min((section["end"] - section["start"]) / 2, (end - start) / 5)
-    return False
+    overlap = min(last, end) - max(first, start)
+    return overlap >= min((last - first) / 2, (end - start) / 5)
 
 
 async def check(

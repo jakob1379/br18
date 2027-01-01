@@ -20,7 +20,6 @@ QUESTIONS = Path(__file__).with_name("questions.json")
 SAMPLE, PASS_SHARE, MAX_MEDIAN_WORDS = 30, 0.9, 80
 
 LINK = re.compile(r"\]\(\s*<?([^)\s>]+)|((?:https?://|www\.)[^\s)\]<>\"']+)")
-SPAN_ID = re.compile(r'\bid="([^"]+)"')
 # shortcut: refusals are recognised by wording; adjust once the real models' phrasing is known
 REFUSAL = re.compile(
     r"kan (jeg )?(derfor |desværre )?ikke (svare|besvare|afgøre|vurdere|oplyse|hjælpe|gengive|citere)"
@@ -34,7 +33,7 @@ def anchor_ids(anchor_map: dict[str, Any]) -> dict[str, set[str]]:
     """page_url → fragments that exist, from an anchor map or an anchor store."""
     pages = anchor_map["pages"]
     return {
-        page["page_url"]: {s["id"] for s in page["sections"]} | set(SPAN_ID.findall(page.get("text", "")))
+        page["page_url"]: {s["id"] for s in page["sections"]}
         for page in (pages.values() if isinstance(pages, dict) else pages)
     }
 

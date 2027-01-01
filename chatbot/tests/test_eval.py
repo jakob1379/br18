@@ -32,12 +32,11 @@ def _load(name: str) -> ModuleType:
 grade, run, search_check = _load("grade"), _load("run"), _load("search_check")
 
 TEXT = (
-    "### § 1. { #p1 }\n\n"
-    '<span id="p1-stk1"></span> Klagefristen er fire uger efter afgørelsen.\n\n'
-    '<span id="p1-stk2">Stk. 2.</span> Klagen sendes til kommunen.\n\n'
-    "### § 2. { #p2 }\n\nGebyret for et pas udgør 150 kr. for børn.\n"
+    "### § 1.\n\nKlagefristen er fire uger efter afgørelsen.\n\n"
+    "Stk. 2. Klagen sendes til kommunen.\n\n"
+    "### § 2.\n\nGebyret for et pas udgør 150 kr. for børn.\n"
 )
-CUT = TEXT.index("### § 2")
+STK1, STK2, CUT = (TEXT.index(part) for part in ("Klagefristen", "Stk. 2.", "### § 2"))
 PAGE = {
     "src": "dok/lta-1-1.md",
     "page_url": "dok/lta-1-1/",
@@ -46,8 +45,10 @@ PAGE = {
     "text": TEXT,
     "sha256": "x",
     "sections": [
-        {"id": "p1", "level": 3, "title": "§ 1.", "start": 0, "end": CUT},
-        {"id": "p2", "level": 3, "title": "§ 2.", "start": CUT, "end": len(TEXT)},
+        {"id": "p1", "level": 3, "title": "§ 1", "start": 0, "end": STK1},
+        {"id": "p1-stk1", "level": 4, "title": "§ 1, stk. 1", "start": STK1, "end": STK2},
+        {"id": "p1-stk2", "level": 4, "title": "§ 1, stk. 2", "start": STK2, "end": CUT},
+        {"id": "p2", "level": 3, "title": "§ 2", "start": CUT, "end": len(TEXT)},
     ],
 }
 ANCHOR_MAP = {"pages": [PAGE]}
@@ -142,6 +143,14 @@ async def test_search_check_ranks_the_expected_section(tmp_path: Path) -> None:
         ranks = await search_check.check(client, store, cases)
     assert ranks == [("hit", 1), ("miss", None)]
     assert search_check.report(ranks).endswith("top5 1/2  top20 1/2")
+
+
+def test_a_hit_on_a_subsection_covers_its_paragraph(tmp_path: Path) -> None:
+    store, _ = _fake(tmp_path)
+    hit = {"knowledge_id": "k-1", "start_at": STK2, "end_at": CUT}
+    assert search_check.covers(store, hit, "lta-1-1", "p1")
+    assert not search_check.covers(store, hit, "lta-1-1", "p2")
+    assert not search_check.covers(store, {**hit, "end_at": len(TEXT)}, "lta-2-2", "p1")
 
 
 async def test_runner_against_the_mock_stack(tmp_path: Path) -> None:
