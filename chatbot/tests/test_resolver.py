@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from typing import Any
+from typing import Any, cast
 
 import pytest
 
@@ -830,3 +830,43 @@ async def test_danish_answer_cites_the_provision_its_sentence_rests_on() -> None
     answer = f"Formanden kan bestemme mundtlig forhandling, jf. § 13 og kap. 5{kb('anke')}."
     events = await rewriter.feed(answer) + await rewriter.flush()
     assert [e.data["url"] for e in events if e.type == "citation"] == [f"{SITE}anke/#p13"]
+
+
+# as legalbot.legoleze writes it: the titles are not in the text
+OMBUD_PARTS = {
+    "kap4": ("Kapitel 4", 2, "## Kapitel 4\n\n"),
+    "p12": ("§ 12", 3, "Enhver kan klage.\n\n"),
+    "p13": ("§ 13", 3, "Klagen skal være skriftlig og så vidt muligt begrundet.\n\n"),
+    "p13-stk3": ("§ 13, stk. 3", 4, "Klage skal være indgivet, inden et år er gået.\n\n"),
+    "p14": ("§ 14", 3, "Sagen kan afvises uden nærmere undersøgelse.\n"),
+}
+
+
+def _ombud_page() -> Page:
+    text, sections = "", []
+    for section_id, (title, level, part) in OMBUD_PARTS.items():
+        bounds = {"start": len(text), "end": len(text) + len(part)}
+        sections.append({"id": section_id, "level": level, "title": title, **bounds})
+        text += part
+    page = {"src": "o.md", "page_url": "o/", "title": "O", "upload_name": "o.md", "text": text}
+    return cast(Page, page | {"sha256": "x", "sections": sections})
+
+
+@pytest.mark.parametrize(
+    ("claim", "section_id"),
+    [
+        ("Fristen på 1 år står i § 13, stk. 3 i loven (LBK nr. 349 af 22/03/2013).", "p13-stk3"),
+        ("Det står i § 12 i loven.", "p12"),
+        ("Det står i § 12 a.", "p13"),
+        ("Det står i § 12, stk. 2.", "p13"),
+        ("Det følger af § 12, jf. § 14.", "p13"),
+    ],
+)
+async def test_a_sentence_that_names_its_provision_links_to_it(claim: str, section_id: str) -> None:
+    page = _ombud_page()
+    store = AnchorStore(SITE, KB, {"k": {"src": "o.md", "sha256": "x"}}, {"o.md": page})
+    resolver = CitationResolver(store, SITE)
+    text = page["text"]
+    resolver.add_refs([{"id": "o", "knowledge_id": "k", "start_at": 0, "end_at": len(text), "content": text}])
+    citation = await resolver.resolve("o", "", FetchRecorder(), claim)
+    assert citation is not None and citation.section_id == section_id

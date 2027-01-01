@@ -114,6 +114,9 @@ _CLAIM_WORDS: Final = 60
 #: cited chunk: about two clause-specific words, and a clear lead over the next section.
 _MIN_RARE_WORDS: Final = 2
 _CLAIM_MARGIN: Final = 1.25
+#: A provision's title ends here: no letter ("§ 4 a"; an "i" is the preposition) or
+#: subsection ("§ 4, stk. 2") follows.
+_PROVISION_END: Final = r"(?!\w)(?! [a-hj-zæøå]\b)(?!,? (?:stk|nr|litra)\b)"
 
 
 # --------------------------------------------------------------------------- tag scanning
@@ -510,6 +513,19 @@ def _claim_match(
     return _ClaimMatch(page["sections"][index], _longest_run(claim_words, words))
 
 
+def _named_section(page: Page, spans: list[Span], claim: str) -> Section | None:
+    """The section inside ``spans`` whose title ("§ 13, stk. 3") is the one provision ``claim`` names."""
+    claim = " ".join(claim.split())
+    if claim.count("§") != 1:
+        return None
+    for index, _ in section_overlaps(page, spans):
+        section = page["sections"][index]
+        title = section["title"]
+        if title.startswith("§") and re.search(re.escape(title) + _PROVISION_END, claim):
+            return section
+    return None
+
+
 def claim_before(text: str) -> str:
     """The claim a citation tag that follows ``text`` supports: its last sentence or line."""
     pieces = [p for p in _CLAIM_SPLIT_RE.split(text[-_CLAIM_TAIL_CHARS:]) if _WORD_RE.search(p)]
@@ -590,7 +606,8 @@ class CitationResolver:
     (its knowledge's ``sha256`` differs from the page's) is located by its content only.
 
     The section is the one whose part of the chunk holds the claim the tag follows
-    (:func:`_claim_match`), else :func:`~legalbot.anchors.section_for_spans` decides;
+    (:func:`_claim_match`), else the one whose provision that claim names, else
+    :func:`~legalbot.anchors.section_for_spans` decides;
     without spans the bare page URL is used. A knowledge id unknown to the store falls
     back to ``metadata.page_url``.
 
@@ -806,7 +823,11 @@ class CitationResolver:
         if weights is None:
             weights = self._weights[page["sha256"]] = section_weights(page)
         match = _claim_match(page, location.spans, claim, weights)
-        section = match.section if match else section_for_spans(page, location.spans)
+        section = (
+            match.section
+            if match
+            else _named_section(page, location.spans, claim) or section_for_spans(page, location.spans)
+        )
         if section is None:
             return location.target.url, None, excerpt(fallback)
         url = deep_link(self._site_url, page["page_url"], section["id"])

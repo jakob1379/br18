@@ -139,7 +139,8 @@ Resolution order: refs[].id → refs[].sub_chunk_id[] → fetch_chunk. Span choi
 `metadata.page_url` → page URL without fragment. Only emit URLs that start with `site_url`.
 Offsets are trusted only when the knowledge entry's `sha256` equals the page's; otherwise
 (retired or stale knowledge) the chunk is located by its content alone. Within the located span the
-section holding the claim (the sentence before the tag) wins when it matches distinctively;
+section holding the claim (the sentence before the tag) wins when it matches distinctively,
+then the one provision the claim names, when the span holds it;
 otherwise the geometric rule above applies. A shared `n` keeps the first citation announced, so
 `done.citations` equals the streamed `citation` events. `quote` is plain text (markdown stripped),
 cut at word boundaries with `…`, centred on the claim. A tag that cannot be resolved is not
