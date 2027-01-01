@@ -453,6 +453,7 @@ class AfsnitTest(unittest.TestCase):
             ["Givet på Amalienborg, den 9. oktober 2022", segl, "MARGRETHE R.", "P.M.V.<br>E.B.<br>Jens &#42;Møller&#42;<br>Kontorchef", bilag_1],
         )
         self.assertEqual(dokument(sign.format("x") + subsign.format(" ") + "<PlaceOfSignature>x</PlaceOfSignature>"), ["Den 9. oktober 2022", segl, bilag_1])
+        self.assertEqual(dokument(sign.format("Rigsadvokaten") + subsign.format("Rigsadvokaten"))[2:], ["Rigsadvokaten", bilag_1])
         ny = f"<Aendring><AendringNyTekst><UnderskriftGruppe>{exitus('Ny tekst')}</UnderskriftGruppe></AendringNyTekst></Aendring>"
         self.assertEqual(dokument(sign.format("Bo Bo"), ny), ["> Ny tekst", "Den 9. oktober 2022", segl, "Bo Bo", bilag_1])
 

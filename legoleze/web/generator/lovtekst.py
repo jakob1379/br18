@@ -147,7 +147,10 @@ def omsaet(fil: Path, id: str, kilde: str, ukendte_par: dict[str, list[str]]) ->
 
 
 def underskrift(rod: ElementTree.Element) -> tuple[str, list[str]]:
-    """Sted og dag, og underskriverne. De står kun i Meta, hvor \\n er et linjeskift og x står for et navn, der mangler."""
+    """Sted og dag, og underskriverne. De står kun i Meta, hvor \\n er et linjeskift og x står for et navn, der mangler.
+
+    Står den samme i både sign og subsign ("Rigsadvokaten"), er det én underskrift.
+    """
     def linjer(e: ElementTree.Element) -> str:
         dele = [del_ for del_ in map(str.strip, re.split(r"\\+n?", e.text or "")) if del_.lower() not in ("", "x", "xx")]
         return linje("<br>".join(map(esc, dele)))
@@ -157,7 +160,7 @@ def underskrift(rod: ElementTree.Element) -> tuple[str, list[str]]:
     dato = f"den {dag}. {MAANEDER[maaned - 1]} {aar}" if dag else ""
     sted_dato = sted if dato in sted else f"{sted}, {dato}" if sted else dato.capitalize()
     navne = [linjer(e) for ref in ("sign", "subsign") for e in rod.iterfind(f"Meta/Signature[@REFid='{ref}']")]
-    return sted_dato, navne
+    return sted_dato, list(dict.fromkeys(navne))
 
 
 def ren(tekst: str | None) -> str:
