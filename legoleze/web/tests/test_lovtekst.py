@@ -659,6 +659,9 @@ class KundgjortTest(unittest.TestCase):
         sager = [
             {"bekendtgjort": "19670526", "DiesSigni": "1967-05-18", "DiesEdicti": "2015-03-04"},
             {"bekendtgjort": ""},
+            {"bekendtgjort": "abc"},
+            {"bekendtgjort": "20230399"},
+            {"bekendtgjort": 20230308},
             {"DiesEdicti": "2023-03-05"},
             {"DiesEdicti": "2023-03-09"},
             {"DiesEdicti": "2023-03-10"},
@@ -684,7 +687,7 @@ class KundgjortTest(unittest.TestCase):
 
         ret_xml("lta-2015-1369", "DiesSigni", "2015-08-25")
         ret_xml("lta-2022-341", "DiesEdicti", "2022-03-23")
-        eksport = {"B20150136905": "20151203", "A20250164130": "20251215", "A20220034130": ""}
+        eksport = {"B20150136905": "20151203", "A20250164130": "20251215", "A20220034130": "", "B19380024705": "abc"}
         ret_linjer(data / "intermediate/corpus/eksport/lta.jsonl", lambda p: p.update({"BekendtgørelsesDato": eksport.get(p["ACCN"], p["BekendtgørelsesDato"])}))
         sider, _ = generate.saml(indlaes(data))
 
@@ -693,6 +696,7 @@ class KundgjortTest(unittest.TestCase):
             "længe efter underskriften": ("lta-2015-1369", ["03-12-2015 i Lovtidende A"]),
             "genudgivelse": ("lta-2025-1641", []),
             "uden dag i eksporten": ("lta-2022-341", []),
+            "ulæselig dag i eksporten": ("lta-1938-247", []),
         }
         for navn, (id, dage) in sager.items():
             with self.subTest(navn):

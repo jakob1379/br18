@@ -106,7 +106,9 @@ def kundgjort(fil: Path, bekendtgjort: str) -> tuple[str, str] | None:
 
     Fra 2021 er eksportens dag oftest dagen efter DiesEdicti. Derfor må den ligge op til 2 dage efter, og derfor vises DiesEdicti. Ligger den før, er DiesEdicti dagen for en senere udgivelse.
     """
-    if not bekendtgjort:
+    try:
+        foerste = date.fromisoformat(bekendtgjort)
+    except (TypeError, ValueError):
         return None
     with gzip.open(fil) as fh:
         meta = next((e for _, e in ElementTree.iterparse(fh) if e.tag == "Meta"), None)
@@ -115,7 +117,7 @@ def kundgjort(fil: Path, bekendtgjort: str) -> tuple[str, str] | None:
     tidende, dag = (meta.findtext(tag, "").strip() for tag in ("AnnouncedIn", "DiesEdicti"))
     if not (tidende.startswith("Lovtidende") or tidende == "Ministerialtidende") or not dag:
         return None
-    if meta.findtext("Republished") == "Ja" or not 0 <= (date.fromisoformat(bekendtgjort) - date.fromisoformat(dag)).days <= 2:
+    if meta.findtext("Republished") == "Ja" or not 0 <= (foerste - date.fromisoformat(dag)).days <= 2:
         return None
     return dag, tidende
 
