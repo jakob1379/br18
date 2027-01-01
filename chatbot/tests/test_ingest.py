@@ -211,7 +211,6 @@ class TestIngest:
         assert msa["_name"] == "contracts/msa.md"
         assert msa["metadata"] == {
             "page_url": "contracts/msa/",
-            "url": "https://docs.example/contracts/msa/",
             "src": MSA["src"],
             "sha256": MSA["sha256"],
             "map_ver": "2026-12-18T00:00:00Z",

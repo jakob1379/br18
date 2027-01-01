@@ -806,7 +806,6 @@ class FakeWeKnora:
                 page["text"].encode("utf-8"),
                 {
                     "page_url": page["page_url"],
-                    "url": store.site_url + page["page_url"],
                     "src": page["src"],
                     "sha256": page["sha256"],
                 },

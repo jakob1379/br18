@@ -125,15 +125,14 @@ class IngestReport:
         return not self.failed
 
 
-def page_metadata(page: Page, site_url: str, map_ver: str) -> dict[str, str]:
+def page_metadata(page: Page, map_ver: str) -> dict[str, str]:
     """Upload ``metadata`` (string→string; public — it is echoed in chat references).
 
-    ``page_url`` is relative to ``site_url`` exactly as in the anchor map; ``url`` is the
-    absolute page link for consumers without the store.
+    ``page_url`` is relative to ``site_url`` exactly as in the anchor map. WeKnora shows
+    these values to the model with a document it reads, so no site address is among them.
     """
     return {
         "page_url": page.page_url,
-        "url": site_url + page.page_url,
         "src": page.src,
         "sha256": page.sha256,
         "map_ver": map_ver,
@@ -235,7 +234,7 @@ class Ingestor:
                     report.reused.append(page.src)
                     continue
                 try:
-                    kid = await self._upload(page, site_url, map_ver, report)
+                    kid = await self._upload(page, map_ver, report)
                 except UpstreamError as exc:
                     if exc.status not in _REJECTED:
                         raise
@@ -347,11 +346,10 @@ class Ingestor:
     async def _upload(
         self,
         page: Page,
-        site_url: str,
         map_ver: str,
         report: IngestReport,
     ) -> str:
-        metadata = page_metadata(page, site_url, map_ver)
+        metadata = page_metadata(page, map_ver)
         try:
             created = await self._client.upload_markdown(
                 self._kb_id, page.upload_name, page.text, metadata, _PROCESS_CONFIG

@@ -311,7 +311,7 @@ async def test_chunk_lookup_and_message_history(store_path: Path) -> None:
         assert assistant["content"] == frames[-1]["data"]["final_content"]
         ref = assistant["knowledge_references"][0]
         assert ref["metadata"]["page_url"] == "contracts/nda/"
-        assert ref["metadata"]["url"] == SITE + "contracts/nda/"
+        assert SITE not in str(ref["metadata"])
         assert {
             "id",
             "knowledge_id",

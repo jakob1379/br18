@@ -237,7 +237,7 @@ Each step exists because a simpler approach was verified to fail in the WeKnora/
 | 1. Explicit ids | Every clause heading carries `{#s9-2}` (attr_list). `markdown_extensions` lists `attr_list` and `toc` explicitly. | Default `toc.slugify` is lossy: `§ 3.2` and `3.2` both become `32-…` (then `_1`), `særlige` becomes `srlige`, and editing a heading's wording silently changes its URL. A custom extension list *replaces* Zensical's defaults. |
 | 2. Build, then validate | `zensical build --strict`. `legalbot.anchors` runs Python-Markdown with the site's own extension config to get the ids (`md.toc_tokens`). A fence-aware scanner supplies offsets. Every `page_url#id` must exist in `site/search.json` `items[].location`, otherwise `AnchorMismatch` fails CI. | The build output is the ground truth for which URLs exist. Ids are obtained the same way Zensical renders them, never re-implemented. Unsupported layouts (headings inside admonitions, tabs or raw HTML) fail loudly instead of mis-linking. |
 | 3. Upload exact text | Front matter is stripped. Section offsets are recorded as `[start,end)` in **runes** over exactly the uploaded bytes (`sha256` stored). Pages go up as `.md` file uploads, not URL import and not "manual" knowledge. | WeKnora indexes front matter as text, and its offsets count it. The simple `.md` reader passes bytes through and attaches rune-based text `source_locators`. HTML/URL import has no locators. Manual knowledge copies the whole document into every reference's `metadata`. |
-| 4. Key by knowledge id | `anchor_store.json` maps `knowledge_id → page`. Retired ids are kept. Upload `metadata` carries `page_url`, `src` and `sha256` as a fallback. | `knowledge_filename` is only the base name (every `index.md` collides). A re-upload creates a new id while old sessions still cite the old one. |
+| 4. Key by knowledge id | `anchor_store.json` maps `knowledge_id → page`. Retired ids are kept. Upload `metadata` carries `page_url`, `src` and `sha256` as a fallback, and no site address: the model sees it when it reads a document. | `knowledge_filename` is only the base name (every `index.md` collides). A re-upload creates a new id while old sessions still cite the old one. |
 | 5. Chunk → span → section | Locate the chunk's text in the page (the precision rule below), then map the span to one heading section (`section_for_spans`). | Locators are *whole paragraph* spans (not clipped to the chunk), and with `chunk_overlap` a chunk starts inside the previous section. "Section containing `min(start)`" therefore cites the wrong clause. |
 | 6. Sub-chunks | Resolve `<kb chunk_id>` via `refs[].id` → `refs[].sub_chunk_id[]` → `GET chunks/by-id` (or the embed equivalent), capped at 24 fetches per turn. | With parent/child chunking the model cites a child chunk that is in no reference list. The child's own locators are the most precise. |
 | 7. Deep link | `site_url + page_url + "#" + id` (bare page URL for the H1, fragment percent-encoded if non-ASCII). Only URLs under `DOCS_SITE_URL` are emitted. The chat window re-checks. | Citation spoofing is impossible by construction: the model never supplies a URL (§ Security). |
@@ -255,10 +255,15 @@ Each step exists because a simpler approach was verified to fail in the WeKnora/
    `chunk_overlap` tail and is dropped. One section left: that one. Several: their lowest common
    ancestor (a chunk with § 3 and § 3.1–3.2 links to § 3), never the page root unless its own text
    dominates.
-5. Within the located span, the section holding the *claim* (the sentence before the tag) wins when
-   it matches distinctively (IDF-weighted word overlap with a margin). Otherwise the one provision the
-   claim names ("§ 13, stk. 3") wins when the span holds it; otherwise rule 4 applies.
-6. A tag that resolves nowhere gets no link and becomes `[kilde ikke tilgængelig]` in `done.answer`.
+5. The provision that the *claim* (the sentence before the tag) names wins, when the page has it and the
+   span touches it: "§ 13, stk. 3" opens that subsection, "§ 3, stk. 1 og 2" opens § 3, the smallest
+   provision that holds both. A closing "(§ 21, stk. 2)" counts as the source, and other provisions in the
+   sentence do not. Names in different paragraphs have no common provision; then only the ones the span
+   touches count. Without a usable name, the section that matches the claim distinctively wins
+   (IDF-weighted word overlap with a margin); otherwise rule 4 applies.
+6. A sentence that only repeats the act's `status` gets no marker: no provision says it. The source list
+   shows the status. The same marker is not printed twice in a row.
+7. A tag that resolves nowhere gets no link and becomes `[kilde ikke tilgængelig]` in `done.answer`.
 
 The chat window's loader highlights the cited section: a heading with its content up to the next
 heading of the same or a higher level, or the one paragraph that holds a `<span id>`.
@@ -284,7 +289,7 @@ Layers:
 | **Data exfiltration across KBs/tenants** | Dedicated tenant. Agent `kb_selection_mode:selected` closes WeKnora's tenant-wide embed chunk read (`chunkAllowedForEmbed`). The API-key mode key has `chat`+`retrieve` only, scoped to the KB, with an expiry. WeKnora has no published ports; `backend` is an internal network. Registration and self-service tenants are disabled. | An admin key exists during bootstrap: revoke it afterwards. |
 | **Citation spoofing / open redirect** | Citation URLs are built only from the anchor store: `site_url + page_url + #id`. The model never supplies one. Forged `<kb>` tags are stripped by WeKnora, and unresolvable ids get no link. `page_url` fallbacks reject schemes, a leading `/` and `..`. URLs outside `DOCS_SITE_URL` are dropped. The chat window links only citations, and only under the docs base (no userinfo, no `//host` tricks). No redirect endpoint exists. | None known. |
 | **XSS via the chat window** | Model text becomes React elements from a small markdown subset (`react-markdown` with an element allowlist), never HTML; there is no `dangerouslySetInnerHTML` in the app. Links, images and HTML in model text show as plain text. The window's own CSP: `default-src 'none'`, `script-src`, `style-src` and `connect-src 'self'`, `frame-ancestors` the docs site only. The site's CSP (`scripts/csp_header.py`, which fails closed on inline handlers) hashes inline scripts and allows only the BFF's origin besides itself. Messages between site and window are checked for origin and source on both sides, and the site follows only URLs on its own origin. The smoke test streams `javascript:`/`data:`/off-site links, `<img onerror>` and `<script>` and asserts that nothing runs or links, with zero CSP violations. BFF responses carry `default-src 'none'` and `nosniff`. | The site runs the loader script from the BFF's origin, so whoever controls the BFF controls the page. |
-| **Leaking internal metadata** | `thinking`, `reflection`, `tool_call` and `tool_result` frames are dropped; only coarse `status` stages go out. Public citation events carry only `n, url, page_title, section_title, quote, status`; the quote is the published page's own text and the status its warning. Upstream errors become generic messages. Upload `metadata` holds only public values (WeKnora passes it to anonymous embed clients). Logs carry HMAC-hashed client IPs and no message content by default (`LOG_MESSAGE_CONTENT=false`). `Server` headers are removed. | Caddy's own access log contains client IPs: set retention accordingly. |
+| **Leaking internal metadata** | `thinking`, `reflection`, `tool_call` and `tool_result` frames are dropped; only coarse `status` stages go out. Public citation events carry only `n, url, page_title, section_title, quote, status`; the quote is the published page's own text and the status its warning. Upstream errors become generic messages. Upload `metadata` holds only public values (WeKnora passes it to anonymous embed clients and to the model). Logs carry HMAC-hashed client IPs and no message content by default (`LOG_MESSAGE_CONTENT=false`). `Server` headers are removed. | Caddy's own access log contains client IPs: set retention accordingly. |
 | **Conversation hijack** | The conversation token is an HMAC-signed opaque id that maps server-side to the WeKnora session and signature. Its expiry is fixed when the conversation starts (re-issued tokens keep it). `/v1` conversation scopes are bound to the calling server key. | Tokens are bearer tokens until that expiry (`CONVERSATION_TTL_S` after the first turn), and are not bound to the client address, so mobile clients can roam. |
 
 ## Chat window
@@ -386,7 +391,7 @@ Points that are easy to get wrong:
 
 ## Test matrix
 
-Counts as of the last full run: `uv run pytest -q` → **1084 passed** (including the browser smoke
+Counts as of the last full run: `uv run pytest -q` → **1107 passed** (including the browser smoke
 test); `npm test` in `ui/` → **35 passed**. `ruff check`, `ruff format --check` and `mypy --strict` are clean
 on src, scripts and tests.
 
@@ -394,7 +399,7 @@ on src, scripts and tests.
 |---|---:|---|
 | `test_precision_real.py` | 472 | Real WeKnora v0.9.1 MSA chunks (expected anchors by hand) + property tests on random pages |
 | `test_bff.py` | 162 | BFF in-process: event translation, citations, abuse limits, tokens, headers, `/v1` |
-| `test_resolver.py` | 95 | Tag scanning, resolution order, streaming rewrite |
+| `test_resolver.py` | 118 | Tag scanning, resolution order, streaming rewrite |
 | `test_markdown.py` | 62 | Link-safe streaming markdown rewrite: only docs links survive, none split across frames |
 | `test_anchors.py` | 52 | Real Zensical build of the corpus, heading scanner |
 | `test_weknora.py` | 36 | SSE parsing, envelopes, API-key and embed clients (`httpx.MockTransport`) |

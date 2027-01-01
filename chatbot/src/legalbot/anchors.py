@@ -622,6 +622,13 @@ def _shared_ancestry(parents: Sequence[int | None], indices: Sequence[int]) -> l
     return shared
 
 
+def common_holder(page: Page, sections: Sequence[Section]) -> Section:
+    """The deepest section that holds every one of ``sections``; the page root when none does."""
+    indices = [page["sections"].index(section) for section in sections]
+    shared = _shared_ancestry(section_parents(page), indices)
+    return page["sections"][shared[0] if shared else _ROOT]
+
+
 def _top_level(parents: Sequence[int | None], index: int) -> int:
     """The top-level clause ``index`` belongs to (the page root is its own family)."""
     while (parent := parents[index]) is not None and parent != _ROOT:

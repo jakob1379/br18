@@ -31,6 +31,7 @@ from legalbot.anchors import (
     Page,
     Section,
     Span,
+    common_holder,
     deep_link,
     find_text_spans,
     merge_spans,
@@ -100,7 +101,7 @@ _WORD_RE: Final = re.compile(r"\w+")
 #: The period of a Danish legal abbreviation ("stk. 2", "2. pkt. 1", "bl.a. EU") or ordinal
 #: ("1. januar") ends no sentence.
 _CLAIM_SPLIT_RE: Final = re.compile(
-    r"(?<=[.!?])"
+    r"(?:(?<=[.!?])|(?<=[.!?][\"”»«]))"
     r"(?i:(?<!\bstk\.)(?<!\bnr\.)(?<!\bjf\.)(?<!\bjfr\.)(?<!\blbk\.)(?<!\bbl\.a\.)(?<!\bf\.eks\.)"
     r"(?<!\bdvs\.)(?<!\bca\.)(?<!\bevt\.)(?<!\bvedr\.)(?<!\bhhv\.)(?<!\binkl\.)(?<!\bekskl\.)(?<!\bpr\.))"
     r"\s+(?![a-zæøå\s])"
@@ -114,9 +115,26 @@ _CLAIM_WORDS: Final = 60
 #: cited chunk: about two clause-specific words, and a clear lead over the next section.
 _MIN_RARE_WORDS: Final = 2
 _CLAIM_MARGIN: Final = 1.25
-#: A provision's title ends here: no letter ("§ 4 a"; an "i" is the preposition) or
-#: subsection ("§ 4, stk. 2") follows.
-_PROVISION_END: Final = r"(?!\w)(?! [a-hj-zæøå]\b)(?!,? (?:stk|nr|litra)\b)"
+#: One level of a provision's name with its numbers: "§ 4 a", "stk. 2", "nr. 1-5, 7 og 10-12".
+#: An "i" after "§ 4" is the preposition; "2. pkt." and "2 uger" are no further numbers.
+_NUMBER: Final = (
+    r"(?<!\w)(?:\d+(?: ?[a-hj-zæøå]\b)?|[a-hj-zæøå]\b)"
+    r"(?!\w|\.? ?(?:pkt|punktum|%)| (?:dag|uge|måned|år|time|arbejdsdag|hverdag|kr\b|procent))"
+)
+_LEVEL_RE: Final = re.compile(
+    rf"(§§|§|\bstk\.|\bnr\.|\blitra\b) ?({_NUMBER}(?:(?:, | og | eller | til | ?[-–] ?|, og ){_NUMBER})*)",
+    re.IGNORECASE,
+)
+_NUMBER_RE: Final = re.compile(_NUMBER, re.IGNORECASE)
+_LEVELS: Final = {"§§": 0, "§": 0, "stk.": 1, "nr.": 2, "litra": 3}
+#: "LBK nr. 349": the number of an act, not of a provision.
+_ACT_NUMBER_RE: Final = re.compile(
+    r"(?:\bbek|\blbk|lov|bekendtgørelse|cirkulære|vejledning) $", re.IGNORECASE
+)
+#: The closing "(§ 21, stk. 2)" of a sentence is its source; other provisions are what it is about.
+_SOURCE_RE: Final = re.compile(r"\([^()]*\)[^\w()]*$")
+#: The model's sentence on later amendments repeats ``act.status``, which no provision says.
+_STATUS_RE: Final = re.compile(r"\bændret af \w+ senere\b", re.IGNORECASE)
 
 
 # --------------------------------------------------------------------------- tag scanning
@@ -513,16 +531,71 @@ def _claim_match(
     return _ClaimMatch(page["sections"][index], _longest_run(claim_words, words))
 
 
+#: A provision by its numbers: paragraph, subsection, number, letter ("" where not given).
+_Name = tuple[str, str, str, str]
+
+
+def provision_names(text: str) -> list[_Name]:
+    """The provisions ``text`` names, the ends of a range only; those in its closing parenthesis if any.
+
+    A "stk. 2" on its own belongs to the paragraph named before it.
+    """
+    text = " ".join(text.split())
+    found: list[tuple[int, _Name]] = []
+    path: list[str] = []
+    end = -1
+    for match in _LEVEL_RE.finditer(text):
+        level = _LEVELS[match[1].casefold()]
+        if (level and not path) or (level > 1 and _ACT_NUMBER_RE.search(text[: match.start()])):
+            continue
+        prefix = [*path, "", "", ""][:level]
+        if level >= len(path) > 0 and text[end : match.start()] in (", ", " "):
+            found.pop()  # "§ 3, stk. 1" is one name, not "§ 3" and "stk. 1"
+        for number in _NUMBER_RE.findall(match[2]):
+            path = [*prefix, number.replace(" ", "").casefold()]
+            found.append((match.start(), _name(path)))
+        end = match.end()
+    source = _SOURCE_RE.search(text)
+    closing = [name for start, name in found if source and start > source.start()]
+    return closing or [name for _, name in found]
+
+
+def _name(path: Sequence[str]) -> _Name:
+    paragraph, subsection, number, letter = [*path, "", "", ""][:4]
+    return paragraph, subsection, number, letter
+
+
 def _named_section(page: Page, spans: list[Span], claim: str) -> Section | None:
-    """The section inside ``spans`` whose title ("§ 13, stk. 3") is the one provision ``claim`` names."""
-    claim = " ".join(claim.split())
-    if claim.count("§") != 1:
+    """The smallest provision that holds all that ``claim`` names, when the chunk is part of it.
+
+    Names the page does not have are ignored. Names in different paragraphs have no common
+    provision: then only those the chunk touches count, and ``None`` if that leaves several.
+    """
+    names = provision_names(claim)
+    if not names:
         return None
-    for index, _ in section_overlaps(page, spans):
-        section = page["sections"][index]
-        title = section["title"]
-        if title.startswith("§") and re.search(re.escape(title) + _PROVISION_END, claim):
-            return section
+    titled: dict[_Name, list[Section]] = {}
+    for section in page["sections"]:
+        if section["title"].startswith("§") and len(key := provision_names(section["title"])) == 1:
+            titled.setdefault(key[0], []).append(section)
+
+    def touched(section: Section) -> bool:
+        return bool(_intersect(spans, section_extent(page, section)))
+
+    sections = []
+    for name in names:
+        same = titled.get(name, [])
+        if not same and name[1] == "1":  # § 5 with one subsection: "stk. 1" is not in its title
+            same = titled.get((name[0], "", *name[2:]), [])
+        if same:
+            sections.append(next(filter(touched, same), same[0]))
+    evident = [section for section in sections if touched(section)]
+    if not evident:
+        return None
+    for group in (sections, evident):
+        holder = common_holder(page, group)
+        if holder["title"].startswith("§"):
+            return holder
     return None
 
 
@@ -605,8 +678,8 @@ class CitationResolver:
     from refs whose ``parent_chunk_id`` names it. A record of another version of the page
     (its knowledge's ``sha256`` differs from the page's) is located by its content only.
 
-    The section is the one whose part of the chunk holds the claim the tag follows
-    (:func:`_claim_match`), else the one whose provision that claim names, else
+    The section is the provision the claim the tag follows names (:func:`_named_section`),
+    else the one whose part of the chunk holds that claim (:func:`_claim_match`), else
     :func:`~legalbot.anchors.section_for_spans` decides;
     without spans the bare page URL is used. A knowledge id unknown to the store falls
     back to ``metadata.page_url``.
@@ -632,7 +705,14 @@ class CitationResolver:
         self._locations: dict[str, _Location] = {}
         self._resolved: dict[tuple[str, tuple[str, ...]], Citation | None] = {}
         self._numbers: dict[str, int] = {}
+        acts = (page.get("act", {}) for page in store.pages.values())
+        self._statuses = {_normalised(s).rstrip(".").casefold() for act in acts if (s := act.get("status"))}
         self._weights: dict[str, dict[str, float]] = {}  # page sha256 -> section_weights
+
+    def states_status(self, claim: str) -> bool:
+        """Whether ``claim`` repeats an act's ``status``: page metadata, in no provision."""
+        text = _normalised(claim).casefold()
+        return bool(_STATUS_RE.search(text)) or any(status in text for status in self._statuses)
 
     # -- refs ------------------------------------------------------------------
 
@@ -823,11 +903,10 @@ class CitationResolver:
         if weights is None:
             weights = self._weights[page["sha256"]] = section_weights(page)
         match = _claim_match(page, location.spans, claim, weights)
-        section = (
-            match.section
-            if match
-            else _named_section(page, location.spans, claim) or section_for_spans(page, location.spans)
-        )
+        section = match.section if match else section_for_spans(page, location.spans)
+        named = _named_section(page, location.spans, claim)
+        if named and (section is None or section["title"] != named["title"]):
+            section = named
         if section is None:
             return location.target.url, None, excerpt(fallback)
         url = deep_link(self._site_url, page["page_url"], section["id"])
@@ -883,7 +962,8 @@ class CitationRewriter:
     chunk cannot be resolved yet is left out of the live stream but kept as a marker;
     :meth:`resolve_pending` (after more refs arrive) can still resolve it, and
     :attr:`answer` renders the authoritative final text, with :data:`UNLINKED_MARKER`
-    for tags that never resolved. The first citation announced for ``n`` is the one
+    for tags that never resolved. A tag on a sentence that only repeats the act's status gets
+    no marker (:meth:`CitationResolver.states_status`). The first citation announced for ``n`` is the one
     :meth:`citations` reports. ``feed``/``flush`` are coroutines because resolution may
     fetch a chunk.
     """
@@ -896,7 +976,7 @@ class CitationRewriter:
         self._announced: dict[int, Citation] = {}
         self._since_marker = ""  # answer text after the last tag
         self._claim = ""  # claim of the last tag (for adjacent tags)
-        self._last_marker: int | None = None  # suppresses "[1][1]" for adjacent same-section tags
+        self._run: set[int] = set()  # markers since the last text: suppresses "[1][1]" and "[1] [1]"
 
     async def feed(self, delta: str) -> list[Event]:
         return await self._emit(self._scanner.feed(delta))
@@ -912,23 +992,26 @@ class CitationRewriter:
                 self._segments.append(piece)
                 text.append(piece)
                 self._since_marker = (self._since_marker + piece)[-_CLAIM_TAIL_CHARS:]
-                self._last_marker = None
+                if piece.strip():
+                    self._run.clear()
                 continue
             chunk_id = piece.attrs.get("chunk_id", "")
             if piece.name != "kb" or not chunk_id:
                 continue
             self._claim = claim_before(self._since_marker) or self._claim
             self._since_marker = ""
+            if self._resolver.states_status(self._claim):
+                continue
             marker = _Marker(chunk_id, piece.attrs.get("doc", ""), self._claim)
             self._segments.append(marker)
             citation = await self._resolve(marker)
-            if citation is None or citation.n == self._last_marker:
+            if citation is None or citation.n in self._run:
                 continue
             if citation.n not in self._announced:
                 _flush_delta(events, text)
                 events.append(self._announce(citation))
             text.append(f"[{citation.n}]")
-            self._last_marker = citation.n
+            self._run.add(citation.n)
         _flush_delta(events, text)
         return events
 
@@ -963,16 +1046,17 @@ class CitationRewriter:
     def answer(self) -> str:
         """Final markdown: resolved markers as ``[n]``, unresolved ones as a notice."""
         out: list[str] = []
-        last: str | None = None
+        run: set[str] = set()
         for segment in self._segments:
             if isinstance(segment, str):
                 out.append(segment)
-                last = None
+                if segment.strip():
+                    run.clear()
                 continue
             label = f"[{segment.citation.n}]" if segment.citation else UNLINKED_MARKER
-            if label != last:
+            if label not in run:
                 out.append(label)
-                last = label
+                run.add(label)
         return "".join(out)
 
     def citations(self) -> list[dict[str, Any]]:

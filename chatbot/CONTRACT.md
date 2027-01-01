@@ -138,10 +138,12 @@ Resolution order: refs[].id → refs[].sub_chunk_id[] → fetch_chunk. Span choi
 `section_for_spans` (drop <20 % edge tails, lowest common ancestor). Without a page:
 `metadata.page_url` → page URL without fragment. Only emit URLs that start with `site_url`.
 Offsets are trusted only when the knowledge entry's `sha256` equals the page's; otherwise
-(retired or stale knowledge) the chunk is located by its content alone. Within the located span the
-section holding the claim (the sentence before the tag) wins when it matches distinctively,
-then the one provision the claim names, when the span holds it;
-otherwise the geometric rule above applies. A shared `n` keeps the first citation announced, so
+(retired or stale knowledge) the chunk is located by its content alone. The provision the claim (the
+sentence before the tag) names wins when the page has it and the span touches it; of several names, the
+smallest provision that holds them all (a closing "(§ 21, stk. 2)" is the source and wins over other names).
+Then the section of the span that matches the claim distinctively; otherwise the geometric rule above
+applies. A claim that only repeats an act's `status` (§ 1) gets no marker, and the same `[n]` is not
+printed twice in a row. A shared `n` keeps the first citation announced, so
 `done.citations` equals the streamed `citation` events. `quote` is plain text (markdown stripped),
 cut at word boundaries with `…`, centred on the claim. A tag that cannot be resolved is not
 announced live and becomes `[kilde ikke tilgængelig]` in `done.answer`.

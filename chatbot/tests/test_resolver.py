@@ -870,3 +870,140 @@ async def test_a_sentence_that_names_its_provision_links_to_it(claim: str, secti
     resolver.add_refs([{"id": "o", "knowledge_id": "k", "start_at": 0, "end_at": len(text), "content": text}])
     citation = await resolver.resolve("o", "", FetchRecorder(), claim)
     assert citation is not None and citation.section_id == section_id
+
+
+LAW_TITLES = {
+    "kap3": ("Kapitel 3 – Fælles bestemmelser", 2),
+    "p3": ("§ 3", 3),
+    "p3-stk1": ("§ 3, stk. 1", 4),
+    "p3-stk2": ("§ 3, stk. 2", 4),
+    "p3-stk2-nr10": ("§ 3, stk. 2, nr. 10", 5),
+    "p3-stk2-nr11": ("§ 3, stk. 2, nr. 11", 5),
+    "p3-stk3": ("§ 3, stk. 3", 4),
+    "p4c": ("§ 4 c", 3),
+    "p4c-stk1": ("§ 4 c, stk. 1", 4),
+    "p4c-stk4": ("§ 4 c, stk. 4", 4),
+    "kap4": ("Kapitel 4 – Andre bestemmelser", 2),
+    "p21": ("§ 21", 3),
+    "p21-stk1": ("§ 21, stk. 1", 4),
+    "p21-stk2": ("§ 21, stk. 2", 4),
+    "p64": ("§ 64", 3),
+    "p64-stk1": ("§ 64", 4),
+    "p64-stk1-nr6": ("§ 64, nr. 6", 5),
+}
+STATUS = "Teksten er som udstedt og er ændret af 2 senere ændringslove, som ikke er indarbejdet."
+
+
+def _law() -> tuple[AnchorStore, dict[str, tuple[int, int]]]:
+    """An act as legalbot.legoleze maps it, and the span of each section."""
+    text, sections = "", []
+    for section_id, (title, level) in LAW_TITLES.items():
+        part = f"Ord{section_id.replace('-', '')} i teksten.\n\n"
+        bounds = {"start": len(text), "end": len(text) + len(part)}
+        sections.append({"id": section_id, "level": level, "title": title, **bounds})
+        text += part
+    act = {"short_title": "L", "document_type": "Lov", "number": "LOV nr. 1", "date": "", "status": STATUS}
+    head = {"src": "l.md", "page_url": "l/", "title": "L", "upload_name": "l.md", "text": text}
+    page = cast(Page, head | {"sha256": "x", "sections": sections, "act": act})
+    store = AnchorStore(SITE, KB, {"k": {"src": "l.md", "sha256": "x"}}, {"l.md": page})
+    return store, {s["id"]: (s["start"], s["end"]) for s in page["sections"]}
+
+
+def _law_resolver(**chunks: tuple[str, str]) -> CitationResolver:
+    """Refs by chunk id, each holding the text from its first to its last section."""
+    store, spans = _law()
+    resolver = CitationResolver(store, SITE)
+    for chunk_id, (first, last) in chunks.items():
+        start, end = spans[first][0], spans[last][1]
+        content = store.pages["l.md"]["text"][start:end]
+        resolver.add_refs(
+            [{"id": chunk_id, "knowledge_id": "k", "start_at": start, "end_at": end, "content": content}]
+        )
+    return resolver
+
+
+WHOLE = ("kap3", "p64-stk1-nr6")
+
+
+@pytest.mark.parametrize(
+    ("chunk", "claim", "section_id"),
+    [
+        # one name, a wider source: the exact provision
+        (("p4c", "p4c-stk4"), "Det står i § 4 c, stk. 4 i tv-overvågningsloven.", "p4c-stk4"),
+        (
+            ("kap3", "p3-stk3"),
+            "Det står i § 3, stk. 1 i bekendtgørelsen (BEK nr. 11 af 16/12/2026).",
+            "p3-stk1",
+        ),
+        (WHOLE, "**Undtagelserne, § 21, stk. 2:** Retten til udsættelse gælder ikke, hvis", "p21-stk2"),
+        (WHOLE, "Det omfatter også regnskaber (§ 64, stk. 1, nr. 6).", "p64-stk1-nr6"),
+        # one name, a narrower source: the provision named, not the part of it that was found
+        (("p21-stk2", "p21-stk2"), "En ægtefælle har ret til separation (§ 21 i ægteskabsloven).", "p21"),
+        (("p3-stk2-nr11", "p3-stk2-nr11"), "Er varen delt, tæller den sidste (§ 3, stk. 2).", "p3-stk2"),
+        (("p64-stk1", "p64-stk1"), "Reglerne kan ikke fraviges til skade for lejeren (§ 64).", "p64-stk1"),
+        # several names: the smallest provision that holds them all
+        (("p3-stk1", "p3-stk1"), "Udbetaling sker den sidste bankdag, jf. § 3, stk. 1 og 2.", "p3"),
+        (("p3-stk2-nr10", "p3-stk2-nr10"), "Det samme gælder løn (§ 3, stk. 2, nr. 10 og 11).", "p3-stk2"),
+        (
+            ("p3-stk1", "p3-stk1"),
+            (
+                "Efter § 3, stk. 1 i ansættelsesbevisloven skal oplysningerne i stk. 2, nr. 1-5, 7 og 10-12"
+                " gives senest 7 kalenderdage efter ansættelsens begyndelse."
+            ),
+            "p3",
+        ),
+        # the closing parenthesis is the source, the other provisions are what it is about
+        (WHOLE, "Kommunen kan give dispensationer efter § 3, stk. 1 (§ 21).", "p21"),
+        (WHOLE, "Det gælder, medmindre undtagelsen i stk. 4 gælder (§ 3, stk. 3).", "p3-stk3"),
+        (("p21-stk1", "p21-stk1"), "Klageinstans er nævnet (§ 4 c, stk. 1 og § 21, stk. 1).", "p21-stk1"),
+        # the source does not belong to what is named, or the page does not have it: as before
+        (("p21-stk2", "p21-stk2"), "Det står i § 3, stk. 1.", "p21-stk2"),
+        (("p21-stk2", "p21-stk2"), "Det står i § 21, stk. 9.", "p21-stk2"),
+        (("p21-stk2", "p21-stk2"), "Det følger af § 21 a.", "p21-stk2"),
+        (("p21-stk2", "p21-stk2"), "Fristen er 2 uger efter § 21, stk. 2, og 3 uger ellers.", "p21-stk2"),
+    ],
+)
+async def test_the_link_follows_the_names_in_the_sentence(
+    chunk: tuple[str, str], claim: str, section_id: str
+) -> None:
+    citation = await _law_resolver(c=chunk).resolve("c", "", FetchRecorder(), claim)
+    assert citation is not None and citation.section_id == section_id
+
+
+@pytest.mark.parametrize(
+    "sentence",
+    [
+        f'**Om teksten (LBK nr. 433 af 22/04/2014):** "{STATUS}"',
+        f'Status for byggeloven (LBK nr. 1178 af 23/09/2016): "{STATUS.replace("2", "11")}"',
+        "Loven er ændret af 2 senere ændringslove.",
+    ],
+)
+async def test_a_status_sentence_gets_no_marker(sentence: str) -> None:
+    rewriter = CitationRewriter(_law_resolver(c=("p21-stk1", "p21-stk1")), FetchRecorder())
+    events = await rewriter.feed(f"{sentence} {kb('c')}{kb('nope')}") + await rewriter.flush()
+    assert [e.type for e in events] == ["delta"] and rewriter.answer == f"{sentence} "
+    assert rewriter.citations() == [] and rewriter.unresolved == []
+
+
+async def test_an_acts_own_warning_gets_no_marker() -> None:
+    store, _ = _law()
+    store.pages["l.md"]["act"]["status"] = "Ophæves 01-07-2027"
+    rewriter = CitationRewriter(CitationResolver(store, SITE), FetchRecorder())
+    await rewriter.feed(f'Om loven: "Ophæves 01-07-2027". {kb("c")}')
+    assert rewriter.unresolved == []
+
+
+async def test_a_sentence_after_the_status_keeps_its_marker() -> None:
+    rewriter = CitationRewriter(_law_resolver(c=WHOLE), FetchRecorder())
+    await rewriter.feed(f'Om teksten: "{STATUS}" Klagefristen står i § 21, stk. 1. {kb("c")}')
+    assert rewriter.answer.endswith("§ 21, stk. 1. [1]")
+    assert [c["section_title"] for c in rewriter.citations()] == ["§ 21, stk. 1"]
+
+
+async def test_a_marker_is_not_printed_twice_in_a_row() -> None:
+    resolver = _law_resolver(a=("p21-stk1", "p21-stk1"), b=("p21-stk2", "p21-stk2"))
+    rewriter = CitationRewriter(resolver, FetchRecorder())
+    sentence = "- Der gælder en forudgående orientering med 2 ugers frist (§ 21)."
+    events = await rewriter.feed(f"{sentence} {kb('a')} {kb('b')}\n\nNæste. {kb('a')}")
+    assert rewriter.answer.count("[1]") == 1 and "[1]" in rewriter.answer
+    assert texts(events) == rewriter.answer
