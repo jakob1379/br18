@@ -180,8 +180,10 @@ def foraeldet(node: dict) -> list[tuple]:
     (identifikatorer.eli) står ikke i feltets kilder. Det kommende dokument er også forældet, når noden selv peger på det eller ikke er aktiv."""
     ids = node.get("identifikatorer") or {}
     kommende, ikraft = ids.get("afloeses_af"), node.get("ikraft")
-    return ([("ikraft",)] * bool(ikraft and ids.get("eli") not in (ikraft.get("kilder") or []))
-            + [("identifikatorer", "afloeses_af")] * bool(kommende and (ids.get("eli") not in (kommende.get("kilder") or []) or ids["eli"] == kommende.get("eli") or node.get("status") != "aktiv")))
+    dok = lambda adresse: re.sub(r"/(?:pdf|xml|html)$", "", str(adresse).rstrip("/"))
+    eli = dok(ids.get("eli"))
+    return ([("ikraft",)] * bool(ikraft and eli not in map(dok, ikraft.get("kilder") or []))
+            + [("identifikatorer", "afloeses_af")] * bool(kommende and (eli not in map(dok, kommende.get("kilder") or []) or eli == dok(kommende.get("eli")) or node.get("status") != "aktiv")))
 
 
 def fejl(form, vaerdi, hvor: str) -> list[str]:

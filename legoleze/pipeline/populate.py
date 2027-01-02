@@ -469,6 +469,7 @@ def eksport():
 DEL = re.compile(r"§|\b(?:kapit|kap\.|afsnit|bilag)", re.IGNORECASE)
 HELE = re.compile(r"(?:Ikrafttræd[^.,;§]* )?(?:(?:(?:Reglerne|Bestemmelserne) i d|D)(?:enne|ette) |(?=[A-ZÆØÅ]))(?i:bekendtgørelse|lov|anordning|vejledning|(?:cirkulære)?skrivelse"
                   r"|cirkulære|regulativ|reglement|forskrift|instruks|landsplandirektiv|BL)(?:e?[nt])? ")
+GRUPPE = re.compile(r"\b(?:regler|bestemmelser)(?:ne)? om\b", re.IGNORECASE)
 INDSKRAENKET = re.compile(r" (?:for|i|på)\b|,? (?:(?:men |dog )?(?:kun|alene)|for så vidt|hvad angår|med hensyn til)\b")
 
 
@@ -483,7 +484,7 @@ def ikrafttraeden(meta: dict, eli: str) -> dict:
     if meta["DocumentType"].startswith(("LBK", "Lovbekendtgørelse")):
         return {}
     e, xml, bekendtgjort = eksport(), get(eli)[1].decode("utf-8", "replace"), meta.get("DiesEdicti")
-    led = [(dag, minister, virkning) for emne, dag, minister, virkning in e.ikraftled(xml, bekendtgjort) if not DEL.search(emne) and (dag or e.EGET_EMNE.search(emne))]
+    led = [(dag, minister, virkning) for emne, dag, minister, virkning in e.ikraftled(xml, bekendtgjort) if not DEL.search(emne) and not GRUPPE.search(emne) and (dag or e.EGET_EMNE.search(emne))]
     dage, virkninger = ({dag for dag, _, v in led if v is virkning} for virkning in (False, True))
     saetninger = [s for enhed in e.saetninger(xml) for s in enhed]
     hele = [(s, m) for s in saetninger if (m := e.IKRAFT.search(s)) and HELE.fullmatch(s[:m.start()]) and m[0].startswith("træder i kraft")
@@ -512,20 +513,22 @@ def afloesning(meta: dict, eli: str, foert: dict) -> tuple[dict, dict, dict]:
     sættes, når afløseren udstedes. foert er nodens afloeses_af: det prøves igen, også når Retsinformation ikke længere fører til det, og
     står uændret, når det eller en anden kandidat ikke kan læses. En dag, der er ført med en anden kilde end de to dokumenter (en
     ikrafttrædelsesbekendtgørelse), står ved magt. siden følger noden, til den flyttes; så begynder en ny holdning."""
-    i_dag, kommende, kandidater = str(datetime.date.today()), {}, afloesere(meta)
+    i_dag, kommende, kandidater, holdt = str(datetime.date.today()), {}, afloesere(meta), foert
     if foert and all(historisk for _, historisk in kandidater):
         kandidater.insert(0, (foert["eli"], False))
         if (foert_meta := ri_meta(foert["eli"])).get("Status") == "Historic":
             kandidater = [*afloesere(foert_meta), (foert["eli"], True)]
             foert = {**{k: v for k, v in foert.items() if k not in ("dag", "citat")}, "kontrolleret": i_dag,
                      "grund": "dokumentet er selv markeret som historisk, og dets afløser er ikke identificeret"}
+    elif foert and foert["eli"] not in [k for k, _ in kandidater]:
+        kandidater.append((foert["eli"], ri_meta(foert["eli"]).get("Status") == "Historic"))
     for ny_eli, historisk in kandidater:
         if historisk and not kommende:
             continue
         ny = ri_meta(ny_eli)
         if not ny:
             return {}, {}, foert or kommende
-        samme = foert if foert.get("eli") == ny_eli else {}
+        samme = holdt if holdt.get("eli") == ny_eli else {}
         andre = [k for k in samme.get("kilder", []) if k not in (ny_eli, eli)] if "dag" in samme else []
         laest = {k: samme[k] for k in ("dag", "citat")} if andre else ikrafttraeden(ny, ny_eli)
         if "grund" not in laest and laest.get("dag", "") <= i_dag:
@@ -1394,9 +1397,26 @@ def selftest() -> None:
     kap = "Kapitel 3 træder i kraft den 1. januar {}."
     _, h, _ = koer(peger, ikr.format(2998), kap.format(2999))
     assert h["dag"] == "2998-01-01", "et kapitel med sin egen dag skjuler ikke dagen for hele dokumentet"
-    for senere in (kap, kap.replace("Kapitel", "Kap.")):
+    for senere in (kap, kap.replace("Kapitel", "Kap."), "Reglerne om gebyr træder i kraft den 1. januar {}.", "Bekendtgørelsens regler om gebyr træder i kraft den 1. januar {}."):
         n, _, _ = koer(peger, ikr.format(2020), senere.format(2999))
         assert n.get("ikraft", {}).get("dag") == "2020-01-01", senere
+    _, h, _ = koer(peger, ikr.format(2020), "Reglerne i bekendtgørelsen træder i kraft den 1. januar 2999.")
+    assert "flere dage" in h.get("grund", ""), "et led om reglerne i hele dokumentet udskyder dagen"
+    assert not foraeldet({"status": "aktiv", "identifikatorer": {"eli": nye_ + "/xml"}, "ikraft": {"kilder": [nye_]}}) and foraeldet({"identifikatorer": {"eli": gml}, "ikraft": {"kilder": [nye_ + "/xml"]}})
+    gemt, (a, b, c, ordre) = {k: globals()[k] for k in ("afloesere", "ri_meta", "ikrafttraeden")}, (RI + f"/eli/lta/2026/{x}" for x in (90, 91, 92, 93))
+    dok = lambda nr, status="Valid": {"DocumentType": "BEK#Bekendtgørelse", "Year": "2026", "Number": str(nr), "DiesSigni": "2026-06-01", "DocumentTitle": "T", "Status": status}
+    holdt = {"betegnelse": "BEK nr. 91", "eli": b, "dag": "2020-01-01", "citat": "c", "siden": "2026-12-01", "kontrolleret": "2026-12-01", "kilder": [b, a], "sikkerhed": "sandsynlig"}
+    try:
+        globals().update(afloesere=lambda m: [(c, False)] if m["Number"] == "90" else [], ri_meta=lambda u: dok(u.rsplit("/", 1)[1]),
+                         ikrafttraeden=lambda m, u: {"dag": "2020-01-01" if u == b else "2999-01-01", "citat": "c"})
+        ny, ikraft, kommende = afloesning(dok(90, "Historic"), a, holdt)
+        assert ny.get("eli") == b and kommende.get("eli") == c, "det førte dokument prøves igen, også når Retsinformation kun fører til et senere"
+        globals().update(afloesere=lambda m: [(c, False)] if m["Number"] == "91" else [], ri_meta=lambda u: dok(u.rsplit("/", 1)[1], "Historic" if u == b else "Valid"),
+                         ikrafttraeden=lambda m, u: {"grund": "myndighed"} if u == b else {"dag": "2999-01-01", "citat": "c"})
+        ny, ikraft, kommende = afloesning(dok(90, "Historic"), a, {**holdt, "kilder": [b, a, ordre]})
+        assert ny.get("eli") == b and ikraft.get("dag") == "2020-01-01" and ikraft["kilder"] == [b, ordre] and kommende.get("eli") == c, "en dag med egen kilde står ved magt, når det førte dokument er historisk"
+    finally:
+        globals().update(gemt)
     idag, maaneder = datetime.date.today(), list(eksport().X.MONTHS)
     n, h, _ = koer(peger, f"Bekendtgørelsen træder i kraft den {idag.day}. {maaneder[idag.month - 1]} {idag.year}.")
     assert n["identifikatorer"]["eli"] == nye_ and not h and n["ikraft"]["dag"] == i_dag, "en dag, der er i dag, er nået"
