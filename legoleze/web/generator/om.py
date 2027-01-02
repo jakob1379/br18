@@ -16,6 +16,7 @@ MARKERINGER = {
     "sandsynlig": "Oplysningen er udledt eller ikke bekræftet direkte. Den kan være forkert.",
     "ukendt": "Der er ikke fundet grundlag for oplysningen.",
 }
+UDEN_TEKST = "Resten er enten ikke hentet, eller også har Retsinformations XML ingen tekst."
 PLACERING = {
     "regler": "Alt fra Lovtidende A, B og C samt de administrative forskrifter hos Retsinformation, der fastsætter regler.",
     "vejledning": "Vejledninger, cirkulærer og skrivelser fra Ministerialtidende og de andre administrative forskrifter hos Retsinformation.",
@@ -98,8 +99,8 @@ def forsiden(data: Data, pr: str) -> str:
         "\n".join([
             "- **Lovteksten kan ikke søges.** Åbn dokumentet, og brug browserens søgning på siden.",
             "- **Registerets noter, begrundelser og oplysninger om myndigheder og kilder kan heller ikke søges.** Søgningen finder kun navnene; resten står på siderne.",
-            (f"- **Ikke alle dokumenter vises med tekst.** Teksten er hentet til {md.tal(med_tekst)} af {md.tal(med_side)} dokumenter "
-             "i Regler og Vejledning."),
+            (f"- **Ikke alle dokumenter vises med tekst.** Vi har teksten til {md.tal(med_tekst)} af {md.tal(med_side)} dokumenter "
+             f"i Regler og Vejledning. {UDEN_TEKST}"),
             "- **Domme, afgørelser, lovforslag og betænkninger har ikke egne sider**, kun en linje på en liste med link til Retsinformation.",
             (f"- **Dokumenter, der ikke længere gælder, er ikke med.** Vi har udeladt {dokumenter(len(data.dokumenter) - len(data.gaeldende))}, "
              "som Retsinformation har markeret som historiske. Dokumenter, der har samme markering, men først ophæves senere, er med, når vi har kunnet læse dagen. "
@@ -172,7 +173,8 @@ def om_data(data: Data, pr: str) -> str:
              "Har vi kunnet læse dagen i den ophævende regel, står dokumentet her som gældende indtil da, og siden siger det. "
              f"Lige nu er det {dokumenter(tidlige)}. Ellers følger vi Retsinformations markering, så et dokument kan mangle her, selv om det stadig gælder."),
             "- Oplysninger om senere ændringer er ikke fuldstændige.",
-            f"- Lovteksten kan ikke søges, og teksten er kun hentet til {md.tal(med_tekst)} af {md.tal(med_side)} dokumenter i Regler og Vejledning.",
+            (f"- Lovteksten kan ikke søges, og vi har kun teksten til {md.tal(med_tekst)} af {md.tal(med_side)} dokumenter i Regler og Vejledning. "
+             f"{UDEN_TEKST}"),
             (f"- Ministerium mangler på {md.tal(uden_ministerium)} og emne på {md.tal(uden_emne)} af de samme {md.tal(med_side)} dokumenter. "
              "Hvor de står, er de ofte klassificeret maskinelt eller overtaget fra den lovgivning, dokumentet hører under. Så er der ingen kilde."),
             "- Knapper og optælling i søgefeltet er på engelsk.",

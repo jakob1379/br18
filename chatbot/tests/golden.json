@@ -1,0 +1,21 @@
+{
+  "about": "Golden questions for the legal corpus: each answer must cite every listed anchor (deep-link fragment). They exercise the corpus traps (amendment and transitional rule, public-sector override, exceptions to exceptions, survival across documents). Run against a BFF backed by a real model with scripts/eval_golden.py; the mock's keyword retrieval is not a legal reasoner, so these are not asserted in mock mode.",
+  "questions": [
+    {
+      "question": "What is the liability cap for a personal data breach suffered by a public-sector customer?",
+      "anchors": ["sv-5", "s9-3", "s9-4", "a1-4", "dpa-10"]
+    },
+    {
+      "question": "What is the liability cap for a claim arising on 1 June 2026 compared with one arising on 1 August 2026?",
+      "anchors": ["s9-2", "a1-2", "a1-3"]
+    },
+    {
+      "question": "Can the Supplier suspend a public authority's access for late payment?",
+      "anchors": ["s3-3", "sv-4"]
+    },
+    {
+      "question": "How long do the confidentiality obligations survive?",
+      "anchors": ["s7", "nda-5", "nda-6"]
+    }
+  ]
+}

@@ -62,7 +62,7 @@ flowchart LR
     lov_ejerlejlighedsloven["Lov om ejerlejligheder (ejerlejlighedsloven)"]:::retsakt
     lov_folketingsvalg_groenland["Lov om folketingsvalg i Grønland"]:::retsakt
     lov_folketingsvalg_faeroeerne["Lov om folketingsvalg på Færøerne"]:::retsakt
-    lov_husdyrbrugloven["Lov om husdyrbrug og anvendelse af gødning m.v. (husdyrbrugloven; tidl. lov om miljøgodkendelse m.v. af husdyrbrug)"]:::retsakt
+    lov_husdyrbrugloven["Lov om husdyrbrug m.v. (husdyrbrugloven; tidl. lov om miljøgodkendelse m.v. af husdyrbrug)"]:::retsakt
     lov_retsplejeloven_for_faeroeerne["Retsplejelov for Færøerne"]:::retsakt
     lov_retsplejeloven_for_groenland["Retsplejelov for Grønland"]:::retsakt
     vejl_sager_vedroerende_faeroeerne["Vejledning om ministeriers behandling af sager vedrørende Færøerne (Statsministeriet)"]:::retsakt

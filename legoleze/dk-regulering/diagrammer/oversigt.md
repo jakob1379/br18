@@ -124,7 +124,7 @@ flowchart LR
     org_det_danske_filminstitut["Det Danske Filminstitut"]:::instans
     raad_det_dyreetiske_raad["Det Dyreetiske Råd"]:::instans
     raad_det_etiske_raad["Det Etiske Råd"]:::instans
-    org_det_forberedende_digital_sundhed_danmark["Det Forberedende Digital Sundhed Danmark"]:::instans
+    org_det_forberedende_digital_sundhed_danmark["Det Forberedende Digital Sundhed Danmark (nedlagt)"]:::nedlagt
     raad_groenlandske_kriminalpraeventive_raad["Det Grønlandske Kriminalpræventive Råd (PiSiu)"]:::instans
     naevn_erstatningsnaevnet_groenland["Det Grønlandske Nævn vedrørende Erstatning fra Staten til Ofre for Forbrydelser"]:::klage
     org_det_kgl_bibliotek["Det Kgl. Bibliotek"]:::instans
@@ -143,6 +143,7 @@ flowchart LR
     raad_det_mellemkirkelige_raad["Det mellemkirkelige Råd"]:::instans
     raad_ruvu["Det rådgivende udvalg for vurdering af udbud af videregående uddannelser (RUVU)"]:::instans
     raad_havnaturfondens_raadgivende_udvalg["Det rådgivende udvalg til Havnaturfonden"]:::instans
+    org_digital_sundhed_danmark["Digital Sundhed Danmark"]:::instans
     sty_digitaliseringsstyrelsen["Digitaliseringsstyrelsen"]:::instans
     naevn_disciplinarnaevnet["Disciplinarnævnet for militære disciplinarsager"]:::klage
     naevn_disciplinaernaevnet_redningsberedskabet["Disciplinarnævnet i redningsberedskabet"]:::klage
@@ -276,6 +277,7 @@ flowchart LR
     sty_politiets_efterretningstjeneste["Politiets Efterretningstjeneste (PET)"]:::instans
     raad_politiklageraadet["Politiklagerådet"]:::instans
     sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
+    naevn_praksisklagenaevnet["Praksisklagenævnet"]:::klage
     naevn_pressenaevnet["Pressenævnet"]:::klage
     naevn_procesbevillingsnaevnet["Procesbevillingsnævnet"]:::klage
     org_professionshoejskolerne["Professionshøjskolerne"]:::instans
@@ -289,7 +291,7 @@ flowchart LR
     sty_rigsombudsmanden_i_groenland["Rigsombudsmanden i Grønland"]:::instans
     sty_rigsombudsmanden_paa_faeroeerne["Rigsombudsmanden på Færøerne"]:::instans
     sty_rigspolitiet["Rigspolitiet"]:::instans
-    raad_el_og_gasteknisk_sikkerhed["Rådet for El- og Gasteknisk Sikkerhed"]:::instans
+    raad_el_og_gasteknisk_sikkerhed["Rådet for El- og Gasteknisk Sikkerhed (nedlagt)"]:::nedlagt
     raad_groenlands_retsvaesen["Rådet for Grønlands Retsvæsen"]:::instans
     raad_for_menneskerettigheder["Rådet for Menneskerettigheder"]:::instans
     raad_offerfonden["Rådet for Offerfonden"]:::instans
@@ -335,7 +337,7 @@ flowchart LR
     sty_styrelsen_for_samfundssikkerhed["Styrelsen for Samfundssikkerhed"]:::instans
     sty_stuk["Styrelsen for Undervisning og Kvalitet (STUK)"]:::instans
     org_sund_og_baelt_holding["Sund og Bælt Holding A/S"]:::instans
-    sty_sundhedsdatastyrelsen["Sundhedsdatastyrelsen"]:::instans
+    sty_sundhedsdatastyrelsen["Sundhedsdatastyrelsen (nedlagt)"]:::nedlagt
     sty_sundhedsstyrelsen["Sundhedsstyrelsen"]:::instans
     naevn_sundhedsvaesenets_disciplinaernaevn["Sundhedsvæsenets Disciplinærnævn"]:::klage
     naevn_sydslesvigudvalget["Sydslesvigudvalget"]:::klage
@@ -723,6 +725,8 @@ flowchart LR
     min_kultur -->|ressortansvar| org_tv2_danmark
     min_kultur -->|ressortansvar| org_regionale_tv2_virksomheder
     min_social -->|ressortansvar| org_dukh
+    min_erhverv -->|ressortansvar| naevn_praksisklagenaevnet
+    min_sundhed_og_kirke -->|ressortansvar| org_digital_sundhed_danmark
 ```
 
 ## Ministerområder

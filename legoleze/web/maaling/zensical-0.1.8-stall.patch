@@ -1,0 +1,63 @@
+diff --git a/crates/zensical/src/lib.rs b/crates/zensical/src/lib.rs
+index 370f959..50095d9 100644
+--- a/crates/zensical/src/lib.rs
++++ b/crates/zensical/src/lib.rs
+@@ -44,7 +44,7 @@ use std::time::{Duration, Instant};
+ use std::{fs, io, thread};
+ 
+ use zrx::id::Id;
+-use zrx::stream::{Change, Key};
++use zrx::stream::{Advance, Change, Key};
+ 
+ mod compat;
+ mod config;
+@@ -357,26 +357,30 @@ fn run(config_file: &PathBuf, mode: Mode) -> PyResult<bool> {
+                 let mut revision = input
+                     .begin()
+                     .map_err(|err| PyRuntimeError::new_err(err.to_string()))?;
+-                for (key, source) in dependents {
+-                    revision
+-                        .insert(key, Input::new(source, index.clone()))
+-                        .map_err(|err| {
++                // The input channel holds 64 batches and is drained by this
++                // thread, so the runner is advanced after each batch.
++                let mut changes = dependents
++                    .into_iter()
++                    .map(|(key, source)| Change::Insert(key, source))
++                    .chain(changes)
++                    .map(|change| match change {
++                        Change::Insert(key, source) => Change::Insert(
++                            key,
++                            Input::new(source, index.clone()),
++                        ),
++                        Change::Remove(key) => Change::Remove(key),
++                    });
++                while revision
++                    .emit_from(&mut changes)
++                    .map_err(|err| PyRuntimeError::new_err(err.to_string()))?
++                    != 0
++                {
++                    while !matches!(
++                        runner.advance().map_err(|err| {
+                             PyRuntimeError::new_err(err.to_string())
+-                        })?;
+-                }
+-                for change in changes {
+-                    match change {
+-                        Change::Insert(key, source) => revision
+-                            .insert(key, Input::new(source, index.clone()))
+-                            .map_err(|err| {
+-                                PyRuntimeError::new_err(err.to_string())
+-                            })?,
+-                        Change::Remove(key) => {
+-                            revision.remove(key).map_err(|err| {
+-                                PyRuntimeError::new_err(err.to_string())
+-                            })?;
+-                        }
+-                    }
++                        })?,
++                        Advance::Idle
++                    ) {}
+                 }
+                 input = revision
+                     .seal()

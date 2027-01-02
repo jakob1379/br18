@@ -1,0 +1,309 @@
+# Production-like stack: Caddy (public) -> BFF -> WeKnora v0.9.1 (internal only).
+#
+#   cp deploy/env.example deploy/.env    # fill in every CHANGE-ME
+#   (README "Real WeKnora" has the full order: build site -> CSP -> bootstrap -> ingest -> up)
+#   docker compose -f deploy/compose.yaml up -d
+#
+# Networks
+#   edge      caddy + bff. The only published ports are Caddy's 80/443.
+#   backend   internal (no route out): bff, WeKnora app, postgres, redis. Fixed addresses so that
+#             WeKnora trusts X-Forwarded-For from the BFF only, and the BFF from Caddy only.
+#   docreader internal: app <-> docreader (optional profile; Markdown needs no docreader).
+#   llm       app only: egress to the LLM/embedding provider. Drop it if the models run on
+#             the backend network.
+#
+# Relative paths are resolved from this directory (deploy/).
+name: legalbot
+
+x-hardened: &hardened
+  security_opt: ["no-new-privileges:true"]
+  restart: unless-stopped
+  logging:
+    driver: json-file
+    options: { max-size: "10m", max-file: "5" }
+
+services:
+  caddy:
+    <<: *hardened
+    image: caddy:2.10.2-alpine
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      DOCS_DOMAIN: ${DOCS_DOMAIN:?set DOCS_DOMAIN}
+      ACME_EMAIL: ${ACME_EMAIL:?set ACME_EMAIL}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ../build/caddy/csp.caddy:/etc/caddy/csp.caddy:ro
+      - ../docs-site/site:/srv/docs:ro
+      - ../ui/dist:/srv/chat:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    read_only: true
+    tmpfs: ["/tmp:size=16m"]
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    depends_on:
+      bff: { condition: service_healthy }
+    networks:
+      edge: { ipv4_address: 172.30.20.10 }
+
+  bff:
+    <<: *hardened
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.bff
+    image: legalbot-bff:local
+    # Only the BFF's own variables: WeKnora's secrets never enter this container.
+    environment:
+      UPSTREAM_MODE: ${UPSTREAM_MODE:-embed}
+      WEKNORA_BASE_URL: http://app:8080
+      WEKNORA_API_KEY: ${WEKNORA_API_KEY:-}
+      WEKNORA_AGENT_ID: ${WEKNORA_AGENT_ID:-}
+      WEKNORA_KB_ID: ${WEKNORA_KB_ID:-}
+      WEKNORA_EMBED_CHANNEL_ID: ${WEKNORA_EMBED_CHANNEL_ID:-}
+      WEKNORA_EMBED_TOKEN: ${WEKNORA_EMBED_TOKEN:-}
+      WEKNORA_EMBED_ORIGIN: ${WEKNORA_EMBED_ORIGIN:-}
+      ANCHOR_STORE: /data/anchor_store.json
+      DOCS_SITE_URL: ${DOCS_SITE_URL:?set DOCS_SITE_URL}
+      BFF_SECRET: ${BFF_SECRET:?set BFF_SECRET}
+      BFF_SERVER_KEYS: ${BFF_SERVER_KEYS:-}
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:?set ALLOWED_ORIGINS}
+      # Exactly the caddy container; anything else is treated as the client itself.
+      TRUSTED_PROXIES: 172.30.20.10
+      RATE_PER_MIN: ${RATE_PER_MIN:-6}
+      RATE_PER_DAY: ${RATE_PER_DAY:-100}
+      GLOBAL_DAILY_TURNS: ${GLOBAL_DAILY_TURNS:-2000}
+      MAX_MESSAGE_CHARS: ${MAX_MESSAGE_CHARS:-2000}
+      MAX_STREAMS_PER_IP: ${MAX_STREAMS_PER_IP:-2}
+      MAX_CONCURRENT_TURNS: ${MAX_CONCURRENT_TURNS:-50}
+      SERVER_KEY_RATE_PER_MIN: ${SERVER_KEY_RATE_PER_MIN:-30}
+      SERVER_KEY_RATE_PER_DAY: ${SERVER_KEY_RATE_PER_DAY:-1000}
+      SERVER_KEY_MAX_STREAMS: ${SERVER_KEY_MAX_STREAMS:-8}
+      MAX_BODY_BYTES: ${MAX_BODY_BYTES:-16384}
+      TURNSTILE_SECRET: ${TURNSTILE_SECRET:-}
+      TURNSTILE_SITE_KEY: ${TURNSTILE_SITE_KEY:-}
+      TURNSTILE_TURNS_PER_SOLVE: ${TURNSTILE_TURNS_PER_SOLVE:-20}
+      # Blank means unset in legalbot.settings: the built-in "not legal advice" text applies.
+      DISCLAIMER: ${DISCLAIMER:-}
+      UPSTREAM_TIMEOUT_S: ${UPSTREAM_TIMEOUT_S:-30}
+      UPSTREAM_STREAM_IDLE_S: ${UPSTREAM_STREAM_IDLE_S:-60}
+      TURN_TIMEOUT_S: ${TURN_TIMEOUT_S:-240}
+      CONVERSATION_TTL_S: ${CONVERSATION_TTL_S:-86400}
+      CONVERSATION_MAX: ${CONVERSATION_MAX:-10000}
+      LOG_MESSAGE_CONTENT: ${LOG_MESSAGE_CONTENT:-false}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    volumes:
+      - ../build/anchor_store.json:/data/anchor_store.json:ro
+    user: "10001:10001"
+    read_only: true
+    tmpfs: ["/tmp:size=16m"]
+    cap_drop: [ALL]
+    mem_limit: 512m
+    pids_limit: 256
+    depends_on:
+      app: { condition: service_healthy }
+    networks:
+      edge: { ipv4_address: 172.30.20.20 }
+      backend: { ipv4_address: 172.30.10.10 }
+
+  # WeKnora v0.9.1 (upstream images, pinned). No published ports: admin access goes through
+  # `docker compose exec` / an SSH tunnel, never the internet. The bundled WeKnora UI is not run.
+  app:
+    <<: *hardened
+    image: wechatopenai/weknora-app:v0.9.1
+    environment:
+      GIN_MODE: ${GIN_MODE:-release}
+      LOG_LEVEL: ${WEKNORA_LOG_LEVEL:-info}
+      TZ: UTC
+      # Default answer/summary language. Unset, WeKnora falls back to zh-CN (no
+      # Accept-Language from the BFF) and tells the model to answer in Chinese.
+      WEKNORA_LANGUAGE: ${WEKNORA_LANGUAGE:-en-US}
+      DISABLE_REGISTRATION: ${DISABLE_REGISTRATION:-true}
+      WEKNORA_TENANT_SELF_SERVICE_CREATION_ENABLED: ${WEKNORA_TENANT_SELF_SERVICE_CREATION_ENABLED:-false}
+      WEKNORA_TENANT_ENABLE_CROSS_TENANT_ACCESS: "false"
+      WEKNORA_BOOTSTRAP_SYSTEM_ADMIN_EMAIL: ${WEKNORA_BOOTSTRAP_SYSTEM_ADMIN_EMAIL:-}
+      # Trust X-Forwarded-For from the BFF only (default trusts all RFC1918 ranges).
+      WEKNORA_TRUSTED_PROXIES: ${WEKNORA_TRUSTED_PROXIES:-172.30.10.10}
+      # >= 16 chars, else embed sessions are disabled (503); `openssl rand -hex 32`.
+      SYSTEM_SIGNING_KEY: ${SYSTEM_SIGNING_KEY:?set SYSTEM_SIGNING_KEY}
+      # Exactly 32 bytes (e.g. `openssl rand -hex 16`) or WeKnora refuses to start.
+      SYSTEM_AES_KEY: ${SYSTEM_AES_KEY:?set SYSTEM_AES_KEY}
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET}
+      WEKNORA_SANDBOX_DOCKER_ENABLED: "false"
+      WEKNORA_SANDBOX_ALLOW_PRIVATE_ENDPOINTS: "false"
+      SSRF_WHITELIST: ${SSRF_WHITELIST:-}
+      LANGFUSE_ENABLED: "false"
+      OLLAMA_OPTIONAL: "true"
+      AUTO_MIGRATE: "true"
+      DB_DRIVER: postgres
+      DB_HOST: postgres
+      DB_PORT: "5432"
+      DB_USER: ${DB_USER:?set DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD}
+      DB_NAME: ${DB_NAME:?set DB_NAME}
+      RETRIEVE_DRIVER: postgres
+      REDIS_ADDR: redis:6379
+      REDIS_PASSWORD: ${REDIS_PASSWORD:?set REDIS_PASSWORD}
+      STORAGE_TYPE: local
+      LOCAL_STORAGE_BASE_DIR: /data/files
+      # Empty = Markdown/text only (built-in reader). `--profile docreader` + docreader:50051 for PDF/Office.
+      DOCREADER_ADDR: ${DOCREADER_ADDR:-}
+      DOCREADER_BUNDLED_TOKEN_FILE: /run/docreader-auth/token
+    volumes:
+      - weknora-files:/data/files
+      - docreader-auth:/run/docreader-auth:ro
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_started }
+      docreader: { condition: service_healthy, required: false }
+    networks:
+      backend: {}
+      docreader: {}
+      llm: {}
+
+  postgres:
+    <<: *hardened
+    image: paradedb/paradedb:v0.25.11-pg17
+    environment:
+      POSTGRES_USER: ${DB_USER:?set DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME:?set DB_NAME}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$${POSTGRES_USER}\" -d \"$${POSTGRES_DB}\""]
+      interval: 10s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    stop_grace_period: 1m
+    networks: [backend]
+
+  redis:
+    <<: *hardened
+    image: redis:7.0-alpine
+    command: ["sh", "-c", "exec redis-server --appendonly yes --requirepass \"$$REDIS_PASSWORD\""]
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD:?set REDIS_PASSWORD}
+    volumes:
+      - redis-data:/data
+    networks: [backend]
+
+  # Optional: only needed for PDF/Office sources (`docker compose --profile docreader up`).
+  docreader-auth-init:
+    image: wechatopenai/weknora-docreader:v0.9.1
+    profiles: [docreader]
+    entrypoint: ["/app/.venv/bin/python", "-I", "-S", "/app/docreader/init_token.py"]
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    volumes:
+      - docreader-auth:/run/docreader-auth
+
+  docreader:
+    <<: *hardened
+    image: wechatopenai/weknora-docreader:v0.9.1
+    profiles: [docreader]
+    depends_on:
+      docreader-auth-init: { condition: service_completed_successfully }
+    environment:
+      TZ: UTC
+      DOCREADER_TOKEN_FILE: /run/docreader-auth/token
+      DOCREADER_IMAGE_OUTPUT_DIR: /tmp/docreader
+    volumes:
+      - docreader-auth:/run/docreader-auth:ro
+    read_only: true
+    cap_drop: [ALL]
+    tmpfs: ["/tmp:rw,nosuid,nodev,size=1g,mode=1777"]
+    healthcheck:
+      test: ["CMD", "grpc_health_probe", "-addr=localhost:50051"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    networks: [docreader]
+
+  # One-off jobs on the backend network (WeKnora has no published ports). Same image as the BFF.
+  #   docker compose -f deploy/compose.yaml --profile ops run --rm bootstrap
+  #   docker compose -f deploy/compose.yaml --profile ops run --rm ingest
+  bootstrap:
+    image: legalbot-bff:local
+    profiles: [ops]
+    entrypoint: ["python", "-m", "legalbot.bootstrap", "--env-out", "/work/build/weknora.env"]
+    environment:
+      WEKNORA_BASE_URL: http://app:8080
+      WEKNORA_ADMIN_KEY: ${WEKNORA_ADMIN_KEY:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      EMBED_BASE_URL: ${EMBED_BASE_URL:-}
+      EMBED_API_KEY: ${EMBED_API_KEY:-}
+      EMBED_MODEL: ${EMBED_MODEL:-}
+      EMBED_DIM: ${EMBED_DIM:-}
+      RERANK_BASE_URL: ${RERANK_BASE_URL:-}
+      RERANK_API_KEY: ${RERANK_API_KEY:-}
+      RERANK_MODEL: ${RERANK_MODEL:-}
+      EMBED_ALLOWED_ORIGINS: ${EMBED_ALLOWED_ORIGINS:-}
+    volumes:
+      - ../build:/work/build
+    user: "10001:10001"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    networks: [backend]
+
+  ingest:
+    image: legalbot-bff:local
+    profiles: [ops]
+    entrypoint:
+      - python
+      - -m
+      - legalbot.ingest
+      - --anchor-map
+      - /work/build/anchor_map.json
+      - --store
+      - /work/build/anchor_store.json
+      - --docs
+      - /work/docs
+      - --kb
+      - ${WEKNORA_KB_ID:-}
+    environment:
+      WEKNORA_BASE_URL: http://app:8080
+      WEKNORA_INGEST_KEY: ${WEKNORA_INGEST_KEY:-}
+    volumes:
+      - ../build:/work/build
+      - ../docs-site/docs:/work/docs:ro
+    user: "10001:10001"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    networks: [backend]
+
+networks:
+  edge:
+    ipam:
+      config: [{ subnet: 172.30.20.0/24 }]
+  backend:
+    internal: true
+    ipam:
+      config: [{ subnet: 172.30.10.0/24 }]
+  docreader:
+    internal: true
+  llm: {}
+
+volumes:
+  caddy-data:
+  caddy-config:
+  postgres-data:
+  redis-data:
+  weknora-files:
+  docreader-auth:

@@ -23,17 +23,20 @@ MAERKEFIL = ".legoleze-web"
 MAKS_SIDER = 55_000  # zensical går i stå uden besked ved omkring 63.500 sider, se LIMITS.md
 
 
-def saml(data: Data) -> dict[str, str]:
-    sider = {}
+def saml(data: Data) -> tuple[dict[str, str], dict[str, str]]:
+    """Siderne og de uddrag, nogle af dem henter. Et uddrag har sidens sti, så to uddrag kan ikke få samme fil."""
+    sider, uddrag = {}, {}
     set_foer = {}
     for modul in MODULER:
-        for sti, tekst in modul.sider(data):
+        for sti, tekst, *rest in modul.sider(data):
             noegle = unicodedata.normalize("NFC", sti).casefold()
             if noegle in set_foer:
                 raise SystemExit(f"To sider har samme sti: {set_foer[noegle]} og {sti}")
             set_foer[noegle] = sti
             sider[sti] = tekst
-    return sider
+            if any(rest):
+                uddrag[sti] = rest[0]
+    return sider, uddrag
 
 
 def kontroller(data: Data, sider: dict[str, str]) -> None:
@@ -55,19 +58,21 @@ def nav_stier(punkt) -> list[str]:
     return [sti for barn in (punkt.values() if isinstance(punkt, dict) else punkt) for sti in nav_stier(barn)]
 
 
-def skriv(ud: Path, sider: dict[str, str]) -> None:
+def skriv(ud: Path, sider: dict[str, str], uddrag: dict[str, str]) -> None:
     if ud.exists() and any(ud.iterdir()) and not (ud / MAERKEFIL).is_file():
         raise SystemExit(f"{ud} er ikke tom og har ikke filen {MAERKEFIL}, så den bliver ikke overskrevet")
     ud.mkdir(parents=True, exist_ok=True)
     (ud / MAERKEFIL).touch()
-    docs = ud / "docs"
-    if docs.exists():
-        shutil.rmtree(docs)
+    docs, tekster = ud / "docs", ud / "tekst"
+    for mappe in (docs, tekster):
+        if mappe.exists():
+            shutil.rmtree(mappe)
     shutil.copytree(WEB / "assets", docs)
-    for sti, tekst in sider.items():
-        fil = docs / sti
-        fil.parent.mkdir(parents=True, exist_ok=True)
-        fil.write_text(tekst, encoding="utf-8")
+    for mappe, filer in ((docs, sider), (tekster, uddrag)):
+        for sti, tekst in filer.items():
+            fil = mappe / sti
+            fil.parent.mkdir(parents=True, exist_ok=True)
+            fil.write_text(tekst, encoding="utf-8")
     shutil.copy(WEB / "zensical.toml", ud)
 
 
@@ -82,12 +87,16 @@ def sidetype(sti: str) -> str:
 
 def main(data_mappe: str, ud: str) -> None:
     data = indlaes(Path(data_mappe))
-    sider = saml(data)
+    sider, uddrag = saml(data)
     kontroller(data, sider)
-    skriv(Path(ud), sider)
+    skriv(Path(ud), sider, uddrag)
     for type_, antal in sorted(Counter(sidetype(sti) for sti in sider).items()):
         print(f"{type_}: {antal}")
     print(f"I alt: {len(sider)} sider")
+    if data.ukendte_par:
+        print(f"Ukendte ordpar ved ¬ i lovteksten: {sum(map(len, data.ukendte_par.values()))}")
+        for id, par in sorted(data.ukendte_par.items()):
+            print(f"  {id}: {', '.join(par)}")
 
 
 if __name__ == "__main__":

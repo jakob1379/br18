@@ -19,7 +19,7 @@ Three problems led to this decision:
 1. **`registry.yaml` in git is the source of truth.** The database is rebuilt from it on every run and is never committed.
 2. **A dated change that nobody approved, or that has an open question, is left out on its day**, together with the rest of its legal change.
 3. **The worker runs on GitHub's scheduled runner.**
-4. **`feat/legoleze` is protected before the worker gets a key**: a pull request with passing checks is required.
+4. **`main` is protected before the worker gets a key**: a pull request with passing checks is required.
 5. **A repealed act stays as a node marked repealed.** Its repeal date stands in the node's note as text; there is no date field for it. Its relations are removed, and a note says which provisions still apply.
 6. **A person merges the worker's pull request on a change day**, for now.
 7. **A new act enters the registry on its commencement day.** Until then it is only in the list of dated changes.
@@ -84,6 +84,8 @@ The same migration adds `identifikatorer.afloeses_af`: a coming document that `p
 
 ## The worker
 
+What exists today is a smaller nightly check (option B of JGA-668): the workflow `legoleze-forfaldne.yml` runs `pipeline/skift.py forfaldne`, which walks the due days with the same code as the command that applies them. It fails when an approved entry can be applied and is not applied, and when the registry or the list must be corrected first: a quote not looked up or not found, days that disagree within one legal change, or a registry value that does not match the entry or its journal. An approved entry that waits only for an open question or for another entry is listed and does not fail it; any other reason fails it, also one added later. It writes nothing and has no key. The worker described below, which applies entries and opens a pull request (option A), is not decided.
+
 One command runs the same way in a checkout and on the runner, every night. It keeps no state of its own. The list of dated changes stays a readable text file in git.
 
 An entry is applied only if
@@ -118,5 +120,5 @@ The worker does not fetch from Retsinformation, does not judge law, does not mer
 - A new field takes a line in the definition and a migration, and still a change in every place that shows the field. The models do not find those places.
 - **The list of dated changes is the weak point, not the code.** On 25 December, 200 of the 729 entries for 1 January did not hold by their last verdict. What is not ready is left out, and the registry then shows the old law until it is.
 - The rules prove that approved text was applied. They do not prove that the text is right.
-- GitHub starts schedules only from `main`, which has no `legoleze/` folder, so the worker needs a small workflow file there.
+- GitHub starts schedules only from `main`, so the worker's workflow file must be there.
 - **Reconsider a live database if** several people must change the same copy at once, or if the registry must answer "what applied on day X".

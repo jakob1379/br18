@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 99 · kanter: 201
+Noder: 101 · kanter: 206
 
 ```mermaid
 flowchart LR
@@ -19,9 +19,9 @@ flowchart LR
     tilsyn_biskopperne["Biskopperne"]:::instans
     org_dansk_dekommissionering["Dansk Dekommissionering"]:::instans
     raad_det_etiske_raad["Det Etiske Råd"]:::instans
-    org_det_forberedende_digital_sundhed_danmark["Det Forberedende Digital Sundhed Danmark"]:::instans
     raad_raadgivende_udvalg_trossamfund["Det Rådgivende Udvalg vedrørende Trossamfund"]:::instans
     raad_det_mellemkirkelige_raad["Det mellemkirkelige Råd"]:::instans
+    org_digital_sundhed_danmark["Digital Sundhed Danmark"]:::instans
     raad_epidemikommissionen["Epidemikommissionen"]:::instans
     org_folkekirkens_enhed_for_middelalderkirker["Folkekirkens Enhed for Middelalderkirker (FEM)"]:::instans
     org_folkekirkens_uddannelses_og_videnscenter["Folkekirkens Uddannelses- og Videnscenter (FUV)"]:::instans
@@ -33,14 +33,13 @@ flowchart LR
     raad_menighedsraadene["Menighedsrådene"]:::instans
     org_nationalmuseet["Nationalmuseet"]:::instans
     tilsyn_provstiudvalgene["Provstiudvalgene"]:::instans
-    region_alle["Regionerne (5 regionsråd)"]:::instans
+    region_alle["Regionerne (4 regionsråd)"]:::instans
     sty_statens_serum_institut["Statens Serum Institut"]:::instans
     raad_stiftsraadene["Stiftsrådene"]:::instans
     tilsyn_stiftsoevrighederne["Stiftsøvrighederne"]:::instans
     sty_styrelsen_for_patientklager["Styrelsen for Patientklager"]:::instans
     sty_styrelsen_for_patientsikkerhed["Styrelsen for Patientsikkerhed"]:::instans
     sty_styrelsen_for_samfundssikkerhed["Styrelsen for Samfundssikkerhed"]:::instans
-    sty_sundhedsdatastyrelsen["Sundhedsdatastyrelsen"]:::instans
     sty_sundhedsstyrelsen["Sundhedsstyrelsen"]:::instans
     org_udbetaling_danmark["Udbetaling Danmark"]:::instans
     org_veterancentret["Veterancentret"]:::instans
@@ -70,8 +69,11 @@ flowchart LR
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
     naevn_medicintilskudsnaevnet["Medicintilskudsnævnet"]:::klage
     naevn_national_videnskabsetisk_komite["National Videnskabsetisk Komité (NVK)"]:::klage
+    naevn_praksisklagenaevnet["Praksisklagenævnet"]:::klage
     naevn_sundhedsvaesenets_disciplinaernaevn["Sundhedsvæsenets Disciplinærnævn"]:::klage
     naevn_tvangsbehandlingsnaevnet["Tvangsbehandlingsnævnet"]:::klage
+    org_det_forberedende_digital_sundhed_danmark["Det Forberedende Digital Sundhed Danmark (nedlagt)"]:::nedlagt
+    sty_sundhedsdatastyrelsen["Sundhedsdatastyrelsen (nedlagt)"]:::nedlagt
     bek_folkekirkens_enhed_for_middelalderkirker["Bekendtgørelse om Folkekirkens Enhed for Middelalderkirker"]:::retsakt
     bek_folkekirkens_uddannelses_og_videnscenter["Bekendtgørelse om Folkekirkens Uddannelses- og Videnscenter"]:::retsakt
     bek_patientklager_screening_af_klager["Bekendtgørelse om Styrelsen for Patientklagers screening af klager og videregivelse af sagsakter til Styrelsen for Patientsikkerhed"]:::retsakt
@@ -184,7 +186,6 @@ flowchart LR
     sty_styrelsen_for_patientsikkerhed -->|udsteder| kilde_stps_tilsynsrapporter
     sty_styrelsen_for_patientsikkerhed -->|tilsyn| region_alle
     sty_styrelsen_for_patientsikkerhed -->|tilsyn| kommune_alle
-    sty_sundhedsdatastyrelsen -->|tilsyn| region_alle
     min_sundhed_og_kirke -->|ressortansvar| raad_menighedsraadene
     min_sundhed_og_kirke -->|ressortansvar| raad_kirkegaardsbestyrelser
     min_sundhed_og_kirke -->|ressortansvar| tilsyn_biskopperne
@@ -290,7 +291,6 @@ flowchart LR
     bek_forretningsorden_epidemikommissionen -.->|hjemmel_for| raad_epidemikommissionen
     sty_ankestyrelsen -->|klageinstans| sty_sundhedsstyrelsen
     dom_domstolene -->|domstolsproevelse| sty_sundhedsstyrelsen
-    sty_sundhedsdatastyrelsen -->|tilsyn| sty_styrelsen_for_samfundssikkerhed
     tilsyn_biskopperne -->|klageinstans| org_nationalmuseet
     lov_folkekirkens_kirkebygninger_og_kirkegaarde -->|hjemmel_for| org_nationalmuseet
     min_sundhed_og_kirke -->|udsteder| kilde_kirkeministeriets_afgoerelser
@@ -314,6 +314,13 @@ flowchart LR
     min_sundhed_og_kirke -->|ressortansvar| bek_folkekirkens_kirkebygninger_og_kirkegaarde
     lov_folkekirkens_kirkebygninger_og_kirkegaarde -->|hjemmel_for| bek_folkekirkens_kirkebygninger_og_kirkegaarde
     tilsyn_provstiudvalgene -->|klageinstans| raad_menighedsraadene
+    lov_digital_sundhed_danmark -->|hjemmel_for| org_digital_sundhed_danmark
+    lov_sundhedsloven -->|hjemmel_for| naevn_praksisklagenaevnet
+    min_sundhed_og_kirke -->|klageinstans| org_digital_sundhed_danmark
+    min_sundhed_og_kirke -->|ressortansvar| org_digital_sundhed_danmark
+    min_sundhed_og_kirke -->|tilsyn| org_digital_sundhed_danmark
+    sty_laegemiddelstyrelsen -.->|tilsyn| region_alle
+    sty_laegemiddelstyrelsen -.->|tilsyn| sty_styrelsen_for_samfundssikkerhed
 ```
 
 [← Overblik](oversigt.md)

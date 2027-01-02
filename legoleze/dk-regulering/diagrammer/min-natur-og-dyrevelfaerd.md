@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 140 · kanter: 263
+Noder: 142 · kanter: 275
 
 ```mermaid
 flowchart LR
@@ -78,10 +78,11 @@ flowchart LR
     bek_brugerbetaling_miljoe["Bekendtgørelse om brugerbetaling for godkendelse, tilsyn m.v. (brugerbetalingsbekendtgørelsen)"]:::retsakt
     bek_gas_certificering_tredjelande["Bekendtgørelse om certificering af transmissionsselskaber, som kontrolleres af en eller flere fysiske eller juridiske personer fra et eller flere lande udenfor EU"]:::retsakt
     bek_delegation_miljoestyrelsen["Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen"]:::retsakt
+    bek_energioplysning["Bekendtgørelse om energivirksomheder og bygningsejeres oplysningsforpligtelser overfor slutkunder og slutbrugere om energiforbrug og fakturering m.v. (energioplysningsbekendtgørelsen)"]:::retsakt
     bek_miljoemaal["Bekendtgørelse om fastlæggelse af miljømål for vandløb, søer, overgangsvande, kystvande og grundvand (miljømålsbekendtgørelsen), 2025"]:::retsakt
     bek_forretningsorden_udvalget_forsoegsdyr["Bekendtgørelse om forretningsorden for Udvalget for Forsøgsdyr og Alternativer (BEK nr. 556 af 30/05/2013)"]:::retsakt
     bek_fredningsnaevn_forretningsorden["Bekendtgørelse om forretningsorden for fredningsnævn"]:::retsakt
-    bek_co2_forskningslagring["Bekendtgørelse om geologisk lagring af CO2 på under 100 kt til forsknings-, udviklings- eller afprøvningsformål (BEK nr 261 af 09/02/2026)"]:::retsakt
+    bek_co2_forskningslagring["Bekendtgørelse om geologisk lagring af CO2 på under 100 kt til forsknings-, udviklings- eller afprøvningsformål (BEK nr 1263 af 04/12/2026)"]:::retsakt
     bek_husdyrgodkendelse["Bekendtgørelse om godkendelse og tilladelse m.v. af husdyrbrug (husdyrgodkendelsesbekendtgørelsen)"]:::retsakt
     bek_delegation_naturstyrelsen["Bekendtgørelse om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet"]:::retsakt
     bek_selektiv_nedrivning["Bekendtgørelse om håndtering af affald og materialer fra bygge- og nedrivningsarbejde (selektiv nedrivning)"]:::retsakt
@@ -94,7 +95,7 @@ flowchart LR
     bek_miljoevurdering["Bekendtgørelse om miljøvurdering af planer og programmer og af konkrete projekter (miljøvurderingsbekendtgørelsen)"]:::retsakt
     bek_skovloven_digital_selvbetjening["Bekendtgørelse om obligatorisk anvendelse af digital selvbetjening ved meddelelser, ansøgninger og anmeldelser efter skovloven (BEK nr. 770 af 20/06/2025)"]:::retsakt
     bek_energisyn["Bekendtgørelse om obligatoriske energiledelsessystemer og energisyn og klimasyn i visse virksomheder (energisynsbekendtgørelsen)"]:::retsakt
-    bek_affaldsvarmeprisloft["Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1479 af 02/12/2025"]:::retsakt
+    bek_affaldsvarmeprisloft["Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1131 af 01/12/2026"]:::retsakt
     bek_gas_intern_overvaagning["Bekendtgørelse om program for intern overvågning af gasdistributions- og brintdistributionsselskaber samt lagerselskaber og Energinet i henhold til lov om gasforsyning"]:::retsakt
     bek_vandloebsregulativer["Bekendtgørelse om regulativer for offentlige vandløb (BEK nr. 919 af 27/06/2016)"]:::retsakt
     bek_spildevand["Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 (spildevandsbekendtgørelsen)"]:::retsakt
@@ -111,12 +112,13 @@ flowchart LR
     lov_landdistriktsfonden["Lov om Landdistriktsfonden (lov nr. 114 af 6. februar 2020)"]:::retsakt
     lov_landbrugsstoetteloven["Lov om administration af EU-forordninger om den fælles landbrugspolitik (landbrugsstøtteloven)"]:::retsakt
     lov_havmiljoeloven["Lov om beskyttelse af havmiljøet (havmiljøloven)"]:::retsakt
+    lov_goedskningsloven["Lov om bæredygtig forvaltning af næringsstoffer og drivhusgasser m.v. i land- og skovbruget (gødskningsloven)"]:::retsakt
     lov_dyreforsoegsloven["Lov om dyreforsøg"]:::retsakt
     lov_dyrevelfaerdsloven["Lov om dyrevelfærd (dyrevelfærdsloven)"]:::retsakt
     lov_fiskeriloven["Lov om fiskeri og fiskeopdræt (fiskeriloven)"]:::retsakt
     lov_foedevareloven["Lov om fødevarer (fødevareloven)"]:::retsakt
     lov_hold_af_dyr["Lov om hold af dyr"]:::retsakt
-    lov_husdyrbrugloven["Lov om husdyrbrug og anvendelse af gødning m.v. (husdyrbrugloven; tidl. lov om miljøgodkendelse m.v. af husdyrbrug)"]:::retsakt
+    lov_husdyrbrugloven["Lov om husdyrbrug m.v. (husdyrbrugloven; tidl. lov om miljøgodkendelse m.v. af husdyrbrug)"]:::retsakt
     lov_jagtloven["Lov om jagt og vildtforvaltning (jagt- og vildtforvaltningsloven)"]:::retsakt
     lov_jordfordelingsloven["Lov om jordfordeling og offentligt køb og salg af fast ejendom til jordbrugsmæssige formål m.m. (jordfordelingsloven)"]:::retsakt
     lov_kemikalieloven["Lov om kemikalier (kemikalieloven)"]:::retsakt
@@ -406,6 +408,17 @@ flowchart LR
     min_natur_og_dyrevelfaerd -->|ressortansvar| bek_habitat
     sty_miljoestyrelsen -->|udsteder| plan_natura2000_planer
     lov_husdyrbrugloven -->|implementerer_EU| eu_dir_1991_676
+    lov_husdyrbrugloven -->|implementerer_EU| eu_dir_2024_1785
+    sty_groen_arealomlaegning_og_vandmiljoe -->|udsteder| bek_import_af_planter
+    sty_groen_arealomlaegning_og_vandmiljoe -->|tilsyn| bek_import_af_planter
+    min_natur_og_dyrevelfaerd -->|ressortansvar| lov_goedskningsloven
+    lov_goedskningsloven -->|henviser_til| lov_husdyrbrugloven
+    lov_goedskningsloven -->|henviser_til| lov_miljoebeskyttelsesloven
+    lov_goedskningsloven -->|hjemmel_for| naevn_miljoe_og_foedevareklagenaevnet
+    lov_goedskningsloven -->|hjemmel_for| kommune_alle
+    lov_goedskningsloven -->|implementerer_EU| eu_dir_2010_75
+    lov_goedskningsloven -->|implementerer_EU| eu_dir_2024_1785
+    lov_goedskningsloven -->|implementerer_EU| eu_dir_1991_676
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2010_75
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2003_4
@@ -417,6 +430,7 @@ flowchart LR
     bek_ens_opgaver -->|hjemmel_for| bek_gas_certificering_tredjelande
     bek_ens_opgaver -->|hjemmel_for| bek_gasforordningen_supplerende
     bek_ens_opgaver -->|hjemmel_for| bek_gas_intern_overvaagning
+    bek_ens_opgaver -->|hjemmel_for| bek_energioplysning
 ```
 
 [← Overblik](oversigt.md)

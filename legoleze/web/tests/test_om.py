@@ -6,8 +6,18 @@ import unittest
 from urllib.parse import urljoin, urlsplit
 
 import yaml
-
-from byg import FIXTURE, artikel, byg_aendret, bygget, dokumenter, laes_linjer, ret_register, soeg, tekst, tilfoej_dokumenter
+from byg import (
+    FIXTURE,
+    artikel,
+    byg_aendret,
+    bygget,
+    dokumenter,
+    laes_linjer,
+    ret_register,
+    soeg,
+    tekst,
+    tilfoej_dokumenter,
+)
 
 LAGSIDER = ("regler", "vejledning", "praksis", "forarbejder")
 MARKERINGER = ("verificeret", "sandsynlig", "ukendt")
@@ -70,7 +80,9 @@ class OmTest(unittest.TestCase):
         self.assertIn("Registerets noter, begrundelser og oplysninger om myndigheder og kilder kan heller ikke søges", synlig)
         med_side = self.sider("dok")
         med_tekst = [t for t in laes_linjer(FIXTURE / "dk-regulering/katalog/tekst.jsonl") if t["n_tegn"] and t["id"] in med_side]
-        self.assertIn(f"Teksten er hentet til {len(med_tekst)} af {len(med_side)} dokumenter", synlig)
+        self.assertIn(f"Vi har teksten til {len(med_tekst)} af {len(med_side)} dokumenter", synlig)
+        for side_ in (synlig, tekst(artikel(self.ud, "om"))):
+            self.assertIn("Resten er enten ikke hentet, eller også har Retsinformations XML ingen tekst.", side_)
         self.assertLessEqual({"om/", "om/huller/", "om/regeringen/", *(f"{m}/" for m in LAGSIDER)}, links(forside))
 
         self.assertEqual(sum(korttal(forside, m) for m in LAGSIDER), len(self.gaeldende))

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 37 · kanter: 56
+Noder: 38 · kanter: 57
 
 ```mermaid
 flowchart LR
@@ -20,9 +20,10 @@ flowchart LR
     raad_de_oekonomiske_raad["De Økonomiske Råd (Det Økonomiske Råd og Det Miljøøkonomiske Råd)"]:::instans
     kommune_redningsberedskaber["Fælleskommunale redningsberedskaber (§ 60-fællesskaber med fælles beredskabskommission)"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
-    region_alle["Regionerne (5 regionsråd)"]:::instans
+    region_alle["Regionerne (4 regionsråd)"]:::instans
     sty_rigsombudsmanden_i_groenland["Rigsombudsmanden i Grønland"]:::instans
     sty_rigsombudsmanden_paa_faeroeerne["Rigsombudsmanden på Færøerne"]:::instans
+    raad_sundhedsraad["Sundhedsråd (regionale)"]:::instans
     org_vive["VIVE – Det Nationale Forsknings- og Analysecenter for Velfærd"]:::instans
     kilde_ast_tilsynsudtalelser["Ankestyrelsens udtalelsesdatabase (kommunaltilsynet)"]:::kilde
     kilde_dors_rapporter["De Økonomiske Råds vismandsrapporter"]:::kilde
@@ -50,7 +51,7 @@ flowchart LR
     lov_de_oekonomiske_raad["Lov om Det Økonomiske Råd og Det Miljøøkonomiske Råd (lovbekendtgørelse)"]:::retsakt
     lov_folketingsvalg_groenland["Lov om folketingsvalg i Grønland"]:::retsakt
     lov_folketingsvalg_faeroeerne["Lov om folketingsvalg på Færøerne"]:::retsakt
-    lov_regionsloven["Lov om regioner og om nedlæggelse af amtskommunerne, Hovedstadens Udviklingsråd og Hovedstadens Sygehusfællesskab (regionsloven)"]:::retsakt
+    lov_regionsloven["Regionsloven"]:::retsakt
     lov_kommunestyrelsesloven -->|hjemmel_for| kilde_kommunale_dagsordener
     lov_kommunestyrelsesloven -->|hjemmel_for| kommune_alle
     lov_kommunestyrelsesloven -->|hjemmel_for| kommune_redningsberedskaber
@@ -107,6 +108,7 @@ flowchart LR
     lov_folketingsvalg_faeroeerne -->|hjemmel_for| sty_rigsombudsmanden_paa_faeroeerne
     bek_valgnaevnet_forretningsorden -->|hjemmel_for| naevn_valgnaevnet
     kilde_ast_tilsynsudtalelser -->|henviser_til| lov_kommunestyrelsesloven
+    lov_regionsloven -->|hjemmel_for| raad_sundhedsraad
 ```
 
 [← Overblik](oversigt.md)

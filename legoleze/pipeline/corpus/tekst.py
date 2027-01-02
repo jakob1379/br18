@@ -182,7 +182,7 @@ def udtraek(xml: str) -> dict:
     instansled = [[par, s[:600]] for par, s in saetninger if any(r.search(s) for r in E.LED)]
     felter = {"praeambel": E.P.praeambel(xml), "klage_tilsyn": instansled, "domstol": [[par, s[:600]] for par, s in saetninger if E.DOMSTOLSLED.search(s)], "noter": led("Nota", E.P.NYTEKST.sub("", xml)), "naevner": dict(sorted(naevner.items())),
               "n_titelnoter": len(led("Nota", " ".join(re.findall(r"(?s)<TitelGruppe\b.*?</TitelGruppe>", E.P.NYTEKST.sub("", xml))))),
-              "underskrevet_af": "; ".join(liste(meta.get("PlaceOfSignature"))), "eu": liste(meta.get("EuReferences")),
+              "underskrevet_af": "; ".join(" ".join(v.replace("\\n", " ").split()) for v in liste(meta.get("PlaceOfSignature"))), "eu": liste(meta.get("EuReferences")),
               "indsat": [{"i": i, felt: E.P.praeambel(f"<Indledning>{x}</Indledning>") if felt == "praeambel" else led("Nota", x) or led("Ny", f"<Ny>{x}</Ny>")} for i, felt, x in E.indsat(xml)]}
     return {"n_tegn": len(tekst(xml)), "n_paragraffer": len(re.findall(r"<Paragraf\b", xml)), **{k: v for k, v in felter.items() if v}}
 
@@ -256,6 +256,7 @@ def selftest() -> None:
     assert len(udtraek(f"<Dokument><Paragraf><Explicatus>§ 3.</Explicatus><Char>{'Afgørelsen kan forlanges indbragt for domstolene. ' * 81}</Char></Paragraf></Dokument>")["domstol"]) == 81
     assert len(udtraek(f"<Dokument><Paragraf><Explicatus>§ 9.</Explicatus><Char>{'Afgørelser kan påklages til Frugtklagenævnet. ' * 81}</Char></Paragraf></Dokument>")["klage_tilsyn"]) == 81
     assert u["noter"] == ["1) Ressortansvaret er overført."] and u["underskrevet_af"] == "Æblestyrelsen" and u["eu"] == ["32010L0031"]
+    assert udtraek(r"<Dokument><Meta><PlaceOfSignature>P.M.V.\n E.B.\n</PlaceOfSignature></Meta></Dokument>")["underskrevet_af"] == "P.M.V. E.B."
     assert "Æbler er frugt." in tekst(xml) and "Bekendtgørelse om æbler" not in tekst(xml) and u["n_tegn"] == len(tekst(xml))
     assert udtraek("<Dokument><Paragraf>x</Paragraf></Dokument>") == {"n_tegn": 1, "n_paragraffer": 1}
     nyt = udtraek("<Dokument><Nota><Char>1) Egen note.</Char></Nota><Paragraf><AendringNyTekst><Nota><Char>1) Hovedbekendtgørelsens nye note.</Char></Nota></AendringNyTekst></Paragraf></Dokument>")

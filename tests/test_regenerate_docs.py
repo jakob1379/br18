@@ -62,9 +62,12 @@ class RegenerateTest(unittest.TestCase):
         url = f"{SITE}/vejledninger/"
         cache_file(self.cache, url).write_text(json.dumps({"url": url, "final": url, "status": 404, "html": ""}), encoding="utf-8")
 
-    def regenerate(self) -> subprocess.CompletedProcess[str]:
+    def pages(self) -> dict[str, str]:
+        return {path.relative_to(self.root).as_posix(): path.read_text(encoding="utf-8") for path in self.root.rglob("index.md")}
+
+    def regenerate(self, *dirs: str) -> subprocess.CompletedProcess[str]:
         return subprocess.run(
-            ["bash", str(REPO / "scripts" / "regenerate_docs.sh"), "--cache-dir", str(self.cache), "--project", str(self.root), "vejledninger"],
+            ["bash", str(REPO / "scripts" / "regenerate_docs.sh"), "--cache-dir", str(self.cache), "--project", str(self.root), *(dirs or ("vejledninger",))],
             capture_output=True,
             text=True,
             timeout=600,
@@ -80,6 +83,37 @@ class RegenerateTest(unittest.TestCase):
         self.assertIn("Ny side.", (self.docs / "vejledninger/b/index.md").read_text(encoding="utf-8"))
         self.assertFalse((self.docs / "vejledninger/c/index.md").exists())
         self.assertIn("Lokal oversigt.", (self.docs / "vejledninger/oversigt/index.md").read_text(encoding="utf-8"))
+
+    def test_other_spellings_and_overlapping_directories_give_the_same_result(self) -> None:
+        self.serve("/vejledninger/a/", "/vejledninger/b/")
+        before = self.pages()
+        result = self.regenerate()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        expected = self.pages()
+
+        for arguments in ("./vejledninger", "vejledninger//", "vejledninger/.", "vejledninger ./vejledninger", "vejledninger vejledninger/oversigt"):
+            with self.subTest(arguments):
+                shutil.rmtree(self.docs / "vejledninger")
+                for name, text in before.items():
+                    self.doc(str(Path(name).parent.relative_to("docs")), text)
+
+                result = self.regenerate(*arguments.split())
+
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertEqual(self.pages(), expected)
+
+    def test_docs_itself_and_paths_outside_it_are_refused(self) -> None:
+        self.serve("/vejledninger/a/", "/vejledninger/b/")
+        self.doc("../outside", "# Udenfor\n")
+        before = self.pages()
+
+        for argument in (".", "../outside"):
+            with self.subTest(argument):
+                result = self.regenerate(argument)
+
+                self.assertEqual(result.returncode, 2, result.stderr)
+                self.assertIn("usage:", result.stderr)
+                self.assertEqual(self.pages(), before)
 
     def test_page_missing_from_the_snapshot_fails_the_run(self) -> None:
         self.serve("/vejledninger/a/", "/vejledninger/b/", "/vejledninger/d/")

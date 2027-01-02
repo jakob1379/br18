@@ -23,7 +23,7 @@ flowchart LR
     raad_efteruddannelsesudvalg["Efteruddannelsesudvalgene for arbejdsmarkedsuddannelser (AMU)"]:::instans
     org_fordelingssekretariatet["Fordelingssekretariatet for friskoler og private grundskoler"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
-    region_alle["Regionerne (5 regionsråd)"]:::instans
+    region_alle["Regionerne (4 regionsråd)"]:::instans
     raad_voksen_og_efteruddannelse["Rådet for Voksen- og Efteruddannelse (VEU-rådet)"]:::instans
     raad_grundlaeggende_erhvervsrettede_uddannelser["Rådet for de Grundlæggende Erhvervsrettede Uddannelser (REU)"]:::instans
     raad_skolebestyrelser["Skolebestyrelser (folkeskolen)"]:::instans

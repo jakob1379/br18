@@ -11,15 +11,27 @@
 }
 
 /* Kapitler og paragraffer hører under afsnittet Tekst, også når de er på samme overskriftsniveau. */
-.md-typeset h2:is([id^="kap"], [id^="afs"], [id^="bog"], [id^="bilag"]) {
+.md-typeset h2:is([id^="kap"], [id^="afs"], [id^="bog"], [id^="bilag"], [id="ikraft"]) {
   border-top: 0.05rem solid var(--md-default-fg-color--lightest);
   font-size: 1.25em;
   margin-top: 2em;
   padding-top: 1em;
 }
+/* En bog og et afsnit står over deres kapitler. */
+.md-typeset h2[id^="bog"] {
+  border-top-width: 0.15rem;
+  font-size: 1.42em;
+}
+.md-typeset h2[id^="afs"] {
+  border-top-width: 0.1rem;
+  font-size: 1.33em;
+}
 .md-typeset h3:is([id^="p"], [id^="bilag"], [id^="ikraft"]) {
   font-size: 1.05em;
   margin: 1.6em 0 0.4em;
+}
+.md-typeset h5 {
+  text-transform: none;
 }
 /* En mellemrubrik hører til den paragraf, den står over. */
 .md-typeset p:has(> .mellemrubrik:only-child) {
@@ -38,6 +50,6 @@
   max-width: 24.5rem;
 }
 
-.md-nav--secondary a:is([href*="#kap"], [href*="#afs"], [href*="#bog"], [href*="#bilag"]) {
+.md-nav--secondary a:is([href*="#kap"], [href*="#afs"], [href*="#bog"], [href*="#bilag"], [href$="#ikraft"]) {
   padding-inline-start: 0.6rem;
 }

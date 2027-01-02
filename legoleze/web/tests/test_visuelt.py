@@ -12,7 +12,20 @@ from itertools import pairwise
 from urllib.parse import urljoin, urlsplit
 
 import yaml
-from byg import FIXTURE, artikel, byg_aendret, bygget, dokumenter, element, ny_mappe, ret_dokument, side, soegeindeks, tekst, uden_foldede
+from byg import (
+    FIXTURE,
+    artikel,
+    byg_aendret,
+    bygget,
+    dokumenter,
+    element,
+    ny_mappe,
+    ret_dokument,
+    side,
+    soegeindeks,
+    tekst,
+    uden_foldede,
+)
 from test_register import kendetegn, sted, uden_mellemrum
 
 SITE = "https://site/"
@@ -156,7 +169,8 @@ class VisueltTest(unittest.TestCase):
         self.assertEqual(set(genveje.values()), {True, False})
         for sti, genvej in genveje.items():
             with self.subTest(sti):
-                self.assertEqual(genvej, "Teksten er ikke hentet." not in tekst(artikel(bygget(), sti)))
+                indhold = tekst(artikel(bygget(), sti))
+                self.assertEqual(genvej, not any(b in indhold for b in ("Teksten er ikke hentet.", "Retsinformations XML har ingen tekst.")))
 
     def test_myndighed_og_eu_viser_relationer_foer_registerets_oplysninger(self) -> None:
         proevet = 0
@@ -280,6 +294,20 @@ class VisueltTest(unittest.TestCase):
         self.assertGreater(knap["height"], 0)
         self.assertLessEqual(knap["bottom"], top["bottom"])
         self.assertTrue(knap["left"] >= titel["right"] or knap["right"] <= titel["left"], (knap, titel))
+
+    def test_bog_og_afsnit_er_stoerre_end_kapitel_og_mindre_end_tekst(self) -> None:
+        tekst_, bog, afsnit, kapitel, ikraft = maal_i_telefonbredde(
+            f"dok/{MED_TEKST}",
+            """['tekst', 'bog1', 'afs1', 'kap1', 'ikraft'].map(id => {
+                const h2 = doc.getElementById(id) || doc.querySelector('article').appendChild(Object.assign(doc.createElement('h2'), {id}));
+                return parseFloat(getComputedStyle(h2).fontSize);
+            })""".replace("\n", " "),
+        )
+
+        self.assertGreater(tekst_, bog)
+        self.assertGreater(bog, afsnit)
+        self.assertGreater(afsnit, kapitel)
+        self.assertEqual(kapitel, ikraft)
 
     def test_markeringer_staar_ikke_i_parentes(self) -> None:
         for sti in sider():

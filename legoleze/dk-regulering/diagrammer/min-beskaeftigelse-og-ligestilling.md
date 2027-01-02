@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 184 · kanter: 333
+Noder: 183 · kanter: 332
 
 ```mermaid
 flowchart LR
@@ -182,13 +182,12 @@ flowchart LR
     lov_arbejdsloeshedsforsikring["Lov om arbejdsløshedsforsikring m.v. (arbejdsløshedsforsikringsloven)"]:::retsakt
     lov_arbejdsskadesikring["Lov om arbejdsskadesikring (arbejdsskadesikringsloven)"]:::retsakt
     lov_aes["Lov om den selvejende institution Arbejdsmarkedets Erhvervssikring"]:::retsakt
-    lov_aktiv_beskaeftigelsesindsats["Lov om en aktiv beskæftigelsesindsats (LAB)"]:::retsakt
+    lov_aktiv_beskaeftigelsesindsats_2026["Lov om en aktiv beskæftigelsesindsats (lov nr. 1272 af 15/12/2026)"]:::retsakt
     lov_ferieloven["Lov om ferie (ferieloven)"]:::retsakt
     lov_forskelsbehandlingsloven["Lov om forbud mod forskelsbehandling på arbejdsmarkedet m.v. (forskelsbehandlingsloven)"]:::retsakt
     lov_boligstoetteloven["Lov om individuel boligstøtte (boligstøtteloven)"]:::retsakt
     lov_ligebehandlingsloven["Lov om ligebehandling af mænd og kvinder med hensyn til beskæftigelse m.v. (ligebehandlingsloven)"]:::retsakt
     lov_forligsmandsloven["Lov om mægling i arbejdsstridigheder (forligsmandsloven)"]:::retsakt
-    lov_organisering_beskaeftigelsesindsatsen["Lov om organisering og understøttelse af beskæftigelsesindsatsen m.v. (LOB)"]:::retsakt
     lov_funktionaerloven["Lov om retsforholdet mellem arbejdsgivere og funktionærer (funktionærloven)"]:::retsakt
     lov_retssikkerhedsloven_social["Lov om retssikkerhed og administration på det sociale område (retssikkerhedsloven)"]:::retsakt
     lov_offshoresikkerhedsloven["Lov om sikkerhed m.v. for offshoreanlæg til efterforskning, produktion og transport af kulbrinter (offshoresikkerhedsloven)"]:::retsakt
@@ -330,8 +329,6 @@ flowchart LR
     sty_star -->|klageinstans| org_a_kasser
     sty_ankestyrelsen -->|klageinstans| sty_star
     sty_ankestyrelsen -->|klageinstans| org_seniorpensionsenheden
-    min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_aktiv_beskaeftigelsesindsats
-    min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_organisering_beskaeftigelsesindsatsen
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_sygedagpenge
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_social_pension
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_udbetaling_danmark
@@ -349,9 +346,7 @@ flowchart LR
     lov_loenmodtagernes_garantifond -->|hjemmel_for| fond_loenmodtagernes_garantifond
     lov_atp -->|hjemmel_for| org_atp
     lov_atp -->|hjemmel_for| naevn_ankenaevn_atp
-    lov_organisering_beskaeftigelsesindsatsen -->|hjemmel_for| raad_tilsynsraadet
     lov_social_pension -->|hjemmel_for| org_seniorpensionsenheden
-    lov_aktiv_beskaeftigelsesindsats -->|henviser_til| lov_retssikkerhedsloven_social
     lov_sygedagpenge -->|henviser_til| lov_retssikkerhedsloven_social
     lov_udbetaling_danmark -->|henviser_til| lov_retssikkerhedsloven_social
     lov_arbejdsskadesikring -->|henviser_til| lov_atp
@@ -437,7 +432,6 @@ flowchart LR
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_offshoresikkerhedsraadet
     lov_offshoresikkerhedsloven -->|hjemmel_for| raad_offshoresikkerhedsraadet
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_regionale_beskaeftigelsesraad
-    lov_organisering_beskaeftigelsesindsatsen -.->|hjemmel_for| raad_regionale_beskaeftigelsesraad
     raad_arbejdsmarkedsraadet -->|klageinstans| raad_regionale_beskaeftigelsesraad
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_strategiske_arbejdsmiljoeforskningsudvalg
     bek_arbejdsmiljoeforskningsfonden -->|hjemmel_for| raad_strategiske_arbejdsmiljoeforskningsudvalg
@@ -521,6 +515,10 @@ flowchart LR
     bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_2019_1831
     bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_2024_869
     bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_2023_2668
+    lov_aktiv_beskaeftigelsesindsats_2026 -->|henviser_til| lov_retssikkerhedsloven_social
+    lov_aktiv_beskaeftigelsesindsats_2026 -->|hjemmel_for| raad_arbejdsmarkedsraadet
+    lov_aktiv_beskaeftigelsesindsats_2026 -->|hjemmel_for| raad_regionale_beskaeftigelsesraad
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_aktiv_beskaeftigelsesindsats_2026
     bek_elevatorer -->|implementerer_EU| eu_dir_2014_33
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_trykbaerende_udstyr -->|implementerer_EU| eu_dir_2014_68
