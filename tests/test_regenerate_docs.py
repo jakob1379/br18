@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -8,6 +9,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 REPO = Path(__file__).resolve().parent.parent
 SITE = "https://www.bygningsreglementet.dk"
@@ -122,6 +124,20 @@ class RegenerateTest(unittest.TestCase):
 
         self.assertNotEqual(result.returncode, 0)
         self.assertIn(f"{SITE}/vejledninger/d/", result.stderr)
+        self.assertIn("Gammel tekst.", (self.docs / "vejledninger/a/index.md").read_text(encoding="utf-8"))
+
+    def test_page_that_fails_to_convert_fails_the_run_and_keeps_its_old_text(self) -> None:
+        self.serve("/vejledninger/a/", "/vejledninger/b/")
+        pandoc = self.root / "bin" / "pandoc"
+        pandoc.parent.mkdir()
+        pandoc.write_text("#!/bin/sh\nexit 1\n", encoding="utf-8")
+        pandoc.chmod(0o755)
+
+        with mock.patch.dict(os.environ, {"PATH": f"{pandoc.parent}{os.pathsep}{os.environ['PATH']}"}):
+            result = self.regenerate()
+
+        self.assertNotEqual(result.returncode, 0)
+        self.assertRegex(result.stderr, r"failed: \S*/vejledninger/a/index\.html")
         self.assertIn("Gammel tekst.", (self.docs / "vejledninger/a/index.md").read_text(encoding="utf-8"))
 
 

@@ -867,6 +867,7 @@ def main() -> int:
 
     converted = 0
     skipped = 0
+    failed = 0
     paths = iter_html_paths(docs_root, args.paths)
     workers = min(8, os.cpu_count() or 1)
     with futures.ThreadPoolExecutor(max_workers=workers) as pool:
@@ -880,15 +881,15 @@ def main() -> int:
                 ok = future.result()
             except Exception as exc:  # pragma: no cover - batch conversion guard
                 print(f"failed: {path} ({exc})", file=sys.stderr)
-                skipped += 1
+                failed += 1
                 continue
             if ok:
                 converted += 1
             else:
                 skipped += 1
 
-    print(f"converted={converted} skipped={skipped}")
-    return 0
+    print(f"converted={converted} skipped={skipped} failed={failed}")
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
