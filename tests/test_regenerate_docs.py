@@ -73,6 +73,16 @@ class RegenerateTest(unittest.TestCase):
             timeout=600,
         )
 
+    def test_front_page_without_links_fails_the_run_and_keeps_the_pages(self) -> None:
+        self.serve()
+
+        result = self.regenerate()
+
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("no origin pages found", result.stderr)
+        self.assertIn("Gammel tekst.", (self.docs / "vejledninger/a/index.md").read_text(encoding="utf-8"))
+        self.assertTrue((self.docs / "vejledninger/c/index.md").exists())
+
     def test_regenerates_the_pages_the_origin_serves_and_drops_the_ones_it_no_longer_serves(self) -> None:
         self.serve("/vejledninger/a/", "/vejledninger/b/")
 
