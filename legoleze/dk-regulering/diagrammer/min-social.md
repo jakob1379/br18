@@ -34,7 +34,7 @@ flowchart LR
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     fond_landsbyggefonden["Landsbyggefonden"]:::instans
     fond_loenmodtagernes_feriemidler["Lønmodtagernes Fond for Tilgodehavende Feriemidler (Lønmodtagernes Feriemidler)"]:::instans
-    region_alle["Regionerne (5 regionsråd)"]:::instans
+    region_alle["Regionerne (4 regionsråd)"]:::instans
     sty_rigsombudsmanden_i_groenland["Rigsombudsmanden i Grønland"]:::instans
     raad_socialt_udsatte["Rådet for Socialt Udsatte"]:::instans
     org_seniorpensionsenheden["Seniorpensionsenheden"]:::instans
@@ -83,7 +83,7 @@ flowchart LR
     bek_adoption["Bekendtgørelse om adoption (BEK nr. 1755 af 30/12/2024)"]:::retsakt
     bek_klageafskaering_sbst_tilskud["Bekendtgørelse om afskæring af klageadgang på Social- og Boligstyrelsens tilskudsområde (BEK nr. 163 af 27/01/2026)"]:::retsakt
     bek_midlertidige_arrangementer["Bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner"]:::retsakt
-    bek_certificering["Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet (statikere og brandrådgivere)"]:::retsakt
+    bek_certificering["Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglement 2018 og bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner (statikere og brandrådgivere)"]:::retsakt
     bek_tilbudsportalen_delegation["Bekendtgørelse om delegation af socialministerens forpligtelser og beføjelser vedrørende Tilbudsportalen (BEK nr. 520 af 09/06/2026)"]:::retsakt
     bek_viso["Bekendtgørelse om den nationale videns- og specialrådgivningsorganisation (VISO) i Social- og Boligstyrelsen (BEK nr. 421 af 29/04/2025)"]:::retsakt
     bek_almen_drift["Bekendtgørelse om drift af almene boliger m.v. (driftsbekendtgørelsen)"]:::retsakt
@@ -105,10 +105,9 @@ flowchart LR
     lov_seniorpensionsenheden["Lov om Seniorpensionsenheden"]:::retsakt
     lov_udbetaling_danmark["Lov om Udbetaling Danmark"]:::retsakt
     lov_boerns_forsoergelse["Lov om børns forsørgelse"]:::retsakt
-    lov_aktiv_beskaeftigelsesindsats["Lov om en aktiv beskæftigelsesindsats (LAB)"]:::retsakt
+    lov_aktiv_beskaeftigelsesindsats_2026["Lov om en aktiv beskæftigelsesindsats (lov nr. 1272 af 15/12/2026)"]:::retsakt
     lov_boligstoetteloven["Lov om individuel boligstøtte (boligstøtteloven)"]:::retsakt
     lov_bidragsopkraevningsloven["Lov om opkrævning af underholdsbidrag"]:::retsakt
-    lov_regionsloven["Lov om regioner og om nedlæggelse af amtskommunerne, Hovedstadens Udviklingsråd og Hovedstadens Sygehusfællesskab (regionsloven)"]:::retsakt
     lov_retssikkerhedsloven_social["Lov om retssikkerhed og administration på det sociale område (retssikkerhedsloven)"]:::retsakt
     lov_serviceloven["Lov om social service (serviceloven)"]:::retsakt
     lov_socialtilsynsloven["Lov om socialtilsyn"]:::retsakt
@@ -117,6 +116,7 @@ flowchart LR
     lov_voksenansvarsloven["Lov om voksenansvar for anbragte børn og unge (voksenansvarsloven)"]:::retsakt
     lov_aegteskabsloven["Lov om ægteskabs indgåelse og opløsning"]:::retsakt
     lov_navneloven["Navneloven"]:::retsakt
+    lov_regionsloven["Regionsloven"]:::retsakt
     lov_repatrieringsloven["Repatrieringsloven"]:::retsakt
     bek_skorstensfejer["Skorstensfejerbekendtgørelsen (brandværnsforanstaltninger for aftrækssystemer og fyringsanlæg)"]:::retsakt
     vejl_familieretshuset["Vejledning om Familieretshuset (VEJ nr. 9404 af 26/06/2020)"]:::retsakt
@@ -202,7 +202,6 @@ flowchart LR
     lov_seniorpensionsenheden -->|henviser_til| lov_retssikkerhedsloven_social
     sty_ankestyrelsen -->|klageinstans| sty_star
     sty_ankestyrelsen -->|klageinstans| org_seniorpensionsenheden
-    lov_aktiv_beskaeftigelsesindsats -->|henviser_til| lov_retssikkerhedsloven_social
     lov_sygedagpenge -->|henviser_til| lov_retssikkerhedsloven_social
     lov_udbetaling_danmark -->|henviser_til| lov_retssikkerhedsloven_social
     sty_ankestyrelsen -->|klageinstans| org_arbejdsmarkedets_erhvervssikring
@@ -338,6 +337,7 @@ flowchart LR
     min_social -->|ressortansvar| bek_klageafskaering_sbst_tilskud
     sty_social_og_boligstyrelsen -->|udsteder| bek_almen_drift
     sty_social_og_boligstyrelsen -->|udsteder| bek_almen_udlejning
+    lov_aktiv_beskaeftigelsesindsats_2026 -->|henviser_til| lov_retssikkerhedsloven_social
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_byggevarer_cpr2024 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_certificering -->|hjemmel_for| org_certificeringsorganer

@@ -196399,22 +196399,50 @@ huller:
     - beskrivelse
 - emne: Retsakter, der står som aktive i registeret, men ikke som gældende i registerets dokumentfortegnelse
   type: ikke-fundet
-  beskrivelse: 'Ifølge registerets dokumentfortegnelse (status 25/12/2026) står to retsakter som aktive i registeret, men som historiske dér:
-    lov-340-2025-arbejdsmiljoe-boeder og lov-302-2026-arbejdsmiljoe-faengsel. Ændringslovene er indarbejdet i lovbekendtgørelser, som ikke er
-    de samme dokumenter, så registeret peger fortsat på ændringslovene. Et dokument, som Retsinformation allerede viser som historisk, men som
-    først ophæves senere, står i dokumentfortegnelsen som gældende til den dag, når en gældende forskrift, hvis tekst er hentet, ophæver hele
-    dokumentet, og dagen kan læses. Det samme gælder en ændringsforskrift til et sådant dokument. Ellers står dokumentet som historisk.'
+  beskrivelse: 'Ifølge registerets dokumentfortegnelse (status 2/1/2027) står otte retsakter som aktive i registeret, men som historiske dér.
+    To er ændringslove: lov-340-2025-arbejdsmiljoe-boeder og lov-302-2026-arbejdsmiljoe-faengsel. Ændringslovene er indarbejdet i lovbekendtgørelser,
+    som ikke er de samme dokumenter, så registeret peger fortsat på ændringslovene. Seks er bekendtgørelser, som en ny bekendtgørelse af 29. december
+    2026 med samme titel ophævede 1. januar 2027: bek-spildevand (BEK nr. 1446 af 2025, afløst af BEK nr. 1583 af 2026), bek-socialtilsyn (BEK
+    nr. 1559 af 2025, afløst af BEK nr. 1610 af 2026), bek-faerdselsstyrelsen-opgaver (BEK nr. 787 af 2025, afløst af BEK nr. 1560 af 2026), bek-ve-tilladelsesproces
+    (BEK nr. 487 af 2025, afløst af BEK nr. 1579 af 2026), bek-tilbudsportalen (BEK nr. 519 af 2026, afløst af BEK nr. 1614 af 2026) og bek-leveringspligt-faellesstatslige-ydelser
+    (BEK nr. 990 af 2024, afløst af BEK nr. 1574 af 2026). For de seks beskriver registeret fortsat den ophævede bekendtgørelse: navn, hjemmel,
+    kilder og forbindelsernes paragrafhenvisninger er ikke læst mod den nye tekst. Et dokument, som Retsinformation allerede viser som historisk,
+    men som først ophæves senere, står i dokumentfortegnelsen som gældende til den dag, når en gældende forskrift, hvis tekst er hentet, ophæver
+    hele dokumentet, og dagen kan læses. Det samme gælder en ændringsforskrift til et sådant dokument. Ellers står dokumentet som historisk.'
   noder:
   - lov-340-2025-arbejdsmiljoe-boeder
   - lov-302-2026-arbejdsmiljoe-faengsel
+  - bek-spildevand
+  - bek-socialtilsyn
+  - bek-faerdselsstyrelsen-opgaver
+  - bek-ve-tilladelsesproces
+  - bek-tilbudsportalen
+  - bek-leveringspligt-faellesstatslige-ydelser
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/340
   - https://www.retsinformation.dk/eli/lta/2026/302
   - https://www.retsinformation.dk/eli/lta/2025/1108
   - https://www.retsinformation.dk/eli/lta/2026/442
   - https://www.retsinformation.dk/eli/lta/2026/681
+  - https://www.retsinformation.dk/eli/lta/2025/1446
+  - https://www.retsinformation.dk/eli/lta/2026/1583
+  - https://www.retsinformation.dk/eli/lta/2025/1559
+  - https://www.retsinformation.dk/eli/lta/2026/1610
+  - https://www.retsinformation.dk/eli/lta/2025/787
+  - https://www.retsinformation.dk/eli/lta/2026/1560
+  - https://www.retsinformation.dk/eli/lta/2025/487
+  - https://www.retsinformation.dk/eli/lta/2026/1579
+  - https://www.retsinformation.dk/eli/lta/2026/519
+  - https://www.retsinformation.dk/eli/lta/2026/1614
+  - https://www.retsinformation.dk/eli/lta/2024/990
+  - https://www.retsinformation.dk/eli/lta/2026/1574
   domaener:
   - arbejdsmiljoe
+  - miljoe
+  - social
+  - transport
+  - energi
+  - offentlig-oekonomi
   oprindelige_emner:
   - JGA-615
   proveniens:

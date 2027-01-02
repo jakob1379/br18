@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 74 · kanter: 155
+Noder: 75 · kanter: 158
 
 ```mermaid
 flowchart LR
@@ -63,8 +63,8 @@ flowchart LR
     bek_skatteraadet_forretningsorden["Bekendtgørelse af forretningsorden for Skatterådet (BEK nr. 1035 af 25/10/2005)"]:::retsakt
     bek_skatteankestyrelsen["Bekendtgørelse om Skatteankestyrelsen (BEK nr. 2372 af 10/12/2021)"]:::retsakt
     bek_terrorforsikringsraadet["Bekendtgørelse om Terrorforsikringsrådet, sekretariatsfunktionen og tilsynet med skadesforsikringsselskabernes behandling af NBCR-terrorskader (BEK nr. 942 af 2019)"]:::retsakt
-    bek_vd_opgaver["Bekendtgørelse om Vejdirektoratets opgaver og beføjelser (BEK nr. 845 af 2025)"]:::retsakt
-    bek_skatteankestyrelsen_visse_klager["Bekendtgørelse om afgørelse af visse klager i Skatteankestyrelsen (BEK nr. 967 af 28/06/2023)"]:::retsakt
+    bek_vd_opgaver["Bekendtgørelse om Vejdirektoratets opgaver og beføjelser samt klageadgang (BEK nr. 1181 af 2026)"]:::retsakt
+    bek_skatteankestyrelsen_visse_klager["Bekendtgørelse om afgørelse af visse klager i Skatteankestyrelsen (BEK nr. 1094 af 27/11/2026)"]:::retsakt
     bek_landsskatteretten_forretningsorden["Bekendtgørelse om forretningsorden for Landsskatteretten (BEK nr. 2373 af 10/12/2021)"]:::retsakt
     bek_finanstilsynets_bestyrelse_forretningsorden["Bekendtgørelse om forretningsorden for bestyrelsen for Finanstilsynet (BEK nr. 877 af 2025)"]:::retsakt
     bek_motorankenaevn_forretningsorden["Bekendtgørelse om forretningsorden for motorankenævn (BEK nr. 1043 af 22/06/2022)"]:::retsakt
@@ -85,6 +85,7 @@ flowchart LR
     lov_kapitalmarkedsloven["Lov om kapitalmarkeder (kapitalmarkedsloven)"]:::retsakt
     lov_restrukturering_og_afvikling["Lov om restrukturering og afvikling af visse finansielle virksomheder"]:::retsakt
     lov_vejafgift["Lov om vejafgift"]:::retsakt
+    lov_leasing_af_motorkoeretoejer["Lov om visse udbydere af leasing af motorkøretøjer"]:::retsakt
     lov_skatteforvaltningsloven["Skatteforvaltningsloven"]:::retsakt
     lov_spilleloven["Spilleloven (lov om spil)"]:::retsakt
     lov_toldloven["Toldloven"]:::retsakt
@@ -243,6 +244,9 @@ flowchart LR
     lov_finansiel_virksomhed -->|implementerer_EU| eu_dir_2023_2864
     lov_forsikringsvirksomhed -->|implementerer_EU| eu_dir_2023_2864
     lov_kapitalmarkedsloven -->|implementerer_EU| eu_dir_2023_2864
+    naevn_landsskatteretten -->|udsteder| bek_skatteankestyrelsen_visse_klager
+    min_skat_og_vaekst -->|ressortansvar| lov_leasing_af_motorkoeretoejer
+    lov_leasing_af_motorkoeretoejer -->|hjemmel_for| sty_finanstilsynet
 ```
 
 [← Overblik](oversigt.md)

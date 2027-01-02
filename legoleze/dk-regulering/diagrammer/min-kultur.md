@@ -28,7 +28,7 @@ flowchart LR
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     raad_medieraadet_boern_unge["Medierådet for Børn og Unge"]:::instans
     org_nationalmuseet["Nationalmuseet"]:::instans
-    region_alle["Regionerne (5 regionsråd)"]:::instans
+    region_alle["Regionerne (4 regionsråd)"]:::instans
     org_rigsarkivet["Rigsarkivet"]:::instans
     sty_slots_og_kulturstyrelsen["Slots- og Kulturstyrelsen"]:::instans
     fond_statens_kunstfond["Statens Kunstfond"]:::instans
@@ -82,7 +82,7 @@ flowchart LR
     lov_folkekirkens_kirkebygninger_og_kirkegaarde["Lov om folkekirkens kirkebygninger og kirkegårde"]:::retsakt
     lov_integritet_i_idraetten["Lov om fremme af integritet i idrætten"]:::retsakt
     lov_mediestoetteloven["Lov om mediestøtte"]:::retsakt
-    lov_ophavsretsloven["Lov om ophavsret (ophavsretsloven)"]:::retsakt
+    lov_ophavsretsloven["Lov om ophavsret m.v. (ophavsretsloven)"]:::retsakt
     lov_planloven["Lov om planlægning (planloven)"]:::retsakt
     lov_pligtafleveringsloven["Lov om pligtaflevering af offentliggjort materiale (pligtafleveringsloven)"]:::retsakt
     lov_sikring_af_kulturvaerdier["Lov om sikring af kulturværdier i Danmark og om supplerende bestemmelser til forordning om indførsel og import af kulturgenstande"]:::retsakt

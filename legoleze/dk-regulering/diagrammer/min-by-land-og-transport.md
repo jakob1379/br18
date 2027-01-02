@@ -82,8 +82,8 @@ flowchart LR
     bek_jernbanenaevnet["Bekendtgørelse om Jernbanenævnet (BEK nr. 2424 af 2021)"]:::retsakt
     bek_landbrugsstyrelsens_opgaver_og_befoejelser["Bekendtgørelse om Landbrugsstyrelsens opgaver og beføjelser"]:::retsakt
     bek_plandata["Bekendtgørelse om Plandata.dk (BEK nr. 508 af 16/05/2025)"]:::retsakt
-    bek_trafikstyrelsen_opgaver["Bekendtgørelse om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter (BEK nr. 169 af 2026)"]:::retsakt
-    bek_vd_opgaver["Bekendtgørelse om Vejdirektoratets opgaver og beføjelser (BEK nr. 845 af 2025)"]:::retsakt
+    bek_trafikstyrelsen_opgaver["Bekendtgørelse om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter (BEK nr. 1182 af 2026)"]:::retsakt
+    bek_vd_opgaver["Bekendtgørelse om Vejdirektoratets opgaver og beføjelser samt klageadgang (BEK nr. 1181 af 2026)"]:::retsakt
     bek_planlov_habitat["Bekendtgørelse om administration af planloven i forbindelse med internationale naturbeskyttelsesområder samt beskyttelse af visse arter"]:::retsakt
     bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
     bek_delegation_miljoestyrelsen["Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen"]:::retsakt
@@ -120,7 +120,6 @@ flowchart LR
     lov_buskoerselsloven["Lov om buskørsel"]:::retsakt
     lov_bygningsfredningsloven["Lov om bygningsfredning og bevaring af bygninger og bymiljøer"]:::retsakt
     lov_cityring["Lov om en Cityring"]:::retsakt
-    lov_masteloven["Lov om etablering og fælles udnyttelse af master til radiokommunikationsformål m.v. (masteloven)"]:::retsakt
     lov_ekspropriationsprocesloven["Lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom (ekspropriationsprocesloven)"]:::retsakt
     lov_godskoerselsloven["Lov om godskørsel"]:::retsakt
     lov_havneloven["Lov om havne (havneloven)"]:::retsakt
@@ -141,6 +140,7 @@ flowchart LR
     lov_postloven["Postloven"]:::retsakt
     bek_skorstensfejer["Skorstensfejerbekendtgørelsen (brandværnsforanstaltninger for aftrækssystemer og fyringsanlæg)"]:::retsakt
     lov_taxiloven["Taxiloven"]:::retsakt
+    lov_teleinfrastrukturloven["Teleinfrastrukturloven"]:::retsakt
     vejl_fingerplan_2019["Vejledning om Fingerplan 2019 (VEJ nr. 9281 af 27/03/2019)"]:::retsakt
     vejl_individuel_maaling["Vejledning om individuel måling (VEJ nr. 9880 af 03/12/2020)"]:::retsakt
     vejl_landzoneadministration["Vejledning om landzoneadministration – planlovens §§ 34-38 (16/10/2002)"]:::retsakt
@@ -156,7 +156,6 @@ flowchart LR
     bek_projektbekendtgoerelsen -->|henviser_til| kilde_plandata
     kilde_pkn_afgoerelser -->|henviser_til| lov_planloven
     lov_bygningsfredningsloven -->|henviser_til| lov_planloven
-    lov_masteloven -->|henviser_til| lov_planloven
     lov_miljoevurderingsloven -->|henviser_til| lov_planloven
     lov_planloven -->|henviser_til| lov_vejloven
     plan_fingerplan_2019 -->|henviser_til| kommune_alle
@@ -385,6 +384,7 @@ flowchart LR
     lov_cityring -->|hjemmel_for| sty_trafikstyrelsen
     lov_cityring -->|hjemmel_for| org_metroselskabet
     sty_trafik_bygge_og_boligstyrelsen -->|udsteder| bek_skorstensfejer
+    lov_teleinfrastrukturloven -->|henviser_til| lov_planloven
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_skorstensfejer -->|hjemmel_for| kommune_alle
     bek_skorstensfejer -->|hjemmel_for| org_skorstensfejere

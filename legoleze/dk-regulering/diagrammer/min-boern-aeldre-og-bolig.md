@@ -97,7 +97,7 @@ flowchart LR
     bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
     bek_midlertidige_arrangementer["Bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner"]:::retsakt
     bek_friplejeboligleverandoerer_certificering["Bekendtgørelse om certificering af friplejeboligleverandører (BEK nr. 580 af 15/05/2025)"]:::retsakt
-    bek_certificering["Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet (statikere og brandrådgivere)"]:::retsakt
+    bek_certificering["Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglement 2018 og bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner (statikere og brandrådgivere)"]:::retsakt
     bek_almen_drift["Bekendtgørelse om drift af almene boliger m.v. (driftsbekendtgørelsen)"]:::retsakt
     bek_bsf_eftersyn["Bekendtgørelse om eftersyn under Byggeskadefonden (BEK nr. 2137 af 21/12/2020)"]:::retsakt
     bek_friplejeboliger_etablering["Bekendtgørelse om etablering af friplejeboliger (2025-udgave; afløser BEK nr. 1066/2015)"]:::retsakt

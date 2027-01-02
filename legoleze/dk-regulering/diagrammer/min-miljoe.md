@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 184 · kanter: 376
+Noder: 186 · kanter: 377
 
 ```mermaid
 flowchart LR
@@ -58,7 +58,7 @@ flowchart LR
     raad_muslingeudvalget["Muslingeudvalget (Udvalget for Muslingeproduktion)"]:::instans
     sty_naturstyrelsen["Naturstyrelsen"]:::instans
     sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
-    region_alle["Regionerne (5 regionsråd)"]:::instans
+    region_alle["Regionerne (4 regionsråd)"]:::instans
     sty_social_og_boligstyrelsen["Social- og Boligstyrelsen"]:::instans
     org_sund_og_baelt_holding["Sund og Bælt Holding A/S"]:::instans
     raad_paragraf_7_udvalget_fiskeri["§ 7-udvalget (Udvalget for Rekreativt Fiskeri, Ferskvandsfiskeri og Fiskepleje)"]:::instans
@@ -107,8 +107,9 @@ flowchart LR
     bek_delegation_miljoestyrelsen["Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen"]:::retsakt
     bek_delegation_danak_drikkevand["Bekendtgørelse om delegation til DANAK Den Danske Akkrediteringsfond af visse bemyndigelser i lov om vandforsyning m.v. (BEK nr. 1062 af 2025)"]:::retsakt
     bek_miljoemaerke["Bekendtgørelse om det europæiske og det nordiske miljømærke"]:::retsakt
+    bek_energioplysning["Bekendtgørelse om energivirksomheder og bygningsejeres oplysningsforpligtelser overfor slutkunder og slutbrugere om energiforbrug og fakturering m.v. (energioplysningsbekendtgørelsen)"]:::retsakt
     bek_miljoemaal["Bekendtgørelse om fastlæggelse af miljømål for vandløb, søer, overgangsvande, kystvande og grundvand (miljømålsbekendtgørelsen), 2025"]:::retsakt
-    bek_co2_forskningslagring["Bekendtgørelse om geologisk lagring af CO2 på under 100 kt til forsknings-, udviklings- eller afprøvningsformål (BEK nr 261 af 09/02/2026)"]:::retsakt
+    bek_co2_forskningslagring["Bekendtgørelse om geologisk lagring af CO2 på under 100 kt til forsknings-, udviklings- eller afprøvningsformål (BEK nr 1263 af 04/12/2026)"]:::retsakt
     bek_godkendelse["Bekendtgørelse om godkendelse af listevirksomhed (godkendelsesbekendtgørelsen)"]:::retsakt
     bek_delegation_naturstyrelsen["Bekendtgørelse om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet"]:::retsakt
     bek_selektiv_nedrivning["Bekendtgørelse om håndtering af affald og materialer fra bygge- og nedrivningsarbejde (selektiv nedrivning)"]:::retsakt
@@ -122,7 +123,7 @@ flowchart LR
     bek_miljoevurdering["Bekendtgørelse om miljøvurdering af planer og programmer og af konkrete projekter (miljøvurderingsbekendtgørelsen)"]:::retsakt
     bek_energisyn["Bekendtgørelse om obligatoriske energiledelsessystemer og energisyn og klimasyn i visse virksomheder (energisynsbekendtgørelsen)"]:::retsakt
     bek_affald_import_eksport["Bekendtgørelse om overførsel af affald og overførsel af brugt elektrisk og elektronisk udstyr (import-/eksportbekendtgørelsen)"]:::retsakt
-    bek_affaldsvarmeprisloft["Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1479 af 02/12/2025"]:::retsakt
+    bek_affaldsvarmeprisloft["Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1131 af 01/12/2026"]:::retsakt
     bek_gas_intern_overvaagning["Bekendtgørelse om program for intern overvågning af gasdistributions- og brintdistributionsselskaber samt lagerselskaber og Energinet i henhold til lov om gasforsyning"]:::retsakt
     bek_oversvoemmelse_dk_tyskland["Bekendtgørelse om samarbejde mellem Danmark og Tyskland om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer i det internationale vanddistrikt (BEK nr. 1042 af 01/09/2010)"]:::retsakt
     bek_spildevand["Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 (spildevandsbekendtgørelsen)"]:::retsakt
@@ -151,10 +152,11 @@ flowchart LR
     lov_mudp["Lov om Miljøteknologisk Udviklings- og Demonstrationsprogram (MUDP-loven)"]:::retsakt
     lov_miljoeoplysningsloven["Lov om aktindsigt i miljøoplysninger (miljøoplysningsloven)"]:::retsakt
     lov_havmiljoeloven["Lov om beskyttelse af havmiljøet (havmiljøloven)"]:::retsakt
+    lov_goedskningsloven["Lov om bæredygtig forvaltning af næringsstoffer og drivhusgasser m.v. i land- og skovbruget (gødskningsloven)"]:::retsakt
     lov_fiskeriloven["Lov om fiskeri og fiskeopdræt (fiskeriloven)"]:::retsakt
     lov_jordforureningsloven["Lov om forurenet jord (jordforureningsloven)"]:::retsakt
     lov_havstrategiloven["Lov om havstrategi (havstrategiloven)"]:::retsakt
-    lov_husdyrbrugloven["Lov om husdyrbrug og anvendelse af gødning m.v. (husdyrbrugloven; tidl. lov om miljøgodkendelse m.v. af husdyrbrug)"]:::retsakt
+    lov_husdyrbrugloven["Lov om husdyrbrug m.v. (husdyrbrugloven; tidl. lov om miljøgodkendelse m.v. af husdyrbrug)"]:::retsakt
     lov_jagtloven["Lov om jagt og vildtforvaltning (jagt- og vildtforvaltningsloven)"]:::retsakt
     lov_kemikalieloven["Lov om kemikalier (kemikalieloven)"]:::retsakt
     lov_kontinentalsokkelloven["Lov om kontinentalsoklen og visse aktiviteter på søterritoriet (kontinentalsokkelloven), LBK nr 199 af 27/02/2024 med senere ændringer"]:::retsakt
@@ -249,7 +251,6 @@ flowchart LR
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_bekaempelsesmidler
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_brugerbetaling_miljoe
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_godkendelse
-    lov_miljoebeskyttelsesloven -.->|hjemmel_for| bek_jordflytning
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_miljoeaktiviteter
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_miljoetilsyn
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_olietanke
@@ -553,6 +554,7 @@ flowchart LR
     min_miljoe -->|udsteder| bek_vandindvinding
     lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_1991_676
     lov_vandforsyningsloven -->|implementerer_EU| eu_dir_1991_676
+    lov_goedskningsloven -->|henviser_til| lov_miljoebeskyttelsesloven
     bek_affald -->|hjemmel_for| plan_affaldsplan
     bek_affaldsaktoer -->|hjemmel_for| reg_affaldsregulativer
     bek_affald -->|implementerer_EU| eu_dir_2008_98
@@ -574,6 +576,7 @@ flowchart LR
     bek_ens_opgaver -->|hjemmel_for| bek_gas_certificering_tredjelande
     bek_ens_opgaver -->|hjemmel_for| bek_gasforordningen_supplerende
     bek_ens_opgaver -->|hjemmel_for| bek_gas_intern_overvaagning
+    bek_ens_opgaver -->|hjemmel_for| bek_energioplysning
 ```
 
 [← Overblik](oversigt.md)
