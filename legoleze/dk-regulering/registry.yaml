@@ -710,7 +710,7 @@ meta:
     ordret citat eller udfaldet staar. adgang, licens og opdatering var ikke med i runden. populate.py har ledt efter hvert citat på siden, og
     to blinde kontrollanter har dømt påstandene, den anden kun dem, den første kaldte baerer; den laveste dom gælder. Af 609 rettelser er 501
     dømt baerer og 108 delvist. 5 delvist er taget ud før fletningen, fordi konteksten viste retsakten som historisk (BEK 613/2026 og BEK 169/2026;
-    begge gælder til 1/1/2027, selv om Retsinformation har markeret dem historiske); de 604 øvrige er lagt ind, og ingen blev afvist. 489 felter
+    begge gjaldt til 1/1/2027, selv om Retsinformation havde markeret dem historiske); de 604 øvrige er lagt ind, og ingen blev afvist. 489 felter
     er blevet verificeret (165 identifikatorer, 127 hjemmel, 113 dokumenttyper og 84 url), og 24 er gået fra ukendt til sandsynlig; i 408 af de
     604 er indholdet ændret. En rettelse flettes ind i det gamle felt, så 35 gamle nøgler blev stående på felter, der blev verificeret: 23 er
     beholdt, 10 fjernet, og 2 felter er sat tilbage til sandsynlig, fordi nøglen holder en påstand uden citat (identifikatorer på AFI-loven og
@@ -720,9 +720,9 @@ meta:
     ikke), 70 står uden belæg, 111 er højst sandsynlige (102 dømt delvist, 9 godkendt på en kilde, der ikke er officiel), 7 er taget ud (5 før
     fletningen og 2 efter kontrollerne), og 2 er sænket. To nye huller er meldt, og ét af dem er lagt sammen med et, der fandtes. Registry''et
     har uændret 1.070 noder og 2.483 kanter (2.275 verificeret, 207 sandsynlig og 1 ukendt) og gik fra 339 til 340 huller; nodernes sikkerhedsmærker
-    gik fra 5.574 til 6.063 verificeret, fra 1.000 til 774 sandsynlig og fra 986 til 723 ukendt. Affaldsvarmeprisloftets identifikatorer er BEK
-    1131/2026, som først træder i kraft 1/1/2027; noten siger det, og url og hjemmel er sat tilbage. Tilsynsrådet har ingen gældende hjemmel siden
-    1/3/2025 og er sat til nedlagt. Filerne er raw/populate/2026-12-23-felter-*; det, der stadig er åbent, står i 2026-12-23-felter-rest.json,
+    gik fra 5.574 til 6.063 verificeret, fra 1.000 til 774 sandsynlig og fra 986 til 723 ukendt. Affaldsvarmeprisloftets identifikatorer var BEK
+    1131/2026, som først trådte i kraft 1/1/2027; noten sagde det, og url og hjemmel blev sat tilbage. Tilsynsrådet har ingen gældende hjemmel
+    siden 1/3/2025 og er sat til nedlagt. Filerne er raw/populate/2026-12-23-felter-*; det, der stadig er åbent, står i 2026-12-23-felter-rest.json,
     og det, agenterne fandt forkert uden for deres felter, i 2026-12-23-felter-run-noter.json (ikke kontrolleret).'
   - 'Fejl, agenterne har meldt i registry''et, runde 10 (2026-12-23, JGA-594): de 356 noter fra runde 9 (295) og fra det, runde 8 lod stå åbent
     (61), er gennemgået. 58 var allerede løst, 84 var ikke fejl, og 12 handler om, hvordan registry''et er bygget (JGA-591 og JGA-593), og de
@@ -745,8 +745,8 @@ meta:
     1.081 noder, fra 2.483 til 2.519 kanter (verificeret 2.275 til 2.315, sandsynlig 207 til 203, ukendt 1 som før) og havde 340 huller før og
     efter; nodernes sikkerhedsmærker gik fra 6.063 til 6.122 verificeret, fra 774 til 783 sandsynlig og fra 723 til 732 ukendt. Loven i dag gælder:
     tekster, der gengiver retten fra 1/1/2027 som gældende, er ikke lagt ind. Noden bek-ens-opgaver gjorde det stadig efter runde 10 (BEK 1439/2026)
-    og er rettet i runde 15. Andre noder står stadig på bekendtgørelser, der først træder i kraft 1/1/2027, fx bek-affald-import-eksport og bek-asbest;
-    om de skal det, afgøres i JGA-591 og JGA-593, og de er nævnt i runde 15''s rest og run-noter. Filerne er raw/populate/2026-12-23-noter10-*;
+    og er rettet i runde 15. Andre noder stod dengang på bekendtgørelser, der først trådte i kraft 1/1/2027, fx bek-affald-import-eksport og bek-asbest;
+    om de skulle det, hørte til JGA-591 og JGA-593, og de er nævnt i runde 15''s rest og run-noter. Filerne er raw/populate/2026-12-23-noter10-*;
     triagen af alle 356 noter (2026-12-23-noter10-triage.json) afløser de to ældre arbejdslister, det, der stadig er åbent, står i 2026-12-23-noter10-rest.json,
     og det, agenterne fandt forkert uden for deres noter, i 2026-12-23-noter10-run-noter.json (ikke kontrolleret).'
   - 'Nodernes felter uden verificeret, runde 11 (2026-12-23, JGA-596): de 1.010 felter adgang, licens og opdatering på aktive noder, der var sandsynlig
@@ -786,8 +786,8 @@ meta:
     er uafhængigt, eller fordi intet belæg viser et ministerium. populate.py ajour gav derefter 35 kanter mere og hævede 10. Tre af de hævede
     er sat tilbage til sandsynlig, fordi runde 13 havde sænket dem, og Retsinformations egen eksport ikke har kanten (retshåndhævelsesloven og
     vandplanlægningsloven til hvert sit direktiv og produktloven til BEK nr. 190 af 2015). ajour flyttede også tre bekendtgørelser til versioner,
-    der først gælder fra 1/1/2027 (bek-ens-opgaver, bek-co2-forskningslagring og bek-graensevaerdier-kemiske-agenser); de er sat tilbage til dem,
-    der gælder i dag, og fire kanter har fået den gældende version som kilde. ajour gør det samme næste gang, for den læser ikke ikrafttræden.
+    der først gjaldt fra 1/1/2027 (bek-ens-opgaver, bek-co2-forskningslagring og bek-graensevaerdier-kemiske-agenser); de blev sat tilbage til
+    dem, der gjaldt dengang, og fire kanter har fået den gældende version som kilde. ajour gør det samme næste gang, for den læser ikke ikrafttræden.
     Registry''et gik fra 1.088 til 1.474 noder, fra 2.533 til 3.273 kanter (verificeret 2.227 til 2.909, sandsynlig 306 til 364) og fra 347 til
     465 huller; organerne (styrelser, nævn, råd, tilsyn, domstole, fonde, virksomheder m.fl.) gik fra 257 til 442, og alle ministerier i den nuværende
     regering har nu mindst to. Nodernes sikkerhedsmærker gik fra 6.552 til 8.179 verificeret, fra 687 til 947 sandsynlig og fra 447 til 1.262
@@ -823,12 +823,12 @@ meta:
     er 137 lagt ind (119 verificeret og 18 sandsynlig), 30 er afvist, fordi det gamle felt var verificeret og det nye kun sandsynligt, og 9 er
     taget ud eller lagt sammen før fletningen, fordi to agenter leverede samme felt. 15 nye kanter (12 verificeret og 3 sandsynlig) og 7 nye noder
     er kommet til, og 3 kanter er hævet; 13 kanter fandtes i forvejen med mindst samme sikkerhed. Noden for Digital Sundhed Danmark og dens to
-    kanter er taget ud, fordi institutionen først etableres 1/1/2027. Af 113 forslag til det, der ikke kan stå som en påstand med citat, er 82
-    udført, 27 holdt ikke efter en særskilt kontrollants dom, og 4 er ikke anvendt, fordi to agenter ændrede samme sted forskelligt (kilden på
-    hullet om arveloven og noten på raad-retslaegeraadet). 50 rettelser er lavet efter anmodninger i statusfilerne, især døde kildeadresser, og
-    21 tekster og kilder, der modsagde rettelserne, er rettet i hånden; nogle af dem er forslag, kontrollanten afviste, mens den gamle adresse
-    endnu stod i feltet. Bekendtgørelsen om Energistyrelsens opgaver står igen på BEK 244/2026, som gælder til 1/1/2027. Blinde reviews af runden
-    gav 219 ændringer mere: 28 af de 30 afviste rettelser og 10 af de 13 afviste kanter er lagt ind i hånden uden de enkeltheder, kontrollanten
+    kanter blev taget ud, fordi institutionen først blev etableret 1/1/2027. Af 113 forslag til det, der ikke kan stå som en påstand med citat,
+    er 82 udført, 27 holdt ikke efter en særskilt kontrollants dom, og 4 er ikke anvendt, fordi to agenter ændrede samme sted forskelligt (kilden
+    på hullet om arveloven og noten på raad-retslaegeraadet). 50 rettelser er lavet efter anmodninger i statusfilerne, især døde kildeadresser,
+    og 21 tekster og kilder, der modsagde rettelserne, er rettet i hånden; nogle af dem er forslag, kontrollanten afviste, mens den gamle adresse
+    endnu stod i feltet. Bekendtgørelsen om Energistyrelsens opgaver stod derefter igen på BEK 244/2026, som gjaldt til 1/1/2027. Blinde reviews
+    af runden gav 219 ændringer mere: 28 af de 30 afviste rettelser og 10 af de 13 afviste kanter er lagt ind i hånden uden de enkeltheder, kontrollanten
     ikke fandt i citaterne; tekster, der stadig gav den gamle værdi som gældende, og døde kildeadresser er rettet; syv felter er sænket, fordi
     belægget ikke bar dem; en kant, der førte klager over fredningsnævnet uden om Miljø- og Fødevareklagenævnet, er fjernet, og hullet om Rådet
     for El- og Gasteknisk Sikkerhed er lukket. Af de 203 noter er 168 rettet, 3 var ikke fejl, og 32 er stadig åbne, helt eller delvist (8 af
@@ -837,7 +837,7 @@ meta:
     til 687 sandsynlig og fra 432 til 447 ukendt. Filerne er raw/populate/2026-12-23-noter15-*; triagen af alle 386 noter (2026-12-23-noter15-triage.json)
     er arbejdslisten, det, der stadig er åbent, står i 2026-12-23-noter15-rest.json, og de 66 fejl, agenterne så uden for deres noter, i 2026-12-23-noter15-run-noter.json
     (ikke kontrolleret; det, reviewene så uden for runden, står dér under efter-review; en af dem siger, at identifikatorer på ti andre noder
-    peger på bekendtgørelser, der først træder i kraft 1/1/2027).'
+    pegede på bekendtgørelser, der først trådte i kraft 1/1/2027).'
   - 'Registrerede huller, anden gennemgang, runde 14 (2026-12-23, JGA-599): de 340 huller, der stod åbne om morgenen den 23. december, er undersøgt
     igen af 60 research-agenter, som skulle afgøre hvert hul med påstande med kilde-URL og ordret citat, som populate.py har ledt efter på siden.
     To blinde kontrollanter har dømt påstandene, og den laveste dom gælder: 1.263 baerer, 247 delvist og 3 baerer-ikke. Hver ny node er holdt
@@ -850,8 +850,8 @@ meta:
     og 8 huller er derefter lagt sammen eller fjernet i hånden. populate.py ajour gav 61 kanter mere og hævede 9. Én hævet kant er sat tilbage
     til sandsynlig, fordi runde 13 havde sænket den, og kataloget kun har den fra en fodnote (retshåndhævelsesloven til direktiv 2016/680); produktloven
     til BEK nr. 190 af 2015 forbliver verificeret, fordi BEK nr. 493 af 2026 har skrevet præamblen om, så den nævner loven. En af de nye kanter
-    er fjernet, fordi loven først gælder fra 1/1/2027. ajour flyttede fem bekendtgørelser til versioner, der først gælder fra 1/1/2027, og fletningen
-    flyttede én; alle seks er sat tilbage til den version, der gælder i dag. To blinde gennemsyn bagefter så på 175 huller og meldte 167 fund.
+    blev fjernet, fordi loven først gjaldt fra 1/1/2027. ajour flyttede fem bekendtgørelser til versioner, der først gjaldt fra 1/1/2027, og fletningen
+    flyttede én; alle seks blev sat tilbage til den version, der gjaldt dengang. To blinde gennemsyn bagefter så på 175 huller og meldte 167 fund.
     17 fjernede huller er lagt tilbage med det, der stadig er åbent, 3 er fjernet, og 93 andre er rettet; 66 af de 175 er ikke ændret, fordi udsagnene
     kan læses i de gemte lovtekster, i kataloget eller i registry. 16 kanter er fjernet, 1 er ny, og seks bekendtgørelser mere peger igen på den
     udgave, der gælder i dag. En kontrol af rettelsen fandt, at syv huller havde fået begrundelsen i stedet for hullets tekst; de spørger igen
@@ -873,7 +873,7 @@ meta:
     er lavet efter anmodninger i statusfilerne, især døde kildeadresser og Lovguiden som kilde, og 13 tekster, der modsagde rettelserne, er rettet
     i hånden. Blinde gennemgange af runden gav 205 ændringer mere i hånden: 25 af de 33 afviste rettelser og 10 af de 22 afviste kanter er lagt
     ind, helt eller delvist, uden de enkeltheder, kontrollanten ikke fandt i citaterne; tekster, der stadig gav den gamle værdi som gældende,
-    er rettet; fire bekendtgørelser peger igen på den udgave, der gælder til 1/1/2027; 14 felter og 2 kanter er sænket til sandsynlig; bekendtgørelsen
+    er rettet; fire bekendtgørelser pegede igen på den udgave, der gjaldt til 1/1/2027; 14 felter og 2 kanter er sænket til sandsynlig; bekendtgørelsen
     om ATEX-produkter har Erhvervsstyrelsen som udsteder i stedet for Sikkerhedsstyrelsen; en kant til en ophævet EU-afgørelse er fjernet; og
     hullet om de tekniske forskrifter for brandfarlige væsker, gasser og oplag er lukket. En kontrol af den rettelse gav 13 ændringer til og fjernede
     to af de 17 uafklarede konflikter, som BEK nr. 514/2026 § 11 og andre verificerede relationer havde afgjort. En gennemgang af rundens filer
@@ -905,22 +905,22 @@ meta:
   - 'Efterprøvning af påstande med et svagt mærke (2026-12-25): alle 3.231 påstande, der stod som sandsynlig (1.672) eller ukendt (1.559), er
     trukket ud, og 2.612 af dem er læst: 1.063 med mærket sandsynlig, 96, som efterprøvningen ovenfor havde sænket eller ikke fundet, 43 med mærket
     ukendt, hvor registry''et havde en værdi eller et sted at lede, 1.345 med mærket ukendt uden en værdi, 61 på elementer, hvor en anden oplysning
-    ændres den 1. januar 2027, og 4 ressortomlægninger. En læser har ledt efter ordene på en officiel side, en strengere kontrollant har dømt,
-    om citatet bærer påstanden, og en anden læser har forsøgt at afvise hver hævning, kontrollanten godkendte. Mærket er kun hævet, når citatet
-    blev genfundet på en officiel side eller på to uafhængige andre sider. De tre er sprogmodeller; intet menneske har læst dommene. 145 af de
-    påstande, der ikke blev fundet eller ikke kunne kontrolleres, er søgt igen med en søgemaskine: 9 er hævet, og 1 er afvist. 768 påstande, som
-    stadig ikke var fundet, er derefter læst grundigere en gang til: 142 er hævet, og 40 hævninger er afvist. I alt er 1.374 påstande hævet til
-    verificeret: 771 fra sandsynlig, hvoraf nogle har fået en rettet værdi eller tekst, 602 felter, som var ukendt og nu har en værdi, og 1 tidligere
-    navn. 14 felter gik fra ukendt til sandsynlig, og 29 er fortsat sandsynlig, fordi citatet kun stod på en side, der ikke regnes som officiel.
-    1 tidligere navn er fjernet, fordi det omskrev et navn, der allerede stod der, 1 kant er afløst af en ny, hvor udstederen er vist, 2 godkendte
-    hævninger er ikke ført ind, og 1 er sat tilbage, fordi datoerne på enkelte afgørelser ikke siger, hvor ofte en kilde opdateres. 184 hævninger
-    er afvist, 14 påstande modsiges af en officiel side og er siden afgjort (se næste punkt), 703 er ikke fundet, og 289 kunne ikke kontrolleres;
-    de beholder alle værdi og mærke. Intet andet mærke er sænket. 619 påstande er ikke læst: 587, som følger en fælles regel eller siger, at noget
-    ikke er relevant, 31 på felter og kanter, der ændres den 1. januar 2027, og 1 uden en værdi, som skal rettes i hånden. Registry''et har fået
-    1 ny kant og mistet 1 (3.837 som før) og mistet 21 huller, som nu er besvaret (389 til 368); 49 andre huller er skrevet om, så de kun spørger
-    om det, der mangler. Kanternes mærker gik fra 3.415 til 3.720 verificeret og fra 422 til 117 sandsynlig; felternes fra 8.943 til 9.948 verificeret,
-    fra 1.154 til 765 sandsynlig og fra 1.558 til 942 ukendt; de tidligere navnes fra 131 til 177 verificeret og fra 67 til 22 sandsynlig; grundoplysningernes
-    fra 45 til 63 verificeret og fra 25 til 7 sandsynlig.'
+    skulle ændres den 1. januar 2027, og 4 ressortomlægninger. En læser har ledt efter ordene på en officiel side, en strengere kontrollant har
+    dømt, om citatet bærer påstanden, og en anden læser har forsøgt at afvise hver hævning, kontrollanten godkendte. Mærket er kun hævet, når
+    citatet blev genfundet på en officiel side eller på to uafhængige andre sider. De tre er sprogmodeller; intet menneske har læst dommene. 145
+    af de påstande, der ikke blev fundet eller ikke kunne kontrolleres, er søgt igen med en søgemaskine: 9 er hævet, og 1 er afvist. 768 påstande,
+    som stadig ikke var fundet, er derefter læst grundigere en gang til: 142 er hævet, og 40 hævninger er afvist. I alt er 1.374 påstande hævet
+    til verificeret: 771 fra sandsynlig, hvoraf nogle har fået en rettet værdi eller tekst, 602 felter, som var ukendt og nu har en værdi, og
+    1 tidligere navn. 14 felter gik fra ukendt til sandsynlig, og 29 er fortsat sandsynlig, fordi citatet kun stod på en side, der ikke regnes
+    som officiel. 1 tidligere navn er fjernet, fordi det omskrev et navn, der allerede stod der, 1 kant er afløst af en ny, hvor udstederen er
+    vist, 2 godkendte hævninger er ikke ført ind, og 1 er sat tilbage, fordi datoerne på enkelte afgørelser ikke siger, hvor ofte en kilde opdateres.
+    184 hævninger er afvist, 14 påstande modsiges af en officiel side og er siden afgjort (se næste punkt), 703 er ikke fundet, og 289 kunne ikke
+    kontrolleres; de beholder alle værdi og mærke. Intet andet mærke er sænket. 619 påstande er ikke læst: 587, som følger en fælles regel eller
+    siger, at noget ikke er relevant, 31 på felter og kanter, der skulle ændres den 1. januar 2027, og 1 uden en værdi, som skal rettes i hånden.
+    Registry''et har fået 1 ny kant og mistet 1 (3.837 som før) og mistet 21 huller, som nu er besvaret (389 til 368); 49 andre huller er skrevet
+    om, så de kun spørger om det, der mangler. Kanternes mærker gik fra 3.415 til 3.720 verificeret og fra 422 til 117 sandsynlig; felternes fra
+    8.943 til 9.948 verificeret, fra 1.154 til 765 sandsynlig og fra 1.558 til 942 ukendt; de tidligere navnes fra 131 til 177 verificeret og
+    fra 67 til 22 sandsynlig; grundoplysningernes fra 45 til 63 verificeret og fra 25 til 7 sandsynlig.'
   - 'Hvem der er udsteder (2026-12-25): en forskrift har den myndighed som udsteder, den er underskrevet i, og en dokumentkilde den, der driver
     eller udgiver den; reglen står i beskrivelsen af kanttypen udsteder. De 14 påstande, som en officiel side modsagde, og de andre udstederkanter,
     der stred mod reglen, er lagt frem med ordrette citater og læst af en anden læser; begge læsere er sprogmodeller. 25 kanter er fjernet, efter
@@ -937,13 +937,21 @@ meta:
     er afvist af den anden læser, og 2 er ikke ført ind, den ene fordi teksten var ændret i mellemtiden, og den anden fordi citatet kun står i
     et indscannet dokument. Registry''et gik fra 3.812 til 3.811 kanter (3.710 til 3.711 verificeret og 102 til 100 sandsynlig); antallet af noder
     (1.665) og huller (365) er det samme.'
-  - 'Det, der gælder før 1. januar 2027 (2026-12-27): de sidste rettelser fra gennemgangen af skiftet pr. 1. januar 2027, som allerede er gældende
-    ret, er ført ind. En offentlig regel, som nogen kan være forpligtet af, får nu et opslag, også uden for de otte domæner. Elleve EU-retsakter
-    og lov om en Cityring er nye, fundet i titelfodnoterne og indledningerne til danske love og bekendtgørelser. EUR-Lex er ikke hentet, så adresserne
-    dér er dannet efter registrets mønster og står som sandsynlig; numre, titler og datoer er citeret fra den danske retsakt. Ingen kontrollant
-    har dømt de nye påstande. Tre tekster og kilder om bekendtgørelsen om supplerende bestemmelser til maskinforordningen viser nu den gældende
-    BEK nr. 727/2024 med dens ændring. Registry''et gik fra 1.665 til 1.677 noder og fra 3.811 til 3.834 kanter (3.711 til 3.734 verificeret og
-    100 sandsynlig som før); antallet af huller (365) er det samme.'
+  - 'Det, der gjaldt før 1. januar 2027 (2026-12-27): de sidste rettelser fra gennemgangen af skiftet pr. 1. januar 2027, som allerede var gældende
+    ret dengang, blev ført ind. En offentlig regel, som nogen kan være forpligtet af, får nu et opslag, også uden for de otte domæner. Elleve
+    EU-retsakter og lov om en Cityring er nye, fundet i titelfodnoterne og indledningerne til danske love og bekendtgørelser. EUR-Lex er ikke
+    hentet, så adresserne dér er dannet efter registrets mønster og står som sandsynlig; numre, titler og datoer er citeret fra den danske retsakt.
+    Ingen kontrollant har dømt de nye påstande. Tre tekster og kilder om bekendtgørelsen om supplerende bestemmelser til maskinforordningen viser
+    nu den gældende BEK nr. 727/2024 med dens ændring. Registry''et gik fra 1.665 til 1.677 noder og fra 3.811 til 3.834 kanter (3.711 til 3.734
+    verificeret og 100 sandsynlig som før); antallet af huller (365) er det samme.'
+  - 'Skiftet pr. 1. og 2. januar 2027 (2027-01-02): de daterede ændringer for de to dage er ført ind fra listen over ændringer med kendt dag.
+    Samme dag er hvert citat i listen slået op igen (2.169 genfundet, ingen mangler), og Retsinformations oplysninger om de 91 love og bekendtgørelser
+    fra 2025 og 2026, som dagens poster citerer, er læst: ingen af dem er udskudt. Tre love af 29. december 2026 ændrer love, som listen bygger
+    på (lov nr. 1516, 1530 og 1540 af 2026), men ingen af dem rører en bestemmelse, en post bruger. 790 poster er ført ind. 11 holdes ude, fordi
+    de rører et åbent spørgsmål: 2 om byggeskadeforsikringsbekendtgørelsen, BEK nr. 1292 af 2007, som Retsinformation den 2. januar 2027 stadig
+    viser som gældende uden en ophævende forskrift, og 9 om Dopingnævnet og Appelinstansen for dopingsager, hvor der ikke er fundet en bekendtgørelse
+    efter lov nr. 1303 af 2026. Registry''et gik fra 1.677 til 1.687 noder, fra 3.835 til 3.872 kanter (3.735 til 3.773 verificeret og 100 til
+    99 sandsynlig) og fra 365 til 360 huller. Afsnittene ovenfor fra december 2026 beskriver standen før skiftet.'
   - Katalog ajourført 2026-12-25 fra Retsinformations søgeeksport, hentet samme dag for alle samlinger. Retsinformation markerer et dokument som
     historisk, når den ophævende forskrift er udstedt, også når ophævelsen først virker senere. Kataloget holder derfor et markeret dokument gældende
     (status.ophaeves), når teksten til en gældende forskrift er hentet og ophæver hele dokumentet, og den læste dag ligger efter den dag, eksporten
@@ -985,7 +993,7 @@ meta:
     vending, kan mangle. Bestemmelserne er dem, den citerede version havde; paragrafnumre kan være flyttet i den gældende version. Lovforslag
     er koblet til loven på titel og underskriftsdato, ikke på en henvisning i loven, og kun hvor Retsinformation har den vedtagne tekst (fra 1998).
     Status er Retsinformations markering: et dokument kan stå som historisk, før ophævelsen har virkning (BEK nr. 1170 af 14/11/2024 blev markeret
-    historisk 2026-11-04, men ophæves først 1. januar 2027).'
+    historisk 2026-11-04, men blev først ophævet 1. januar 2027).'
   - 'Kendte fejl i læseren af klage- og tilsynsbestemmelser (eksport.laeser), fundet i stikprøven uden for de otte domæner (dk-regulering/eval/stikproeve-domme.jsonl,
     2026-11-21; antal i stikprøven i parentes), i runde 4 (JGA-134) og i gennemsynet af klageparrene (JGA-135). De er ikke rettet, fordi en rettelse
     ville være bred eller kunne fjerne rigtige kanter; det, der er rettet siden, står i parenteserne. Klageinstans: en bestemmelse, der afgrænser
