@@ -156,6 +156,8 @@ Run from the repo root:
 
 `legoleze/web/assets/stylesheets/extra.css` is a stylesheet of its own, not a copy of `docs/stylesheets/extra.css`: a change in one does not belong in the other by default.
 
+When the generator ends with `Ukendte ordpar ved ¬ i lovteksten`, read the sentence in each document it names (`¬` marks a broken line) and add the pair to the right list in `legoleze/web/generator/lovtekst.py`: two whole words to `HELE_ORD` with a space between them ("på den"), a divided word to `ET_ORD` in one piece ("sygdommen"). For three or more whole words in a row, add each neighbouring pair ("en¬to¬tre" gives "en to" and "to tre").
+
 A value the generator does not know stops the build and is named in the error. Add it where it belongs:
 
 - document type: its layer in `LAG` in `legoleze/web/generator/data.py` and its label in `legoleze/web/generator/etiketter.py`

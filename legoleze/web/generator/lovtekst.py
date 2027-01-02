@@ -62,6 +62,21 @@ HELE_ORD = (
 )
 MELLEM_HELE_ORD = re.compile("|".join([*(rf"(?<=\b{v})¬+(?={h}\b)" for v, h in map(str.split, HELE_ORD)), r"(?<=[a-zæøå])¬+(?=[a-z]\))"]))
 ORDDELING = re.compile(r"(?<=[a-zæøå])¬+(?=[a-zæøå])")
+DELT_ORD = re.compile(rf"[\w-]+(?:{ORDDELING.pattern}[\w-]+)+")
+ET_ORD = {
+    "afledes", "alvorlig", "anmodning", "ansøgningen", "anvendelse", "barnet", "besiddelse", "bestemmelse", "betaling",
+    "bygnings", "bødepåstande", "bødevedtagelse", "Danmark", "diagnosticeret", "domfældte", "Efterretningstjeneste",
+    "ekspertise", "ekspropriationen", "eltransmissionsanlæg", "epigenetiske", "erhvervsevnetabserstatning",
+    "Erhvervssygdoms-udvalget", "erstatningsbegrundende", "forbindelse", "forhold", "forholdet", "forslag", "frafaldes",
+    "fravigelse", "funktionsbegrænsninger", "færdselslovens", "helbredsmæssige", "herunder", "immunosuppression",
+    "institution", "international", "kommissionsmedlemmer", "Kriminalforsorgen", "Kriminalforsorgens", "kroppens",
+    "kræftlidelser", "Lovforslagets", "medfør", "medregne", "medsendes", "mennesker", "miljøbeskyttelse",
+    "normalbefolknin-gen", "offentliggjorte", "områder", "opholdskommune", "oplysningerne", "oversteg", "overstiger",
+    "overtrædelse", "personlige", "politidirektøren", "politikredsen", "reglerne", "retningslinjer", "retskendelse",
+    "sagen", "sammenhæng", "situation", "skadens", "statsadvokaten", "straffesagen", "strafforfølgningens", "sygdommen",
+    "sædelighedsforbrydelse", "tankanlæg", "testi-kelkræft", "tidsubestemte", "tilfælde", "tilsvarende",
+    "tjenestemandslignende", "ubetinget", "udlændingelovens", "underrettet", "varetægtsfængslet", "vejbyggelinje",
+}
 MELLEMRUM_EFTER_NOTE = re.compile(r"((?:\[\^n\d+\]|</small>)(?:<\w+>)*) +(?=(?:<\w+>)*(?:[.,;:!?)«]|&#93;)(?!\.\.))")
 BINDEORD = r"(?:af|angående|for|med|mellem|og|om|samt|til|ved|vedrørende)"
 FORTSAETTELSE = re.compile(rf"(?:{BINDEORD}|{BINDEORD.upper()})\b")
@@ -74,7 +89,7 @@ ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate(["første", "anden", "tredje"
 def afsnit(data: Data, id: str) -> str:
     post = data.tekst.get(id)
     kilde = data.dokumenter[id]["kilder"][0]
-    tekst = omsaet(data.rod / post["xml"], id, kilde) if post else ""
+    tekst = omsaet(data.rod / post["xml"], id, kilde, data.ukendte_par) if post else ""
     if tekst and len(tekst) <= MAKS_TEGN:
         return f"{OVERSKRIFT}\n\n{tekst}"
     grund = FOR_LANG if tekst else INGEN_TEKST if post else IKKE_HENTET
@@ -86,19 +101,25 @@ def er_vist(afsnit_: str) -> bool:
     return not afsnit_.startswith(tuple(f"{OVERSKRIFT}\n\n{grund}" for grund in (IKKE_HENTET, INGEN_TEKST, FOR_LANG)))
 
 
-def kundgjort(fil: Path) -> tuple[str, str] | None:
-    """Dag og tidende for kundgørelsen. DiesEdicti kan også være dagen for en genudgivelse eller en senere registrering.
+def kundgjort(fil: Path, bekendtgjort: str) -> tuple[str, str] | None:
+    """Dag og tidende for kundgørelsen. DiesEdicti følger den seneste udgivelse, så den vises kun, når eksportens første dag er den samme.
 
-    Er der mere end 30 dage fra underskriften, ligger dagen i Lovtidende A oftest længe efter nabonumrenes, så den vises ikke.
+    Fra 2021 er eksportens dag oftest dagen efter DiesEdicti. Derfor må den ligge op til 2 dage efter, og derfor vises DiesEdicti. Ligger den før, er DiesEdicti dagen for en senere udgivelse. Mere end et år efter underskriften er begge dage dagen for den elektroniske registrering (ltc-1984-17), og en dag før underskriften er en fejl.
     """
+    try:
+        foerste = date.fromisoformat(bekendtgjort)
+    except (TypeError, ValueError):
+        return None
     with gzip.open(fil) as fh:
         meta = next((e for _, e in ElementTree.iterparse(fh) if e.tag == "Meta"), None)
     if meta is None:
         return None
-    tidende, underskrevet, dag = (meta.findtext(tag, "").strip() for tag in ("AnnouncedIn", "DiesSigni", "DiesEdicti"))
-    if not (tidende.startswith("Lovtidende") or tidende == "Ministerialtidende") or not (underskrevet and dag):
+    tidende, dag, underskrevet = (meta.findtext(tag, "").strip() for tag in ("AnnouncedIn", "DiesEdicti", "DiesSigni"))
+    if not (tidende.startswith("Lovtidende") or tidende == "Ministerialtidende") or not dag:
         return None
-    if meta.findtext("Republished") == "Ja" or not 0 <= (date.fromisoformat(dag) - date.fromisoformat(underskrevet)).days <= 30:
+    if meta.findtext("Republished") == "Ja" or not 0 <= (foerste - date.fromisoformat(dag)).days <= 2:
+        return None
+    if underskrevet and not 0 <= (date.fromisoformat(dag) - date.fromisoformat(underskrevet)).days <= 365:
         return None
     return dag, tidende
 
@@ -110,7 +131,7 @@ def uddrag(afsnit_: str, fra: str) -> tuple[str, str]:
     return f'{OVERSKRIFT}\n\n--8<-- "{fra}"', afsnit_.removeprefix(f"{OVERSKRIFT}\n\n")
 
 
-def omsaet(fil: Path, id: str, kilde: str) -> str:
+def omsaet(fil: Path, id: str, kilde: str, ukendte_par: dict[str, list[str]]) -> str:
     rod = ElementTree.fromstring(gzip.decompress(fil.read_bytes()))
     layoutparagraffer = pak_layouttabeller_ud(rod)
     titler, linjer = nummerlinjer(rod)
@@ -120,6 +141,8 @@ def omsaet(fil: Path, id: str, kilde: str) -> str:
     omsaetter.ukendte |= {barn.tag for blad in rod.iter() if blad.tag in ("Char", "Explicatus") for barn in blad}
     if omsaetter.ukendte:
         raise SystemExit(f"Ukendt element i lovteksten: {', '.join(sorted(omsaetter.ukendte))} i dokumentet {id}")
+    if omsaetter.ukendte_par:
+        ukendte_par[id] = omsaetter.ukendte_par
     noter = [f"[^n{nummer}]: {note}" for nummer, note in enumerate(omsaetter.noter, 1)]
     figurer = [f"Figurer er ikke medtaget. Se dem på {md.kilde(kilde, 'Retsinformation')}."] if omsaetter.har_figurer else []
     ud = "\n\n".join([*figurer, *filter(None, blokke), *([FODNOTER_HER] if noter else []), *noter])
@@ -130,7 +153,10 @@ def omsaet(fil: Path, id: str, kilde: str) -> str:
 
 
 def underskrift(rod: ElementTree.Element) -> tuple[str, list[str]]:
-    """Sted og dag, og underskriverne. De står kun i Meta, hvor \\n er et linjeskift og x står for et navn, der mangler."""
+    """Sted og dag, og underskriverne. De står kun i Meta, hvor \\n er et linjeskift og x står for et navn, der mangler.
+
+    Står den samme i både sign og subsign ("Rigsadvokaten"), er det én underskrift.
+    """
     def linjer(e: ElementTree.Element) -> str:
         dele = [del_ for del_ in map(str.strip, re.split(r"\\+n?", e.text or "")) if del_.lower() not in ("", "x", "xx")]
         return linje("<br>".join(map(esc, dele)))
@@ -140,7 +166,7 @@ def underskrift(rod: ElementTree.Element) -> tuple[str, list[str]]:
     dato = f"den {dag}. {MAANEDER[maaned - 1]} {aar}" if dag else ""
     sted_dato = sted if dato in sted else f"{sted}, {dato}" if sted else dato.capitalize()
     navne = [linjer(e) for ref in ("sign", "subsign") for e in rod.iterfind(f"Meta/Signature[@REFid='{ref}']")]
-    return sted_dato, navne
+    return sted_dato, list(dict.fromkeys(navne))
 
 
 def ren(tekst: str | None) -> str:
@@ -265,18 +291,27 @@ def led(e: ElementTree.Element) -> Iterator[ElementTree.Element]:
             yield from led(barn)
 
 
+def fremhaevet(e: ElementTree.Element) -> bool:
+    """Om hele linjen er fed eller hele linjen er kursiv og har et ord. "RM." i kursiv er en enhed over et beløb."""
+    formater = [c.get("formaChar", "") for barn in e if barn.tag == "Linea" for c in barn if c.tag == "Char" and ren(c.text).strip()]
+    return bool(formater) and bool(re.search(r"[^\W\d_]{3}", linjetekst(e))) and any(all(navn in format_ for format_ in formater) for navn in ("Bold", "Italic"))
+
+
 def er_titel(e: ElementTree.Element, tekst: str) -> bool:
     """Om teksten lige efter et bart nummer er nummerets titel og ikke bestemmelsens første linje.
 
     INDLEDNING er en sætning, der fortsætter i en liste: "De kontraherende stater kan tiltræde denne overenskomst ved".
+    Sluttegnet fra en sætning, et citat forrest og mere end 200 tegn er tilladt, når hele linjen er fremhævet: "Forbud mod forskelsbehandling." i kursiv.
     """
     if PUNKTNUMMER.match(tekst):
         return False
     if stil(e) or "Kapitelnummer" in e.get("formaForma", ""):
         return True
-    if SAETNINGSSLUT.search(tekst) or INDLEDNING.match(tekst):
+    hel = fremhaevet(e)
+    if INDLEDNING.match(tekst) or SAETNINGSSLUT.search(tekst) and not (hel and tekst[-1] in ".:"):
         return False
-    return tekst[0].isupper() and not tekst.startswith("Stk") and len(tekst) <= 200 and kun_linjer(e)
+    stort = tekst[0].isupper() or hel and tekst[0] == "»"
+    return stort and not tekst.startswith("Stk") and (hel or len(tekst) <= 200) and kun_linjer(e)
 
 
 def nummerlinjer(rod: ElementTree.Element) -> tuple[dict[ElementTree.Element, ElementTree.Element], dict[ElementTree.Element, str]]:
@@ -385,6 +420,7 @@ class Omsaetter:
         self.noter: list[str] = []
         self.ankre: Counter[str] = Counter()
         self.ukendte: set[str] = set()
+        self.ukendte_par: list[str] = []
         self.ikraft = 0
         self.over = [(2, 2)]
         self.grund = 2
@@ -467,12 +503,14 @@ class Omsaetter:
 
         Ellers er ¬ et orddelingstegn mellem to små bogstaver, undtagen mellem ordparrene i HELE_ORD og før et listemærke som d).
 
-        HELE_ORD er alle de par, de hentede tekster har. Et ukendt par samles: "for hold" for "forhold" ville ændre meningen ubemærket.
+        HELE_ORD og ET_ORD er alle de par, de hentede tekster har. Et ukendt par samles og meldes, når siderne er skrevet.
         """
         if e.tag == "Char":
             tekst = esc(e.text)
-            if not raa:
-                tekst = ORDDELING.sub("", MELLEM_HELE_ORD.sub(" ", tekst))
+            if not raa and "¬" in tekst:
+                tekst = MELLEM_HELE_ORD.sub(" ", tekst)
+                self.ukendte_par += [par for par in DELT_ORD.findall(tekst) if ORDDELING.sub("", par) not in ET_ORD]
+                tekst = ORDDELING.sub("", tekst)
             tekst = tekst.replace("¬", "<br>")
             for format_, tag in FORMATER.items():
                 if tekst.strip() and format_ in e.get("formaChar", ""):

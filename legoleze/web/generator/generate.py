@@ -93,6 +93,10 @@ def main(data_mappe: str, ud: str) -> None:
     for type_, antal in sorted(Counter(sidetype(sti) for sti in sider).items()):
         print(f"{type_}: {antal}")
     print(f"I alt: {len(sider)} sider")
+    if data.ukendte_par:
+        print(f"Ukendte ordpar ved ¬ i lovteksten: {sum(map(len, data.ukendte_par.values()))}")
+        for id, par in sorted(data.ukendte_par.items()):
+            print(f"  {id}: {', '.join(par)}")
 
 
 if __name__ == "__main__":
