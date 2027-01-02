@@ -547,7 +547,7 @@ Kommunalbestyrelsen kan anvende databasen til at undersøge gyldigheden af det c
 
 For byggearbejder i konstruktionsklasse 2- 4 kan der benyttes en anerkendt statiker indtil den 1. januar 2022. Reglerne om anvendelse af anerkendte statikere findes i [§§ 24-29](../../krav/#paragraf-24 "BR18 §§ 24-29"){ .br18-ref }, der er en fortsættelse af gældende regler om anvendelse af anerkendte statikere, dog med den ændring, at der ikke foretages en teknisk byggesagsbehandling. Ordningen er udvidet til også at dække byggerier i middel og høj konsekvensklasse (CC2, CC3 og CC4), dog kun byggerier, der henregnes til konstruktionsklasse 2-4. Dokumentationen skal udarbejdes og kontrolleres i overensstemmelse med SBi-anvisning 223.
 
-Det følger bl.a. af [§ 25, stk. 1](#paragraf-25 "BR18 § 25"){ .br18-ref }, hvilken dokumentation, der skal indsendes ved ansøgning om byggetilladelse, når der benyttes en anerkendt statiker.
+Det følger bl.a. af [§ 25, stk. 1](../../krav/#paragraf-25 "BR18 § 25"){ .br18-ref }, hvilken dokumentation, der skal indsendes ved ansøgning om byggetilladelse, når der benyttes en anerkendt statiker.
 
 Kommunalbestyrelsens opgave i forhold til de anerkendte statikere i overgangsperioden, er det samme som kommunalbestyrelsens opgave i forhold til de certificerede statikere.
 
@@ -627,10 +627,7 @@ Ved afslutning af et byggeri, hvortil der er meddelt byggetilladelse, skal der s
 
 Ved færdigmelding skal der indsendes en erklæring om, at det færdige byggeri er i overensstemmelse med byggetilladelsen og bygningsreglementet. Ved færdigmelding af et byggeri skal ansøger indsende følgende:
 
-- Dokumentation for, at der er tegnet byggeskadeforsikring, og at præmien er betalt, jf. byggelovens [§ 25 C, stk. 2](https://www.retsinformation.dk/eli/lta/2016/1178#P25C "Byggeloven § 25C"){ .br18-ref .br18-ref--ext }, for byggeri omfattet af byggelovens
-
-### § 25 {#paragraf-25}
-
+- Dokumentation for, at der er tegnet byggeskadeforsikring, og at præmien er betalt, jf. byggelovens [§ 25 C, stk. 2](https://www.retsinformation.dk/eli/lta/2016/1178#P25C "Byggeloven § 25C"){ .br18-ref .br18-ref--ext }, for byggeri omfattet af byggelovens [§ 25](https://www.retsinformation.dk/eli/lta/2016/1178#P25 "Byggeloven § 25"){ .br18-ref .br18-ref--ext }
   A. [Læs mere om byggeskadeforsikring her](../../../vejledninger/andre_vejledninger/vejledning/byggeskadeforsikring/ "Byggeskadeforsikring").
 - Erklæring om, at det færdige byggeri er i overensstemmelse med byggetilladelsen og bygningsreglementet. Det er bygningsejeren, der har ansvaret for, at det færdige byggeri er lovligt. Ved afslutning af byggesagen skal det derfor erklæres, at byggeriet er udført i overensstemmelse med byggetilladelsen og bygningsreglementet, hvilket sker igennem Byg & Miljø. Denne erklæring giver ikke bygningsejeren et større eller mindre ansvar, end der allerede følger af byggeloven.
 - Dokumentation for overholdelse af bygningsreglementets bestemmelser i den færdige bygning. Dokumentationen skal bestå af al for byggeriet relevant materiale, herunder overordnede beskrivelser, forudsætninger, beregninger, tegningsmateriale, prøvninger, målinger mv. Det skal ved det fremsendte dokumenteres, hvordan specifikke niveauer er fastsat på baggrund af bygningsreglementets funktionskrav, og hvordan de specifikke niveauer eller detailkrav i bygningsreglementet opfyldes. Dokumentation for det færdige byggeri afhænger af byggeriets karakter og vil derfor variere meget fra sag til sag. Den dokumentation, der indsendes ved færdigmelding, skal svare til det, ansøger har erklæret, at byggeriet var omfattet af ved ansøgning om byggetilladelse. Det forudsættes, at der ikke er foretaget væsentlige ændringer i forhold til den meddelte byggetilladelse undervejs, da dette ville kræve fornyet behandling af kommunalbestyrelsen. Det er ikke muligt at lave en udtømmende liste over dokumentation, der skal indsendes for det færdige byggeri. Der kan dog vejledende henvises til oversigten over den dokumentation, som kommunalbestyrelsen skal påse ved stikprøvekontrollen. Se mere om dette nedenfor.
