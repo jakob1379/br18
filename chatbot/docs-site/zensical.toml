@@ -1,0 +1,63 @@
+# Zensical site for the fictional legal corpus used by the legal chatbot PoC.
+#
+# IMPORTANT for citations: heading ids are produced by Python-Markdown's `toc`
+# extension configured below. `legalbot.anchors` reads THIS file to compute
+# the same ids, then validates them against site/search.json. Changing the
+# `toc` settings (e.g. `slugify`) changes ids and therefore breaks old
+# citation links - give clauses explicit `{#id}`s instead.
+
+[project]
+site_name = "Example Legal Library (fictional)"
+site_description = "Fictional contracts between Example Supplier A/S and Example Customer ApS, used to demonstrate a cited legal chatbot."
+# Deep links are site_url + search.json location. Override per deployment.
+site_url = "https://docs.example/"
+# use_directory_urls is left at its default (true): contracts/msa.md -> contracts/msa/
+docs_dir = "docs"
+site_dir = "site"
+
+nav = [
+  { "Home" = "index.md" },
+  { "Contracts" = [
+    { "Master Services Agreement" = "contracts/msa.md" },
+    { "Data Processing Agreement" = "contracts/dpa.md" },
+    { "Mutual NDA" = "contracts/nda/index.md" },
+  ] },
+  { "Policies" = [
+    { "Service Level Agreement" = "policies/sla.md" },
+  ] },
+  { "Amendments" = [
+    { "Amendment No. 1" = "amendments/amendment-1.md" },
+  ] },
+  { "Særlige vilkår (DA)" = "da/saerlige-vilkaar.md" },
+]
+
+# The chat window's loader, served by the BFF (ui/README.md). This is the local address; a
+# deployment puts its own BFF address here.
+extra_javascript = ["http://localhost:8787/chat/legalbot.js"]
+
+[project.theme]
+language = "en"
+# No Google Fonts: visitors' IPs are not sent to a third party, and the pages need no
+# external origins or inline <style>, so the CSP can stay at 'self' + script hashes
+# (scripts/csp_header.py). System fonts are used instead.
+font = false
+features = [
+  "content.code.copy",
+  "navigation.indexes",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+]
+
+# An explicit list REPLACES Zensical's defaults, so attr_list and toc must be
+# listed (without attr_list, `{#s9-2}` would leak into the generated slug).
+[project.markdown_extensions]
+attr_list = {}
+admonition = {}
+tables = {}
+toc.permalink = true
+# toc.slugify is intentionally left at the default (markdown.extensions.toc.slugify).
+pymdownx.details = {}
+pymdownx.superfences = {}
