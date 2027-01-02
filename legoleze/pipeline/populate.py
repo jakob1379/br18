@@ -493,7 +493,7 @@ def ikrafttraeden(meta: dict, eli: str) -> dict:
         fund = [(f"{m[3]}-{e.X.MONTHS[m[2]]:02d}-{int(m[1]):02d}", s) for s in saetninger for m in e.EGENVIRKNING.finditer(s)
                 if not DEL.search(m[0]) and not INDSKRAENKET.match(s[m.end():])]
         dage, citater = {dag for dag, _ in fund}, [s for _, s in fund]
-    if len(dage) == 1 and None not in dage and citater and max(dage | virkninger) in dage:
+    if len(dage) == 1 and None not in dage | virkninger and citater and max(dage | virkninger) in dage:
         return {"dag": dage.pop(), "citat": citater[0]}
     if hele and e.i_kraft(xml, str(datetime.date.today()), bekendtgjort):
         return {}
@@ -1482,6 +1482,8 @@ def selftest() -> None:
     for led in ("Denne vejledning har for kapitel 3 og dets bilag virkning og gælder fra den 1. januar 2020.", "Vejledningen gælder fra den 1. januar 2020 for tekstilaffald."):
         put(RI + "/eli/retsinfo/2026/8/xml", "<Dokument>" + krop(led))
         assert "siger ikke" in ikrafttraeden(vejl, RI + "/eli/retsinfo/2026/8").get("grund", ""), led
+    put(RI + "/eli/lta/2026/88/xml", "<Dokument>" + krop("Bekendtgørelsen træder i kraft den 1. januar 2999.", "Bekendtgørelsen har virkning fra den 1. juli 2999 og ophæves den 1. januar 3000."))
+    assert "kan ikke læses" in ikrafttraeden({"DocumentType": "BEK#X", "DiesEdicti": ""}, RI + "/eli/lta/2026/88").get("grund", ""), "en virkningsdato, der ikke kan læses, giver ingen dag"
     indl = ("<Indledning><Char>I medfør af § 5, stk. 2, i sundhedsloven,</Char><Nota><Char>1) Note.</Char></Nota><Char>jf. lovbekendtgørelse nr. 7 af 1. juli 2025, "
             "og § 3 i lov nr. 44 af 1. april 2020 om pærer fastsættes:</Char></Indledning></Dokument>")
     assert praeambel(indl) == "I medfør af § 5, stk. 2, i sundhedsloven, jf. lovbekendtgørelse nr. 7 af 1. juli 2025, og § 3 i lov nr. 44 af 1. april 2020 om pærer fastsættes:"

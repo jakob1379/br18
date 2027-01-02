@@ -117,18 +117,32 @@ def validate(reg: dict) -> list[str]:
                 err(f"{nid}.{f}: mangler eller er ikke et objekt")
                 continue
             errors.extend(_check_claim(f"{nid}.{f}", claim))
+        ident = n.get("identifikatorer")
+        if not isinstance(ident, dict):
+            ident = {}
+        hele = True
         if "ikraft" in n:
-            errors.extend(_check_claim(f"{nid}.ikraft", n["ikraft"]))
-            if n["ikraft"].get("sikkerhed") == "verificeret" and not n["ikraft"].get("citat"):
-                err(f"{nid}.ikraft: verificeret uden citat")
-        kommende = (n.get("identifikatorer") or {}).get("afloeses_af")
-        if kommende:
-            errors.extend(_check_claim(f"{nid}.identifikatorer.afloeses_af", kommende))
-            if ("dag" in kommende) == ("grund" in kommende) or ("dag" in kommende) != ("citat" in kommende):
-                err(f"{nid}.identifikatorer.afloeses_af: skal have enten dag og citat eller grund")
-        for sti in foraeldet(n):
-            err(f"{nid}.{'.'.join(sti)}: hører til et andet dokument end det, noden peger på")
-        if reg["meta"].get("skema", "0001") == "0001" and ("ikraft" in n or kommende):
+            ikraft = n["ikraft"]
+            if not isinstance(ikraft, dict):
+                hele = False
+                err(f"{nid}.ikraft: er ikke et objekt")
+            else:
+                errors.extend(_check_claim(f"{nid}.ikraft", ikraft))
+                if ikraft.get("sikkerhed") == "verificeret" and not ikraft.get("citat"):
+                    err(f"{nid}.ikraft: verificeret uden citat")
+        if "afloeses_af" in ident:
+            kommende = ident["afloeses_af"]
+            if not isinstance(kommende, dict):
+                hele = False
+                err(f"{nid}.identifikatorer.afloeses_af: er ikke et objekt")
+            else:
+                errors.extend(_check_claim(f"{nid}.identifikatorer.afloeses_af", kommende))
+                if ("dag" in kommende) == ("grund" in kommende) or ("dag" in kommende) != ("citat" in kommende):
+                    err(f"{nid}.identifikatorer.afloeses_af: skal have enten dag og citat eller grund")
+        if hele:
+            for sti in foraeldet({**n, "identifikatorer": ident}):
+                err(f"{nid}.{'.'.join(sti)}: hører til et andet dokument end det, noden peger på")
+        if reg["meta"].get("skema", "0001") == "0001" and ("ikraft" in n or "afloeses_af" in ident):
             err(f"{nid}: meta.skema skal være '0002', når en node har ikraft eller identifikatorer.afloeses_af")
         url = n.get("url", {}).get("vaerdi")
         if url is not None and url not in NO_URL and not URL_RE.match(str(url)):
@@ -933,6 +947,10 @@ def selftest() -> None:
     node = {"id": "naevn-x", "navn": "X", "type": "nævn", "ministerium": "ingen", "status": "aktiv", **{c: paastand for c in CLAIM_FIELDS}}
     hul = {"emne": "Ukendt", "type": "uklart", "beskrivelse": "Ikke afklaret.", "noder": ["naevn-x"]}
     med = lambda n={}, h={}: validate({"meta": {}, "nodes": [{**node, **n}], "edges": [], "huller": [{**hul, **h}]})
+    for galt, fejl in (({"ikraft": None}, "ikraft: er ikke et objekt"), ({"ikraft": "2027-01-01"}, "ikraft: er ikke et objekt"), ({"identifikatorer": None, "ikraft": {}}, "meta.skema"),
+                       ({"identifikatorer": {"afloeses_af": {}}}, "afloeses_af: skal have enten dag og citat eller grund"), ({"identifikatorer": {"afloeses_af": {}}}, "meta.skema"),
+                       ({"identifikatorer": {"afloeses_af": "lta-2026-1"}}, "afloeses_af: er ikke et objekt")):
+        assert fejl in " ".join(med(galt)), (galt, med(galt))
     assert med() == [] == med({"navn": "danish-law-mcp (Ansvar Systems)", "note": "Se kilde-danish-law-mcp og sik.dk/node/987; registry.danak.dk; runde 2024-2029; © 2026 | DANVA. Kortlægning af støj, audit af ledelsessystemer, CO2-verifikatorer, kemiske agenser, anoder og Forsvarskommandoen; filerne ligger i data/seed/ og sources.yml. En sprogmodel har klassificeret; Rettelse 32014L0052R(01). Scope 1, 2 og 3, Scope-3-udledninger, en EMAS-verifikator, registret over verifikatorer, Union Registry-systemet, the Union registry, nyt ID-kort, forkanten af taget, example.dk/pipeline/x, KMD Opus, Jean-Claude Juncker, transparency.meta.com, beregnet i værktøjet Be18; agenten har krav på provision, og kontrollanten skal være uafhængig. "
                                  "Loven er gældende (pr. 12/11/2026), anlægget blev lukket 18/12/2026, og stillingen er slået op. Vejen er belagt med asfalt, og overtrædelse er belagt med bøde. "
                                  "Der er åbent for ansøgninger; det er ikke afklaret, om fristen gælder. Listen vises først, når siden åbnes i en browser, og politiet må bruge automatiske opslag i registret. "

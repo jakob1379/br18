@@ -377,7 +377,7 @@ def kontrol(foer: dict, efter: dict, skift: list[dict], klar: list[int]) -> list
     for element in stier.keys() & foer_poster.keys() & poster.keys():
         a, b = foer_poster[element], poster[element]
         if "identifikatorer" in a:
-            stier[element] += foraeldet({**a, "status": b["status"], "identifikatorer": {**a["identifikatorer"], "eli": b["identifikatorer"].get("eli")}})
+            stier[element] += foraeldet({**a, "status": b.get("status"), "identifikatorer": {**a["identifikatorer"], "eli": (b.get("identifikatorer") or {}).get("eli")}})
     for r in R.raekker(foer, efter):
         navn = {"nodes": lambda p: p[0], "edges": lambda p: "|".join(p[:3]), "huller": lambda p: f"hul: {p[0]}"}.get(r.sektion, str)(r.post)
         felt = () if r.felt is None else (r.felt if isinstance(r.felt, str) else r.felt[0],)
