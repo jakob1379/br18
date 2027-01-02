@@ -469,7 +469,7 @@ def eksport():
 DEL = re.compile(r"§|\b(?:kapit|kap\.|afsnit|bilag)", re.IGNORECASE)
 HELE = re.compile(r"(?:Ikrafttræd[^.,;§]* )?(?:(?:(?:Reglerne|Bestemmelserne) i d|D)(?:enne|ette) |(?=[A-ZÆØÅ]))(?i:bekendtgørelse|lov|anordning|vejledning|(?:cirkulære)?skrivelse"
                   r"|cirkulære|regulativ|reglement|forskrift|instruks|landsplandirektiv|BL)(?:e?[nt])? ")
-GRUPPE = re.compile(r"\b(?:regler|bestemmelser)(?:ne)? om\b", re.IGNORECASE)
+GRUPPE = re.compile(r"(?:\w+s )?(?:regler|bestemmelser)(?:ne)? om\b", re.IGNORECASE)
 INDSKRAENKET = re.compile(r" (?:for|i|på)\b|,? (?:(?:men |dog )?(?:kun|alene)|for så vidt|hvad angår|med hensyn til)\b")
 
 
@@ -484,7 +484,7 @@ def ikrafttraeden(meta: dict, eli: str) -> dict:
     if meta["DocumentType"].startswith(("LBK", "Lovbekendtgørelse")):
         return {}
     e, xml, bekendtgjort = eksport(), get(eli)[1].decode("utf-8", "replace"), meta.get("DiesEdicti")
-    led = [(dag, minister, virkning) for emne, dag, minister, virkning in e.ikraftled(xml, bekendtgjort) if not DEL.search(emne) and not GRUPPE.search(emne) and (dag or e.EGET_EMNE.search(emne))]
+    led = [(dag, minister, virkning) for emne, dag, minister, virkning in e.ikraftled(xml, bekendtgjort) if not DEL.search(emne) and not GRUPPE.match(emne.strip()) and (dag or e.EGET_EMNE.search(emne))]
     dage, virkninger = ({dag for dag, _, v in led if v is virkning} for virkning in (False, True))
     saetninger = [s for enhed in e.saetninger(xml) for s in enhed]
     hele = [(s, m) for s in saetninger if (m := e.IKRAFT.search(s)) and HELE.fullmatch(s[:m.start()]) and m[0].startswith("træder i kraft")
@@ -1402,6 +1402,8 @@ def selftest() -> None:
         assert n.get("ikraft", {}).get("dag") == "2020-01-01", senere
     _, h, _ = koer(peger, ikr.format(2020), "Reglerne i bekendtgørelsen træder i kraft den 1. januar 2999.")
     assert "flere dage" in h.get("grund", ""), "et led om reglerne i hele dokumentet udskyder dagen"
+    _, h, _ = koer(peger, ikr.format(2020), "Bekendtgørelsen om regler om gebyr træder i kraft den 1. januar 2999.")
+    assert "flere dage" in h.get("grund", ""), "en titel, der nævner regler om noget, er stadig hele dokumentet"
     assert not foraeldet({"status": "aktiv", "identifikatorer": {"eli": nye_ + "/xml"}, "ikraft": {"kilder": [nye_]}}) and not foraeldet({"status": "aktiv", "identifikatorer": {"eli": nye_}, "ikraft": {"kilder": [nye_ + "/xml"]}}) and foraeldet({"identifikatorer": {"eli": gml}, "ikraft": {"kilder": [nye_ + "/xml"]}})
     gemt, (a, b, c, ordre) = {k: globals()[k] for k in ("afloesere", "ri_meta", "ikrafttraeden")}, (RI + f"/eli/lta/2026/{x}" for x in (90, 91, 92, 93))
     dok = lambda nr, status="Valid": {"DocumentType": "BEK#Bekendtgørelse", "Year": "2026", "Number": str(nr), "DiesSigni": "2026-06-01", "DocumentTitle": "T", "Status": status}
