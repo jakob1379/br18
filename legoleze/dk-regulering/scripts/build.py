@@ -128,6 +128,7 @@ def validate(reg: dict) -> list[str]:
                 err(f"{nid}.ikraft: er ikke et objekt")
             else:
                 errors.extend(_check_claim(f"{nid}.ikraft", ikraft))
+                hele = hele and isinstance(ikraft.get("kilder") or [], list)
                 if ikraft.get("sikkerhed") == "verificeret" and not ikraft.get("citat"):
                     err(f"{nid}.ikraft: verificeret uden citat")
         if "afloeses_af" in ident:
@@ -137,6 +138,7 @@ def validate(reg: dict) -> list[str]:
                 err(f"{nid}.identifikatorer.afloeses_af: er ikke et objekt")
             else:
                 errors.extend(_check_claim(f"{nid}.identifikatorer.afloeses_af", kommende))
+                hele = hele and isinstance(kommende.get("kilder") or [], list)
                 if ("dag" in kommende) == ("grund" in kommende) or ("dag" in kommende) != ("citat" in kommende):
                     err(f"{nid}.identifikatorer.afloeses_af: skal have enten dag og citat eller grund")
         if hele:
@@ -949,7 +951,8 @@ def selftest() -> None:
     med = lambda n={}, h={}: validate({"meta": {}, "nodes": [{**node, **n}], "edges": [], "huller": [{**hul, **h}]})
     for galt, fejl in (({"ikraft": None}, "ikraft: er ikke et objekt"), ({"ikraft": "2027-01-01"}, "ikraft: er ikke et objekt"), ({"identifikatorer": None, "ikraft": {}}, "meta.skema"),
                        ({"identifikatorer": {"afloeses_af": {}}}, "afloeses_af: skal have enten dag og citat eller grund"), ({"identifikatorer": {"afloeses_af": {}}}, "meta.skema"),
-                       ({"identifikatorer": {"afloeses_af": "lta-2026-1"}}, "afloeses_af: er ikke et objekt")):
+                       ({"identifikatorer": {"afloeses_af": "lta-2026-1"}}, "afloeses_af: er ikke et objekt"),
+                       ({"ikraft": {"dag": "2020-01-01", "kilder": 1, "sikkerhed": "sandsynlig"}}, "ikraft"), ({"identifikatorer": {"afloeses_af": {"grund": "x", "kilder": 1, "sikkerhed": "sandsynlig"}}}, "afloeses_af")):
         assert fejl in " ".join(med(galt)), (galt, med(galt))
     assert med() == [] == med({"navn": "danish-law-mcp (Ansvar Systems)", "note": "Se kilde-danish-law-mcp og sik.dk/node/987; registry.danak.dk; runde 2024-2029; © 2026 | DANVA. Kortlægning af støj, audit af ledelsessystemer, CO2-verifikatorer, kemiske agenser, anoder og Forsvarskommandoen; filerne ligger i data/seed/ og sources.yml. En sprogmodel har klassificeret; Rettelse 32014L0052R(01). Scope 1, 2 og 3, Scope-3-udledninger, en EMAS-verifikator, registret over verifikatorer, Union Registry-systemet, the Union registry, nyt ID-kort, forkanten af taget, example.dk/pipeline/x, KMD Opus, Jean-Claude Juncker, transparency.meta.com, beregnet i værktøjet Be18; agenten har krav på provision, og kontrollanten skal være uafhængig. "
                                  "Loven er gældende (pr. 12/11/2026), anlægget blev lukket 18/12/2026, og stillingen er slået op. Vejen er belagt med asfalt, og overtrædelse er belagt med bøde. "

@@ -1402,7 +1402,7 @@ def selftest() -> None:
         assert n.get("ikraft", {}).get("dag") == "2020-01-01", senere
     _, h, _ = koer(peger, ikr.format(2020), "Reglerne i bekendtgørelsen træder i kraft den 1. januar 2999.")
     assert "flere dage" in h.get("grund", ""), "et led om reglerne i hele dokumentet udskyder dagen"
-    assert not foraeldet({"status": "aktiv", "identifikatorer": {"eli": nye_ + "/xml"}, "ikraft": {"kilder": [nye_]}}) and foraeldet({"identifikatorer": {"eli": gml}, "ikraft": {"kilder": [nye_ + "/xml"]}})
+    assert not foraeldet({"status": "aktiv", "identifikatorer": {"eli": nye_ + "/xml"}, "ikraft": {"kilder": [nye_]}}) and not foraeldet({"status": "aktiv", "identifikatorer": {"eli": nye_}, "ikraft": {"kilder": [nye_ + "/xml"]}}) and foraeldet({"identifikatorer": {"eli": gml}, "ikraft": {"kilder": [nye_ + "/xml"]}})
     gemt, (a, b, c, ordre) = {k: globals()[k] for k in ("afloesere", "ri_meta", "ikrafttraeden")}, (RI + f"/eli/lta/2026/{x}" for x in (90, 91, 92, 93))
     dok = lambda nr, status="Valid": {"DocumentType": "BEK#Bekendtgørelse", "Year": "2026", "Number": str(nr), "DiesSigni": "2026-06-01", "DocumentTitle": "T", "Status": status}
     holdt = {"betegnelse": "BEK nr. 91", "eli": b, "dag": "2020-01-01", "citat": "c", "siden": "2026-12-01", "kontrolleret": "2026-12-01", "kilder": [b, a], "sikkerhed": "sandsynlig"}
