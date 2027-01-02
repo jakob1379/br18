@@ -174,6 +174,9 @@ def vaerdi(data: Data, noegle: str, v, fra: str) -> str:
         return ", ".join(etiket("sprog", s) for s in v)
     if noegle == "senere_aendringer":
         return "; ".join(md.kilde(a["eli"], a["betegnelse"]) if a.get("eli") else data.prosa(a["betegnelse"], fra) for a in v)
+    if noegle == "afloeses_af":
+        dag = f"træder i kraft {md.dato(v['dag'])}: »{data.prosa(v['citat'], fra)}«" if "dag" in v else f"dagen for ikrafttræden er ikke fastslået: {data.prosa(v['grund'], fra)}"
+        return f"{md.kilde(v['eli'], v['betegnelse'])}, {dag} (kontrolleret {md.dato(v['kontrolleret'])}) · {md.sikkerhed(v['sikkerhed'], fra)} · {md.kildeliste(v['kilder'])}"
     if noegle == "aendringer_kontrolleret":
         return md.dato(str(v))
     if noegle in ("efterfoelger", "gaeldende_i_katalog"):

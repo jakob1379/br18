@@ -229,6 +229,7 @@ PAASTAND = {
 }
 
 PAASTANDSDEL = {
+    "afloeses_af": "Afløses af",
     "aendringer_kontrolleret": "Senere ændringer kontrolleret",
     "andet": "Andet",
     "celex": "CELEX-nummer",

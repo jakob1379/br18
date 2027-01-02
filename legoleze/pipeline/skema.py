@@ -2,11 +2,14 @@
 
 Kun almindelig Python, så modulet også kan bruges, hvor SQLAlchemy ikke er installeret. VALUE_KEYS er de felter, et fund til populate.py må
 udfylde på en påstand, EMPTY værdien på en påstand uden belæg, og ENDS de nodetyper, en kant går mellem (None: alle). En form er str, int, et sæt tilladte tekster,
+datetime.date (en rigtig kalenderdag som tekst ÅÅÅÅ-MM-DD),
 [form] (en liste), {str: form} (et opslag med frie nøgler) eller Objekt (faste felter). Et nyt felt på en post er en linje her og en
 migration i migrationer/versions/; en ny tilladt værdi er kun en linje her.
 """
 from __future__ import annotations
 
+import datetime
+import re
 from typing import NamedTuple
 
 EDGE_TYPES = {
@@ -50,18 +53,21 @@ PAASTANDE = {
     "url": _paastand({"vaerdi": str}),
     "adgang": _paastand({"vaerdier": [ACCESS]}, note=str, identifikator=str, identifikatorer=[str], formater=[str], sprog=[str], regel=str),
     "identifikatorer": _paastand({}, eli=str, lovtidende=str, lovtidende_tidligere=str, celex=str, journalnr=str, andet=str, katalog_note=str,
-                                 gaeldende_i_katalog=str, senere_aendringer=[Objekt({"betegnelse": str, "eli": str}, {})], aendringer_kontrolleret=str),
+                                 gaeldende_i_katalog=str, senere_aendringer=[Objekt({"betegnelse": str, "eli": str}, {})], aendringer_kontrolleret=str,
+                                 afloeses_af=_paastand({"betegnelse": str, "eli": str, "siden": datetime.date, "kontrolleret": datetime.date},
+                                                       dag=datetime.date, citat=str, grund=str)),
     "licens": _paastand({"tekst": str}, hjemmel=str, licens_kode=str, retsgrundlag=[str], regel=str),
     "opdatering": _paastand({"frekvens": str}, versionshistorik=str, regel=str),
 }
 CLAIM_FIELDS = tuple(PAASTANDE)
 BASELINE = _paastand({})
+IKRAFT = _paastand({"dag": datetime.date}, citat=str)
 TIDLIGERE_NAVN = _paastand({"navn": str, "periode": str}, efterfoelger=str, note=str)
 NODE = Objekt(
     {"id": str, "navn": str, "type": NODE_TYPES, "ministerium": str, "status": STATUS, "domaener": [str], "tidligere_navne": [TIDLIGERE_NAVN],
      **PAASTANDE, "krydsref_moenstre": [str]},
     {"ingest": Objekt({"vaerdi": int, "besvaer": int, "begrundelse": str}, {}), "note": str, "katalog_id": str, "baseline": BASELINE,
-     "proveniens": PROVENIENS})
+     "proveniens": PROVENIENS, "ikraft": IKRAFT})
 KANT = _paastand({"type": EDGE_TYPES, "from": str, "to": str, "beskrivelse": str}, domaener=[str], gyldig_fra=str, proveniens=PROVENIENS)
 HUL = Objekt({"emne": str, "type": HUL_TYPES, "beskrivelse": str, "noder": [str], "kilder": [str], "domaener": [str]},
              {"oprindelige_emner": [str], "proveniens": PROVENIENS})
@@ -69,7 +75,7 @@ OMLAEGNING = _paastand({"dato": str, "omraade": str, "fra": str, "til": str, "re
 REGERING = _paastand({"navn": str, "dannet": str, "partier": [str]})
 META = Objekt(
     {"titel": str, "dato": str, "opdateret": str},
-    {"formaal": str,
+    {"formaal": str, "skema": {"0001", "0002"},
      "scope": Objekt({"domaener": [str], "niveauer": {str: str}, "praksis": str, "standarder_og_branchevejledninger": str},
                      {"note": str, "udvidelse_2026_11": str}),
      "katalog": Objekt({"filer": {str: str}, "kilde": str, "id": str, "felter": str, "kanter": str, "sikkerhed": str}, {"datoer_note": str, "tekst": str}),
@@ -169,6 +175,17 @@ def _navn(nr: int, post) -> str:
     return str(post.get("id") or post.get("emne") or post.get("navn") or kant or nr)
 
 
+def foraeldet(node: dict) -> list[tuple]:
+    """Stien til ikraft og identifikatorer.afloeses_af, når feltet hører til et andet dokument end det, noden nu peger på: dokumentets adresse
+    (identifikatorer.eli) står ikke i feltets kilder. Det kommende dokument er også forældet, når noden selv peger på det eller ikke er aktiv."""
+    ids = node.get("identifikatorer") or {}
+    kommende, ikraft = ids.get("afloeses_af"), node.get("ikraft")
+    dok = lambda adresse: re.sub(r"/(?:pdf|xml|html)$", "", str(adresse).rstrip("/"))
+    eli = dok(ids.get("eli"))
+    return ([("ikraft",)] * bool(ikraft and eli not in map(dok, ikraft.get("kilder") or []))
+            + [("identifikatorer", "afloeses_af")] * bool(kommende and (eli not in map(dok, kommende.get("kilder") or []) or eli == dok(kommende.get("eli")) or node.get("status") != "aktiv")))
+
+
 def fejl(form, vaerdi, hvor: str) -> list[str]:
     """Én fejl for hvert ukendt eller manglende felt og hver værdi af en anden form."""
     if isinstance(form, Objekt | dict):
@@ -185,4 +202,11 @@ def fejl(form, vaerdi, hvor: str) -> list[str]:
         return [x for nr, v in enumerate(vaerdi) for x in fejl(form[0], v, f"{hvor}[{_navn(nr, v)}]")]
     if isinstance(form, set):
         return [] if isinstance(vaerdi, str) and vaerdi in form else [f"{hvor}: ukendt værdi {vaerdi!r:.80}; tilladt: {sorted(form)}"]
+    if form is datetime.date:
+        try:
+            if re.fullmatch(r"\d{4}-\d{2}-\d{2}", vaerdi) and datetime.date.fromisoformat(vaerdi):
+                return []
+        except (TypeError, ValueError):
+            pass
+        return [f"{hvor}: skal være en dag (ÅÅÅÅ-MM-DD), fik {vaerdi!r:.80}"]
     return [] if type(vaerdi) is form else [f"{hvor}: skal være {'tekst' if form is str else 'et heltal'}, fik {vaerdi!r:.80}"]

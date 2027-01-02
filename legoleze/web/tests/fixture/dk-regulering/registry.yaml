@@ -3,6 +3,7 @@ meta:
     A'
   dato: '2026-10-28'
   opdateret: '2026-12-23 (fase 7: instanslag uden for de otte domæner, flettet med pipeline/populate.py)'
+  skema: '0002'
 regering:
   navn: Regeringen Mette Frederiksen III
   dannet: '2026-06-03'
@@ -216,6 +217,17 @@ nodes:
   identifikatorer:
     lovtidende: BEK nr 752 af 30/05/2022
     eli: https://www.retsinformation.dk/eli/lta/2022/752
+    afloeses_af:
+      betegnelse: BEK nr. 9001 af 01/12/2026
+      eli: https://www.retsinformation.dk/eli/lta/2026/9001
+      dag: '2027-07-01'
+      citat: Bekendtgørelsen træder i kraft den 1. juli 2027.
+      siden: '2026-12-01'
+      kontrolleret: '2026-12-22'
+      kilder:
+      - https://www.retsinformation.dk/eli/lta/2026/9001
+      - https://www.retsinformation.dk/eli/lta/2022/752
+      sikkerhed: sandsynlig
     senere_aendringer: []
     aendringer_kontrolleret: '2026-12-22'
     kilder:
@@ -834,6 +846,16 @@ nodes:
       og er erstattet. Loven afløste LBK 1713/2010. Udfyldende regler: BEK 914/2020 om registrering af ejerlejligheder (eli/lta/2020/914, hjemmel
       LOV 908/2020). Vejledning: VEJ 9540/2025 (eli/retsinfo/2025/9540).'
     eli: https://www.retsinformation.dk/eli/lta/2020/908
+    afloeses_af:
+      betegnelse: LOV nr. 9002 af 01/12/2026
+      eli: https://www.retsinformation.dk/eli/lta/2026/9002
+      grund: teksten overlader det til en myndighed at fastsætte dagen
+      siden: '2026-12-01'
+      kontrolleret: '2026-12-22'
+      kilder:
+      - https://www.retsinformation.dk/eli/lta/2026/9002
+      - https://www.retsinformation.dk/eli/lta/2020/908
+      sikkerhed: sandsynlig
     senere_aendringer:
     - betegnelse: LOV nr 341 af 22/03/2022
       eli: https://www.retsinformation.dk/eli/lta/2022/341
