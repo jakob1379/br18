@@ -25,9 +25,9 @@ flowchart LR
     org_dansk_dekommissionering["Dansk Dekommissionering"]:::instans
     kommune_redningsberedskaber["Fælleskommunale redningsberedskaber (§ 60-fællesskaber med fælles beredskabskommission)"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
+    sty_laegemiddelstyrelsen["Lægemiddelstyrelsen"]:::instans
     sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     sty_styrelsen_for_samfundssikkerhed["Styrelsen for Samfundssikkerhed"]:::instans
-    sty_sundhedsdatastyrelsen["Sundhedsdatastyrelsen"]:::instans
     sty_sundhedsstyrelsen["Sundhedsstyrelsen"]:::instans
     org_teleudbydere["Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere)"]:::kilde
     kilde_brs_dk["brs.dk (Beredskabsstyrelsen)"]:::kilde
@@ -180,11 +180,11 @@ flowchart LR
     tf_brandfarlige_vaesker -->|henviser_til| bek_eksplosionsfarlige_omraader
     tf_gasser -->|henviser_til| bek_eksplosionsfarlige_omraader
     lov_nis2 -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
-    sty_sundhedsdatastyrelsen -->|tilsyn| sty_styrelsen_for_samfundssikkerhed
     lov_lodsloven -->|hjemmel_for| sty_beredskabsstyrelsen
     lov_telesektoren_sikkerhed -->|implementerer_EU| eu_dir_2018_1972
     bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| bek_fritidsfartoejer_sejladssikkerhed
     bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| bek_fritidsfartoejer_personlige_fartoejer
+    sty_laegemiddelstyrelsen -.->|tilsyn| sty_styrelsen_for_samfundssikkerhed
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_risiko -->|hjemmel_for| sty_politikredsene
     bek_risiko -->|hjemmel_for| kommune_alle

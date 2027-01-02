@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 66 · kanter: 123
+Noder: 68 · kanter: 128
 
 ```mermaid
 flowchart LR
@@ -18,6 +18,7 @@ flowchart LR
     eu_dir_2018_1972["Direktiv (EU) 2018/1972 om oprettelse af en europæisk kodeks for elektronisk kommunikation"]:::eu
     eu_dir_2019_1024["Direktiv (EU) 2019/1024 om åbne data og videreanvendelse af den offentlige sektors informationer"]:::eu
     eu_dir_2014_30["EMC-direktivet 2014/30/EU"]:::eu
+    eu_reg_2024_1309["Forordning (EU) 2024/1309 om gigabitinfrastruktur"]:::eu
     eu_dir_2014_53["Radioudstyrsdirektivet 2014/53/EU (RED)"]:::eu
     raad_akkrediteringsraadet["Akkrediteringsrådet"]:::instans
     org_build_aau["BUILD – Institut for Byggeri, By og Miljø, Aalborg Universitet (tidl. SBi)"]:::instans
@@ -49,6 +50,7 @@ flowchart LR
     org_teleudbydere["Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere)"]:::kilde
     kilde_kvalifikationsnaevnet_beretninger["Årlig beretning om vurdering og anerkendelse af udenlandske uddannelseskvalifikationer (med Kvalifikationsnævnets klagesager)"]:::kilde
     naevn_ankenaevnet_for_su["Ankenævnet for Statens Uddannelsesstøtteordninger"]:::klage
+    dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     naevn_kvalifikationsnaevnet["Kvalifikationsnævnet"]:::klage
     naevn_videnskabelig_uredelighed["Nævnet for Videnskabelig Uredelighed (NVU)"]:::klage
     naevn_planklagenaevnet["Planklagenævnet"]:::klage
@@ -70,7 +72,6 @@ flowchart LR
     lov_akkrediteringsloven["Lov om akkreditering af videregående uddannelsesinstitutioner (akkrediteringsloven)"]:::retsakt
     lov_teleloven["Lov om elektroniske kommunikationsnet og -tjenester (teleloven)"]:::retsakt
     lov_erhvervsakademier["Lov om erhvervsakademier for videregående uddannelser"]:::retsakt
-    lov_masteloven["Lov om etablering og fælles udnyttelse af master til radiokommunikationsformål m.v. (masteloven)"]:::retsakt
     lov_planloven["Lov om planlægning (planloven)"]:::retsakt
     lov_professionshoejskoler["Lov om professionshøjskoler for videregående uddannelser"]:::retsakt
     lov_radiofrekvenser["Lov om radiofrekvenser (frekvensloven)"]:::retsakt
@@ -79,10 +80,9 @@ flowchart LR
     lov_videnskabelig_uredelighed["Lov om videnskabelig uredelighed m.v."]:::retsakt
     lov_videreanvendelsesloven["Lov om videreanvendelse af den offentlige sektors informationer (PSI-loven)"]:::retsakt
     lov_vurdering_af_udenlandske_uddannelseskvalifikationer["Lov om vurdering af udenlandske uddannelseskvalifikationer m.v."]:::retsakt
+    lov_teleinfrastrukturloven["Teleinfrastrukturloven"]:::retsakt
     lov_universitetsloven["Universitetsloven"]:::retsakt
     bv_tekniq_vejledninger -->|henviser_til| lov_radioudstyrsloven
-    lov_masteloven -->|henviser_til| lov_planloven
-    lov_masteloven -->|hjemmel_for| naevn_planklagenaevnet
     lov_radioudstyrsloven -->|implementerer_EU| eu_dir_2014_30
     lov_radioudstyrsloven -->|implementerer_EU| eu_dir_2014_53
     lov_videreanvendelsesloven -->|implementerer_EU| eu_dir_2019_1024
@@ -105,7 +105,6 @@ flowchart LR
     sty_digitaliseringsstyrelsen -->|tilsyn| org_dns_topdomaeneudbydere
     lov_teleloven -->|hjemmel_for| bek_cookiebekendtgoerelsen
     sty_digitaliseringsstyrelsen -->|tilsyn| bek_cookiebekendtgoerelsen
-    min_forskning_uddannelse_og_digitalisering -.->|ressortansvar| lov_masteloven
     naevn_ankenaevnet_for_su -->|klageinstans| sty_uddannelses_og_forskningsstyrelsen
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| sty_uddannelses_og_forskningsstyrelsen
     lov_radioudstyrsloven -->|hjemmel_for| sty_sikkerhedsstyrelsen
@@ -199,10 +198,18 @@ flowchart LR
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| bek_cookiebekendtgoerelsen
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| bek_kvalifikationsnaevnet
     lov_vurdering_af_udenlandske_uddannelseskvalifikationer -.->|hjemmel_for| bek_kvalifikationsnaevnet
-    lov_masteloven -->|implementerer_EU| eu_dir_2018_1972
     lov_teleloven -->|implementerer_EU| eu_dir_2018_1972
     lov_radiofrekvenser -->|implementerer_EU| eu_dir_2018_1972
     sty_uddannelses_og_forskningsstyrelsen -->|klageinstans| raad_akkrediteringsraadet
+    dom_domstolene -->|domstolsproevelse| sty_digitaliseringsstyrelsen
+    lov_teleinfrastrukturloven -->|henviser_til| lov_planloven
+    lov_teleinfrastrukturloven -->|hjemmel_for| naevn_planklagenaevnet
+    lov_teleinfrastrukturloven -->|hjemmel_for| naevn_teleklagenaevnet
+    lov_teleinfrastrukturloven -->|hjemmel_for| sty_digitaliseringsstyrelsen
+    lov_teleinfrastrukturloven -->|implementerer_EU| eu_dir_2018_1972
+    min_forskning_uddannelse_og_digitalisering -->|ressortansvar| lov_teleinfrastrukturloven
+    sty_digitaliseringsstyrelsen -->|tilsyn| lov_teleinfrastrukturloven
+    lov_teleinfrastrukturloven -->|implementerer_EU| eu_reg_2024_1309
 ```
 
 [← Overblik](oversigt.md)

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 208 · kanter: 457
+Noder: 209 · kanter: 468
 
 ```mermaid
 flowchart LR
@@ -117,7 +117,6 @@ flowchart LR
     bek_affaldsaktoer["Bekendtgørelse om affaldsregulativer, -gebyrer og -aktører m.v. (affaldsaktørbekendtgørelsen)"]:::retsakt
     bek_affaldstilsyn["Bekendtgørelse om affaldstilsyn (affaldstilsynsbekendtgørelsen)"]:::retsakt
     bek_bbr_ajourfoering["Bekendtgørelse om ajourføring af Bygnings- og Boligregistret (BBR) (BEK nr. 1010 af 24/10/2012)"]:::retsakt
-    bek_jordflytning["Bekendtgørelse om anmeldelse og dokumentation i forbindelse med flytning af jord (jordflytningsbekendtgørelsen)"]:::retsakt
     bek_restprodukter["Bekendtgørelse om anvendelse af restprodukter, jord og sorteret bygge- og anlægsaffald (restproduktbekendtgørelsen)"]:::retsakt
     bek_badevand["Bekendtgørelse om badevand og badeområder (badevandsbekendtgørelsen, BEK nr. 917 af 2016)"]:::retsakt
     bek_bekaempelsesmidler["Bekendtgørelse om bekæmpelsesmidler (BEK nr. 1516 af 02/12/2025)"]:::retsakt
@@ -130,11 +129,12 @@ flowchart LR
     bek_miljoemaerke["Bekendtgørelse om det europæiske og det nordiske miljømærke"]:::retsakt
     bek_energieffektivisering_offentlige["Bekendtgørelse om energieffektivisering i det offentlige"]:::retsakt
     bek_energimaerkning["Bekendtgørelse om energimærkning af bygninger (energimærkningsbekendtgørelsen)"]:::retsakt
+    bek_energioplysning["Bekendtgørelse om energivirksomheder og bygningsejeres oplysningsforpligtelser overfor slutkunder og slutbrugere om energiforbrug og fakturering m.v. (energioplysningsbekendtgørelsen)"]:::retsakt
     bek_bbr_finansiering_kombit["Bekendtgørelse om finansiering af Bygnings- og Boligregistret (BBR) og bemyndigelse til Kombit A/S (BEK nr. 836 af 27/06/2017)"]:::retsakt
     bek_gas_fakturering["Bekendtgørelse om gasselskabernes fakturering og specificering af omkostninger over for modtagere af transport- og energiydelser"]:::retsakt
     bek_ekn_gebyr["Bekendtgørelse om gebyr ved indbringelse af en klage for Energiklagenævnet (BEK nr 568 af 24/06/2026)"]:::retsakt
     bek_energimaerkning_gebyrer["Bekendtgørelse om gebyrer for ydelser i forbindelse med energimærkning efter lov om fremme af energibesparelser i bygninger (BEK nr. 313 af 19/03/2025)"]:::retsakt
-    bek_co2_forskningslagring["Bekendtgørelse om geologisk lagring af CO2 på under 100 kt til forsknings-, udviklings- eller afprøvningsformål (BEK nr 261 af 09/02/2026)"]:::retsakt
+    bek_co2_forskningslagring["Bekendtgørelse om geologisk lagring af CO2 på under 100 kt til forsknings-, udviklings- eller afprøvningsformål (BEK nr 1263 af 04/12/2026)"]:::retsakt
     bek_godkendelse["Bekendtgørelse om godkendelse af listevirksomhed (godkendelsesbekendtgørelsen)"]:::retsakt
     bek_fjernkoelingsprojekter["Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg (kølebekendtgørelsen)"]:::retsakt
     bek_projektbekendtgoerelsen["Bekendtgørelse om godkendelse af projekter for kollektive varmeforsyningsanlæg (projektbekendtgørelsen)"]:::retsakt
@@ -156,7 +156,7 @@ flowchart LR
     bek_nettilslutning_elproduktion["Bekendtgørelse om nettilslutning af elproduktionsanlæg"]:::retsakt
     bek_energisyn["Bekendtgørelse om obligatoriske energiledelsessystemer og energisyn og klimasyn i visse virksomheder (energisynsbekendtgørelsen)"]:::retsakt
     bek_affald_import_eksport["Bekendtgørelse om overførsel af affald og overførsel af brugt elektrisk og elektronisk udstyr (import-/eksportbekendtgørelsen)"]:::retsakt
-    bek_affaldsvarmeprisloft["Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1479 af 02/12/2025"]:::retsakt
+    bek_affaldsvarmeprisloft["Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1131 af 01/12/2026"]:::retsakt
     bek_gas_intern_overvaagning["Bekendtgørelse om program for intern overvågning af gasdistributions- og brintdistributionsselskaber samt lagerselskaber og Energinet i henhold til lov om gasforsyning"]:::retsakt
     bek_tilslutning_varme["Bekendtgørelse om pålagt tilslutning til kollektive varmeforsyningsanlæg og forbud mod visse opvarmningssystemer (tilslutningsbekendtgørelsen)"]:::retsakt
     bek_spildevand["Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 (spildevandsbekendtgørelsen)"]:::retsakt
@@ -190,6 +190,7 @@ flowchart LR
     lov_undergrundsloven["Lov om anvendelse af Danmarks undergrund (undergrundsloven), LBK nr 1461 af 29/11/2023"]:::retsakt
     lov_betalingsloven["Lov om betalingsregler for spildevandsforsyningsselskaber m.v. (betalingsloven)"]:::retsakt
     lov_bbr_loven["Lov om bygnings- og boligregistrering (BBR-loven)"]:::retsakt
+    lov_goedskningsloven["Lov om bæredygtig forvaltning af næringsstoffer og drivhusgasser m.v. i land- og skovbruget (gødskningsloven)"]:::retsakt
     lov_elforsyningsloven["Lov om elforsyning (elforsyningsloven)"]:::retsakt
     lov_eudp["Lov om et Energiteknologisk Udviklings- og Demonstrationsprogram og om Green Labs DK-programmet (EUDP-loven)"]:::retsakt
     lov_fjernkoelingsloven["Lov om fjernkøling (fjernkølingsloven)"]:::retsakt
@@ -297,7 +298,6 @@ flowchart LR
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_bekaempelsesmidler
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_brugerbetaling_miljoe
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_godkendelse
-    lov_miljoebeskyttelsesloven -.->|hjemmel_for| bek_jordflytning
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_miljoeaktiviteter
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_miljoetilsyn
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_olietanke
@@ -653,6 +653,18 @@ flowchart LR
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_stoej_vindmoeller
     sty_energistyrelsen -->|udsteder| bek_affaldsvarmeprisloft
     lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_1991_676
+    bek_energioplysning -->|implementerer_EU| eu_dir_2018_2001
+    bek_energioplysning -->|implementerer_EU| eu_dir_2023_1791
+    bek_energioplysning -->|implementerer_EU| eu_dir_2024_1788
+    bek_ens_opgaver -->|hjemmel_for| bek_energioplysning
+    lov_effektiv_energianvendelse -->|hjemmel_for| bek_energioplysning
+    lov_fjernkoelingsloven -->|hjemmel_for| bek_energioplysning
+    lov_gasforsyningsloven -->|hjemmel_for| bek_energioplysning
+    lov_varmeforsyningsloven -->|hjemmel_for| bek_energioplysning
+    min_klima_energi_og_forsyning -->|ressortansvar| bek_energioplysning
+    sty_energistyrelsen -->|tilsyn| bek_affald_import_eksport
+    sty_energistyrelsen -->|udsteder| bek_energioplysning
+    lov_goedskningsloven -->|henviser_til| lov_miljoebeskyttelsesloven
     bek_miljoeaktiviteter -->|hjemmel_for| reg_forskrifter_bygge_anlaeg
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_spildevand -->|hjemmel_for| plan_spildevandsplan
